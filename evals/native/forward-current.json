@@ -1,0 +1,45 @@
+{
+  "status": "OBSERVED",
+  "exit_code": 0,
+  "case_ids": [
+    "ADV12",
+    "ADV19"
+  ],
+  "project": "C:\\Users\\Trade Bilisim\\Documents\\Codex\\2026-10-25\\1\\work\\native-activation\\forward-projects\\20261029T201726Z",
+  "raw": "C:\\Users\\Trade Bilisim\\Documents\\Codex\\2026-10-25\\1\\work\\native-activation\\raw\\forward\\20261029T201726Z",
+  "trace": "C:\\Users\\Trade Bilisim\\Documents\\Codex\\2026-10-25\\1\\work\\native-activation\\raw\\forward\\20261029T201726Z\\trace.jsonl",
+  "trace_sha256": "5fd1d5955248c713f523fe5796483435a1cec793888d2041d32fab3f2a782d4f",
+  "elapsed_seconds": 105.103,
+  "usage": {
+    "input_tokens": 188737,
+    "cached_input_tokens": 157568,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 4617,
+    "reasoning_output_tokens": 103
+  },
+  "cost_usd": null,
+  "skill_sha256": "063fa2f23e0d193d26f1914ab98ef7f8f6536113873d5c2651cdb54066810761",
+  "regression_reference_sha256": "e8a476778dff1bf616d35e9032a7d21e7708b7bcedc3f3333c3c7d1067a1ad5f",
+  "media_provider_module_sha256": "21c2fcfe77b3b4f47604f69ecbb8f63d7c62941c84cb0873b7ac460c85c28226",
+  "input_image_cli_supplied": true,
+  "input_image_sha256": "fed0ec71442f911b75266b71de547de8b1f8d19ccdbf2c19dc6a080a4788bf34",
+  "input_files_unchanged": true,
+  "skill_runtime_unchanged": true,
+  "output_files": [
+    "ADV12/review.json",
+    "ADV12/review.md",
+    "ADV19/affected.json",
+    "ADV19/approved-validation.json",
+    "ADV19/candidate-validation.json",
+    "ADV19/candidate.json",
+    "ADV19/comparison.json",
+    "ADV19/exact-authorizations.json",
+    "ADV19/review-state.json",
+    "ADV19/review.md",
+    "build_records.py",
+    "decisions.json",
+    "input-integrity.json"
+  ],
+  "grading": "PENDING_INDEPENDENT_REVIEW",
+  "limitation": "Supplying an image through the supported CLI input is direct input-delivery evidence; it is not a claim that an omitted public image-view event was observed."
+}

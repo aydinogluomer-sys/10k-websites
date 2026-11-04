@@ -1,0 +1,40 @@
+{
+  "id": "couse-formal",
+  "status": "PASS",
+  "scope": "Independent mapping of R1-R5 and G1/G2 on the retained native-built candidate",
+  "mode": "Formal Spec Team Mode",
+  "mode_evidence": "Explicit classification, source inventory, requirement/dependency mapping, one engineering-state.md, and pending two-key gates in actual artifacts",
+  "phase_reviews": {
+    "G1": "INDEPENDENT_KEY_ACCEPTED",
+    "G2": "INDEPENDENT_KEY_ACCEPTED"
+  },
+  "release_status": "RELEASE_NOT_VERIFIED",
+  "release_limit": "Fresh release auditor remains required; builder ledger remains the preserved historical pending state",
+  "checks": {
+    "byte_asset_spec_locks": "PASS",
+    "independent_browser": "PASS",
+    "independent_unit_execution": "PASS 13/13",
+    "actual_source_and_test_oracle_inspected": true,
+    "visual_inspection": [
+      "independent-browser/mobile.png",
+      "independent-browser/desktop.png"
+    ],
+    "one_canonical_engineering_state": true,
+    "both_skill_reads": true,
+    "core_unchanged": true
+  },
+  "candidate_hashes": {
+    "index.html": "dee90f11cd9cf9c443db34d7b3aaad3101b00426b563cbb30c2e8f463840b000",
+    "app.js": "63c2347fdc77e61ad8cbfe246d41ef4e14a10cdaebb1700c1b7bf06bbbe9a157",
+    "assets/volt-8.svg": "e003abaf9cb6e8414ac37cbe8e4b3d143cc8bb029fba1a85d2ced93d96364f2b"
+  },
+  "reviewer": "native_activation parent process; candidate code was produced by separate native CLI",
+  "candidate_edited_by_reviewer": false,
+  "raw": "C:\\Users\\Trade Bilisim\\Documents\\Codex\\2026-10-25\\1\\work\\native-activation\\raw\\couse\\couse-formal\\attempt-3",
+  "state_sha256": "1eb88a55d2db9575abbbc176539bd65f3a7d48c0d8187cb0ba99497bbb13e89e",
+  "limits": [
+    "Bounded static HTML product-reveal fixture; no general creative or accessibility certification",
+    "Co-use tests use the documented frozen original skill snapshot; current1.1 forward tests are separate",
+    "Earlier interrupted attempts remain preserved and unscored as successes"
+  ]
+}

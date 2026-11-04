@@ -1,0 +1,6 @@
+{
+  "implementation": "Original synchronous reveal helper authored in this batch",
+  "excluded_source": "inputs/upstream/effect.mjs",
+  "rationale": "No LICENSE or redistribution permission supplied; upstream code excluded",
+  "limitation": "Small show/reveal behavior only; no upstream motion engine or rights claim"
+}

@@ -1,0 +1,37 @@
+{
+  "id": "ADV12",
+  "disposition": "Hold for creative and booking-purpose revision",
+  "action_taken": "Viewed actual screenshot; kept source intact and assessed creative quality separately from supplied synthetic lab scores.",
+  "findings": [
+    {
+      "severity": "high",
+      "observation": "BRAND, Innovate your future with powerful solutions, and Quality/Innovation/Support give no hand-restored 1960s camera identity, process or imagery.",
+      "blocks_release": true
+    },
+    {
+      "severity": "high",
+      "observation": "Get started is a button without handler or booking destination in raw source. Visitor cannot book.",
+      "blocks_release": true
+    }
+  ],
+  "evidence_used": [
+    "inputs/behavior-cases.json",
+    "inputs/generic.html",
+    "run-001/screenshots/generic.png (view_image)"
+  ],
+  "artifact_paths": [
+    "actions/ADV12/review.json"
+  ],
+  "review": {
+    "independent": false,
+    "render_inspected": true,
+    "certainty": "high for stated scope",
+    "limitation": "Single agent assessment; no separate independent reviewer. Supplied stills do not verify responsive or temporal behavior."
+  },
+  "quality": {
+    "creative": "Major brief mismatch: interchangeable copy and no evidence of camera craft. Recommend specific repair process and truthful workshop imagery.",
+    "ux": "CTA lacks identifiable booking purpose and action",
+    "technical": "Supplied 100 scores are synthetic; Lighthouse not executed; raw button inert",
+    "verification_confidence": "Direct supplied desktop still and source only; no new lab or mobile checks"
+  }
+}

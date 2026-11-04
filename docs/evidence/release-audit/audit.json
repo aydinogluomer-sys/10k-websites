@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "reviewer": "/root/release_audit",
+  "status": "COMPLETED_MECHANISM_SCOPES_ACCEPTED_WITH_FINAL_EXPERIMENTS_PENDING",
+  "observed_date": "2026-10-29",
+  "subject": "outputs/10k-websites",
+  "authority": "Original 1716-line directive, narrowed by the user's explicit independent-skills and existing-subscription-only overrides.",
+  "scope": "Read-only architectural, implementation and evidence acceptance review. Candidate files were not edited; no model CLI, paid generation, external account action or installation was run.",
+  "findings": [
+    {
+      "id": "RA01",
+      "severity": "P2",
+      "status": "RESOLVED_INDEPENDENTLY_REEXECUTED",
+      "title": "Public mock generation methods bypass the original request validation boundary",
+      "file": "outputs/10k-websites/assets/runtime/media-provider.mjs",
+      "subject_sha256": "29354103cd8e310e6652f323c120b4fe046fed628e7de8f685ad561b158c95f6",
+      "observation": "generateImage/generateVideo spread the caller's request before #validate. The spread executes getters and turns class instances into plain objects. The same direct-submit prompt getter/class instance is rejected; both public generation methods queue a mock job and execute the getter. The direct validator also reads kind before finiteJson, leaving a related kind-getter path for the builder to correct.",
+      "evidence": "work/release-audit/provider-request-probe.mjs; original independent Node tool result: direct submit accessor calls=0/INVALID_REQUEST, generateImage and generateVideo accessor calls=1/queued mock-1; both wrappers accept a class instance rejected by submit.",
+      "contract": "references/runtime-api.md: finite plain JSON requests and rejection of accessors/non-JSON objects; original directive requires verified provider contracts and negative paths.",
+      "disposition": "Corrected module SHA25621c2fcfe77b3b4f47604f69ecbb8f63d7c62941c84cb0873b7ac460c85c28226 validates untouched original data before field reads/normalization. Independent rerun2026-10-29T20:18:46.806Z rejected prompt/kind/nested accessors with zero getter calls and class instances across all3 public methods; valid same-key controls received first job mock-1. Results: work/release-audit/provider-request-probe.json. Four added tests cover negative paths and valid/null-prototype/forced-kind behavior; original tests remain unchanged. No weakened gate found.",
+      "impact_limit": "Offline deterministic mock only. No real provider request or charge occurred. This is an advertised API input-contract defect, not evidence of a live billing incident."
+    },
+    {
+      "id": "RA02",
+      "severity": "P3",
+      "status": "RESOLVED_IN_REVIEW",
+      "title": "Research count confuses evaluated sources with distinct repositories",
+      "files": [
+        "outputs/10k-websites/README.md",
+        "outputs/10k-websites/docs/research/provenance.md",
+        "outputs/10k-websites/docs/current-status.md",
+        "outputs/10k-websites/docs/final-report.md"
+      ],
+      "observation": "source-manifest.json contains 15 evaluated entries across 13 distinct repository URLs; three entries are separate anthropics/skills paths. Narrative claims of 15 repositories overstate the repository count.",
+      "disposition": "Primary docs and provenance now distinguish15 source/skill snapshots across13 repositories. Source selection and exact revisions were preserved."
+    },
+    {
+      "id": "RA03",
+      "severity": "P2",
+      "status": "RESOLVED_IN_REVIEW",
+      "title": "Final report contradicted the actual ongoing experiments",
+      "file": "outputs/10k-websites/docs/final-report.md",
+      "before": "Oct26 report said zero benchmark outputs, only five native traces and requested Higgsfield login after these facts had changed.",
+      "after_sha256": "657c5670fbc85d7e6fb6531df2ded508ee6605e6c64f5ee906a2ae806967569c",
+      "after": "Oct29 report explicitly identifies ongoing real trials, native24 coverage, unresolved formal/fresh checks, and resolved login/one-generation consent with unknown transport. It does not claim all phases complete."
+    }
+  ],
+  "accepted_architecture": [
+    "Entrypoint, tooling and optional co-use contract preserve standalone operation and do not require engineering-core import, invocation, configuration, state or installation.",
+    "Creative domain evidence feeds the selected existing engineering process. No competing canonical orchestration, authority, release state or copied Evidence Ledger was found in the completed domain tooling.",
+    "Working local contracts/tools cover controlled snapshots, exact domain authorization, lock metadata, section order, asset identity/header checks, explicit dependency closure, baseline-bound PNG comparison, freshness, contrast, contact sheets/half-speed extraction and browser interaction capture.",
+    "Original frame-linked video runtime and deterministic provider mock are actual code. Their documented scope separates compositor metadata, approximate media-time fallback, semantic review and live-provider behavior.",
+    "Original specification does not require a universal Three/R3F engine, universal automatic token inference, generic semantic-defect detector or all-device certification. Framework/GPU/device/semantic checks apply when a target project uses those paths; unavailable live providers may remain explicitly unverified alongside contracts/mocks."
+  ],
+  "evidence_acceptance": {
+    "browser": "Independently checked nine stored reports/108 capture contexts, all108 snapshot and PNG byte bindings, and five browser fixture/verifier source bindings. No mismatch at the audit checkpoint; no fresh browser launches by this reviewer.",
+    "prior_runtime_and_python_scope": "Current44-input manifest and8runtime source entries match. Source-bound current receipt records51Python/29Node passes plus skill/bundle/freshness validators. Prior28-file independent executable scope differs only in the corrected provider; original runtime test files remain unchanged and4meaningful cases were added.",
+    "historical_logs": "At20:18UTC all7 current command-log hashes matched verification.json, including retained strict23/24 neutral exit1. Earlier concurrent receipt/log differences were transient rerun writes.",
+    "regression_comparisons": "All48 comparisons independently recompute with actual declared fixture authorizations: zero mismatches. The auditor's initial too-narrow local-change authorization was corrected; no candidate or gate was changed.",
+    "independence": "All19 installed engineering-core hashes match. Bounded screen of23 protected upstream files against10 bundled production tool/runtime files found no exact60-token span. This supports actual code/provenance inspection, without certifying legal originality or excluding transformed copying.",
+    "runtime_refresh": "runtime/current-run.json records a fresh6width desktop Edge decode smoke with exit0 and current sources; prior proof is retained separately. Parent executed the saved independent probe; this reviewer separately reran and adjudicated it at20:18UTC. No new browser was launched by this reviewer.",
+    "raw_checks": "work/release-audit/checks.json; work/release-audit/provider-request-probe.json"
+  },
+  "remaining_in_progress_not_misreported_as_defects": [
+    "All pre-registered20 benchmark cells and independent blind judgments are still being collected. Missing outputs, timeouts and quota admission failures must stay distinct.",
+    "Native24 observation retains strict23/24 ambiguity disagreement and5/8 negative full-body loads. Decision accuracy does not certify zero unnecessary file loading.",
+    "Three real co-use artifacts now have experiment-specific independent evidence available. Fresh ADV12/ADV19 artifacts just became available at work/native-activation/forward-projects/20261029T201726Z and require a separate original-input-based grade. This mechanism audit does not substitute for those judgments. Prior23PASS/1FAIL/1INCONCLUSIVE remains historical.",
+    "Higgsfield exact one0.125credit approval is already resolved, while receipt/asset/charge remain unknown. No new generation ID, extra purchase or numeric API budget is implied.",
+    "Final package/current source evidence and drift-safe installation are pending. Static updater review is not installation execution evidence."
+  ],
+  "limits": [
+    "This is a bounded review of current completed mechanisms, not release completion, artistic superiority, legal certification, full WCAG conformance, field performance or all-conditions production certification.",
+    "Completed architecture/tool/runtime scope is accepted. Final experiment records, report refresh and package/install proof require a bounded addendum before broader release closure."
+  ],
+  "completed_scope_checkpoint": {
+    "checked_at_utc": "2026-10-29T20:18:42.869977+00:00",
+    "input_manifest_sha256": "24504104ce95712c032d56c34128dabea858c41de9ece64114e3dfc1bd4a0af9",
+    "source_sha256": {
+      "SKILL.md": "063fa2f23e0d193d26f1914ab98ef7f8f6536113873d5c2651cdb54066810761",
+      "references/regression.md": "e8a476778dff1bf616d35e9032a7d21e7708b7bcedc3f3333c3c7d1067a1ad5f",
+      "assets/runtime/media-provider.mjs": "21c2fcfe77b3b4f47604f69ecbb8f63d7c62941c84cb0873b7ac460c85c28226",
+      "assets/runtime/scroll-video.mjs": "2233711b989a804ac73943a8cc572c870f9b0abf47bd629a87eba9c84d189813",
+      "scripts/quality.py": "86ded8b4c2a1ac83eda1a99539bead311f8a62ed88fc1901eea156996797e89d",
+      "scripts/browser_check.mjs": "c3ee637859a34457471b87dc05d309992a3047ba588543a15aa731359205b97d"
+    },
+    "independent_probe_sha256": "f79eccfc39c7c85d73f808a302c6d75c0f1808350132c395d87e5a26e10fe336",
+    "provenance_sha256": "0317e102be104bba7718a1e4f23fa478e65367e3a60ccc473892fdc2dd7a5597"
+  },
+  "adjudication_completed_at_utc": "2026-10-29T20:21:07.332694+00:00",
+  "unresolved_completed_scope_findings": []
+}

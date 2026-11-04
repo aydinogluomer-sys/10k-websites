@@ -1,0 +1,9 @@
+{
+  "status": "FAIL",
+  "files": 249,
+  "errors": [
+    "Missing: docs/current-status.md",
+    "Broken/outside reference in SKILL.md: docs/current-status.md"
+  ],
+  "limitation": "Structural validation does not prove activation, aesthetics or runtime correctness."
+}

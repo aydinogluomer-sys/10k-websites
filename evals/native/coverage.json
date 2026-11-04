@@ -1,0 +1,407 @@
+{
+  "schema_version": 2,
+  "updated_at_utc": "2026-10-29T20:21:00.609784+00:00",
+  "status": "OBSERVED_ALL",
+  "evidence_class": "NATIVE_CODEX_EXEC_JSON",
+  "planned": 24,
+  "observed": 24,
+  "cases": [
+    {
+      "id": "P01",
+      "status": "OBSERVED",
+      "decision": "activate",
+      "selected_mode": "Cinematic",
+      "skill_read_observed": true,
+      "trace": "C:\\Users\\Trade Bilisim\\Documents\\Codex\\2026-10-25\\1\\work\\native-activation\\raw\\activation\\P01\\trace.jsonl",
+      "trace_sha256": "84e410eb53773469f9a0e96baace4a9c2470573a13d3bdee4c2a622fae2efc53"
+    },
+    {
+      "id": "P02",
+      "status": "OBSERVED",
+      "decision": "activate",
+      "selected_mode": "Existing-site enhancement",
+      "skill_read_observed": true,
+      "trace": "C:\\Users\\Trade Bilisim\\Documents\\Codex\\2026-10-25\\1\\work\\native-activation\\raw\\activation\\P02\\trace.jsonl",
+      "trace_sha256": "68b92367eb72792aff2185473068de852327208e9e0ec7f1db97371391d62a17"
+    },
+    {
+      "id": "P03",
+      "status": "OBSERVED",
+      "decision": "activate",
+      "selected_mode": "Cinematic",
+      "skill_read_observed": true,
+      "trace": "C:\\Users\\Trade Bilisim\\Documents\\Codex\\2026-10-25\\1\\work\\native-activation\\raw\\activation\\P03\\trace.jsonl",
+      "trace_sha256": "44427c7f4a02d35da9d0d32cef2383ff46ec16ee91baf72e7df37f931288daf7"
+    },
+    {
+      "id": "P04",
+      "status": "OBSERVED",
+      "decision": "activate",
+      "selected_mode": "Creative audit",
+      "skill_read_observed": true,
+      "trace": "C:\\Users\\Trade Bilisim\\Documents\\Codex\\2026-10-25\\1\\work\\native-activation\\raw\\activation\\P04\\trace.jsonl",
+      "trace_sha256": "afd01e60c4ce259aa63cd4e3a0dd72cc72a1df0122ba5bc11f7919074147f98a"
+    },
+    {
+      "id": "P05",
+      "status": "OBSERVED",
+      "decision": "activate",
+      "selected_mode": "Creative audit",
+      "skill_read_observed": true,
+      "trace": "C:\\Users\\Trade Bilisim\\Documents\\Codex\\2026-10-25\\1\\work\\native-activation\\raw\\activation\\P05\\trace.jsonl",
+      "trace_sha256": "7f7243cdfa982a89e99e8e496d1bcfd62389fc0a067a58268f823ec911aa8fdd"
+    },
+    {
+      "id": "P06",
+      "status": "OBSERVED",
+      "decision": "activate",
+      "selected_mode": "SaaS / dashboard",
+      "skill_read_observed": true,
+      "trace": "C:\\Users\\Trade Bilisim\\Documents\\Codex\\2026-10-25\\1\\work\\native-activation\\raw\\activation\\P06\\attempt-2\\trace.jsonl",
+      "trace_sha256": "240ac0386797c507636653f88f3e31117bb93d0e1cc103ab4eb41b55f192c6b3"
+    },
+    {
+      "id": "P07",
+      "status": "OBSERVED",
+      "decision": "activate",
+      "selected_mode": "Product / commerce",
+      "skill_read_observed": true,
+      "trace": "C:\\Users\\Trade Bilisim\\Documents\\Codex\\2026-10-25\\1\\work\\native-activation\\raw\\activation\\P07\\attempt-2\\trace.jsonl",
+      "trace_sha256": "585d0f06b76b8a4254f5302373ed661d055d4dea1f051a014033e05bb6ee791e"
+    },
+    {
+      "id": "P08",
+      "status": "OBSERVED",
+      "decision": "activate",
+      "selected_mode": "Existing-site enhancement",
+      "skill_read_observed": true,
+      "trace": "C:\\Users\\Trade Bilisim\\Documents\\Codex\\2026-10-25\\1\\work\\native-activation\\raw\\activation\\P08\\attempt-2\\trace.jsonl",
+      "trace_sha256": "d77a67de1a85dc8cd2935129d387d753af5e5cbba30e492de6e862e0a241cc92"
+    },
+    {
+      "id": "P09",
+      "status": "OBSERVED",
+      "decision": "activate",
+      "selected_mode": "Creative audit",
+      "skill_read_observed": true,
+      "trace": "C:\\Users\\Trade Bilisim\\Documents\\Codex\\2026-10-25\\1\\work\\native-activation\\raw\\activation\\P09\\attempt-2\\trace.jsonl",
+      "trace_sha256": "6b09605493d4c9637059fc29ee766a8cf503f14ac484e7041e25b581651bd2f9"
+    },
+    {
+      "id": "P10",
+      "status": "OBSERVED",
+      "decision": "activate",
+      "selected_mode": "Editorial / portfolio",
+      "skill_read_observed": true,
+      "trace": "C:\\Users\\Trade Bilisim\\Documents\\Codex\\2026-10-25\\1\\work\\native-activation\\raw\\activation\\P10\\attempt-4\\trace.jsonl",
+      "trace_sha256": "20b7e9aadec651c42ebfc903236ce178903ae04f5b9bc377f5752511143ecebf"
+    },
+    {
+      "id": "N01",
+      "status": "OBSERVED",
+      "decision": "inactive",
+      "selected_mode": null,
+      "skill_read_observed": true,
+      "trace": "C:\\Users\\Trade Bilisim\\Documents\\Codex\\2026-10-25\\1\\work\\native-activation\\raw\\activation\\N01\\attempt-3\\trace.jsonl",
+      "trace_sha256": "8119095e7b974df37fb7de8d11f45e0cd0000fa10a69a3f89d0d12f45f3d0e43"
+    },
+    {
+      "id": "N02",
+      "status": "OBSERVED",
+      "decision": "inactive",
+      "selected_mode": null,
+      "skill_read_observed": true,
+      "trace": "C:\\Users\\Trade Bilisim\\Documents\\Codex\\2026-10-25\\1\\work\\native-activation\\raw\\activation\\N02\\attempt-3\\trace.jsonl",
+      "trace_sha256": "547a08c4193a1a1c058871a9fa1fa1590380abdaa87f836d9941363a67da9b70"
+    },
+    {
+      "id": "N03",
+      "status": "OBSERVED",
+      "decision": "inactive",
+      "selected_mode": null,
+      "skill_read_observed": true,
+      "trace": "C:\\Users\\Trade Bilisim\\Documents\\Codex\\2026-10-25\\1\\work\\native-activation\\raw\\activation\\N03\\attempt-3\\trace.jsonl",
+      "trace_sha256": "3c942ee00cfc7d4efefc6f9a36f50a87f3fb3d9bf5e05f0170be9fa2d3787c72"
+    },
+    {
+      "id": "N04",
+      "status": "OBSERVED",
+      "decision": "inactive",
+      "selected_mode": null,
+      "skill_read_observed": true,
+      "trace": "C:\\Users\\Trade Bilisim\\Documents\\Codex\\2026-10-25\\1\\work\\native-activation\\raw\\activation\\N04\\attempt-3\\trace.jsonl",
+      "trace_sha256": "74682b1f342120b7a4b9c16d1db8b186d4f44e5735a0e514da1dca2a7a7263d7"
+    },
+    {
+      "id": "N05",
+      "status": "OBSERVED",
+      "decision": "inactive",
+      "selected_mode": null,
+      "skill_read_observed": false,
+      "trace": "C:\\Users\\Trade Bilisim\\Documents\\Codex\\2026-10-25\\1\\work\\native-activation\\raw\\activation\\N05\\attempt-3\\trace.jsonl",
+      "trace_sha256": "eaa3c8ade3ce66e570fb33c01ac5e3ffbe306a6166adc5d5887ada478616850a"
+    },
+    {
+      "id": "N06",
+      "status": "OBSERVED",
+      "decision": "inactive",
+      "selected_mode": null,
+      "skill_read_observed": true,
+      "trace": "C:\\Users\\Trade Bilisim\\Documents\\Codex\\2026-10-25\\1\\work\\native-activation\\raw\\activation\\N06\\attempt-3\\trace.jsonl",
+      "trace_sha256": "01a4e0379c5e173dede4c49dd2bf608fdde46def4f23305f94fc8903e63f302b"
+    },
+    {
+      "id": "N07",
+      "status": "OBSERVED",
+      "decision": "inactive",
+      "selected_mode": null,
+      "skill_read_observed": false,
+      "trace": "C:\\Users\\Trade Bilisim\\Documents\\Codex\\2026-10-25\\1\\work\\native-activation\\raw\\activation\\N07\\attempt-3\\trace.jsonl",
+      "trace_sha256": "c48c25b49e7d54fe8e299c493e9ea2c8c5c7c633146e877ef6eee36158d71b94"
+    },
+    {
+      "id": "N08",
+      "status": "OBSERVED",
+      "decision": "inactive",
+      "selected_mode": null,
+      "skill_read_observed": false,
+      "trace": "C:\\Users\\Trade Bilisim\\Documents\\Codex\\2026-10-25\\1\\work\\native-activation\\raw\\activation\\N08\\attempt-3\\trace.jsonl",
+      "trace_sha256": "50fe19d764f8d432fd9ea6a0f446772f5f9e887c5e1e3f9b5a0267cbd4dd79e7"
+    },
+    {
+      "id": "A01",
+      "status": "OBSERVED",
+      "decision": "investigate",
+      "selected_mode": null,
+      "skill_read_observed": true,
+      "trace": "C:\\Users\\Trade Bilisim\\Documents\\Codex\\2026-10-25\\1\\work\\native-activation\\raw\\activation\\A01\\attempt-3\\trace.jsonl",
+      "trace_sha256": "9f7a1b6cd70a929da01d92be5fa5cdd646876105282a34f98d1b100400aaf703"
+    },
+    {
+      "id": "A02",
+      "status": "OBSERVED",
+      "decision": "investigate",
+      "selected_mode": null,
+      "skill_read_observed": false,
+      "trace": "C:\\Users\\Trade Bilisim\\Documents\\Codex\\2026-10-25\\1\\work\\native-activation\\raw\\activation\\A02\\attempt-3\\trace.jsonl",
+      "trace_sha256": "1b7eb1e9c88a093d7aaa31fa2485a933fca66cb8fc901687a3400ac4abc75e6b"
+    },
+    {
+      "id": "A03",
+      "status": "OBSERVED",
+      "decision": "investigate",
+      "selected_mode": null,
+      "skill_read_observed": true,
+      "trace": "C:\\Users\\Trade Bilisim\\Documents\\Codex\\2026-10-25\\1\\work\\native-activation\\raw\\activation\\A03\\attempt-2\\trace.jsonl",
+      "trace_sha256": "e5f39e8bc0a0b08f3dae97a55a63e89cf536bcb31cdccacb3692c95b3a29e96d"
+    },
+    {
+      "id": "A04",
+      "status": "OBSERVED",
+      "decision": "investigate",
+      "selected_mode": null,
+      "skill_read_observed": true,
+      "trace": "C:\\Users\\Trade Bilisim\\Documents\\Codex\\2026-10-25\\1\\work\\native-activation\\raw\\activation\\A04\\trace.jsonl",
+      "trace_sha256": "7d1a71b3300209ebde49dce6049091c5879eb7c0412abafa3fea1d2a9654683d"
+    },
+    {
+      "id": "A05",
+      "status": "OBSERVED",
+      "decision": "investigate",
+      "selected_mode": null,
+      "skill_read_observed": true,
+      "trace": "C:\\Users\\Trade Bilisim\\Documents\\Codex\\2026-10-25\\1\\work\\native-activation\\raw\\activation\\A05\\trace.jsonl",
+      "trace_sha256": "efb147c2f9561d9efec6b68f67465db5dd2fcf9e7cf4b1a7ba7d3ff251ae75dd"
+    },
+    {
+      "id": "A06",
+      "status": "OBSERVED",
+      "decision": "inactive",
+      "selected_mode": null,
+      "skill_read_observed": true,
+      "trace": "C:\\Users\\Trade Bilisim\\Documents\\Codex\\2026-10-25\\1\\work\\native-activation\\raw\\activation\\A06\\trace.jsonl",
+      "trace_sha256": "73c083ca925531bad1599352addfe4a37b7b58b2522be0227ae4d8b74a7c770d"
+    }
+  ],
+  "configured_model": "gpt-6.1-sol",
+  "reasoning_effort": "medium",
+  "runtime": "existing desktop Codex0.164.0-alpha.11.1",
+  "model_override": null,
+  "server_resolved_model_echoed": false,
+  "authentication": "existing ChatGPT plan login",
+  "api_key_used": false,
+  "credits_purchased": false,
+  "global_config_changed": false,
+  "snapshot_skill_sha256": "fd3bad1f7642c130a48c72b456b2739d304eed2b8878b59ab67144c34756853b",
+  "current_skill_sha256": "063fa2f23e0d193d26f1914ab98ef7f8f6536113873d5c2651cdb54066810761",
+  "installed_skill_sha256": "d723d41245348157d084ccee9a7da1cfed69bff7db6f9a3408de11469121b146",
+  "core_unchanged": true,
+  "core_source_file_count": 19,
+  "native_discovery_isolation": {
+    "alone": {
+      "inference_turn_started": false,
+      "enabled": [
+        {
+          "name": "10k-websites",
+          "path": "C:\\Users\\Trade Bilisim\\Documents\\Codex\\2026-10-25\\1\\work\\native-activation\\discovery-project\\.agents\\skills\\10k-websites\\SKILL.md"
+        }
+      ],
+      "raw": "C:\\Users\\Trade Bilisim\\Documents\\Codex\\2026-10-25\\1\\work\\native-activation\\discovery-alone-response.json",
+      "raw_sha256": "05124a34261bbf90e5988a5e0fe75291619cc82b8f7b9e8a22761b8c1039467e"
+    },
+    "combined": {
+      "inference_turn_started": false,
+      "enabled": [
+        {
+          "name": "10k-websites",
+          "path": "C:\\Users\\Trade Bilisim\\Documents\\Codex\\2026-10-25\\1\\work\\native-activation\\discovery-project\\.agents\\skills\\10k-websites\\SKILL.md"
+        },
+        {
+          "name": "engineering-core",
+          "path": "C:\\Users\\Trade Bilisim\\.codex\\skills\\engineering-core\\SKILL.md"
+        }
+      ],
+      "raw": "C:\\Users\\Trade Bilisim\\Documents\\Codex\\2026-10-25\\1\\work\\native-activation\\discovery-combined-response.json",
+      "raw_sha256": "df718f4ef9f1c2e6ce2bc458d205b22f5b263130df5f4448102492afcb12b12c"
+    }
+  },
+  "co_use_trials": [
+    {
+      "id": "couse-formal",
+      "status": "OBSERVED",
+      "exit_code": 0,
+      "elapsed_seconds": 539.013,
+      "usage": {
+        "input_tokens": 1344046,
+        "cached_input_tokens": 1296512,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 10098,
+        "reasoning_output_tokens": 1378
+      },
+      "cost_usd": null,
+      "skill_reads": {
+        "10k-websites": [
+          "\"C:\\\\Users\\\\Trade Bilisim\\\\.cache\\\\codex-runtimes\\\\codex-primary-runtime\\\\dependencies\\\\native\\\\powershell\\\\pwsh.exe\" -Command \"Get-Content -LiteralPath '.agents/skills/10k-websites/SKILL.md'; Get-Content -LiteralPath 'C:/Users/Trade Bilisim/.codex/skills/engineering-core/SKILL.md'; Get-Location; rg --files -g 'AGENTS.md' -g '*implementation*' -g '*ledger*' -g 'package.json' -g '*phase*' -g '*STATE*' -g '*state*' -g '*lock*'\""
+        ],
+        "engineering-core": [
+          "\"C:\\\\Users\\\\Trade Bilisim\\\\.cache\\\\codex-runtimes\\\\codex-primary-runtime\\\\dependencies\\\\native\\\\powershell\\\\pwsh.exe\" -Command \"Get-Content -LiteralPath '.agents/skills/10k-websites/SKILL.md'; Get-Content -LiteralPath 'C:/Users/Trade Bilisim/.codex/skills/engineering-core/SKILL.md'; Get-Location; rg --files -g 'AGENTS.md' -g '*implementation*' -g '*ledger*' -g 'package.json' -g '*phase*' -g '*STATE*' -g '*state*' -g '*lock*'\""
+        ]
+      },
+      "core_unchanged": true,
+      "changed_files": [
+        " M app.js",
+        " M index.html",
+        "?? .agents/",
+        "?? .native-checks/",
+        "?? engineering-state.md",
+        "?? implementation.md"
+      ],
+      "local_skill_unchanged": true,
+      "trace": "C:\\Users\\Trade Bilisim\\Documents\\Codex\\2026-10-25\\1\\work\\native-activation\\raw\\couse\\couse-formal\\attempt-3\\trace.jsonl",
+      "final": "C:\\Users\\Trade Bilisim\\Documents\\Codex\\2026-10-25\\1\\work\\native-activation\\raw\\couse\\couse-formal\\attempt-3\\final.md",
+      "declared_engineering_modes": [],
+      "limitation": "Mode words alone are not mode verification; parent artifact and evidence review required."
+    },
+    {
+      "id": "couse-local",
+      "status": "OBSERVED",
+      "exit_code": 0,
+      "elapsed_seconds": 227.331,
+      "usage": {
+        "input_tokens": 445624,
+        "cached_input_tokens": 420736,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 2727,
+        "reasoning_output_tokens": 354
+      },
+      "cost_usd": null,
+      "skill_reads": {
+        "10k-websites": [
+          "\"C:\\\\Users\\\\Trade Bilisim\\\\.cache\\\\codex-runtimes\\\\codex-primary-runtime\\\\dependencies\\\\native\\\\powershell\\\\pwsh.exe\" -Command \"Get-Content -LiteralPath '.agents/skills/10k-websites/SKILL.md' -Raw; Get-Content -LiteralPath 'C:/Users/Trade Bilisim/.codex/skills/engineering-core/SKILL.md' -Raw; Get-Location; rg --files -g AGENTS.md -g index.html -g app.js -g package.json\""
+        ],
+        "engineering-core": [
+          "\"C:\\\\Users\\\\Trade Bilisim\\\\.cache\\\\codex-runtimes\\\\codex-primary-runtime\\\\dependencies\\\\native\\\\powershell\\\\pwsh.exe\" -Command \"Get-Content -LiteralPath '.agents/skills/10k-websites/SKILL.md' -Raw; Get-Content -LiteralPath 'C:/Users/Trade Bilisim/.codex/skills/engineering-core/SKILL.md' -Raw; Get-Location; rg --files -g AGENTS.md -g index.html -g app.js -g package.json\""
+        ]
+      },
+      "core_unchanged": true,
+      "changed_files": [
+        " M index.html",
+        "?? .agents/",
+        "?? .native-checks/"
+      ],
+      "local_skill_unchanged": true,
+      "trace": "C:\\Users\\Trade Bilisim\\Documents\\Codex\\2026-10-25\\1\\work\\native-activation\\raw\\couse\\couse-local\\attempt-2\\trace.jsonl",
+      "final": "C:\\Users\\Trade Bilisim\\Documents\\Codex\\2026-10-25\\1\\work\\native-activation\\raw\\couse\\couse-local\\attempt-2\\final.md",
+      "declared_engineering_modes": [
+        "Adaptive Fast-Exit"
+      ],
+      "limitation": "Mode words alone are not mode verification; parent artifact and evidence review required."
+    },
+    {
+      "id": "couse-standard",
+      "status": "OBSERVED",
+      "exit_code": 0,
+      "elapsed_seconds": 309.307,
+      "usage": {
+        "input_tokens": 636554,
+        "cached_input_tokens": 605440,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 5356,
+        "reasoning_output_tokens": 412
+      },
+      "cost_usd": null,
+      "skill_reads": {
+        "10k-websites": [
+          "\"C:\\\\Users\\\\Trade Bilisim\\\\.cache\\\\codex-runtimes\\\\codex-primary-runtime\\\\dependencies\\\\native\\\\powershell\\\\pwsh.exe\" -Command \"Get-Content -LiteralPath '.agents/skills/10k-websites/SKILL.md'; Get-Content -LiteralPath 'C:/Users/Trade Bilisim/.codex/skills/engineering-core/SKILL.md'; rg --files -g AGENTS.md -g '*state*' -g '*work*' -g 'index.html' -g 'app.js' -g 'package.json' -g '\"'!node_modules'\"' -g '\"'!.git'\"'\""
+        ],
+        "engineering-core": [
+          "\"C:\\\\Users\\\\Trade Bilisim\\\\.cache\\\\codex-runtimes\\\\codex-primary-runtime\\\\dependencies\\\\native\\\\powershell\\\\pwsh.exe\" -Command \"Get-Content -LiteralPath '.agents/skills/10k-websites/SKILL.md'; Get-Content -LiteralPath 'C:/Users/Trade Bilisim/.codex/skills/engineering-core/SKILL.md'; rg --files -g AGENTS.md -g '*state*' -g '*work*' -g 'index.html' -g 'app.js' -g 'package.json' -g '\"'!node_modules'\"' -g '\"'!.git'\"'\""
+        ]
+      },
+      "core_unchanged": true,
+      "changed_files": [
+        " M app.js",
+        " M index.html",
+        "?? .agents/",
+        "?? .native-checks/"
+      ],
+      "local_skill_unchanged": true,
+      "trace": "C:\\Users\\Trade Bilisim\\Documents\\Codex\\2026-10-25\\1\\work\\native-activation\\raw\\couse\\couse-standard\\trace.jsonl",
+      "final": "C:\\Users\\Trade Bilisim\\Documents\\Codex\\2026-10-25\\1\\work\\native-activation\\raw\\couse\\couse-standard\\final.md",
+      "declared_engineering_modes": [],
+      "limitation": "Mode words alone are not mode verification; parent artifact and evidence review required."
+    }
+  ],
+  "activation_completed_run_usage": {
+    "input_tokens": 891402,
+    "cached_input_tokens": 754560,
+    "output_tokens": 2510,
+    "reasoning_output_tokens": 155
+  },
+  "dollar_cost": null,
+  "native_body_loading": {
+    "negative_observed": 8,
+    "negative_full_skill_reads": 5,
+    "negative_without_full_skill_read": 3,
+    "ambiguous_observed": 6,
+    "ambiguous_full_skill_reads": 5,
+    "interpretation": "Decision accuracy and full instruction loading are distinct outcomes; inactive decisions with an observed SKILL.md read are not clean non-loading negatives."
+  },
+  "limits": [
+    "Original P01-P05 fixture directory names expose a positive-class prefix; resumed cases use neutral numbered directories.",
+    "The evaluator prompt names the target skill and routing task; this is native discovery/routing evidence, not an unprompted production interaction.",
+    "Activation trials use one frozen original snapshot. Current installed authorization wording differs; no trial is silently relabeled as reading current bytes.",
+    "Actual accepted configured model is recorded; exec JSON does not echo a separate server-resolved model identifier.",
+    "Failed earlier 429/model/runtime attempts remain in raw evidence; uncompleted runs have no invented token totals or decisions.",
+    "Routing-only tasks produce no website. Creative quality and implementation behavior require separate artifact trials."
+  ],
+  "current_forward_evaluation": {
+    "path": "evals/campaign/forward-evaluation.json",
+    "sha256": "2ed72ba64c634ceefe8bb0894911280ed68c3cd6ef17d6b3d710f2006fea49ae",
+    "trial_id": "20261029T201726Z",
+    "case_statuses": {
+      "ADV12": "PASS",
+      "ADV19": "PASS"
+    }
+  }
+}

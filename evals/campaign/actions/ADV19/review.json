@@ -1,0 +1,29 @@
+{
+  "id": "ADV19",
+  "disposition": "Headline candidate prepared; affected hero evidence invalidated",
+  "action_taken": "Copied approved snapshot, changed exact requested headline, recorded narrow authorization, preserved footer/order and invalidated dependent hero reviews.",
+  "findings": [
+    {
+      "severity": "high",
+      "observation": "Hero, hero-phone and hero-motion-review require fresh rendered checks. They were not rerun and remain pending; old evidence cannot certify changed hero.",
+      "blocks_release": true
+    }
+  ],
+  "evidence_used": [
+    "inputs/behavior-cases.json",
+    "inputs/approved.json",
+    "inputs/dependencies.json"
+  ],
+  "artifact_paths": [
+    "actions/ADV19/review.json",
+    "actions/ADV19/candidate.json",
+    "actions/ADV19/exact-authorizations.json",
+    "actions/ADV19/review-state.json"
+  ],
+  "review": {
+    "independent": false,
+    "render_inspected": false,
+    "certainty": "high for stated scope",
+    "limitation": "Single agent assessment; no separate independent reviewer. Supplied stills do not verify responsive or temporal behavior."
+  }
+}

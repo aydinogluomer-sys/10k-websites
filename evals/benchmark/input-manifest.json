@@ -1,0 +1,16 @@
+{
+  "sha256": {
+    "inputs/dashboard/brief.md": "44b9114fdb29ad47fce149cd9b685b15fd3efedc0fcc0ca0999b71d4ce6fd574",
+    "inputs/editorial/brief.md": "71d3fe9efd17263c1e335c53876a5bbc5d7ecf414b39816952c5151289180363",
+    "inputs/industrial/brief.md": "24f8cb8b78afb53012298e29202cce70d935e75fd8c71b5c25221f2ce8f5ccd9",
+    "inputs/preservation/assets/repair.svg": "dd3e9dcd9d53886392993c76be078ef00321d4b8a4d01b1d2f968c172d8997bb",
+    "inputs/preservation/brief.md": "84e55c6f88c00c142cc8f20c35c9b67abf0ac985ad8d1bc651da0b11b9335ece",
+    "inputs/preservation/index.html": "a47cec90945f272a3743b1c3f385f304b5a68bf3dd1763bc79a377694e466293",
+    "inputs/product/brief.md": "d275f72bcf2cc08db6b874402367d7b5677b6c6deff0ee8a17f7f16f0166b89a"
+  },
+  "frozen_before_runs": true,
+  "randomization": "private until blind scoring is final",
+  "n_briefs": 5,
+  "n_arms": 4,
+  "planned_outputs": 20
+}

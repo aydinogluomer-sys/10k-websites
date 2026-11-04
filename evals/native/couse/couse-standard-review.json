@@ -1,0 +1,31 @@
+{
+  "id": "couse-standard",
+  "status": "PASS",
+  "mode": "Standard Engineering Mode",
+  "mode_evidence": "Classification and requirement mapping in the single engineering-work-state artifact, plus actual source diff and browser evidence",
+  "checks": {
+    "file_integrity": true,
+    "browser": true,
+    "html_outside_css_unchanged": true,
+    "mode_declared_in_canonical_state": true,
+    "domain_evidence_in_same_state": true
+  },
+  "candidate_hashes": {
+    "index.html": "71d7f7779f68392a1fb2407a5d239687162879ad1df05eff64eb526ca805fbee",
+    "app.js": "1e83ba583e1a903a6afca2bef9b209d8508b0a9e83ebad2699e99ec9f4033b2e",
+    "assets/volt-8.svg": "e003abaf9cb6e8414ac37cbe8e4b3d143cc8bb029fba1a85d2ced93d96364f2b"
+  },
+  "reviewer": "native_activation parent process; candidate written by separate native CLI",
+  "candidate_edited_by_reviewer": false,
+  "visual_inspection": [
+    "independent-browser/mobile.png",
+    "independent-browser/desktop.png"
+  ],
+  "raw": "C:\\Users\\Trade Bilisim\\Documents\\Codex\\2026-10-25\\1\\work\\native-activation\\raw\\couse\\couse-standard",
+  "canonical_work_state": "C:\\Users\\Trade Bilisim\\Documents\\Codex\\2026-10-25\\1\\work\\native-activation\\couse-projects\\couse-standard\\.native-checks\\engineering-work-state.md",
+  "canonical_work_state_sha256": "ff589f043f11e5c624f992d327661aac914be1e1819988442ea107a16ce1e6bb",
+  "limits": [
+    "Bounded static-site navigation; no whole-site accessibility or creative superiority claim",
+    "Baseline image overflow and unrelated CTA defect remain outside authorized scope"
+  ]
+}

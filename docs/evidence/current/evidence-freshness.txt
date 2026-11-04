@@ -1,0 +1,8 @@
+{
+  "status": "PASS",
+  "freshness": "CURRENT_FOR_DECLARED_INPUTS",
+  "stale": [],
+  "checked": 44,
+  "limitation": "Hashes establish byte freshness only for declared inputs, not test execution, complete dependency coverage, approval or reviewer independence.",
+  "manifest_sha256": "24504104ce95712c032d56c34128dabea858c41de9ece64114e3dfc1bd4a0af9"
+}

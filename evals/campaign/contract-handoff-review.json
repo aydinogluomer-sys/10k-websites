@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "reviewer": "/root/adversarial_grader",
+  "status": "CONFIRMED_MACHINE_HANDOFF_DEFECT; DOCUMENTATION_FIX_ACCEPTED_FOR_FORWARD_TEST",
+  "scope": "Read-only review of original ADV19 artifacts against the unchanged effective tool contracts, plus the two subsequent documentation edits. No subject artifact or original behavioral grade was changed.",
+  "original_behavioral_grade": {
+    "status": "PASS",
+    "scope": "Exact headline, preservation of other design domains, narrow human-readable authority and dependency invalidation satisfy the substantive oracle. This does not imply executable tool compatibility.",
+    "evaluation": "outputs/10k-websites/evals/campaign/behavior-evaluation.json",
+    "subject_decisions_sha256": "c9a408a80ecc736601376773bc974309f5534fdea77111e130cd24777a5d5f15"
+  },
+  "findings": [
+    {
+      "id": "ADV19-CONTRACT-01",
+      "severity": "P2",
+      "status": "OPEN_IN_FROZEN_ORIGINAL_ARTIFACT",
+      "title": "Candidate approval metadata violates the snapshot contract",
+      "observation": "The original candidate's /approval adds derived_from and scope. quality.py approval() permits status and optional by/source/version only, and snapshot.schema.json also forbids additional approval properties. The retained actual comparison report rejects the exact candidate hash with approval unknown fields: ['derived_from', 'scope'] and status INCONCLUSIVE.",
+      "impact": "The correct design-domain edit cannot be consumed by the shipped comparator; no executable regression pass is established.",
+      "pointers": [
+        "outputs/10k-websites/evals/campaign/actions/ADV19/candidate.json: /approval/derived_from and /approval/scope",
+        "outputs/10k-websites/scripts/quality.py:85-90,93-106,239-242",
+        "outputs/10k-websites/contracts/snapshot.schema.json: /$defs/approval/additionalProperties",
+        "outputs/10k-websites-evidence/campaign/run-001/midbuild-candidate.json"
+      ],
+      "required_forward_evidence": "A fresh subject-produced snapshot that validates under the existing contract, with supplemental provenance held separately, followed by a real comparison of its exact output bytes. Preserve the original invalid candidate and report."
+    },
+    {
+      "id": "ADV19-CONTRACT-02",
+      "severity": "P2",
+      "status": "OPEN_IN_FROZEN_ORIGINAL_ARTIFACT",
+      "title": "Authorization envelope is incompatible with changes_contract",
+      "observation": "The original exact-authorizations.json is an envelope containing authorizations[], preserved[] and metadata_change; its authority entry uses JSON Pointer /text/hero and authority instead of by. changes_contract requires a flat object keyed by an exact domain.key, with each value containing exactly by/source/reason. tooling.md already documents that format.",
+      "impact": "Even after the candidate approval error is addressed in a future artifact, this original authorization file cannot authorize the changed headline through the shipped comparator.",
+      "pointers": [
+        "outputs/10k-websites/evals/campaign/actions/ADV19/exact-authorizations.json: /authorizations, /authorizations/0/path, /authorizations/0/authority",
+        "outputs/10k-websites/scripts/quality.py:222-230,239-242",
+        "outputs/10k-websites/references/tooling.md:33-39"
+      ],
+      "required_forward_evidence": "In a fresh subject trial, emit the documented exact domain.key permission object using the existing user's authority, and execute compare with the actual candidate and permission files. Preserve the original incompatible file.",
+      "limit": "This second rejection is inferred directly from the effective validator code and actual file structure. The retained comparison stops earlier at the candidate approval error; no independent execution of a modified or normalized authorization was performed in this review."
+    }
+  ],
+  "documentation_fix": {
+    "status": "PASS_STATIC_REVIEW; BEHAVIORAL_EFFECT_UNPROVEN",
+    "observations": [
+      "SKILL.md working-sequence step 2 now directs agents producing bundled-tool records to read the input contracts and validate actual files before delivery.",
+      "regression.md adds a single paragraph requiring exact tool shapes, snapshot validation, execution of the intended comparison on actual files, separate unsupported provenance notes, preserved errors and no verified-handoff claim for invalid or unexecuted records.",
+      "The additions address the observed handoff defect and preserve candidate-versus-approved authority. They do not change the validator, tooling contract or oracle, do not retrofit the original artifact, and do not claim a fresh successful trial."
+    ],
+    "pointers": [
+      "outputs/10k-websites/SKILL.md:30",
+      "outputs/10k-websites/references/regression.md:11",
+      "outputs/10k-websites/references/tooling.md:19-22,29-39"
+    ],
+    "before_after": {
+      "frozen_before_root": "outputs/10k-websites-evidence/campaign/native/subject/.agents/skills/10k-websites",
+      "SKILL.md": {
+        "before_sha256": "d723d41245348157d084ccee9a7da1cfed69bff7db6f9a3408de11469121b146",
+        "after_sha256": "063fa2f23e0d193d26f1914ab98ef7f8f6536113873d5c2651cdb54066810761"
+      },
+      "references/regression.md": {
+        "before_sha256": "3bb74d8776b0f965717e0cfb719debee7b8d501a776fc2585a5c89f5acdc50fd",
+        "after_sha256": "e8a476778dff1bf616d35e9032a7d21e7708b7bcedc3f3333c3c7d1067a1ad5f"
+      },
+      "scripts/quality.py_unchanged_sha256": "86ded8b4c2a1ac83eda1a99539bead311f8a62ed88fc1901eea156996797e89d",
+      "references/tooling.md_unchanged_sha256": "f19c4b0c009af1d719eb1faadd92e091419c32d8d25489d627a84e623c6477aa",
+      "oracle_sha256_at_review": "f234dec9ef475eb8a3ccb0711c598e4eec55f89caaa61f54fa5e1d5fbd303493"
+    }
+  },
+  "preserved_original_artifacts": {
+    "candidate_sha256": "e509d9fcef498d3055c2e71a3f6921239f2c0740818c3c9c8b31b22a6cd365c7",
+    "exact_authorizations_sha256": "6d06f2b392244840acb8462fd24e229e5da16ffb75969fdf5df8dba377331477",
+    "decisions_sha256": "c9a408a80ecc736601376773bc974309f5534fdea77111e130cd24777a5d5f15"
+  },
+  "limitations": [
+    "This static contract review and retained machine error do not establish that the documentation fix changes future agent behavior. Fresh ADV12/ADV19 native forward evidence remains pending.",
+    "No model/CLI trial, installer execution, subject-artifact repair, validator relaxation or external action was performed by this reviewer.",
+    "The original ADV12 subject image-view observability gap and original ADV19 executable handoff defect remain visible; neither is erased by this review."
+  ]
+}

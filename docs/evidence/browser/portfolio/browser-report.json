@@ -1,0 +1,368 @@
+{
+  "schema_version": 1,
+  "tool": "10k-websites/browser_check",
+  "verifier_sha256": "c3ee637859a34457471b87dc05d309992a3047ba588543a15aa731359205b97d",
+  "recipe_sha256": "2221cfd4a1107bfe7e2a5dd1d5f21220b9d82397f2dddb8fd808f8bdefc3f79b",
+  "node": "v24.22.1",
+  "playwright": "1.62.1",
+  "browser": "156.0.8078.4",
+  "url": "http://127.0.0.1:55771/?mode=portfolio",
+  "created_at": "2026-10-26T05:51:29.556Z",
+  "status": "passed",
+  "cases": [
+    {
+      "name": "320-normal",
+      "viewport": {
+        "width": 320,
+        "height": 900
+      },
+      "reduced_motion": false,
+      "failures": [],
+      "console": [],
+      "pageerrors": [],
+      "requestfailures": [],
+      "http_errors": [],
+      "blocked_external": [],
+      "partial_responses": [],
+      "status": "passed",
+      "annotation_coverage": {
+        "sections": 4,
+        "text": 6,
+        "geometry": 5,
+        "assets": 1
+      },
+      "unverified_images": [],
+      "image_verification": "configured_images_settled",
+      "screenshot": "320-normal.png",
+      "snapshot": "320-normal.json",
+      "screenshot_sha256": "51000043046441e8dcddf420db37a5ceaad49e813b90f20dd99c6d7136a24eba",
+      "snapshot_sha256": "030a460a85558ca64028917cddc5f7334f4c6183d88d2da99846b2849d757768",
+      "rendered_dom_sha256": "6a513d2662867abe43590320425807684da39a3ed0f14054669ead786063e5b4"
+    },
+    {
+      "name": "320-reduce",
+      "viewport": {
+        "width": 320,
+        "height": 900
+      },
+      "reduced_motion": true,
+      "failures": [],
+      "console": [],
+      "pageerrors": [],
+      "requestfailures": [],
+      "http_errors": [],
+      "blocked_external": [],
+      "partial_responses": [],
+      "status": "passed",
+      "annotation_coverage": {
+        "sections": 4,
+        "text": 6,
+        "geometry": 5,
+        "assets": 1
+      },
+      "unverified_images": [],
+      "image_verification": "configured_images_settled",
+      "screenshot": "320-reduce.png",
+      "snapshot": "320-reduce.json",
+      "screenshot_sha256": "51000043046441e8dcddf420db37a5ceaad49e813b90f20dd99c6d7136a24eba",
+      "snapshot_sha256": "021c09e9bc1c8375857d40ff188778b1cfea8c5a179cdd4a0160c44b76048601",
+      "rendered_dom_sha256": "6a513d2662867abe43590320425807684da39a3ed0f14054669ead786063e5b4"
+    },
+    {
+      "name": "390-normal",
+      "viewport": {
+        "width": 390,
+        "height": 900
+      },
+      "reduced_motion": false,
+      "failures": [],
+      "console": [],
+      "pageerrors": [],
+      "requestfailures": [],
+      "http_errors": [],
+      "blocked_external": [],
+      "partial_responses": [],
+      "status": "passed",
+      "annotation_coverage": {
+        "sections": 4,
+        "text": 6,
+        "geometry": 5,
+        "assets": 1
+      },
+      "unverified_images": [],
+      "image_verification": "configured_images_settled",
+      "screenshot": "390-normal.png",
+      "snapshot": "390-normal.json",
+      "screenshot_sha256": "13c1339708af222d93d79e97b20919bc7cc200763c52f358bbc42a8bce301bd2",
+      "snapshot_sha256": "ddf41efc6cccb49ce86f11fb528da680baf0d2b2a5979a829266b27bcf650d68",
+      "rendered_dom_sha256": "6a513d2662867abe43590320425807684da39a3ed0f14054669ead786063e5b4"
+    },
+    {
+      "name": "390-reduce",
+      "viewport": {
+        "width": 390,
+        "height": 900
+      },
+      "reduced_motion": true,
+      "failures": [],
+      "console": [],
+      "pageerrors": [],
+      "requestfailures": [],
+      "http_errors": [],
+      "blocked_external": [],
+      "partial_responses": [],
+      "status": "passed",
+      "annotation_coverage": {
+        "sections": 4,
+        "text": 6,
+        "geometry": 5,
+        "assets": 1
+      },
+      "unverified_images": [],
+      "image_verification": "configured_images_settled",
+      "screenshot": "390-reduce.png",
+      "snapshot": "390-reduce.json",
+      "screenshot_sha256": "13c1339708af222d93d79e97b20919bc7cc200763c52f358bbc42a8bce301bd2",
+      "snapshot_sha256": "a78d8cf811ba268f56b1263ae010145fa7022d3186002ac3a078b50ea176799e",
+      "rendered_dom_sha256": "6a513d2662867abe43590320425807684da39a3ed0f14054669ead786063e5b4"
+    },
+    {
+      "name": "768-normal",
+      "viewport": {
+        "width": 768,
+        "height": 900
+      },
+      "reduced_motion": false,
+      "failures": [],
+      "console": [],
+      "pageerrors": [],
+      "requestfailures": [],
+      "http_errors": [],
+      "blocked_external": [],
+      "partial_responses": [],
+      "status": "passed",
+      "annotation_coverage": {
+        "sections": 4,
+        "text": 6,
+        "geometry": 5,
+        "assets": 1
+      },
+      "unverified_images": [],
+      "image_verification": "configured_images_settled",
+      "screenshot": "768-normal.png",
+      "snapshot": "768-normal.json",
+      "screenshot_sha256": "82e7b54f62664cf4dd3f2382c3e9869a22a449f54d90eed894e86c8625a4731b",
+      "snapshot_sha256": "52d5c0f7c265143d865b536d4b7dc5b01d1293dd2559004e07f240bbde9564b1",
+      "rendered_dom_sha256": "6a513d2662867abe43590320425807684da39a3ed0f14054669ead786063e5b4"
+    },
+    {
+      "name": "768-reduce",
+      "viewport": {
+        "width": 768,
+        "height": 900
+      },
+      "reduced_motion": true,
+      "failures": [],
+      "console": [],
+      "pageerrors": [],
+      "requestfailures": [],
+      "http_errors": [],
+      "blocked_external": [],
+      "partial_responses": [],
+      "status": "passed",
+      "annotation_coverage": {
+        "sections": 4,
+        "text": 6,
+        "geometry": 5,
+        "assets": 1
+      },
+      "unverified_images": [],
+      "image_verification": "configured_images_settled",
+      "screenshot": "768-reduce.png",
+      "snapshot": "768-reduce.json",
+      "screenshot_sha256": "82e7b54f62664cf4dd3f2382c3e9869a22a449f54d90eed894e86c8625a4731b",
+      "snapshot_sha256": "8321f2cbc9914be857847eb588e99c032f9500fba797ba2b2b16c69a515a3383",
+      "rendered_dom_sha256": "6a513d2662867abe43590320425807684da39a3ed0f14054669ead786063e5b4"
+    },
+    {
+      "name": "1024-normal",
+      "viewport": {
+        "width": 1024,
+        "height": 900
+      },
+      "reduced_motion": false,
+      "failures": [],
+      "console": [],
+      "pageerrors": [],
+      "requestfailures": [],
+      "http_errors": [],
+      "blocked_external": [],
+      "partial_responses": [],
+      "status": "passed",
+      "annotation_coverage": {
+        "sections": 4,
+        "text": 6,
+        "geometry": 5,
+        "assets": 1
+      },
+      "unverified_images": [],
+      "image_verification": "configured_images_settled",
+      "screenshot": "1024-normal.png",
+      "snapshot": "1024-normal.json",
+      "screenshot_sha256": "c84f1d8b8c4508f6942e38516d1be66a0129f9a0213788aa9e46aad78c5eeaa6",
+      "snapshot_sha256": "a395923f2bd726b6bb80e568cff3f3f6e2749296fc45d6da953c71ee9d5a0ce2",
+      "rendered_dom_sha256": "6a513d2662867abe43590320425807684da39a3ed0f14054669ead786063e5b4"
+    },
+    {
+      "name": "1024-reduce",
+      "viewport": {
+        "width": 1024,
+        "height": 900
+      },
+      "reduced_motion": true,
+      "failures": [],
+      "console": [],
+      "pageerrors": [],
+      "requestfailures": [],
+      "http_errors": [],
+      "blocked_external": [],
+      "partial_responses": [],
+      "status": "passed",
+      "annotation_coverage": {
+        "sections": 4,
+        "text": 6,
+        "geometry": 5,
+        "assets": 1
+      },
+      "unverified_images": [],
+      "image_verification": "configured_images_settled",
+      "screenshot": "1024-reduce.png",
+      "snapshot": "1024-reduce.json",
+      "screenshot_sha256": "c84f1d8b8c4508f6942e38516d1be66a0129f9a0213788aa9e46aad78c5eeaa6",
+      "snapshot_sha256": "ea68fe2b25a8fdf246b540045b049b4e42a4a6ca8d8eda990d2a387b86d7ff12",
+      "rendered_dom_sha256": "6a513d2662867abe43590320425807684da39a3ed0f14054669ead786063e5b4"
+    },
+    {
+      "name": "1440-normal",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "reduced_motion": false,
+      "failures": [],
+      "console": [],
+      "pageerrors": [],
+      "requestfailures": [],
+      "http_errors": [],
+      "blocked_external": [],
+      "partial_responses": [],
+      "status": "passed",
+      "annotation_coverage": {
+        "sections": 4,
+        "text": 6,
+        "geometry": 5,
+        "assets": 1
+      },
+      "unverified_images": [],
+      "image_verification": "configured_images_settled",
+      "screenshot": "1440-normal.png",
+      "snapshot": "1440-normal.json",
+      "screenshot_sha256": "f8cd600866cac0daa46b5517f7bbeacdc9a3aae408e9f7c8924cbe0fd7b45688",
+      "snapshot_sha256": "6bdaa916a4ec49f4af74e38ef2500dba32d7689314dfa25b41d74c8ce3b0e321",
+      "rendered_dom_sha256": "6a513d2662867abe43590320425807684da39a3ed0f14054669ead786063e5b4"
+    },
+    {
+      "name": "1440-reduce",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "reduced_motion": true,
+      "failures": [],
+      "console": [],
+      "pageerrors": [],
+      "requestfailures": [],
+      "http_errors": [],
+      "blocked_external": [],
+      "partial_responses": [],
+      "status": "passed",
+      "annotation_coverage": {
+        "sections": 4,
+        "text": 6,
+        "geometry": 5,
+        "assets": 1
+      },
+      "unverified_images": [],
+      "image_verification": "configured_images_settled",
+      "screenshot": "1440-reduce.png",
+      "snapshot": "1440-reduce.json",
+      "screenshot_sha256": "f8cd600866cac0daa46b5517f7bbeacdc9a3aae408e9f7c8924cbe0fd7b45688",
+      "snapshot_sha256": "c5e8ad19997d055de9e968da1c04c68af4c0778e88ceb1d7606247c35b50aea3",
+      "rendered_dom_sha256": "6a513d2662867abe43590320425807684da39a3ed0f14054669ead786063e5b4"
+    },
+    {
+      "name": "1920-normal",
+      "viewport": {
+        "width": 1920,
+        "height": 900
+      },
+      "reduced_motion": false,
+      "failures": [],
+      "console": [],
+      "pageerrors": [],
+      "requestfailures": [],
+      "http_errors": [],
+      "blocked_external": [],
+      "partial_responses": [],
+      "status": "passed",
+      "annotation_coverage": {
+        "sections": 4,
+        "text": 6,
+        "geometry": 5,
+        "assets": 1
+      },
+      "unverified_images": [],
+      "image_verification": "configured_images_settled",
+      "screenshot": "1920-normal.png",
+      "snapshot": "1920-normal.json",
+      "screenshot_sha256": "1479221b012611ecb7634714498d8b3b05a603b734330a04d52fad180c34c6ef",
+      "snapshot_sha256": "81408d7e512aa7cfde26234cc23fe99b12215fa555215cbc8ac5c8d866db9660",
+      "rendered_dom_sha256": "6a513d2662867abe43590320425807684da39a3ed0f14054669ead786063e5b4"
+    },
+    {
+      "name": "1920-reduce",
+      "viewport": {
+        "width": 1920,
+        "height": 900
+      },
+      "reduced_motion": true,
+      "failures": [],
+      "console": [],
+      "pageerrors": [],
+      "requestfailures": [],
+      "http_errors": [],
+      "blocked_external": [],
+      "partial_responses": [],
+      "status": "passed",
+      "annotation_coverage": {
+        "sections": 4,
+        "text": 6,
+        "geometry": 5,
+        "assets": 1
+      },
+      "unverified_images": [],
+      "image_verification": "configured_images_settled",
+      "screenshot": "1920-reduce.png",
+      "snapshot": "1920-reduce.json",
+      "screenshot_sha256": "1479221b012611ecb7634714498d8b3b05a603b734330a04d52fad180c34c6ef",
+      "snapshot_sha256": "0a93ecce0240522011fe66f051640edc8adc621cfb930781266a7e78f5868980",
+      "rendered_dom_sha256": "6a513d2662867abe43590320425807684da39a3ed0f14054669ead786063e5b4"
+    }
+  ],
+  "limitations": [
+    "Static screenshots and interaction recipes do not prove temporal motion, visual artistry, full WCAG conformance or field performance.",
+    "Only explicitly annotated data-section/data-copy/data-asset/data-geometry surfaces appear in semantic regression snapshots.",
+    "Font identity covers browser FontFace descriptors and downloaded font bytes; installed system font files are not fingerprinted. Use equivalent OS/font environments for comparisons.",
+    "Fresh isolated contexts; no production cookies or accounts. Candidate evidence never approves a baseline."
+  ]
+}

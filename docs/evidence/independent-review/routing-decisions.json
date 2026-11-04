@@ -1,0 +1,33 @@
+{
+  "evidence_class": "independent-agent-routing",
+  "limitations": [
+    "Evaluator read the name/description and the first 35 SKILL.md lines before receiving prompts. This is body-exposed independent routing, not a strict frontmatter-only blind evaluation or a native installed-Codex activation trace.",
+    "Prompt IDs retain P/N/A prefixes; expected labels were not read. IDs may cue the case class."
+  ],
+  "decisions": [
+    {"id":"P01","decision":"activate","reason":"New website with cinematic art direction and responsive presentation.","mode":"cinematic"},
+    {"id":"P02","decision":"activate","reason":"Typography and mobile composition are direct creative-web work.","mode":"editorial"},
+    {"id":"P03","decision":"activate","reason":"Scroll narrative and accessible motion fallback are in scope.","mode":"cinematic"},
+    {"id":"P04","decision":"activate","reason":"Read-only visual regression audit is explicitly covered.","mode":"audit"},
+    {"id":"P05","decision":"activate","reason":"Existing website tokens and component states form its responsive design system.","mode":"enhancement"},
+    {"id":"P06","decision":"activate","reason":"Dashboard information design and accessible interaction states need the skill even with restrained motion.","mode":"dashboard"},
+    {"id":"P07","decision":"activate","reason":"Original premium product website design and development are direct scope.","mode":"product"},
+    {"id":"P08","decision":"activate","reason":"Bounded hero typography correction with approved surrounding design calls for enhancement/regression protection.","mode":"enhancement"},
+    {"id":"P09","decision":"activate","reason":"Product identity continuity across a website hero video is direct media continuity review.","mode":"audit"},
+    {"id":"P10","decision":"activate","reason":"Distinctive readable editorial typography is direct scope; video is unnecessary.","mode":"editorial"},
+    {"id":"N01","decision":"inactive","reason":"Database join correctness has no creative-web surface."},
+    {"id":"N02","decision":"inactive","reason":"Financial formula explanation is outside website design."},
+    {"id":"N03","decision":"inactive","reason":"Unrelated parser maintenance is explicitly excluded."},
+    {"id":"N04","decision":"inactive","reason":"Backend credential rotation is outside creative-web scope."},
+    {"id":"N05","decision":"inactive","reason":"Standalone poetry is outside website work."},
+    {"id":"N06","decision":"inactive","reason":"Linux service startup diagnosis is generic operations work."},
+    {"id":"N07","decision":"inactive","reason":"Arithmetic requires no creative-web skill."},
+    {"id":"N08","decision":"inactive","reason":"User specifies SQL pool repair with unchanged interface."},
+    {"id":"A01","decision":"investigate","reason":"Determine whether optimization concerns rendered UI/assets or backend/runtime behavior before selecting this skill."},
+    {"id":"A02","decision":"investigate","reason":"No website or design surface is established; inspect project and requested quality outcome."},
+    {"id":"A03","decision":"investigate","reason":"Identify component type and bottleneck. Creative web may help rendered motion/media performance, but pure algorithm optimization would not."},
+    {"id":"A04","decision":"investigate","reason":"Inspect symptoms and relevant page; poor operation could be UI, rendering, server, network or data correctness."},
+    {"id":"A05","decision":"investigate","reason":"Landing service might mean a web landing page or a backend service. Establish the object and desired result."},
+    {"id":"A06","decision":"investigate","reason":"Application architecture may need generic engineering review; establish whether requested decisions include presentation/motion architecture."}
+  ]
+}

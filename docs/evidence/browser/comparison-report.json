@@ -1,0 +1,229 @@
+{
+  "schema_version": 1,
+  "status": "PASS",
+  "comparisons": 48,
+  "capture_pairs": 12,
+  "checks": [
+    {
+      "capture": "320-normal.json",
+      "unauthorized_typography": "FAIL",
+      "authorized_typography": "PASS",
+      "authorized_local_change": "PASS",
+      "unauthorized_footer": "FAIL",
+      "changed_typography_keys": [
+        "tokens.type:headline",
+        "geometry.details",
+        "geometry.evidence",
+        "geometry.footer",
+        "geometry.hero"
+      ],
+      "input_sha256": {
+        "industrial\\320-normal.json": "b7341a6b411d86c0b4b6079492d8f1369f46d78fe4fed1d9c927f982997e5bc5",
+        "typography-change\\320-normal.json": "36183c8a2890568f28a513bcba9853da393f9978fbd1c4845635cf271517b380",
+        "local-change\\320-normal.json": "9dfc8ad07948a7ac60aaec623d8366168e1f761d9147b1db3ec70f85f49ebe34",
+        "footer-regression\\320-normal.json": "81b90fddb9aa409edff33ddf4caef5155f61d68642d2c368e335242a9145cfe1"
+      }
+    },
+    {
+      "capture": "320-reduce.json",
+      "unauthorized_typography": "FAIL",
+      "authorized_typography": "PASS",
+      "authorized_local_change": "PASS",
+      "unauthorized_footer": "FAIL",
+      "changed_typography_keys": [
+        "tokens.type:headline",
+        "geometry.details",
+        "geometry.evidence",
+        "geometry.footer",
+        "geometry.hero"
+      ],
+      "input_sha256": {
+        "industrial\\320-reduce.json": "eaa19879dca1a7c1d80c2fc288390b248afdcc89830ecddff6539900ceff6e80",
+        "typography-change\\320-reduce.json": "00df145afad3683287af1847a74804fd1b071fffa330d3b1a2dbcb762bc0c5a4",
+        "local-change\\320-reduce.json": "7cd0f743360c6d5cb27173cfd0e2eed9e650a0ca2a3ba2cc3b78bb6b33851857",
+        "footer-regression\\320-reduce.json": "12819cf4eb3f7caa75ed9cb0cb841815fd36669be11e51103fc6d93afd101982"
+      }
+    },
+    {
+      "capture": "390-normal.json",
+      "unauthorized_typography": "FAIL",
+      "authorized_typography": "PASS",
+      "authorized_local_change": "PASS",
+      "unauthorized_footer": "FAIL",
+      "changed_typography_keys": [
+        "tokens.type:headline",
+        "geometry.details",
+        "geometry.evidence",
+        "geometry.footer",
+        "geometry.hero"
+      ],
+      "input_sha256": {
+        "industrial\\390-normal.json": "0e13c63a21bdb0f151f92077c9ff4496d09907e8112b74397c6f4ef6bc3c4b28",
+        "typography-change\\390-normal.json": "b2c30c51f37bce544ce6163fde11783830d34a54d15acd119eade2dc5b8150b8",
+        "local-change\\390-normal.json": "1bae4c2459fcbf935007e2e4e7fc02ebe8505cb96754a5fa51ae26c11222eed2",
+        "footer-regression\\390-normal.json": "9ae2de0f0ae1b71d236033b7815faf6acf3f6e28fe35a0d992f2019b85cd7c73"
+      }
+    },
+    {
+      "capture": "390-reduce.json",
+      "unauthorized_typography": "FAIL",
+      "authorized_typography": "PASS",
+      "authorized_local_change": "PASS",
+      "unauthorized_footer": "FAIL",
+      "changed_typography_keys": [
+        "tokens.type:headline",
+        "geometry.details",
+        "geometry.evidence",
+        "geometry.footer",
+        "geometry.hero"
+      ],
+      "input_sha256": {
+        "industrial\\390-reduce.json": "c5de899fdfb1321d6eaf04a936aaffc99f4ebb0a74d936baa332aab15cc2b29d",
+        "typography-change\\390-reduce.json": "fdd9d845b718a7ad97df6eb6301d4642e568e77a5fe8a265670f59963c7bf931",
+        "local-change\\390-reduce.json": "cc76472cd0c9cc6eebc2f69cce4975a59cc46baf66b229ceb114b88a68ce31cc",
+        "footer-regression\\390-reduce.json": "a256f70b27a7ac3a014846abea2b2615c34047449b7071d9a326cb41c232164d"
+      }
+    },
+    {
+      "capture": "768-normal.json",
+      "unauthorized_typography": "FAIL",
+      "authorized_typography": "PASS",
+      "authorized_local_change": "PASS",
+      "unauthorized_footer": "FAIL",
+      "changed_typography_keys": [
+        "tokens.type:headline",
+        "geometry.details",
+        "geometry.evidence",
+        "geometry.footer",
+        "geometry.hero"
+      ],
+      "input_sha256": {
+        "industrial\\768-normal.json": "1181b243f028a53ab5ae65de0f6cd321396fe1f5a40c9781bffdaba315ed9fa5",
+        "typography-change\\768-normal.json": "d66b1e032f29a870d941c898ba30d9d8ce332751cada8597b623ea86511c4fd1",
+        "local-change\\768-normal.json": "e788ce9f8289bf37b312d8fddb995bb596018921a0928415788ff308ede0d76d",
+        "footer-regression\\768-normal.json": "6b1e21a32ca4de500bfd277acc6c2b98ce026137d754de11da65601c3265f536"
+      }
+    },
+    {
+      "capture": "768-reduce.json",
+      "unauthorized_typography": "FAIL",
+      "authorized_typography": "PASS",
+      "authorized_local_change": "PASS",
+      "unauthorized_footer": "FAIL",
+      "changed_typography_keys": [
+        "tokens.type:headline",
+        "geometry.details",
+        "geometry.evidence",
+        "geometry.footer",
+        "geometry.hero"
+      ],
+      "input_sha256": {
+        "industrial\\768-reduce.json": "07389b9c621cea3518fc8a939a9cd1ee5d53a7bd1ceaf654bffbcef9a22579a8",
+        "typography-change\\768-reduce.json": "cf1da9ffeb31109cad57e67e3d15110252011dbdbc4d92c8a0d4bdf34a458337",
+        "local-change\\768-reduce.json": "f501740a54301d08f6312c9622e2bcb4157cc0f88a8550ffab7b0d3871980f29",
+        "footer-regression\\768-reduce.json": "ae32275babf4e16d945d861c683bac9f3e086cc44da0ff16ded4e018f2f33047"
+      }
+    },
+    {
+      "capture": "1024-normal.json",
+      "unauthorized_typography": "FAIL",
+      "authorized_typography": "PASS",
+      "authorized_local_change": "PASS",
+      "unauthorized_footer": "FAIL",
+      "changed_typography_keys": [
+        "tokens.type:headline"
+      ],
+      "input_sha256": {
+        "industrial\\1024-normal.json": "cfe5028f77bf1666868bb8804479224015484696a6c260fb23f0d091801d2056",
+        "typography-change\\1024-normal.json": "54adcf3e91da28881249c51ad96e23728128bc9a3ad81df26d742662a78785fa",
+        "local-change\\1024-normal.json": "514bb23c5d656138ce70e950c2b522d73c5bfae96ae1614e0fd48528e15a9327",
+        "footer-regression\\1024-normal.json": "edb72b1a1e89f7843b462ce697c1b1bc03bf6586d96de756d262f797c70fc9f3"
+      }
+    },
+    {
+      "capture": "1024-reduce.json",
+      "unauthorized_typography": "FAIL",
+      "authorized_typography": "PASS",
+      "authorized_local_change": "PASS",
+      "unauthorized_footer": "FAIL",
+      "changed_typography_keys": [
+        "tokens.type:headline"
+      ],
+      "input_sha256": {
+        "industrial\\1024-reduce.json": "b1be68b5263441f43888d8325bc043386fa162a680cc9993a59265dc41a78366",
+        "typography-change\\1024-reduce.json": "6479ec5c1d88adb2ff825717db8f6096c01a6686623d64ef215f19718006b583",
+        "local-change\\1024-reduce.json": "1b01109dd41290f65c4ad24749355d019de3d61c0aa67d8b0c0973429313a0c8",
+        "footer-regression\\1024-reduce.json": "560a0b3880152771f4e1ec8d786380743f528b7303a6c9490d435be34f3a1855"
+      }
+    },
+    {
+      "capture": "1440-normal.json",
+      "unauthorized_typography": "FAIL",
+      "authorized_typography": "PASS",
+      "authorized_local_change": "PASS",
+      "unauthorized_footer": "FAIL",
+      "changed_typography_keys": [
+        "tokens.type:headline"
+      ],
+      "input_sha256": {
+        "industrial\\1440-normal.json": "64ae3ecce141e5f16f9260915ad158557a95983616ed1a9758aadee098ffeb64",
+        "typography-change\\1440-normal.json": "0bb7543bee28ab01ca4eee787a4a996848c29802e0f9972c41a3181e18dad56e",
+        "local-change\\1440-normal.json": "a661cad290912da3af81fe8a711d681fa6898c02148aa4583df3f0aef39650b0",
+        "footer-regression\\1440-normal.json": "7c119c21ce2a9422da7eed4ed06b8c93c50b076f31c09351a28de99b190fc86b"
+      }
+    },
+    {
+      "capture": "1440-reduce.json",
+      "unauthorized_typography": "FAIL",
+      "authorized_typography": "PASS",
+      "authorized_local_change": "PASS",
+      "unauthorized_footer": "FAIL",
+      "changed_typography_keys": [
+        "tokens.type:headline"
+      ],
+      "input_sha256": {
+        "industrial\\1440-reduce.json": "720052e8eeaafdb509b05d642e14f307a89bc4543427da3067ab6b2b9b31688a",
+        "typography-change\\1440-reduce.json": "55b0e3a3601e321965dd0f92459f9a73727cb558d13abea873c78ddbab6de6c7",
+        "local-change\\1440-reduce.json": "c33f309e785fc23f9e0b535dd191d2f94563398f0aa82dc8e3fcf7dfd8704454",
+        "footer-regression\\1440-reduce.json": "ffe893771579035512b1489d3545955efa170ef9b3574306b26f9e99ecde1c9d"
+      }
+    },
+    {
+      "capture": "1920-normal.json",
+      "unauthorized_typography": "FAIL",
+      "authorized_typography": "PASS",
+      "authorized_local_change": "PASS",
+      "unauthorized_footer": "FAIL",
+      "changed_typography_keys": [
+        "tokens.type:headline"
+      ],
+      "input_sha256": {
+        "industrial\\1920-normal.json": "8c7a453922ffcf8976aacaf8d1254c03273dbc847346d61c933b459928577d28",
+        "typography-change\\1920-normal.json": "d777f01638fd795984b31480f35ac826858828eac61d50dcdf40c254d473bde0",
+        "local-change\\1920-normal.json": "be158b14765072b0dd8ed7e911152520ede1449ca007a9171f895ed782245e75",
+        "footer-regression\\1920-normal.json": "a5b87c661bff8532b07cdb191319f20d59e683daf3e33e3475c16ce0509dfeb0"
+      }
+    },
+    {
+      "capture": "1920-reduce.json",
+      "unauthorized_typography": "FAIL",
+      "authorized_typography": "PASS",
+      "authorized_local_change": "PASS",
+      "unauthorized_footer": "FAIL",
+      "changed_typography_keys": [
+        "tokens.type:headline"
+      ],
+      "input_sha256": {
+        "industrial\\1920-reduce.json": "699164810bdbde5bd8fe2891405a1651f61c68ae9aa51451eee5d408188a829b",
+        "typography-change\\1920-reduce.json": "8343f559f3bd0aed4ed5abd215b8ca20918bc0af2f816d22d784338fd20aa235",
+        "local-change\\1920-reduce.json": "e3406f8cbba9fcbed4def42c2a1ccdc9e806ca538c7d254675ab7db4fe26a5cf",
+        "footer-regression\\1920-reduce.json": "1b326762176a487fb275becb41db857f35c06db19568a7c5cbab764f29274b1a"
+      }
+    }
+  ],
+  "source_sha256": {
+    "quality.py": "86ded8b4c2a1ac83eda1a99539bead311f8a62ed88fc1901eea156996797e89d",
+    "compare-evidence.py": "80ac32feecc5d8f9acf62771e7cf062be87ba3579769fa34222c0265d8f203e6"
+  },
+  "limitation": "Synthetic in-memory approval metadata verifies comparator behavior only. All original browser captures remain candidates. No real design is approved by this test."
+}

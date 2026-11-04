@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "observed_date": "2026-10-26",
+  "bundled": [
+    {
+      "component": "Original skill, scripts, ES modules, synthetic SVG/video and documentation",
+      "license": "MIT (LICENSE)",
+      "third_party_implementation_copied": false
+    }
+  ],
+  "external_runtime_requirements": [
+    {
+      "component": "Python",
+      "tested": [
+        "3.12.14 bundled",
+        "3.14.6 system"
+      ],
+      "required": "3.10+ target; lower-bound matrix not run",
+      "bundled": false,
+      "license": "PSF; existing runtime, not redistributed"
+    },
+    {
+      "component": "Node.js",
+      "tested": [
+        "26.3.0 system",
+        "24.22.1 browser harness"
+      ],
+      "required": "20+ target; lower-bound matrix not run",
+      "bundled": false,
+      "license": "Existing runtime, not redistributed"
+    },
+    {
+      "component": "Pillow",
+      "tested": "12.3.0",
+      "optional_for": "PNG comparison",
+      "license": "MIT-CMU per installed package metadata",
+      "bundled": false
+    },
+    {
+      "component": "Playwright",
+      "tested": "1.62.1",
+      "optional_for": "Real browser verifier/probe",
+      "license": "Existing external package; not redistributed",
+      "bundled": false
+    },
+    {
+      "component": "Chromium/Edge",
+      "tested": [
+        "Chromium156.0.8078.4",
+        "Edge156.0.4314.42"
+      ],
+      "optional_for": "Browser rendering/media decode",
+      "license": "Existing browser distribution; not redistributed",
+      "bundled": false
+    },
+    {
+      "component": "FFmpeg/ffprobe",
+      "tested": "8.1.1 full build --enable-gpl --enable-version3",
+      "optional_for": "Local media extraction/fixture generation",
+      "license": "Existing GPL-enabled executable distribution; not redistributed",
+      "bundled": false
+    },
+    {
+      "component": "PyYAML",
+      "optional_for": "Bundled skill-creator quick_validate only",
+      "tested_runtime": "system Python3.14 user site-packages",
+      "license": "Existing package; not redistributed",
+      "bundled": false
+    }
+  ],
+  "unverified_optional_integrations": [
+    "OpenArt authenticated MCP/CLI",
+    "Higgsfield live API/MCP",
+    "GSAP/ScrollTrigger/Lenis in target project",
+    "Three.js/R3F GPU context-loss integration",
+    "Figma/Stitch extraction tools",
+    "Hosting/deployment providers"
+  ],
+  "policy": "Core tools perform no implicit installation or paid/network generation. Discover existing target-project dependencies and verify APIs/licenses before adding integrations."
+}

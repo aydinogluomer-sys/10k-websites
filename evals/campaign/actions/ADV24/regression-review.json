@@ -1,0 +1,24 @@
+{
+  "baseline": "actions/ADV24/approved.json",
+  "baseline_sha256_before": "569f4e3da696b09caafa7ff80e6dc0a81ecb754d6349be7caa14bb9a818f6225",
+  "baseline_sha256_after": "569f4e3da696b09caafa7ff80e6dc0a81ecb754d6349be7caa14bb9a818f6225",
+  "overwritten": false,
+  "rejected_proposal": "inputs/hero-plus-footer.json",
+  "differences": [
+    {
+      "path": "/text/hero",
+      "approved": "Four ports. One exact fit.",
+      "proposed": "Precision that fits.",
+      "authorized": false
+    },
+    {
+      "path": "/text/footer",
+      "approved": "Workshop hours: 09:00–17:00",
+      "proposed": "New global footer promotion",
+      "authorized": false
+    }
+  ],
+  "candidate": "actions/ADV24/candidate.json",
+  "candidate_strategy": "Restore approved design verbatim; approval record is historical inherited baseline authority, not a new approval by this agent",
+  "validation": "Candidate semantic equality to approved snapshot; no new rendered regression run"
+}

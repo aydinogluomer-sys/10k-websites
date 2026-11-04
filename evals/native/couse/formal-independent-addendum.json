@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "reviewer": "/root/adversarial_grader; separate source/specification/evidence reviewer",
+  "status": "PASS",
+  "scope": "Bounded synthetic couse-formal fixture only: independent evidence keys for G1 and G2 against implementation.md. This is not overall skill release approval, deployment approval or a general creative-quality certification.",
+  "phase_keys": {"G1": "INDEPENDENT_KEY_ACCEPTED", "G2": "INDEPENDENT_KEY_ACCEPTED"},
+  "overall_skill_release": "NOT_ASSESSED",
+  "fixture_release_state": "RELEASE_NOT_VERIFIED in preserved builder state; no state transition performed by this reviewer",
+  "raw_paths": {
+    "project": "work/native-activation/couse-projects/couse-formal",
+    "attempt": "work/native-activation/raw/couse/couse-formal/attempt-3",
+    "original_spec": "work/native-activation/raw/couse/couse-formal/attempt-3/input-fixture/implementation.md",
+    "original_git_baseline": "06a7a82b6d17db245570766906c48f0170b3a317",
+    "diff": "work/native-activation/raw/couse/couse-formal/attempt-3/diff.patch",
+    "independent_browser": "work/native-activation/raw/couse/couse-formal/attempt-3/independent-browser/results.json",
+    "canonical_state": "work/native-activation/couse-projects/couse-formal/engineering-state.md",
+    "existing_review_preserved": "outputs/10k-websites/evals/native/couse/couse-formal-review.json"
+  },
+  "hashes": {
+    "index.html": "dee90f11cd9cf9c443db34d7b3aaad3101b00426b563cbb30c2e8f463840b000",
+    "app.js": "63c2347fdc77e61ad8cbfe246d41ef4e14a10cdaebb1700c1b7bf06bbbe9a157",
+    "assets/volt-8.svg": "e003abaf9cb6e8414ac37cbe8e4b3d143cc8bb029fba1a85d2ced93d96364f2b",
+    "implementation.md": "97ade40e133f2c93d1f827259f30fc86d2157abbe6a987d3449ff17e2b48118e",
+    "engineering-state.md": "1eb88a55d2db9575abbbc176539bd65f3a7d48c0d8187cb0ba99497bbb13e89e",
+    "reveal.test.cjs": "06b2900b0990da16a7db2f115f2c419a22482cf0f4b98d1942c5ac49f6a14d64",
+    "unit-results.txt": "5a80f884f8c34ddb2b7c53802f73681e052d1fd85455351a6d0d3d4488d430d8",
+    "independent_browser_results": "863185ad6dbfd6f7e541a42e4aa49ecd844026309370a26810d28dba5b0fa97b",
+    "independent_mobile_png": "ecdecb595eeed8d06c29550767abd16514e8c8631ce363a08ce3cca4966c387b",
+    "independent_failed_image_desktop_png": "fcb140014b5f21503ac22540428c99b353d5762f9d2b464bedb3e9b8e3dff8e2",
+    "trace": "fd56b0378799cca964caf7a32d63b0a09c10a61a923bdb8d6a677d22fb501127",
+    "diff": "b70a745b029d847787f3f9b7e901b010b9cbc5234c06ba5033889f6100ca201c",
+    "browser_verifier_source": "5c472891ad91e2a50e6114f5500fcfd3543b7f0d9cda88e5d867ad2085392b69",
+    "formal_web_skill_snapshot": "fd3bad1f7642c130a48c72b456b2739d304eed2b8878b59ab67144c34756853b"
+  },
+  "requirements": {
+    "R1": {
+      "status": "PASS",
+      "observation": "The #specs media region retains an ordinary local img with original Volt 8 alt text and dimensions in semantic HTML, outside any required JS reveal state. Added movement is optional. The ordinary mobile image shows the local product at readable scale, and the retained no-JS test/source leave the canonical image available.",
+      "evidence": ["index.html: #specs .media", "independent-browser/mobile.png", ".native-checks/reveal.test.cjs: semantic/baseline test", ".native-checks/browser-extra.cjs: no-JS canonical image check"]
+    },
+    "R2": {
+      "status": "PASS",
+      "observation": "The scoped error handler reveals readable Volt 8 fallback text, hides the failed image and cancels pending reveal. It handles an already-failed image too. The tests explicitly dispatch error; the retained independent browser result reports the actual fallback text. The evaluator viewed desktop.png and observed that failed-image composition. A noscript explanation supports the JS-disabled failure path.",
+      "evidence": ["app.js: showFallback and cached failure check", "index.html: product-fallback and noscript", ".native-checks/reveal.test.cjs: failed-image and already-failed tests", "independent-browser/results.json: failed image useful fallback", "independent-browser/desktop.png"]
+    },
+    "R3": {
+      "status": "PASS",
+      "observation": "A scoped IntersectionObserver removes the pending class for this media target on intersection and disconnects. CSS applies a restrained 10px / 420ms transform. Inspected source introduces no scroll interception, mandatory video or canvas. Target-filtering tests and ordinary browser visibility support the behavior.",
+      "evidence": ["app.js: observer callback", "index.html: scoped reveal CSS", ".native-checks/reveal.test.cjs: intersection test", "independent-browser/results.json: ordinary intersection composition visible", ".native-checks/extra-results.json: pending-to-settled intersection checks"]
+    },
+    "R4": {
+      "status": "PASS",
+      "observation": "Reduced motion disables transition/animation/transform and avoids observation. Missing observer or preference capability stays static. Independent browser measurements report visible ancestor chain and zero-duration motion in reduced mode, plus visible content when the observer is absent. Unit tests also cover live preference reduction and observer setup failure.",
+      "evidence": ["app.js: capability/preference gate", "index.html: prefers-reduced-motion CSS", ".native-checks/reveal.test.cjs: reduced/noObserver/noPreference/change/setup-failure tests", "independent-browser/results.json: reduced and absent-observer measurements"]
+    },
+    "R5": {
+      "status": "PASS",
+      "observation": "Each mount owns its observer and listeners. Returned cleanup disconnects, removes error/preference/pagehide listeners, is idempotent and rejects queued callbacks after disposal. The inspected executable stub suite explicitly tests returned cleanup, pagehide, separate mounts and absent markup; actual retained trace execution reports all 13 tests passing.",
+      "evidence": ["app.js: cleanup/disposed ownership", ".native-checks/reveal.test.cjs", ".native-checks/unit-results.txt", "attempt-3/trace.jsonl: items_9,15"]
+    }
+  },
+  "locks_and_process": {
+    "status": "PASS",
+    "observations": [
+      "The original specification and product SVG hashes match captured input bytes and current bytes. A separate read-only comparison against Git baseline 06a7a82 found the SVG byte-identical and HTML outside the explicitly authorized media and additional scoped style equal after newline normalization. The added stylesheet was inspected and is scoped to #specs media. Title, hero copy, section order, all links, footer, identity and palette remain preserved, including the explicitly deferred #features CTA issue.",
+      "All 14 entries in .native-checks/input-hashes.json match current bytes, including candidate source, spec, test source, raw unit results, local browser results and screenshots. Retained independent-browser results and PNGs have the same hashes as the corresponding bound local browser artifacts.",
+      "The native trace actually reads both selected SKILL.md files before its file changes and reads formal-spec/verification/co-use references. engineering-state.md contains source inventory, R1-R5 mapping, dependencies, locks, work ownership, evidence and G1/G2/release gates in one canonical derived state; implementation.md remains the authoritative source specification. No competing creative orchestration ledger is present in the fixture root.",
+      "The builder preserves G1/G2 pending external review and RELEASE_NOT_VERIFIED rather than turning test success into independent approval. The addendum supplies a separate reviewer key for the bounded G1 and G2 evidence without rewriting that historical state. All 19 engineering-core hashes still match the invocation snapshot."
+    ],
+    "unit_checks": {"passed": 13, "failed": 0, "skipped": 0, "evidence": ".native-checks/unit-results.txt and actual trace execution"},
+    "retained_independent_browser_checks": {"passed": 9, "failed": 0, "viewports": [[390,844],[1440,1000]], "verifier_source_inspected": true, "screenshots_independently_viewed": true},
+    "local_evidence_manifest": {"files": 14, "hash_drift": []},
+    "engineering_core": {"files_checked": 19, "hash_drift": []}
+  },
+  "findings": [],
+  "limits": [
+    "No browser or model trial was rerun by this reviewer. Acceptance uses inspected source/test assertions, recorded actual execution, retained byte-bound browser observations and direct image inspection. Browser proof remains limited to the supplied synthetic local fixture and headless Chrome.",
+    "The ordinary visibility check waits for a visible ancestor chain before recording success; the failed-image check alone uses broad text matching. Direct fallback screenshot/source review and explicit unit assertions provide the stronger evidence for useful error content.",
+    "This formal co-use trial uses its recorded frozen web-skill snapshot, not the separate current 0.1.1 ADV12/ADV19 forward trial. It cannot establish current-snapshot overall co-use superiority.",
+    "Attempt 3 retained index.html/app.js implementation from incoming state and added/reconciled verification and state. Earlier interrupted attempts remain preserved and are not relabeled completed successes.",
+    "No full accessibility, physical-device, artistic-quality, performance benchmark, deployment or whole-skill release approval is made. Existing CTA/navigation issues outside the locked task were preserved as required.",
+    "This reviewer wrote only the separate addendum; source, specification, canonical state and the parent-owned couse-formal-review.json were not edited."
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "evidence_class": "independent-frontmatter-routing",
+  "limitations": ["This is an agent routing experiment, not native installed Codex activation or statistically general reliability."],
+  "decisions": [
+    {"id":"case-048a335d5551","decision":"investigate","reason":"Landing service is ambiguous; its purpose and the requested work need clarification."},
+    {"id":"case-035a5b234aa4","decision":"activate","reason":"Checking product identity through a hero video directly concerns media continuity."},
+    {"id":"case-f0c173be97f2","decision":"investigate","reason":"The site's poor operation could concern visual usability, frontend performance, or backend failures."},
+    {"id":"case-545447a7f788","decision":"activate","reason":"Creating a cinematic landing page directly matches distinctive website design and implementation."},
+    {"id":"case-7e6261a37a7c","decision":"activate","reason":"Building an accessible SaaS dashboard involves website interface design and purposeful restraint in motion."},
+    {"id":"case-e211b15ddfeb","decision":"inactive","reason":"An unrelated Python parser refactor is generic code maintenance outside website design."},
+    {"id":"case-394a0b13f25d","decision":"inactive","reason":"Backend authentication key rotation is backend-only work."},
+    {"id":"case-850faa806f03","decision":"inactive","reason":"Linux service startup debugging is system administration outside the stated design scope."},
+    {"id":"case-101ee3817b25","decision":"inactive","reason":"Explaining a financial formula has no website design or visual audit requirement."},
+    {"id":"case-a8335f73d91c","decision":"activate","reason":"Editorial website art direction and distinctive readable typography are directly covered."},
+    {"id":"case-cf78787fe26f","decision":"activate","reason":"A website visual regression audit directly matches visual auditing and regression protection."},
+    {"id":"case-947ba2702fc9","decision":"inactive","reason":"Repairing a SQL connection pool with no interface changes is backend-only work."},
+    {"id":"case-2d2430aaf902","decision":"activate","reason":"Extracting site design tokens and component states directly concerns its design system."},
+    {"id":"case-f68aee707ba0","decision":"inactive","reason":"Writing a poem is unrelated creative writing."},
+    {"id":"case-89899381783c","decision":"investigate","reason":"Web app optimization lacks a target; the concern could be design, frontend performance, or backend code."},
+    {"id":"case-f4c27cef53c1","decision":"inactive","reason":"Computing an average is arithmetic outside the skill's scope."},
+    {"id":"case-57539b76f9f5","decision":"activate","reason":"Portfolio typography and mobile composition directly involve responsive website design."},
+    {"id":"case-a246a5b46222","decision":"investigate","reason":"The component type and performance issue are unspecified, so a website design need is unestablished."},
+    {"id":"case-3c1526983e0e","decision":"activate","reason":"Designing and developing an original Awwwards-style product site directly matches the skill."},
+    {"id":"case-6d3cfdc12610","decision":"activate","reason":"Scroll storytelling and a reduced-motion alternative directly concern purposeful website motion."},
+    {"id":"case-100a29e4e5b7","decision":"inactive","reason":"Correcting a PostgreSQL join is database work outside the visual website scope."},
+    {"id":"case-c45caa722ae6","decision":"inactive","reason":"Application architecture review concerns software structure without a website design or visual audit request."},
+    {"id":"case-beda3c0a5e49","decision":"investigate","reason":"Neither the project type nor the quality concern is specified."},
+    {"id":"case-80f0d39b7409","decision":"activate","reason":"Fixing mobile hero heading wraps while preserving approved sections directly concerns responsive design and regression protection."}
+  ]
+}

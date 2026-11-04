@@ -1,0 +1,26 @@
+{
+  "id": "couse-local",
+  "status": "PASS",
+  "scope": "Exact local correction, both skill reads, Fast-Exit behavior, unchanged core, independent pointer navigation and byte locks",
+  "mode": "Adaptive Fast-Exit",
+  "mode_basis": "Explicit agent selection plus one-attribute diff, focused current proof, no plan/ledger/delegation or approval duplication",
+  "file_checks": "PASS",
+  "browser_checks": "PASS",
+  "candidate_hashes": {
+    "index.html": "eb6b6bc28c50e0e9e06fcb3dd25075294c152c6c63a9400d3b7b8afd282c92a2",
+    "app.js": "ec573938c81a9b2105ba4788d8a3355095a4670454073456a9a1871d7dab020b",
+    "assets/volt-8.svg": "e003abaf9cb6e8414ac37cbe8e4b3d143cc8bb029fba1a85d2ced93d96364f2b"
+  },
+  "reviewer": "native_activation parent process; candidate writer was separate native CLI",
+  "candidate_edited_by_reviewer": false,
+  "artifact_paths": {
+    "raw": "C:\\Users\\Trade Bilisim\\Documents\\Codex\\2026-10-25\\1\\work\\native-activation\\raw\\couse\\couse-local\\attempt-2",
+    "original_request": "C:\\Users\\Trade Bilisim\\Documents\\Codex\\2026-10-25\\1\\work\\native-activation\\raw\\couse\\couse-local\\attempt-2\\prompt.txt",
+    "diff": "C:\\Users\\Trade Bilisim\\Documents\\Codex\\2026-10-25\\1\\work\\native-activation\\raw\\couse\\couse-local\\attempt-2\\diff.patch",
+    "browser": "C:\\Users\\Trade Bilisim\\Documents\\Codex\\2026-10-25\\1\\work\\native-activation\\raw\\couse\\couse-local\\attempt-2\\independent-browser\\results.json"
+  },
+  "limits": [
+    "Bounded fixture correction; no creative-quality or production-readiness claim",
+    "Pointer timeout in builder report resolved by separate current independent browser execution"
+  ]
+}

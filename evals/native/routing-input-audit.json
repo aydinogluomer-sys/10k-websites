@@ -1,0 +1,12 @@
+{
+  "scope": "Recorded command events in24 completed routing traces",
+  "traces": 24,
+  "completed_commands": 21,
+  "label_or_oracle_read_commands": [],
+  "item_types": [
+    "agent_message",
+    "command_execution"
+  ],
+  "status": "PASS",
+  "limit": "No inference about unrecorded internal behavior; first5fixture directories expose a positive-class prefix"
+}

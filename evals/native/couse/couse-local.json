@@ -1,0 +1,35 @@
+{
+  "id": "couse-local",
+  "status": "OBSERVED",
+  "exit_code": 0,
+  "elapsed_seconds": 227.331,
+  "usage": {
+    "input_tokens": 445624,
+    "cached_input_tokens": 420736,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 2727,
+    "reasoning_output_tokens": 354
+  },
+  "cost_usd": null,
+  "skill_reads": {
+    "10k-websites": [
+      "\"C:\\\\Users\\\\Trade Bilisim\\\\.cache\\\\codex-runtimes\\\\codex-primary-runtime\\\\dependencies\\\\native\\\\powershell\\\\pwsh.exe\" -Command \"Get-Content -LiteralPath '.agents/skills/10k-websites/SKILL.md' -Raw; Get-Content -LiteralPath 'C:/Users/Trade Bilisim/.codex/skills/engineering-core/SKILL.md' -Raw; Get-Location; rg --files -g AGENTS.md -g index.html -g app.js -g package.json\""
+    ],
+    "engineering-core": [
+      "\"C:\\\\Users\\\\Trade Bilisim\\\\.cache\\\\codex-runtimes\\\\codex-primary-runtime\\\\dependencies\\\\native\\\\powershell\\\\pwsh.exe\" -Command \"Get-Content -LiteralPath '.agents/skills/10k-websites/SKILL.md' -Raw; Get-Content -LiteralPath 'C:/Users/Trade Bilisim/.codex/skills/engineering-core/SKILL.md' -Raw; Get-Location; rg --files -g AGENTS.md -g index.html -g app.js -g package.json\""
+    ]
+  },
+  "core_unchanged": true,
+  "changed_files": [
+    " M index.html",
+    "?? .agents/",
+    "?? .native-checks/"
+  ],
+  "local_skill_unchanged": true,
+  "trace": "C:\\Users\\Trade Bilisim\\Documents\\Codex\\2026-10-25\\1\\work\\native-activation\\raw\\couse\\couse-local\\attempt-2\\trace.jsonl",
+  "final": "C:\\Users\\Trade Bilisim\\Documents\\Codex\\2026-10-25\\1\\work\\native-activation\\raw\\couse\\couse-local\\attempt-2\\final.md",
+  "declared_engineering_modes": [
+    "Adaptive Fast-Exit"
+  ],
+  "limitation": "Mode words alone are not mode verification; parent artifact and evidence review required."
+}

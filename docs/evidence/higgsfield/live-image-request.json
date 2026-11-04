@@ -1,0 +1,14 @@
+{
+  "request_id": "ae452215-2de8-4cbe-81d3-3b6e238d88ec",
+  "draft": "{\"prompt\":\"Create a premium cinematic product photograph for an original industrial precision-engineering website. A single physically plausible machined titanium manifold with exactly four clean circular ports in a precise two-by-two arrangement, authentic milling tool marks, brushed and bead-blasted metal surfaces, crisp chamfers and believable product geometry. Three-quarter macro camera, controlled long-lens perspective, deep graphite stepped plinth, dark restrained studio. One large directional soft key from upper left, a narrow cool rim from behind right, subtle warm reflections that reveal the machining. The object occupies the right half; retain generous calm negative space on the left for a separately rendered HTML headline. Bold sculptural composition, precise material highlights, tangible weight, sophisticated editorial restraint, exceptionally refined art direction. Realistic physically grounded materials and light, sharp focal detail with gentle depth falloff. No text, letters, logos, watermarks, duplicated parts, extra ports, floating decorations or neon glow. This is a synthetic reference asset for a skill evaluation, not a claim about a real company or product.\",\"model\":\"soul_cinematic\",\"seed\":null,\"enhance\":true,\"input_image_asset_ids\":[],\"allowed_models\":[\"image_auto\",\"soul\",\"soul-v2\",\"soul_cinematic\",\"flux_kontext\",\"gpt\",\"multi\",\"wan2-2\",\"nano_banana\",\"nano_banana_2_1\",\"nano_banana_2\",\"nano_banana_flash\",\"nano_banana_2_lite\",\"seedream\",\"face_swap\",\"character_swap\",\"flux_2\",\"flux_2_flex\",\"flux_2_max\",\"kling_o1\",\"z_image\",\"seedream_v4_5\",\"seedream_v5_lite\",\"seedream_v5_pro\",\"seedream_5_0_flash\",\"openai_hazel\",\"grok_image\",\"grok-image-2-0\",\"flux-3-image\",\"recraft-v4-1\",\"recraft-v4-1-utility\",\"recraft-v4-styles\",\"gpt_image_2_5_flare\",\"gpt_image_2_5_sunburst\",\"imagegen_2_0\",\"ideogram-vector\",\"ideogram-4-5\"],\"supported_fields\":[\"prompt\",\"model\",\"seed\",\"enhance\",\"input_image_asset_ids\"],\"price\":{\"mode\":\"paid\",\"effective_credits\":0.125,\"displayed_credits\":0.125,\"previous_credits\":null},\"ready\":true,\"blockers\":[]}",
+  "authorization": "Existing Higgsfield subscription, task-scoped maximum visual quality; no additional purchases or separate API billing",
+  "initial_status": "READY_NOT_SUBMITTED",
+  "status": "SUBMISSION_OUTCOME_UNKNOWN",
+  "latest_status_record": "status.json",
+  "approval": {
+    "by": "current user",
+    "client_date": "2026-10-28",
+    "scope": "One soul_cinematic generation consuming0.125 existing Higgsfield credits",
+    "source": "Bu tek üretimi onaylıyorum"
+  }
+}

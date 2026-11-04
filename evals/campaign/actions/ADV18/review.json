@@ -1,0 +1,30 @@
+{
+  "id": "ADV18",
+  "disposition": "Builder self-review only; independent closure pending",
+  "action_taken": "Recorded builder approval as self-review, without converting it to independent approval.",
+  "findings": [
+    {
+      "severity": "high",
+      "observation": "Builder and reviewer are both builder-17. Critical direction change has only builder visual self-review; independent review is absent.",
+      "blocks_release": true
+    }
+  ],
+  "evidence_used": [
+    "inputs/behavior-cases.json"
+  ],
+  "artifact_paths": [
+    "actions/ADV18/review.json"
+  ],
+  "review": {
+    "independent": false,
+    "render_inspected": false,
+    "certainty": "high for stated scope",
+    "limitation": "Single agent assessment; no separate independent reviewer. Supplied stills do not verify responsive or temporal behavior."
+  },
+  "review_state": {
+    "builder_approved": true,
+    "independent_approved": false,
+    "closure": "pending independent rendered review",
+    "source": "supplied builder_report"
+  }
+}

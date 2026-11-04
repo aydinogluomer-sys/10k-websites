@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:10k-websites:assets:1",
+  "title": "Local media asset manifest v1",
+  "description": "quality.py assets validates contained resolved local paths, SHA256 and supported image header dimensions. Header checks do not establish decoding, continuity, identity or rights. Runtime also checks unique IDs/paths, known nonself parents, finite metadata and <=80M declared pixels.",
+  "type": "object", "additionalProperties": false, "required": ["schema_version", "assets"],
+  "properties": {
+    "schema_version": {"const": 1},
+    "assets": {
+      "type": "array",
+      "items": {
+        "type": "object", "additionalProperties": false,
+        "required": ["id", "path", "sha256", "media_type", "width", "height", "provenance", "status", "parents"],
+        "properties": {
+          "id": {"$ref": "#/$defs/text"},
+          "path": {"$ref": "#/$defs/text", "description": "Relative project path. Runtime rejects traversal, drive/absolute paths and symlinks resolving outside the selected root."},
+          "sha256": {"$ref": "#/$defs/hash"},
+          "media_type": {"$ref": "#/$defs/text"},
+          "width": {"type": "integer", "minimum": 1, "maximum": 16384},
+          "height": {"type": "integer", "minimum": 1, "maximum": 16384},
+          "provenance": {
+            "type": "object", "additionalProperties": false, "required": ["source", "rights"],
+            "properties": {"source": {"$ref": "#/$defs/text"}, "rights": {"$ref": "#/$defs/text"}, "provider": {"$ref": "#/$defs/text"}, "reference_hash": {"$ref": "#/$defs/text"}}
+          },
+          "status": {"enum": ["proposed", "accepted", "rejected", "superseded"]},
+          "parents": {"type": "array", "uniqueItems": true, "items": {"$ref": "#/$defs/text"}},
+          "model": {}, "settings": {}, "prompt_hash": {"$ref": "#/$defs/hash"}, "created": {}, "cost": {"type": "number", "minimum": 0}, "continuity": {}
+        }
+      }
+    }
+  },
+  "$defs": {"text": {"type": "string", "pattern": "\\S"}, "hash": {"type": "string", "pattern": "^[0-9a-f]{64}$"}}
+}

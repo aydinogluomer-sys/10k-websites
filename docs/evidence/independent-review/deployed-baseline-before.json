@@ -1,0 +1,11 @@
+{
+  "evidence_class": "independent-adversarial-validator-probe",
+  "input_sha256": {
+    "quality.py": "171a59a70adf81225e1b7c6b3a766982a08d90537d08e2adcd907b24e2cea4a7"
+  },
+  "deployed_identical": {
+    "status": "FAIL",
+    "reason": "baseline is not approved",
+    "differences": []
+  }
+}

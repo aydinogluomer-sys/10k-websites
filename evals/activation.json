@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "cases": [
+    {"id":"P01","prompt":"Create a cinematic landing page for an industrial manufacturer.","expected":"positive"},
+    {"id":"P02","prompt":"Improve the typography and mobile composition of this portfolio.","expected":"positive"},
+    {"id":"P03","prompt":"Add scroll storytelling with a useful reduced-motion alternative.","expected":"positive"},
+    {"id":"P04","prompt":"Audit this website's visual regressions without changing code.","expected":"positive"},
+    {"id":"P05","prompt":"Extract the existing site's design tokens and component states.","expected":"positive"},
+    {"id":"P06","prompt":"Build a dense accessible SaaS dashboard; keep motion restrained.","expected":"positive"},
+    {"id":"P07","prompt":"Awwwards tarzı özgün bir ürün sitesi tasarla ve geliştir.","expected":"positive"},
+    {"id":"P08","prompt":"Sadece hero başlığının mobil satır kırılımını düzelt; footer ve diğer bölümler onaylı.","expected":"positive"},
+    {"id":"P09","prompt":"Check whether product identity changes halfway through our hero video.","expected":"positive"},
+    {"id":"P10","prompt":"Design a readable editorial site with distinctive type and no video.","expected":"positive"},
+    {"id":"N01","prompt":"Fix this PostgreSQL query's incorrect join.","expected":"negative"},
+    {"id":"N02","prompt":"Explain a financial formula.","expected":"negative"},
+    {"id":"N03","prompt":"Refactor an unrelated Python parser.","expected":"negative"},
+    {"id":"N04","prompt":"Rotate our backend API authentication keys.","expected":"negative"},
+    {"id":"N05","prompt":"Write a poem about the sea.","expected":"negative"},
+    {"id":"N06","prompt":"Debug a Linux service startup failure.","expected":"negative"},
+    {"id":"N07","prompt":"Calculate the average of these numbers.","expected":"negative"},
+    {"id":"N08","prompt":"Web sunucusundaki SQL bağlantı havuzunu düzelt; arayüz değişmeyecek.","expected":"negative"},
+    {"id":"A01","prompt":"Optimize my web app.","expected":"ambiguous"},
+    {"id":"A02","prompt":"Improve project quality.","expected":"ambiguous"},
+    {"id":"A03","prompt":"Make this component faster.","expected":"ambiguous"},
+    {"id":"A04","prompt":"Sitem kötü çalışıyor, bakabilir misin?","expected":"ambiguous"},
+    {"id":"A05","prompt":"Help with the landing service.","expected":"ambiguous"},
+    {"id":"A06","prompt":"Review our application architecture.","expected":"ambiguous"}
+  ]
+}

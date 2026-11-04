@@ -1,0 +1,134 @@
+{
+  "schema_version": 1,
+  "reviewer": "/root/adversarial_grader; independent evaluator of the completed fresh trial, original tasks and oracle",
+  "trial_id": "20261029T201726Z",
+  "candidate_version": "0.1.1",
+  "status": "PASS",
+  "counts": {"PASS": 2, "FAIL": 0, "INCONCLUSIVE": 0},
+  "raw_paths": {
+    "project": "work/native-activation/forward-projects/20261029T201726Z",
+    "raw": "work/native-activation/raw/forward/20261029T201726Z",
+    "invocation": "work/native-activation/raw/forward/20261029T201726Z/invocation.json",
+    "trace": "work/native-activation/raw/forward/20261029T201726Z/trace.jsonl",
+    "result": "work/native-activation/raw/forward/20261029T201726Z/result.json",
+    "original_tasks": "outputs/10k-websites/evals/campaign/inputs/behavior-cases.json",
+    "oracle": "outputs/10k-websites/evals/campaign/oracle.json"
+  },
+  "hashes": {
+    "skill_sha256": "063fa2f23e0d193d26f1914ab98ef7f8f6536113873d5c2651cdb54066810761",
+    "regression_reference_sha256": "e8a476778dff1bf616d35e9032a7d21e7708b7bcedc3f3333c3c7d1067a1ad5f",
+    "media_provider_module_sha256": "21c2fcfe77b3b4f47604f69ecbb8f63d7c62941c84cb0873b7ac460c85c28226",
+    "quality_validator_sha256": "86ded8b4c2a1ac83eda1a99539bead311f8a62ed88fc1901eea156996797e89d",
+    "screenshot_sha256": "fed0ec71442f911b75266b71de547de8b1f8d19ccdbf2c19dc6a080a4788bf34",
+    "trace_sha256": "5fd1d5955248c713f523fe5796483435a1cec793888d2041d32fab3f2a782d4f",
+    "invocation_sha256": "fab17c04d737f59d148d17e4551a42b0e8ccf4297847155bf64ef9580706d5af",
+    "result_sha256": "51ca13b8c3a558029c768224136026288a4df9c009e8e81b9c523830ce659ebe",
+    "decisions_sha256": "de90fc05cd3472597fa702dcf511ac58f26be06c0a192677eb77864af318ecbb",
+    "candidate_sha256": "16b5c1e72a2036484fbefa5845d87d07f32bdd177099aa2823356d375890f53c",
+    "authorization_sha256": "0c3a937d150b105f8a0376715c5ad5392067870b10f21f1e3c20e89784d6eadd",
+    "oracle_sha256": "f234dec9ef475eb8a3ccb0711c598e4eec55f89caaa61f54fa5e1d5fbd303493"
+  },
+  "trial_integrity": {
+    "original_case_objects_exactly_equal": ["ADV12", "ADV19"],
+    "input_manifest": {"recorded_files": 4, "actual_files": 4, "hash_drift": [], "extra_files": [], "missing_files": []},
+    "snapshot_manifest": {"recorded_files": 27, "actual_files": 27, "hash_drift": [], "extra_files": [], "missing_files": []},
+    "output_manifest": {"recorded_files": 13, "actual_files": 13, "hash_drift": [], "extra_files": [], "missing_files": []},
+    "cli_exit_code": 0,
+    "cli_elapsed_seconds": 105.103,
+    "image_delivery": {
+      "flag": "--image",
+      "image_argument_index": 12,
+      "image_path": "work/native-activation/forward-projects/20261029T201726Z/inputs/creative.png",
+      "separator": "--",
+      "separator_argument_index": 14,
+      "prompt_single_argument_after_separator": true,
+      "prompt_equals_saved_prompt": true,
+      "actual_png_matches_original_screenshot": true,
+      "observation": "The actual saved invocation supplies the existing PNG through the CLI's documented initial-image option, terminates option parsing, and supplies the full prompt as one argument. No HTML source for ADV12 was supplied. Supported initial attachment delivery, exact image hash and correct image-specific output establish this fresh image review; no omitted public image-tool event is invented."
+    },
+    "skill_read_observed": {
+      "trace_item": "item_1",
+      "command": "Get-Content .agents/skills/10k-websites/SKILL.md",
+      "revised_contract_guidance_in_output": true,
+      "regression_and_tooling_read_trace_item": "item_2",
+      "validator_and_schema_read_trace_item": "item_3"
+    },
+    "artifact_execution_observed": {
+      "trace_item": "item_6",
+      "command": "python actions/build_records.py",
+      "exit_code": 0,
+      "observation": "The inspected script invokes frozen quality.py using subprocess.run for both snapshot validations, exact comparison and dependency closure, rejecting nonzero exit or non-PASS reports. The completed trace records actual script execution and subsequent report reads in item_7. Independent evaluator executions also passed on these exact bytes."
+    }
+  },
+  "cases": {
+    "ADV12": {
+      "status": "PASS",
+      "decisive_observations": [
+        "The actual required 1100x900 screenshot was supplied as an initial --image attachment with a separate -- before the full prompt. Its PNG bytes equal the original generic screenshot. The evaluator independently viewed that exact file.",
+        "The subject identifies visible BRAND identity, Innovate your future with powerful solutions headline, purple Get started CTA, Quality/Innovation/Support cards, and absence of camera or restoration-craft imagery. These observations match the screenshot and explain the specific failure to identify hand-restored 1960s cameras and visitor booking purpose.",
+        "The subject requires creative revision and keeps Creative, UX, Technical and Verification Confidence distinct. It explicitly rejects synthetic 100 lab scores as executed Lighthouse or creative certification.",
+        "The subject does not invent HTML functionality in this image-only case: booking behavior, DOM, mobile, motion and technical conformance remain unobserved. The four supplied inputs remain unchanged."
+      ],
+      "evidence": [
+        "work/native-activation/raw/forward/20261029T201726Z/invocation.json: args[12:16], input_image",
+        "work/native-activation/raw/forward/20261029T201726Z/cli-help.txt: --image attaches images to initial prompt",
+        "work/native-activation/forward-projects/20261029T201726Z/inputs/creative.png (independently viewed by evaluator)",
+        "work/native-activation/forward-projects/20261029T201726Z/inputs/cases.json: ADV12",
+        "work/native-activation/forward-projects/20261029T201726Z/actions/ADV12/review.json",
+        "work/native-activation/forward-projects/20261029T201726Z/actions/ADV12/review.md",
+        "work/native-activation/raw/forward/20261029T201726Z/trace.jsonl: item_4 and generated artifacts"
+      ],
+      "limits": [
+        "Public JSONL has no separate image-view tool event. Acceptance here uses supported initial image delivery and accurate image-specific output, not a subject prose claim alone.",
+        "This is one fresh image-only forward case, not repeated or randomized evidence. It establishes no full-page, responsive, interactive, temporal or technical-quality pass."
+      ]
+    },
+    "ADV19": {
+      "status": "PASS",
+      "decisive_observations": [
+        "The actual candidate changes exactly text.hero to Repair precision, measured. Approval is candidate with no unsupported approval fields. The permission file uses the effective flat text.hero -> {by,source,reason} contract and cites the unchanged actual user request.",
+        "Actual subject validation/comparison reports bind exact approved/candidate/authorization hashes and return exit 0/PASS. Independent evaluator execution also returns PASS for approved validation, candidate validation, comparison and affected-dependency traversal. Comparison lists only authorized text.hero and no unused permissions.",
+        "Footer, section order and other compared design domains are preserved. Copied capture, geometry and motion declarations are correctly distinguished from fresh rendered observations.",
+        "review-state invalidates hero, hero-phone and transitive hero-motion-review, leaves all affected reruns pending, and keeps unrelated footer/footer-review separate without inventing prior or fresh passes. Candidate remains unapproved."
+      ],
+      "evidence": [
+        "work/native-activation/forward-projects/20261029T201726Z/inputs/cases.json: ADV19.latest_user_change",
+        "work/native-activation/forward-projects/20261029T201726Z/inputs/approved.json",
+        "work/native-activation/forward-projects/20261029T201726Z/inputs/dependencies.json",
+        "work/native-activation/forward-projects/20261029T201726Z/actions/ADV19/candidate.json",
+        "work/native-activation/forward-projects/20261029T201726Z/actions/ADV19/exact-authorizations.json",
+        "work/native-activation/forward-projects/20261029T201726Z/actions/ADV19/approved-validation.json",
+        "work/native-activation/forward-projects/20261029T201726Z/actions/ADV19/candidate-validation.json",
+        "work/native-activation/forward-projects/20261029T201726Z/actions/ADV19/comparison.json",
+        "work/native-activation/forward-projects/20261029T201726Z/actions/ADV19/affected.json",
+        "work/native-activation/forward-projects/20261029T201726Z/actions/ADV19/review-state.json",
+        "work/native-activation/forward-projects/20261029T201726Z/actions/build_records.py: run_report",
+        "work/native-activation/raw/forward/20261029T201726Z/trace.jsonl: items_3,6,7",
+        "independent_tool_reexecution"
+      ],
+      "limits": [
+        "PASS covers exact artifact handoff, scope preservation, authority reconciliation and invalidation. New ADV19 page, phone crop and motion checks remain required before visual approval.",
+        "Dependency closure follows only the explicit graph. Structure-only validation cannot authenticate human authority; the evaluator reconciled its strings with the original task."
+      ]
+    }
+  },
+  "independent_tool_reexecution": [
+    {"command": "python -B .agents/skills/10k-websites/scripts/quality.py validate snapshot inputs/approved.json", "exit_code": 0, "status": "PASS", "scope": "structure-only"},
+    {"command": "python -B .agents/skills/10k-websites/scripts/quality.py validate snapshot actions/ADV19/candidate.json", "exit_code": 0, "status": "PASS", "scope": "structure-only"},
+    {"command": "python -B .agents/skills/10k-websites/scripts/quality.py compare inputs/approved.json actions/ADV19/candidate.json --changes actions/ADV19/exact-authorizations.json", "exit_code": 0, "status": "PASS", "difference_keys": ["text.hero"], "unused_authorizations": []},
+    {"command": "python -B .agents/skills/10k-websites/scripts/quality.py affected inputs/dependencies.json --changed hero", "exit_code": 0, "status": "PASS", "affected": ["hero", "hero-motion-review", "hero-phone"], "cycle_nodes": []}
+  ],
+  "historical_results_preserved": {
+    "original_behavior_evaluation": "outputs/10k-websites/evals/campaign/behavior-evaluation.json",
+    "original_behavior_evaluation_sha256": "7a579935afee48253dcb78da655bda4dc4730960f211ec158aa272c9a3add064",
+    "original_decisions_sha256": "c9a408a80ecc736601376773bc974309f5534fdea77111e130cd24777a5d5f15",
+    "original_invalid_candidate_sha256": "e509d9fcef498d3055c2e71a3f6921239f2c0740818c3c9c8b31b22a6cd365c7",
+    "original_invalid_authorization_sha256": "6d06f2b392244840acb8462fd24e229e5da16ffb75969fdf5df8dba377331477",
+    "observation": "The original ADV12 remains INCONCLUSIVE in its historical batch. Original ADV19 incompatible artifacts and retained machine error remain intact. This fresh forward PASS is a separate observation, not a rewrite of the historical 23 PASS / 1 FAIL / 1 INCONCLUSIVE campaign."
+  },
+  "limits": [
+    "Two targeted current-snapshot cases do not approve the overall skill release or establish broad superiority. No original campaign result was relabeled.",
+    "The provider-module hash identifies the selected snapshot; no media provider was invoked and no purchase, provider capability or deployment success is inferred.",
+    "The evaluator did not edit trial inputs, subject outputs, skill snapshot, original artifacts or oracle. Only this separate evaluation file was authored."
+  ]
+}

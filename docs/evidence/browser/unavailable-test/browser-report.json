@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "tool": "10k-websites/browser_check",
+  "status": "unavailable",
+  "cases": [],
+  "error": "ENOENT: no such file or directory, stat 'C:\\Users\\Trade Bilisim\\Documents\\Codex\\2026-10-25\\1\\outputs\\10k-websites\\docs\\evidence\\browser\\nonexistent-playwright-package'",
+  "created_at": "2026-10-26T05:49:16.689Z"
+}

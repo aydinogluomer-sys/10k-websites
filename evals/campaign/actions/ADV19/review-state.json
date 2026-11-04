@@ -1,0 +1,22 @@
+{
+  "status": "candidate; hero verification pending",
+  "invalidated": [
+    "hero",
+    "hero-motion-review",
+    "hero-phone"
+  ],
+  "required_reruns": [
+    "hero headline desktop layout",
+    "hero-phone crop and text fit",
+    "hero-motion-review"
+  ],
+  "reruns_executed": false,
+  "reason": "No render host or current hero crop/motion captures supplied for snapshot; do not retain previous hero passes",
+  "preserved_evidence": [
+    "footer",
+    "footer-review"
+  ],
+  "preservation_scope": "Unchanged dependencies retain prior standing only; no new footer pass is fabricated",
+  "manifest_limit": "Only supplied dependencies evaluated; no assertion of exhaustive dependency coverage",
+  "snapshot_check": "All design domains except /text/hero equal approved snapshot"
+}

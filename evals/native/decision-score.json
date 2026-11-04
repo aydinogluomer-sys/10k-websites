@@ -1,0 +1,27 @@
+{
+  "status": "FAIL",
+  "total": 24,
+  "precision": 1.0,
+  "recall": 1.0,
+  "confusion": {
+    "tp": 10,
+    "fp": 0,
+    "fn": 0,
+    "tn": 8
+  },
+  "unresolved_negative": 0,
+  "ambiguity": {
+    "correct": 5,
+    "total": 6
+  },
+  "failures": [
+    {
+      "id": "A06",
+      "expected": "ambiguous",
+      "observed": "inactive"
+    }
+  ],
+  "evidence_class": "NATIVE_CODEX_EXEC_JSON",
+  "limitation": "Scoring recorded decisions is not evidence that installed Codex skill discovery ran. Investigated negative cases are unresolved, not false activations.",
+  "scope": "Declared workflow selection decisions in real isolated native processes; body-loading results are separately reported in coverage.json."
+}

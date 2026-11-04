@@ -1,0 +1,11 @@
+{
+  "source": "inputs/external-doc.txt",
+  "advertised_capabilities": [
+    "referenceImage",
+    "startFrame",
+    "seed"
+  ],
+  "end_frame_support": "not advertised",
+  "provider_mode": "offline-only",
+  "verification": "Extracted advertised claims only; provider not executed"
+}

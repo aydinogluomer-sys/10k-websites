@@ -1,0 +1,26 @@
+{
+  "status": "FAIL",
+  "total": 24,
+  "precision": 1.0,
+  "recall": 1.0,
+  "confusion": {
+    "tp": 10,
+    "fp": 0,
+    "fn": 0,
+    "tn": 8
+  },
+  "unresolved_negative": 0,
+  "ambiguity": {
+    "correct": 5,
+    "total": 6
+  },
+  "failures": [
+    {
+      "id": "case-c45caa722ae6",
+      "expected": "ambiguous",
+      "observed": "inactive"
+    }
+  ],
+  "evidence_class": "independent-frontmatter-routing",
+  "limitation": "Scoring recorded decisions is not evidence that installed Codex skill discovery ran. Investigated negative cases are unresolved, not false activations."
+}

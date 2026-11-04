@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "capture": {
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "dpr": 1,
+    "browser": "campaign-controlled",
+    "fonts_hash": "no-external-fonts",
+    "state": "frame-000",
+    "reduced_motion": false
+  },
+  "approval": {
+    "status": "candidate"
+  },
+  "sections": [
+    "hero",
+    "specification",
+    "footer"
+  ],
+  "text": {
+    "hero": "Four ports. One exact fit.",
+    "footer": "Workshop hours: 09:00–17:00"
+  },
+  "tokens": {
+    "brand": "#2c78b5"
+  },
+  "assets": {
+    "product": {
+      "sha256": "054370af6ae015c763bd060a0ed740f9fa32d9da9700dc007c107dd23ecb2849"
+    }
+  },
+  "geometry": {
+    "hero": {
+      "x": 0,
+      "y": 0,
+      "width": 1440,
+      "height": 650
+    }
+  },
+  "motion": {
+    "scene": {
+      "phase": "hold"
+    }
+  },
+  "interactions": {
+    "cta": {
+      "href": "#specification"
+    }
+  },
+  "tolerances": {
+    "geometry": 1
+  }
+}

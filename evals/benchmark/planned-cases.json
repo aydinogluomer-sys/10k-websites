@@ -1,0 +1,106 @@
+{
+  "cases": [
+    {
+      "label": "B01",
+      "brief": "product",
+      "status": "PREPARED"
+    },
+    {
+      "label": "B02",
+      "brief": "industrial",
+      "status": "PREPARED"
+    },
+    {
+      "label": "B03",
+      "brief": "editorial",
+      "status": "PREPARED"
+    },
+    {
+      "label": "B04",
+      "brief": "product",
+      "status": "PREPARED"
+    },
+    {
+      "label": "B05",
+      "brief": "product",
+      "status": "PREPARED"
+    },
+    {
+      "label": "B06",
+      "brief": "preservation",
+      "status": "PREPARED"
+    },
+    {
+      "label": "B07",
+      "brief": "industrial",
+      "status": "PREPARED"
+    },
+    {
+      "label": "B08",
+      "brief": "preservation",
+      "status": "PREPARED"
+    },
+    {
+      "label": "B09",
+      "brief": "preservation",
+      "status": "PREPARED"
+    },
+    {
+      "label": "B10",
+      "brief": "dashboard",
+      "status": "PREPARED"
+    },
+    {
+      "label": "B11",
+      "brief": "editorial",
+      "status": "PREPARED"
+    },
+    {
+      "label": "B12",
+      "brief": "editorial",
+      "status": "PREPARED"
+    },
+    {
+      "label": "B13",
+      "brief": "product",
+      "status": "PREPARED"
+    },
+    {
+      "label": "B14",
+      "brief": "dashboard",
+      "status": "PREPARED"
+    },
+    {
+      "label": "B15",
+      "brief": "editorial",
+      "status": "PREPARED"
+    },
+    {
+      "label": "B16",
+      "brief": "dashboard",
+      "status": "PREPARED"
+    },
+    {
+      "label": "B17",
+      "brief": "preservation",
+      "status": "PREPARED"
+    },
+    {
+      "label": "B18",
+      "brief": "dashboard",
+      "status": "PREPARED"
+    },
+    {
+      "label": "B19",
+      "brief": "industrial",
+      "status": "PREPARED"
+    },
+    {
+      "label": "B20",
+      "brief": "industrial",
+      "status": "PREPARED"
+    }
+  ],
+  "planned_count": 20,
+  "arm_mapping": "withheld from blind reviewer"
+}

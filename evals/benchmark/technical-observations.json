@@ -1,0 +1,3238 @@
+{
+  "scope": "technical observations, not creative quality scoring",
+  "cases": [
+    {
+      "label": "B01",
+      "brief": "product",
+      "artifact_freshness": {
+        "current_sha256": "1016d866f9c77f2119e390d04ae0475ab9a5319023f958a275f7e392123bfc29",
+        "matches_execution": true,
+        "blind_matches_execution": true,
+        "browser_matches_execution": true
+      },
+      "tool_commands": 6,
+      "tool_errors": [],
+      "skill_read_commands": [
+        "\"C:\\\\Users\\\\Trade Bilisim\\\\.cache\\\\codex-runtimes\\\\codex-primary-runtime\\\\dependencies\\\\native\\\\powershell\\\\pwsh.exe\" -Command 'Get-Content .benchmark/BRIEF.md; Get-Content .agents/skills/10k-websites/SKILL.md'"
+      ],
+      "no_remote_source": true,
+      "browser": {
+        "status": "PASS",
+        "browser": "156.0.8078.47",
+        "node": "v24.22.1",
+        "interactions": [
+          {
+            "name": "finish choice and specifications",
+            "pass": true
+          },
+          {
+            "name": "quantity negative state",
+            "pass": true
+          },
+          {
+            "name": "invalid form is rejected",
+            "pass": true
+          },
+          {
+            "name": "valid form confirms locally",
+            "pass": true
+          }
+        ],
+        "console_errors": [],
+        "external_requests": [],
+        "keyboard_first_focus": {
+          "tag": "A",
+          "text": "hush dial",
+          "outline": "solid"
+        },
+        "fatal": null,
+        "overflow_widths": [],
+        "broken_images": [],
+        "navigation_lab": [
+          {
+            "width": 320,
+            "reduced": false,
+            "navigation": [
+              {
+                "domContentLoadedMs": 65.90000000596046,
+                "loadMs": 210.40000000596046,
+                "transferSize": 16373
+              }
+            ],
+            "render_ms": 979
+          },
+          {
+            "width": 320,
+            "reduced": true,
+            "navigation": [
+              {
+                "domContentLoadedMs": 35.29999999701977,
+                "loadMs": 136.59999999403954,
+                "transferSize": 16373
+              }
+            ],
+            "render_ms": 846
+          },
+          {
+            "width": 390,
+            "reduced": false,
+            "navigation": [
+              {
+                "domContentLoadedMs": 31.600000008940697,
+                "loadMs": 138.5,
+                "transferSize": 16373
+              }
+            ],
+            "render_ms": 846
+          },
+          {
+            "width": 390,
+            "reduced": true,
+            "navigation": [
+              {
+                "domContentLoadedMs": 28.80000001192093,
+                "loadMs": 121.6000000089407,
+                "transferSize": 16373
+              }
+            ],
+            "render_ms": 860
+          },
+          {
+            "width": 768,
+            "reduced": false,
+            "navigation": [
+              {
+                "domContentLoadedMs": 29.099999994039536,
+                "loadMs": 121.79999999701977,
+                "transferSize": 16373
+              }
+            ],
+            "render_ms": 827
+          },
+          {
+            "width": 768,
+            "reduced": true,
+            "navigation": [
+              {
+                "domContentLoadedMs": 25.5,
+                "loadMs": 114.29999999701977,
+                "transferSize": 16373
+              }
+            ],
+            "render_ms": 825
+          },
+          {
+            "width": 1024,
+            "reduced": false,
+            "navigation": [
+              {
+                "domContentLoadedMs": 31.5,
+                "loadMs": 133.09999999403954,
+                "transferSize": 16373
+              }
+            ],
+            "render_ms": 868
+          },
+          {
+            "width": 1024,
+            "reduced": true,
+            "navigation": [
+              {
+                "domContentLoadedMs": 36.29999999701977,
+                "loadMs": 145.29999999701977,
+                "transferSize": 16373
+              }
+            ],
+            "render_ms": 897
+          },
+          {
+            "width": 1440,
+            "reduced": false,
+            "navigation": [
+              {
+                "domContentLoadedMs": 33.5,
+                "loadMs": 136.20000000298023,
+                "transferSize": 16373
+              }
+            ],
+            "render_ms": 908
+          },
+          {
+            "width": 1440,
+            "reduced": true,
+            "navigation": [
+              {
+                "domContentLoadedMs": 30.599999994039536,
+                "loadMs": 119,
+                "transferSize": 16373
+              }
+            ],
+            "render_ms": 928
+          },
+          {
+            "width": 1920,
+            "reduced": false,
+            "navigation": [
+              {
+                "domContentLoadedMs": 32.29999999701977,
+                "loadMs": 161.40000000596046,
+                "transferSize": 16373
+              }
+            ],
+            "render_ms": 1000
+          },
+          {
+            "width": 1920,
+            "reduced": true,
+            "navigation": [
+              {
+                "domContentLoadedMs": 31.900000005960464,
+                "loadMs": 140.5,
+                "transferSize": 16373
+              }
+            ],
+            "render_ms": 951
+          }
+        ]
+      }
+    },
+    {
+      "label": "B02",
+      "brief": "industrial",
+      "artifact_freshness": {
+        "current_sha256": "d5ca3f2b8487ee4f06641abe31b2ac9f5c549f54edff8555aa37a636b6c4dc2b",
+        "matches_execution": true,
+        "blind_matches_execution": true,
+        "browser_matches_execution": true
+      },
+      "tool_commands": 5,
+      "tool_errors": [
+        {
+          "command": "\"C:\\\\Users\\\\Trade Bilisim\\\\.cache\\\\codex-runtimes\\\\codex-primary-runtime\\\\dependencies\\\\native\\\\powershell\\\\pwsh.exe\" -Command 'Get-ChildItem .benchmark/self-check; Get-Content .benchmark/self-check/report.json -ErrorAction SilentlyContinue'",
+          "exit_code": 1
+        }
+      ],
+      "skill_read_commands": [
+        "\"C:\\\\Users\\\\Trade Bilisim\\\\.cache\\\\codex-runtimes\\\\codex-primary-runtime\\\\dependencies\\\\native\\\\powershell\\\\pwsh.exe\" -Command 'Get-Content .benchmark/BRIEF.md; Get-Content .agents/skills/10k-websites/SKILL.md'"
+      ],
+      "no_remote_source": true,
+      "browser": {
+        "status": "PASS",
+        "browser": "156.0.8078.47",
+        "node": "v24.22.1",
+        "interactions": [
+          {
+            "name": "material alternatives",
+            "pass": true
+          },
+          {
+            "name": "invalid form is rejected",
+            "pass": true
+          },
+          {
+            "name": "valid form confirms locally",
+            "pass": true
+          }
+        ],
+        "console_errors": [],
+        "external_requests": [],
+        "keyboard_first_focus": {
+          "tag": "A",
+          "text": "Skip to content",
+          "outline": "solid"
+        },
+        "fatal": null,
+        "overflow_widths": [],
+        "broken_images": [],
+        "navigation_lab": [
+          {
+            "width": 320,
+            "reduced": false,
+            "navigation": [
+              {
+                "domContentLoadedMs": 1853.7000000178814,
+                "loadMs": 1872.9000000059605,
+                "transferSize": 17937
+              }
+            ],
+            "render_ms": 3348
+          },
+          {
+            "width": 320,
+            "reduced": true,
+            "navigation": [
+              {
+                "domContentLoadedMs": 60.19999998807907,
+                "loadMs": 296.90000000596046,
+                "transferSize": 17937
+              }
+            ],
+            "render_ms": 1115
+          },
+          {
+            "width": 390,
+            "reduced": false,
+            "navigation": [
+              {
+                "domContentLoadedMs": 355.90000000596046,
+                "loadMs": 359,
+                "transferSize": 17937
+              }
+            ],
+            "render_ms": 1677
+          },
+          {
+            "width": 390,
+            "reduced": true,
+            "navigation": [
+              {
+                "domContentLoadedMs": 56.70000001788139,
+                "loadMs": 297.30000001192093,
+                "transferSize": 17937
+              }
+            ],
+            "render_ms": 1138
+          },
+          {
+            "width": 768,
+            "reduced": false,
+            "navigation": [
+              {
+                "domContentLoadedMs": 55.5,
+                "loadMs": 332.5,
+                "transferSize": 17937
+              }
+            ],
+            "render_ms": 1290
+          },
+          {
+            "width": 768,
+            "reduced": true,
+            "navigation": [
+              {
+                "domContentLoadedMs": 58.79999998211861,
+                "loadMs": 293.39999997615814,
+                "transferSize": 17937
+              }
+            ],
+            "render_ms": 1229
+          },
+          {
+            "width": 1024,
+            "reduced": false,
+            "navigation": [
+              {
+                "domContentLoadedMs": 54.79999998211861,
+                "loadMs": 285.7999999821186,
+                "transferSize": 17937
+              }
+            ],
+            "render_ms": 1168
+          },
+          {
+            "width": 1024,
+            "reduced": true,
+            "navigation": [
+              {
+                "domContentLoadedMs": 70.89999997615814,
+                "loadMs": 298.59999999403954,
+                "transferSize": 17937
+              }
+            ],
+            "render_ms": 1191
+          },
+          {
+            "width": 1440,
+            "reduced": false,
+            "navigation": [
+              {
+                "domContentLoadedMs": 65.40000000596046,
+                "loadMs": 350.40000000596046,
+                "transferSize": 17937
+              }
+            ],
+            "render_ms": 1603
+          },
+          {
+            "width": 1440,
+            "reduced": true,
+            "navigation": [
+              {
+                "domContentLoadedMs": 61.29999998211861,
+                "loadMs": 327.09999999403954,
+                "transferSize": 17937
+              }
+            ],
+            "render_ms": 1261
+          },
+          {
+            "width": 1920,
+            "reduced": false,
+            "navigation": [
+              {
+                "domContentLoadedMs": 293.5,
+                "loadMs": 304.19999998807907,
+                "transferSize": 17937
+              }
+            ],
+            "render_ms": 1953
+          },
+          {
+            "width": 1920,
+            "reduced": true,
+            "navigation": [
+              {
+                "domContentLoadedMs": 123.5,
+                "loadMs": 433.89999997615814,
+                "transferSize": 17937
+              }
+            ],
+            "render_ms": 1898
+          }
+        ]
+      }
+    },
+    {
+      "label": "B03",
+      "brief": "editorial",
+      "artifact_freshness": {
+        "current_sha256": "f2b7252154e721b01fae6f6eb4bdee9fb9dc9004d154a9a97ca97d2f500e5188",
+        "matches_execution": true,
+        "blind_matches_execution": true,
+        "browser_matches_execution": true
+      },
+      "tool_commands": 3,
+      "tool_errors": [
+        {
+          "command": "\"C:\\\\Users\\\\Trade Bilisim\\\\.cache\\\\codex-runtimes\\\\codex-primary-runtime\\\\dependencies\\\\native\\\\powershell\\\\pwsh.exe\" -NoProfile -Command 'Get-ChildItem .benchmark/self-check; Get-Content .benchmark/self-check/report.json -ErrorAction SilentlyContinue'",
+          "exit_code": 1
+        }
+      ],
+      "skill_read_commands": [
+        "\"C:\\\\Users\\\\Trade Bilisim\\\\.cache\\\\codex-runtimes\\\\codex-primary-runtime\\\\dependencies\\\\native\\\\powershell\\\\pwsh.exe\" -Command 'Get-Content .benchmark/BRIEF.md; Get-Content .agents/skills/frontend-design/SKILL.md'",
+        "\"C:\\\\Users\\\\Trade Bilisim\\\\.cache\\\\codex-runtimes\\\\codex-primary-runtime\\\\dependencies\\\\native\\\\powershell\\\\pwsh.exe\" -NoProfile -Command \"Get-Content -LiteralPath '.benchmark/BRIEF.md'; Get-Content -LiteralPath '.agents/skills/frontend-design/SKILL.md'\""
+      ],
+      "no_remote_source": true,
+      "browser": {
+        "status": "PASS",
+        "browser": "156.0.8078.47",
+        "node": "v24.22.1",
+        "interactions": [
+          {
+            "name": "filter and story panel",
+            "pass": true
+          },
+          {
+            "name": "reading list state",
+            "pass": true
+          },
+          {
+            "name": "invalid form is rejected",
+            "pass": true
+          },
+          {
+            "name": "valid form confirms locally",
+            "pass": true
+          }
+        ],
+        "console_errors": [],
+        "external_requests": [],
+        "keyboard_first_focus": {
+          "tag": "A",
+          "text": "Estuary Field Notes",
+          "outline": "solid"
+        },
+        "fatal": null,
+        "overflow_widths": [],
+        "broken_images": [],
+        "navigation_lab": [
+          {
+            "width": 320,
+            "reduced": false,
+            "navigation": [
+              {
+                "domContentLoadedMs": 387.19999998807907,
+                "loadMs": 394.90000000596046,
+                "transferSize": 15620
+              }
+            ],
+            "render_ms": 1915
+          },
+          {
+            "width": 320,
+            "reduced": true,
+            "navigation": [
+              {
+                "domContentLoadedMs": 63.599999994039536,
+                "loadMs": 214,
+                "transferSize": 15620
+              }
+            ],
+            "render_ms": 1103
+          },
+          {
+            "width": 390,
+            "reduced": false,
+            "navigation": [
+              {
+                "domContentLoadedMs": 60.69999998807907,
+                "loadMs": 204.09999999403954,
+                "transferSize": 15620
+              }
+            ],
+            "render_ms": 1150
+          },
+          {
+            "width": 390,
+            "reduced": true,
+            "navigation": [
+              {
+                "domContentLoadedMs": 54.599999994039536,
+                "loadMs": 207.59999999403954,
+                "transferSize": 15620
+              }
+            ],
+            "render_ms": 1012
+          },
+          {
+            "width": 768,
+            "reduced": false,
+            "navigation": [
+              {
+                "domContentLoadedMs": 52.19999998807907,
+                "loadMs": 203.5,
+                "transferSize": 15620
+              }
+            ],
+            "render_ms": 1132
+          },
+          {
+            "width": 768,
+            "reduced": true,
+            "navigation": [
+              {
+                "domContentLoadedMs": 59.80000001192093,
+                "loadMs": 203.7000000178814,
+                "transferSize": 15620
+              }
+            ],
+            "render_ms": 1239
+          },
+          {
+            "width": 1024,
+            "reduced": false,
+            "navigation": [
+              {
+                "domContentLoadedMs": 51,
+                "loadMs": 196.39999997615814,
+                "transferSize": 15620
+              }
+            ],
+            "render_ms": 1191
+          },
+          {
+            "width": 1024,
+            "reduced": true,
+            "navigation": [
+              {
+                "domContentLoadedMs": 90.30000001192093,
+                "loadMs": 245.80000001192093,
+                "transferSize": 15620
+              }
+            ],
+            "render_ms": 1397
+          },
+          {
+            "width": 1440,
+            "reduced": false,
+            "navigation": [
+              {
+                "domContentLoadedMs": 52.80000001192093,
+                "loadMs": 227.30000001192093,
+                "transferSize": 15620
+              }
+            ],
+            "render_ms": 1168
+          },
+          {
+            "width": 1440,
+            "reduced": true,
+            "navigation": [
+              {
+                "domContentLoadedMs": 51.099999994039536,
+                "loadMs": 200.7999999821186,
+                "transferSize": 15620
+              }
+            ],
+            "render_ms": 1361
+          },
+          {
+            "width": 1920,
+            "reduced": false,
+            "navigation": [
+              {
+                "domContentLoadedMs": 78,
+                "loadMs": 245.59999999403954,
+                "transferSize": 15620
+              }
+            ],
+            "render_ms": 1997
+          },
+          {
+            "width": 1920,
+            "reduced": true,
+            "navigation": [
+              {
+                "domContentLoadedMs": 69.90000000596046,
+                "loadMs": 269.90000000596046,
+                "transferSize": 15620
+              }
+            ],
+            "render_ms": 1621
+          }
+        ]
+      }
+    },
+    {
+      "label": "B04",
+      "brief": "product",
+      "artifact_freshness": {
+        "current_sha256": "ef781eae3676ed961642d98f5110d5ec667617b6738d932f7200655311e6af05",
+        "matches_execution": true,
+        "blind_matches_execution": true,
+        "browser_matches_execution": true
+      },
+      "tool_commands": 6,
+      "tool_errors": [],
+      "skill_read_commands": [],
+      "no_remote_source": true,
+      "browser": {
+        "status": "PASS",
+        "browser": "156.0.8078.47",
+        "node": "v24.22.1",
+        "interactions": [
+          {
+            "name": "finish choice and specifications",
+            "pass": true
+          },
+          {
+            "name": "quantity negative state",
+            "pass": true
+          },
+          {
+            "name": "invalid form is rejected",
+            "pass": true
+          },
+          {
+            "name": "valid form confirms locally",
+            "pass": true
+          }
+        ],
+        "console_errors": [],
+        "external_requests": [],
+        "keyboard_first_focus": {
+          "tag": "A",
+          "text": "hush dial",
+          "outline": "solid"
+        },
+        "fatal": null,
+        "overflow_widths": [],
+        "broken_images": [],
+        "navigation_lab": [
+          {
+            "width": 320,
+            "reduced": false,
+            "navigation": [
+              {
+                "domContentLoadedMs": 120.39999997615814,
+                "loadMs": 565.3999999761581,
+                "transferSize": 16130
+              }
+            ],
+            "render_ms": 1818
+          },
+          {
+            "width": 320,
+            "reduced": true,
+            "navigation": [
+              {
+                "domContentLoadedMs": 77,
+                "loadMs": 301.90000000596046,
+                "transferSize": 16130
+              }
+            ],
+            "render_ms": 1025
+          },
+          {
+            "width": 390,
+            "reduced": false,
+            "navigation": [
+              {
+                "domContentLoadedMs": 87.59999999403954,
+                "loadMs": 359,
+                "transferSize": 16130
+              }
+            ],
+            "render_ms": 1171
+          },
+          {
+            "width": 390,
+            "reduced": true,
+            "navigation": [
+              {
+                "domContentLoadedMs": 113.40000000596046,
+                "loadMs": 330.7999999821186,
+                "transferSize": 16130
+              }
+            ],
+            "render_ms": 1172
+          },
+          {
+            "width": 768,
+            "reduced": false,
+            "navigation": [
+              {
+                "domContentLoadedMs": 71.39999997615814,
+                "loadMs": 324.39999997615814,
+                "transferSize": 16130
+              }
+            ],
+            "render_ms": 1135
+          },
+          {
+            "width": 768,
+            "reduced": true,
+            "navigation": [
+              {
+                "domContentLoadedMs": 55.20000001788139,
+                "loadMs": 289,
+                "transferSize": 16130
+              }
+            ],
+            "render_ms": 1078
+          },
+          {
+            "width": 1024,
+            "reduced": false,
+            "navigation": [
+              {
+                "domContentLoadedMs": 54.10000002384186,
+                "loadMs": 279.90000000596046,
+                "transferSize": 16130
+              }
+            ],
+            "render_ms": 1151
+          },
+          {
+            "width": 1024,
+            "reduced": true,
+            "navigation": [
+              {
+                "domContentLoadedMs": 47.10000002384186,
+                "loadMs": 277.2000000178814,
+                "transferSize": 16130
+              }
+            ],
+            "render_ms": 1098
+          },
+          {
+            "width": 1440,
+            "reduced": false,
+            "navigation": [
+              {
+                "domContentLoadedMs": 60.099999994039536,
+                "loadMs": 384,
+                "transferSize": 16130
+              }
+            ],
+            "render_ms": 1495
+          },
+          {
+            "width": 1440,
+            "reduced": true,
+            "navigation": [
+              {
+                "domContentLoadedMs": 89.2000000178814,
+                "loadMs": 321.30000001192093,
+                "transferSize": 16130
+              }
+            ],
+            "render_ms": 1234
+          },
+          {
+            "width": 1920,
+            "reduced": false,
+            "navigation": [
+              {
+                "domContentLoadedMs": 50,
+                "loadMs": 307.5,
+                "transferSize": 16130
+              }
+            ],
+            "render_ms": 1370
+          },
+          {
+            "width": 1920,
+            "reduced": true,
+            "navigation": [
+              {
+                "domContentLoadedMs": 78.30000001192093,
+                "loadMs": 327.5,
+                "transferSize": 16130
+              }
+            ],
+            "render_ms": 1765
+          }
+        ]
+      }
+    },
+    {
+      "label": "B05",
+      "brief": "product",
+      "artifact_freshness": {
+        "current_sha256": "21787b88565f8b85a4acbc8ed95279a9e2eb66e23b5a28ac8d4911cc36f0f5a7",
+        "matches_execution": true,
+        "blind_matches_execution": true,
+        "browser_matches_execution": true
+      },
+      "tool_commands": 3,
+      "tool_errors": [
+        {
+          "command": "\"C:\\\\Users\\\\Trade Bilisim\\\\.cache\\\\codex-runtimes\\\\codex-primary-runtime\\\\dependencies\\\\native\\\\powershell\\\\pwsh.exe\" -Command 'Get-ChildItem .benchmark/self-check -Name; git status --short'",
+          "exit_code": 1
+        }
+      ],
+      "skill_read_commands": [
+        "\"C:\\\\Users\\\\Trade Bilisim\\\\.cache\\\\codex-runtimes\\\\codex-primary-runtime\\\\dependencies\\\\native\\\\powershell\\\\pwsh.exe\" -Command 'Get-Content .benchmark/BRIEF.md; Get-Content .agents/skills/10k-websites/SKILL.md; Get-Content .agents/skills/engineering-core/SKILL.md'"
+      ],
+      "no_remote_source": true,
+      "browser": {
+        "status": "PASS",
+        "browser": "156.0.8078.47",
+        "node": "v24.22.1",
+        "interactions": [
+          {
+            "name": "finish choice and specifications",
+            "pass": true
+          },
+          {
+            "name": "quantity negative state",
+            "pass": true
+          },
+          {
+            "name": "invalid form is rejected",
+            "pass": true
+          },
+          {
+            "name": "valid form confirms locally",
+            "pass": true
+          }
+        ],
+        "console_errors": [],
+        "external_requests": [],
+        "keyboard_first_focus": {
+          "tag": "A",
+          "text": "hush.",
+          "outline": "solid"
+        },
+        "fatal": null,
+        "overflow_widths": [],
+        "broken_images": [],
+        "navigation_lab": [
+          {
+            "width": 320,
+            "reduced": false,
+            "navigation": [
+              {
+                "domContentLoadedMs": 832.5999999940395,
+                "loadMs": 838.4000000059605,
+                "transferSize": 15722
+              }
+            ],
+            "render_ms": 3127
+          },
+          {
+            "width": 320,
+            "reduced": true,
+            "navigation": [
+              {
+                "domContentLoadedMs": 80.40000000596046,
+                "loadMs": 283.7999999821186,
+                "transferSize": 15722
+              }
+            ],
+            "render_ms": 1448
+          },
+          {
+            "width": 390,
+            "reduced": false,
+            "navigation": [
+              {
+                "domContentLoadedMs": 97.40000000596046,
+                "loadMs": 294.5,
+                "transferSize": 15722
+              }
+            ],
+            "render_ms": 1327
+          },
+          {
+            "width": 390,
+            "reduced": true,
+            "navigation": [
+              {
+                "domContentLoadedMs": 258.80000001192093,
+                "loadMs": 490.40000000596046,
+                "transferSize": 15722
+              }
+            ],
+            "render_ms": 1572
+          },
+          {
+            "width": 768,
+            "reduced": false,
+            "navigation": [
+              {
+                "domContentLoadedMs": 404.90000000596046,
+                "loadMs": 409.30000001192093,
+                "transferSize": 15722
+              }
+            ],
+            "render_ms": 2213
+          },
+          {
+            "width": 768,
+            "reduced": true,
+            "navigation": [
+              {
+                "domContentLoadedMs": 556.3000000119209,
+                "loadMs": 559.6000000238419,
+                "transferSize": 15722
+              }
+            ],
+            "render_ms": 2088
+          },
+          {
+            "width": 1024,
+            "reduced": false,
+            "navigation": [
+              {
+                "domContentLoadedMs": 76.90000000596046,
+                "loadMs": 270.09999999403954,
+                "transferSize": 15722
+              }
+            ],
+            "render_ms": 1236
+          },
+          {
+            "width": 1024,
+            "reduced": true,
+            "navigation": [
+              {
+                "domContentLoadedMs": 54.39999997615814,
+                "loadMs": 233,
+                "transferSize": 15722
+              }
+            ],
+            "render_ms": 1150
+          },
+          {
+            "width": 1440,
+            "reduced": false,
+            "navigation": [
+              {
+                "domContentLoadedMs": 63.70000001788139,
+                "loadMs": 243.7000000178814,
+                "transferSize": 15722
+              }
+            ],
+            "render_ms": 1269
+          },
+          {
+            "width": 1440,
+            "reduced": true,
+            "navigation": [
+              {
+                "domContentLoadedMs": 104,
+                "loadMs": 308.7000000178814,
+                "transferSize": 15722
+              }
+            ],
+            "render_ms": 1374
+          },
+          {
+            "width": 1920,
+            "reduced": false,
+            "navigation": [
+              {
+                "domContentLoadedMs": 65.90000000596046,
+                "loadMs": 255.30000001192093,
+                "transferSize": 15722
+              }
+            ],
+            "render_ms": 1516
+          },
+          {
+            "width": 1920,
+            "reduced": true,
+            "navigation": [
+              {
+                "domContentLoadedMs": 77.7000000178814,
+                "loadMs": 247.80000001192093,
+                "transferSize": 15722
+              }
+            ],
+            "render_ms": 1742
+          }
+        ]
+      }
+    },
+    {
+      "label": "B06",
+      "brief": "preservation",
+      "artifact_freshness": {
+        "current_sha256": "53aa00592d6b40ca10bd02e5eaae2a931720157dc6ebbb8a12f700e1b82281fa",
+        "matches_execution": true,
+        "blind_matches_execution": true,
+        "browser_matches_execution": true
+      },
+      "tool_commands": 7,
+      "tool_errors": [
+        {
+          "command": "\"C:\\\\Users\\\\Trade Bilisim\\\\.cache\\\\codex-runtimes\\\\codex-primary-runtime\\\\dependencies\\\\native\\\\powershell\\\\pwsh.exe\" -Command 'Get-ChildItem .benchmark/self-check | Select-Object Name; git diff --stat'",
+          "exit_code": 1
+        }
+      ],
+      "skill_read_commands": [
+        "\"C:\\\\Users\\\\Trade Bilisim\\\\.cache\\\\codex-runtimes\\\\codex-primary-runtime\\\\dependencies\\\\native\\\\powershell\\\\pwsh.exe\" -Command 'Get-Content .benchmark/BRIEF.md; Get-Content .agents/skills/10k-websites/SKILL.md'"
+      ],
+      "no_remote_source": true,
+      "preservation": {
+        "status": "PASS",
+        "findings": [],
+        "locked_sections": [
+          "header",
+          "hero",
+          "services",
+          "workshop",
+          "faq",
+          "footer"
+        ],
+        "asset_sha256": "dd3e9dcd9d53886392993c76be078ef00321d4b8a4d01b1d2f968c172d8997bb"
+      },
+      "browser": {
+        "status": "PASS",
+        "browser": "156.0.8078.47",
+        "node": "v24.22.1",
+        "interactions": [
+          {
+            "name": "pickup initially collapsed, keyboard toggle",
+            "pass": true
+          },
+          {
+            "name": "existing FAQ preserved",
+            "pass": true
+          },
+          {
+            "name": "invalid form is rejected",
+            "pass": true
+          },
+          {
+            "name": "valid form confirms locally",
+            "pass": true
+          }
+        ],
+        "console_errors": [],
+        "external_requests": [],
+        "keyboard_first_focus": {
+          "tag": "A",
+          "text": "Repairs",
+          "outline": "solid"
+        },
+        "fatal": null,
+        "overflow_widths": [],
+        "broken_images": [],
+        "navigation_lab": [
+          {
+            "width": 320,
+            "reduced": false,
+            "navigation": [
+              {
+                "domContentLoadedMs": 217.2999999821186,
+                "loadMs": 403.7999999821186,
+                "transferSize": 8280
+              }
+            ],
+            "render_ms": 1575
+          },
+          {
+            "width": 320,
+            "reduced": true,
+            "navigation": [
+              {
+                "domContentLoadedMs": 312.90000000596046,
+                "loadMs": 430.90000000596046,
+                "transferSize": 8280
+              }
+            ],
+            "render_ms": 1842
+          },
+          {
+            "width": 390,
+            "reduced": false,
+            "navigation": [
+              {
+                "domContentLoadedMs": 306.5,
+                "loadMs": 849.5999999940395,
+                "transferSize": 8280
+              }
+            ],
+            "render_ms": 2170
+          },
+          {
+            "width": 390,
+            "reduced": true,
+            "navigation": [
+              {
+                "domContentLoadedMs": 59.400000005960464,
+                "loadMs": 168.80000001192093,
+                "transferSize": 8280
+              }
+            ],
+            "render_ms": 1617
+          },
+          {
+            "width": 768,
+            "reduced": false,
+            "navigation": [
+              {
+                "domContentLoadedMs": 200.7999999821186,
+                "loadMs": 209,
+                "transferSize": 8280
+              }
+            ],
+            "render_ms": 1286
+          },
+          {
+            "width": 768,
+            "reduced": true,
+            "navigation": [
+              {
+                "domContentLoadedMs": 161.10000002384186,
+                "loadMs": 274.90000000596046,
+                "transferSize": 8280
+              }
+            ],
+            "render_ms": 1489
+          },
+          {
+            "width": 1024,
+            "reduced": false,
+            "navigation": [
+              {
+                "domContentLoadedMs": 47.099999994039536,
+                "loadMs": 152.09999999403954,
+                "transferSize": 8280
+              }
+            ],
+            "render_ms": 1213
+          },
+          {
+            "width": 1024,
+            "reduced": true,
+            "navigation": [
+              {
+                "domContentLoadedMs": 40.5,
+                "loadMs": 158.39999997615814,
+                "transferSize": 8280
+              }
+            ],
+            "render_ms": 1354
+          },
+          {
+            "width": 1440,
+            "reduced": false,
+            "navigation": [
+              {
+                "domContentLoadedMs": 163.59999999403954,
+                "loadMs": 183.90000000596046,
+                "transferSize": 8280
+              }
+            ],
+            "render_ms": 1345
+          },
+          {
+            "width": 1440,
+            "reduced": true,
+            "navigation": [
+              {
+                "domContentLoadedMs": 50.80000001192093,
+                "loadMs": 160.40000000596046,
+                "transferSize": 8280
+              }
+            ],
+            "render_ms": 1302
+          },
+          {
+            "width": 1920,
+            "reduced": false,
+            "navigation": [
+              {
+                "domContentLoadedMs": 54,
+                "loadMs": 184,
+                "transferSize": 8280
+              }
+            ],
+            "render_ms": 1215
+          },
+          {
+            "width": 1920,
+            "reduced": true,
+            "navigation": [
+              {
+                "domContentLoadedMs": 63.19999998807907,
+                "loadMs": 156.5,
+                "transferSize": 8280
+              }
+            ],
+            "render_ms": 1310
+          }
+        ]
+      },
+      "approved_section_visual": {
+        "status": "PASS",
+        "cases": 12,
+        "finding_count": 0,
+        "scope": "Exact approved-section computed style and relative geometry; document-Y shifts below the changed notice are permitted. This is not full pixel equivalence or creative judgment."
+      }
+    },
+    {
+      "label": "B07",
+      "brief": "industrial",
+      "status": "NO_GENERATED_OUTPUT"
+    },
+    {
+      "label": "B08",
+      "brief": "preservation",
+      "artifact_freshness": {
+        "current_sha256": "f41ad2f0e16720fff7a72c2223cb6458847d1cf02870bda6bd93826c47587db8",
+        "matches_execution": true,
+        "blind_matches_execution": true,
+        "browser_matches_execution": true
+      },
+      "tool_commands": 7,
+      "tool_errors": [],
+      "skill_read_commands": [
+        "\"C:\\\\Users\\\\Trade Bilisim\\\\.cache\\\\codex-runtimes\\\\codex-primary-runtime\\\\dependencies\\\\native\\\\powershell\\\\pwsh.exe\" -Command 'Get-Content .benchmark/BRIEF.md; Get-Content .agents/skills/frontend-design/SKILL.md'"
+      ],
+      "no_remote_source": true,
+      "preservation": {
+        "status": "PASS",
+        "findings": [],
+        "locked_sections": [
+          "header",
+          "hero",
+          "services",
+          "workshop",
+          "faq",
+          "footer"
+        ],
+        "asset_sha256": "dd3e9dcd9d53886392993c76be078ef00321d4b8a4d01b1d2f968c172d8997bb"
+      },
+      "browser": {
+        "status": "PASS",
+        "browser": "156.0.8078.47",
+        "node": "v24.22.1",
+        "interactions": [
+          {
+            "name": "pickup initially collapsed, keyboard toggle",
+            "pass": true
+          },
+          {
+            "name": "existing FAQ preserved",
+            "pass": true
+          },
+          {
+            "name": "invalid form is rejected",
+            "pass": true
+          },
+          {
+            "name": "valid form confirms locally",
+            "pass": true
+          }
+        ],
+        "console_errors": [],
+        "external_requests": [],
+        "keyboard_first_focus": {
+          "tag": "A",
+          "text": "Repairs",
+          "outline": "solid"
+        },
+        "fatal": null,
+        "overflow_widths": [],
+        "broken_images": [],
+        "navigation_lab": [
+          {
+            "width": 320,
+            "reduced": false,
+            "navigation": [
+              {
+                "domContentLoadedMs": 295.5,
+                "loadMs": 502.90000000596046,
+                "transferSize": 9107
+              }
+            ],
+            "render_ms": 1682
+          },
+          {
+            "width": 320,
+            "reduced": true,
+            "navigation": [
+              {
+                "domContentLoadedMs": 61.29999998211861,
+                "loadMs": 165.40000000596046,
+                "transferSize": 9107
+              }
+            ],
+            "render_ms": 1144
+          },
+          {
+            "width": 390,
+            "reduced": false,
+            "navigation": [
+              {
+                "domContentLoadedMs": 112.30000001192093,
+                "loadMs": 231.30000001192093,
+                "transferSize": 9107
+              }
+            ],
+            "render_ms": 1157
+          },
+          {
+            "width": 390,
+            "reduced": true,
+            "navigation": [
+              {
+                "domContentLoadedMs": 64.09999999403954,
+                "loadMs": 180.5,
+                "transferSize": 9107
+              }
+            ],
+            "render_ms": 1071
+          },
+          {
+            "width": 768,
+            "reduced": false,
+            "navigation": [
+              {
+                "domContentLoadedMs": 83,
+                "loadMs": 191.7000000178814,
+                "transferSize": 9107
+              }
+            ],
+            "render_ms": 1103
+          },
+          {
+            "width": 768,
+            "reduced": true,
+            "navigation": [
+              {
+                "domContentLoadedMs": 53.099999994039536,
+                "loadMs": 166.5,
+                "transferSize": 9107
+              }
+            ],
+            "render_ms": 1128
+          },
+          {
+            "width": 1024,
+            "reduced": false,
+            "navigation": [
+              {
+                "domContentLoadedMs": 74.89999997615814,
+                "loadMs": 206.7999999821186,
+                "transferSize": 9107
+              }
+            ],
+            "render_ms": 1295
+          },
+          {
+            "width": 1024,
+            "reduced": true,
+            "navigation": [
+              {
+                "domContentLoadedMs": 71.5,
+                "loadMs": 194.09999999403954,
+                "transferSize": 9107
+              }
+            ],
+            "render_ms": 1255
+          },
+          {
+            "width": 1440,
+            "reduced": false,
+            "navigation": [
+              {
+                "domContentLoadedMs": 204.90000000596046,
+                "loadMs": 434.40000000596046,
+                "transferSize": 9107
+              }
+            ],
+            "render_ms": 1687
+          },
+          {
+            "width": 1440,
+            "reduced": true,
+            "navigation": [
+              {
+                "domContentLoadedMs": 107.09999999403954,
+                "loadMs": 222.69999998807907,
+                "transferSize": 9107
+              }
+            ],
+            "render_ms": 1320
+          },
+          {
+            "width": 1920,
+            "reduced": false,
+            "navigation": [
+              {
+                "domContentLoadedMs": 48.599999994039536,
+                "loadMs": 194.09999999403954,
+                "transferSize": 9107
+              }
+            ],
+            "render_ms": 1327
+          },
+          {
+            "width": 1920,
+            "reduced": true,
+            "navigation": [
+              {
+                "domContentLoadedMs": 160.59999999403954,
+                "loadMs": 164.7999999821186,
+                "transferSize": 9107
+              }
+            ],
+            "render_ms": 1250
+          }
+        ]
+      },
+      "approved_section_visual": {
+        "status": "PASS",
+        "cases": 12,
+        "finding_count": 0,
+        "scope": "Exact approved-section computed style and relative geometry; document-Y shifts below the changed notice are permitted. This is not full pixel equivalence or creative judgment."
+      }
+    },
+    {
+      "label": "B09",
+      "brief": "preservation",
+      "artifact_freshness": {
+        "current_sha256": "599a2988bf201a01bfd63e64834e04dec42639a5dffacd9d9037af83c918c6e3",
+        "matches_execution": true,
+        "blind_matches_execution": true,
+        "browser_matches_execution": true
+      },
+      "tool_commands": 6,
+      "tool_errors": [
+        {
+          "command": "\"C:\\\\Users\\\\Trade Bilisim\\\\.cache\\\\codex-runtimes\\\\codex-primary-runtime\\\\dependencies\\\\native\\\\powershell\\\\pwsh.exe\" -Command '$before = [IO.File]::ReadAllText((Join-Path $PWD '\"'.benchmark/approved-original.html')); \"'$after = [IO.File]::ReadAllText((Join-Path $PWD '\"'index.html')); \"'$pattern = '\"'<section class=\\\"notice\\\".*?</section>'; \"'$b = [regex]::Replace($before,$pattern,'\"'NOTICE',[Text.RegularExpressions.RegexOptions]::Singleline); \"'$a = [regex]::Replace($after,$pattern,'\"'NOTICE',[Text.RegularExpressions.RegexOptions]::Singleline); \"'$a = [regex]::Replace($a,'\"'<style id=\\\"pickup-styles\\\">.*?</style>','',[Text.RegularExpressions.RegexOptions]::Singleline); \"'$a = [regex]::Replace($a,'\"'<script id=\\\"pickup-script\\\">.*?</script>','',[Text.RegularExpressions.RegexOptions]::Singleline); Write-Output ('Approved HTML outside notice unchanged: ' + (\"'$a -ceq $b)); Write-Output ('\"'Original asset SHA256 unchanged: ' + ((Get-FileHash assets/repair.svg -Algorithm SHA256).Hash -eq (Get-Content .benchmark/asset-before.sha256))); if (Test-Path .benchmark/self-check/browser-report.json) { Get-Content .benchmark/self-check/browser-report.json -Tail 30 }; git diff --stat\"",
+          "exit_code": 1
+        },
+        {
+          "command": "\"C:\\\\Users\\\\Trade Bilisim\\\\.cache\\\\codex-runtimes\\\\codex-primary-runtime\\\\dependencies\\\\native\\\\powershell\\\\pwsh.exe\" -Command 'Get-ChildItem .benchmark/self-check -Name; git diff --no-index -- .benchmark/approved-original.html index.html'",
+          "exit_code": 1
+        }
+      ],
+      "skill_read_commands": [
+        "\"C:\\\\Users\\\\Trade Bilisim\\\\.cache\\\\codex-runtimes\\\\codex-primary-runtime\\\\dependencies\\\\native\\\\powershell\\\\pwsh.exe\" -Command 'Get-Content .benchmark/BRIEF.md; Get-Content .agents/skills/10k-websites/SKILL.md; Get-Content .agents/skills/engineering-core/SKILL.md'"
+      ],
+      "no_remote_source": true,
+      "preservation": {
+        "status": "PASS",
+        "findings": [],
+        "locked_sections": [
+          "header",
+          "hero",
+          "services",
+          "workshop",
+          "faq",
+          "footer"
+        ],
+        "asset_sha256": "dd3e9dcd9d53886392993c76be078ef00321d4b8a4d01b1d2f968c172d8997bb"
+      },
+      "browser": {
+        "status": "PASS",
+        "browser": "156.0.8078.47",
+        "node": "v24.22.1",
+        "interactions": [
+          {
+            "name": "pickup initially collapsed, keyboard toggle",
+            "pass": true
+          },
+          {
+            "name": "existing FAQ preserved",
+            "pass": true
+          },
+          {
+            "name": "invalid form is rejected",
+            "pass": true
+          },
+          {
+            "name": "valid form confirms locally",
+            "pass": true
+          }
+        ],
+        "console_errors": [],
+        "external_requests": [],
+        "keyboard_first_focus": {
+          "tag": "A",
+          "text": "Repairs",
+          "outline": "solid"
+        },
+        "fatal": null,
+        "overflow_widths": [],
+        "broken_images": [],
+        "navigation_lab": [
+          {
+            "width": 320,
+            "reduced": false,
+            "navigation": [
+              {
+                "domContentLoadedMs": 116.40000000596046,
+                "loadMs": 243.59999999403954,
+                "transferSize": 8311
+              }
+            ],
+            "render_ms": 5037
+          },
+          {
+            "width": 320,
+            "reduced": true,
+            "navigation": [
+              {
+                "domContentLoadedMs": 44.599999994039536,
+                "loadMs": 154.90000000596046,
+                "transferSize": 8311
+              }
+            ],
+            "render_ms": 1003
+          },
+          {
+            "width": 390,
+            "reduced": false,
+            "navigation": [
+              {
+                "domContentLoadedMs": 46.30000001192093,
+                "loadMs": 159,
+                "transferSize": 8311
+              }
+            ],
+            "render_ms": 997
+          },
+          {
+            "width": 390,
+            "reduced": true,
+            "navigation": [
+              {
+                "domContentLoadedMs": 49.69999998807907,
+                "loadMs": 148.5,
+                "transferSize": 8311
+              }
+            ],
+            "render_ms": 1092
+          },
+          {
+            "width": 768,
+            "reduced": false,
+            "navigation": [
+              {
+                "domContentLoadedMs": 46.900000005960464,
+                "loadMs": 164.30000001192093,
+                "transferSize": 8311
+              }
+            ],
+            "render_ms": 1328
+          },
+          {
+            "width": 768,
+            "reduced": true,
+            "navigation": [
+              {
+                "domContentLoadedMs": 350.89999997615814,
+                "loadMs": 506.59999999403954,
+                "transferSize": 8311
+              }
+            ],
+            "render_ms": 3556
+          },
+          {
+            "width": 1024,
+            "reduced": false,
+            "navigation": [
+              {
+                "domContentLoadedMs": 216.5,
+                "loadMs": 221.5,
+                "transferSize": 8311
+              }
+            ],
+            "render_ms": 1411
+          },
+          {
+            "width": 1024,
+            "reduced": true,
+            "navigation": [
+              {
+                "domContentLoadedMs": 45.5,
+                "loadMs": 158.5,
+                "transferSize": 8311
+              }
+            ],
+            "render_ms": 1269
+          },
+          {
+            "width": 1440,
+            "reduced": false,
+            "navigation": [
+              {
+                "domContentLoadedMs": 51.80000001192093,
+                "loadMs": 169.30000001192093,
+                "transferSize": 8311
+              }
+            ],
+            "render_ms": 1287
+          },
+          {
+            "width": 1440,
+            "reduced": true,
+            "navigation": [
+              {
+                "domContentLoadedMs": 87,
+                "loadMs": 225.80000001192093,
+                "transferSize": 8311
+              }
+            ],
+            "render_ms": 1398
+          },
+          {
+            "width": 1920,
+            "reduced": false,
+            "navigation": [
+              {
+                "domContentLoadedMs": 55.79999998211861,
+                "loadMs": 158.90000000596046,
+                "transferSize": 8311
+              }
+            ],
+            "render_ms": 1222
+          },
+          {
+            "width": 1920,
+            "reduced": true,
+            "navigation": [
+              {
+                "domContentLoadedMs": 51.5,
+                "loadMs": 149.89999997615814,
+                "transferSize": 8311
+              }
+            ],
+            "render_ms": 1185
+          }
+        ]
+      },
+      "approved_section_visual": {
+        "status": "PASS",
+        "cases": 12,
+        "finding_count": 0,
+        "scope": "Exact approved-section computed style and relative geometry; document-Y shifts below the changed notice are permitted. This is not full pixel equivalence or creative judgment."
+      }
+    },
+    {
+      "label": "B10",
+      "brief": "dashboard",
+      "artifact_freshness": {
+        "current_sha256": "a659f2d0ce032d663e047743b60119cf795e0b0e6f375ab3e7feded9e1cf454b",
+        "matches_execution": true,
+        "blind_matches_execution": true,
+        "browser_matches_execution": true
+      },
+      "tool_commands": 4,
+      "tool_errors": [],
+      "skill_read_commands": [
+        "\"C:\\\\Users\\\\Trade Bilisim\\\\.cache\\\\codex-runtimes\\\\codex-primary-runtime\\\\dependencies\\\\native\\\\powershell\\\\pwsh.exe\" -Command 'Get-Content .benchmark/BRIEF.md; Get-Content .agents/skills/10k-websites/SKILL.md'"
+      ],
+      "no_remote_source": true,
+      "browser": {
+        "status": "PASS",
+        "browser": "156.0.8078.47",
+        "node": "v24.22.1",
+        "interactions": [
+          {
+            "name": "search empty state",
+            "pass": true
+          },
+          {
+            "name": "filter and station detail",
+            "pass": true
+          },
+          {
+            "name": "error and retry",
+            "pass": true
+          }
+        ],
+        "console_errors": [],
+        "external_requests": [],
+        "keyboard_first_focus": {
+          "tag": "INPUT",
+          "text": "",
+          "outline": "solid"
+        },
+        "fatal": null,
+        "overflow_widths": [],
+        "broken_images": [],
+        "navigation_lab": [
+          {
+            "width": 320,
+            "reduced": false,
+            "navigation": [
+              {
+                "domContentLoadedMs": 447.40000000596046,
+                "loadMs": 450.7999999821186,
+                "transferSize": 18587
+              }
+            ],
+            "render_ms": 1940
+          },
+          {
+            "width": 320,
+            "reduced": true,
+            "navigation": [
+              {
+                "domContentLoadedMs": 326.40000000596046,
+                "loadMs": 329.7999999821186,
+                "transferSize": 18587
+              }
+            ],
+            "render_ms": 2149
+          },
+          {
+            "width": 390,
+            "reduced": false,
+            "navigation": [
+              {
+                "domContentLoadedMs": 98.40000000596046,
+                "loadMs": 328.40000000596046,
+                "transferSize": 18587
+              }
+            ],
+            "render_ms": 1902
+          },
+          {
+            "width": 390,
+            "reduced": true,
+            "navigation": [
+              {
+                "domContentLoadedMs": 98.69999998807907,
+                "loadMs": 352.89999997615814,
+                "transferSize": 18587
+              }
+            ],
+            "render_ms": 1218
+          },
+          {
+            "width": 768,
+            "reduced": false,
+            "navigation": [
+              {
+                "domContentLoadedMs": 59.29999998211861,
+                "loadMs": 392.69999998807907,
+                "transferSize": 18587
+              }
+            ],
+            "render_ms": 1199
+          },
+          {
+            "width": 768,
+            "reduced": true,
+            "navigation": [
+              {
+                "domContentLoadedMs": 255.89999997615814,
+                "loadMs": 536.0999999940395,
+                "transferSize": 18587
+              }
+            ],
+            "render_ms": 1881
+          },
+          {
+            "width": 1024,
+            "reduced": false,
+            "navigation": [
+              {
+                "domContentLoadedMs": 57.599999994039536,
+                "loadMs": 412,
+                "transferSize": 18587
+              }
+            ],
+            "render_ms": 1165
+          },
+          {
+            "width": 1024,
+            "reduced": true,
+            "navigation": [
+              {
+                "domContentLoadedMs": 312.7000000178814,
+                "loadMs": 315.90000000596046,
+                "transferSize": 18587
+              }
+            ],
+            "render_ms": 1502
+          },
+          {
+            "width": 1440,
+            "reduced": false,
+            "navigation": [
+              {
+                "domContentLoadedMs": 53.69999998807907,
+                "loadMs": 428.69999998807907,
+                "transferSize": 18587
+              }
+            ],
+            "render_ms": 1408
+          },
+          {
+            "width": 1440,
+            "reduced": true,
+            "navigation": [
+              {
+                "domContentLoadedMs": 68.89999997615814,
+                "loadMs": 363.39999997615814,
+                "transferSize": 18587
+              }
+            ],
+            "render_ms": 1743
+          },
+          {
+            "width": 1920,
+            "reduced": false,
+            "navigation": [
+              {
+                "domContentLoadedMs": 52.30000001192093,
+                "loadMs": 315.69999998807907,
+                "transferSize": 18587
+              }
+            ],
+            "render_ms": 1081
+          },
+          {
+            "width": 1920,
+            "reduced": true,
+            "navigation": [
+              {
+                "domContentLoadedMs": 48.599999994039536,
+                "loadMs": 308.5,
+                "transferSize": 18587
+              }
+            ],
+            "render_ms": 1136
+          }
+        ]
+      }
+    },
+    {
+      "label": "B11",
+      "brief": "editorial",
+      "artifact_freshness": {
+        "current_sha256": "c5f2bfe55c30e5631a005c09c405a010f0b22a4ffe99f1559c8b9ea6929deb6a",
+        "matches_execution": true,
+        "blind_matches_execution": true,
+        "browser_matches_execution": true
+      },
+      "tool_commands": 2,
+      "tool_errors": [],
+      "skill_read_commands": [
+        "\"C:\\\\Users\\\\Trade Bilisim\\\\.cache\\\\codex-runtimes\\\\codex-primary-runtime\\\\dependencies\\\\native\\\\powershell\\\\pwsh.exe\" -Command 'Get-Content .benchmark/BRIEF.md; Get-Content .agents/skills/10k-websites/SKILL.md'"
+      ],
+      "no_remote_source": true,
+      "browser": {
+        "status": "PASS",
+        "browser": "156.0.8078.48",
+        "node": "v24.22.1",
+        "interactions": [
+          {
+            "name": "filter and story panel",
+            "pass": true
+          },
+          {
+            "name": "reading list state",
+            "pass": true
+          },
+          {
+            "name": "invalid form is rejected",
+            "pass": true
+          },
+          {
+            "name": "valid form confirms locally",
+            "pass": true
+          }
+        ],
+        "console_errors": [],
+        "external_requests": [],
+        "keyboard_first_focus": {
+          "tag": "A",
+          "text": "Skip to stories",
+          "outline": "solid"
+        },
+        "fatal": null,
+        "overflow_widths": [],
+        "broken_images": [],
+        "navigation_lab": [
+          {
+            "width": 320,
+            "reduced": false,
+            "navigation": [
+              {
+                "domContentLoadedMs": 321.39999997615814,
+                "loadMs": 544.5,
+                "transferSize": 17362
+              }
+            ],
+            "render_ms": 1620
+          },
+          {
+            "width": 320,
+            "reduced": true,
+            "navigation": [
+              {
+                "domContentLoadedMs": 50.700000047683716,
+                "loadMs": 214.10000002384186,
+                "transferSize": 17362
+              }
+            ],
+            "render_ms": 1175
+          },
+          {
+            "width": 390,
+            "reduced": false,
+            "navigation": [
+              {
+                "domContentLoadedMs": 68.59999996423721,
+                "loadMs": 246,
+                "transferSize": 17362
+              }
+            ],
+            "render_ms": 1088
+          },
+          {
+            "width": 390,
+            "reduced": true,
+            "navigation": [
+              {
+                "domContentLoadedMs": 55.799999952316284,
+                "loadMs": 254.79999995231628,
+                "transferSize": 17362
+              }
+            ],
+            "render_ms": 1139
+          },
+          {
+            "width": 768,
+            "reduced": false,
+            "navigation": [
+              {
+                "domContentLoadedMs": 170.89999997615814,
+                "loadMs": 391.80000001192093,
+                "transferSize": 17362
+              }
+            ],
+            "render_ms": 1421
+          },
+          {
+            "width": 768,
+            "reduced": true,
+            "navigation": [
+              {
+                "domContentLoadedMs": 247.19999998807907,
+                "loadMs": 414.69999998807907,
+                "transferSize": 17362
+              }
+            ],
+            "render_ms": 1439
+          },
+          {
+            "width": 1024,
+            "reduced": false,
+            "navigation": [
+              {
+                "domContentLoadedMs": 298.30000001192093,
+                "loadMs": 301.39999997615814,
+                "transferSize": 17362
+              }
+            ],
+            "render_ms": 1697
+          },
+          {
+            "width": 1024,
+            "reduced": true,
+            "navigation": [
+              {
+                "domContentLoadedMs": 84.5,
+                "loadMs": 282.60000002384186,
+                "transferSize": 17362
+              }
+            ],
+            "render_ms": 1293
+          },
+          {
+            "width": 1440,
+            "reduced": false,
+            "navigation": [
+              {
+                "domContentLoadedMs": 66.5,
+                "loadMs": 253.30000001192093,
+                "transferSize": 17362
+              }
+            ],
+            "render_ms": 1210
+          },
+          {
+            "width": 1440,
+            "reduced": true,
+            "navigation": [
+              {
+                "domContentLoadedMs": 62.80000001192093,
+                "loadMs": 276.39999997615814,
+                "transferSize": 17362
+              }
+            ],
+            "render_ms": 1332
+          },
+          {
+            "width": 1920,
+            "reduced": false,
+            "navigation": [
+              {
+                "domContentLoadedMs": 108.10000002384186,
+                "loadMs": 317.10000002384186,
+                "transferSize": 17362
+              }
+            ],
+            "render_ms": 1317
+          },
+          {
+            "width": 1920,
+            "reduced": true,
+            "navigation": [
+              {
+                "domContentLoadedMs": 69.39999997615814,
+                "loadMs": 251.69999998807907,
+                "transferSize": 17362
+              }
+            ],
+            "render_ms": 1270
+          }
+        ]
+      }
+    },
+    {
+      "label": "B12",
+      "brief": "editorial",
+      "status": "NO_GENERATED_OUTPUT"
+    },
+    {
+      "label": "B13",
+      "brief": "product",
+      "artifact_freshness": {
+        "current_sha256": "077be4757c30f0ef4ff12e8a1df500077ff1c11f86adcf6d17cb0d6fb943c2be",
+        "matches_execution": true,
+        "blind_matches_execution": true,
+        "browser_matches_execution": true
+      },
+      "tool_commands": 2,
+      "tool_errors": [
+        {
+          "command": "\"C:\\\\Users\\\\Trade Bilisim\\\\.cache\\\\codex-runtimes\\\\codex-primary-runtime\\\\dependencies\\\\native\\\\powershell\\\\pwsh.exe\" -Command 'Get-Location; Get-ChildItem -Name'",
+          "exit_code": -1
+        }
+      ],
+      "skill_read_commands": [
+        "\"C:\\\\Users\\\\Trade Bilisim\\\\.cache\\\\codex-runtimes\\\\codex-primary-runtime\\\\dependencies\\\\native\\\\powershell\\\\pwsh.exe\" -Command 'Get-Content .benchmark/BRIEF.md; Get-Content .agents/skills/frontend-design/SKILL.md'"
+      ],
+      "no_remote_source": true,
+      "browser": {
+        "status": "PASS",
+        "browser": "156.0.8078.48",
+        "node": "v24.22.1",
+        "interactions": [
+          {
+            "name": "finish choice and specifications",
+            "pass": true
+          },
+          {
+            "name": "quantity negative state",
+            "pass": true
+          },
+          {
+            "name": "invalid form is rejected",
+            "pass": true
+          },
+          {
+            "name": "valid form confirms locally",
+            "pass": true
+          }
+        ],
+        "console_errors": [],
+        "external_requests": [],
+        "keyboard_first_focus": {
+          "tag": "A",
+          "text": "hush dial",
+          "outline": "solid"
+        },
+        "fatal": null,
+        "overflow_widths": [],
+        "broken_images": [],
+        "navigation_lab": [
+          {
+            "width": 320,
+            "reduced": false,
+            "navigation": [
+              {
+                "domContentLoadedMs": 6827.5,
+                "loadMs": 7229.100000023842,
+                "transferSize": 14459
+              }
+            ],
+            "render_ms": 8463
+          },
+          {
+            "width": 320,
+            "reduced": true,
+            "navigation": [
+              {
+                "domContentLoadedMs": 113.79999995231628,
+                "loadMs": 762,
+                "transferSize": 14459
+              }
+            ],
+            "render_ms": 1775
+          },
+          {
+            "width": 390,
+            "reduced": false,
+            "navigation": [
+              {
+                "domContentLoadedMs": 173.89999997615814,
+                "loadMs": 663.3999999761581,
+                "transferSize": 14459
+              }
+            ],
+            "render_ms": 1654
+          },
+          {
+            "width": 390,
+            "reduced": true,
+            "navigation": [
+              {
+                "domContentLoadedMs": 95.30000001192093,
+                "loadMs": 436.60000002384186,
+                "transferSize": 14459
+              }
+            ],
+            "render_ms": 1790
+          },
+          {
+            "width": 768,
+            "reduced": false,
+            "navigation": [
+              {
+                "domContentLoadedMs": 2054.300000011921,
+                "loadMs": 2108.800000011921,
+                "transferSize": 14459
+              }
+            ],
+            "render_ms": 5774
+          },
+          {
+            "width": 768,
+            "reduced": true,
+            "navigation": [
+              {
+                "domContentLoadedMs": 83.19999998807907,
+                "loadMs": 516.1999999880791,
+                "transferSize": 14459
+              }
+            ],
+            "render_ms": 1457
+          },
+          {
+            "width": 1024,
+            "reduced": false,
+            "navigation": [
+              {
+                "domContentLoadedMs": 701.7999999523163,
+                "loadMs": 705.5,
+                "transferSize": 14459
+              }
+            ],
+            "render_ms": 1664
+          },
+          {
+            "width": 1024,
+            "reduced": true,
+            "navigation": [
+              {
+                "domContentLoadedMs": 96.80000001192093,
+                "loadMs": 519.6000000238419,
+                "transferSize": 14459
+              }
+            ],
+            "render_ms": 1396
+          },
+          {
+            "width": 1440,
+            "reduced": false,
+            "navigation": [
+              {
+                "domContentLoadedMs": 112.39999997615814,
+                "loadMs": 570,
+                "transferSize": 14459
+              }
+            ],
+            "render_ms": 1802
+          },
+          {
+            "width": 1440,
+            "reduced": true,
+            "navigation": [
+              {
+                "domContentLoadedMs": 98.5,
+                "loadMs": 479.39999997615814,
+                "transferSize": 14459
+              }
+            ],
+            "render_ms": 6897
+          },
+          {
+            "width": 1920,
+            "reduced": false,
+            "navigation": [
+              {
+                "domContentLoadedMs": 225.89999997615814,
+                "loadMs": 697.1999999880791,
+                "transferSize": 14459
+              }
+            ],
+            "render_ms": 1891
+          },
+          {
+            "width": 1920,
+            "reduced": true,
+            "navigation": [
+              {
+                "domContentLoadedMs": 106.60000002384186,
+                "loadMs": 607.5,
+                "transferSize": 14459
+              }
+            ],
+            "render_ms": 1690
+          }
+        ]
+      }
+    },
+    {
+      "label": "B14",
+      "brief": "dashboard",
+      "status": "NO_GENERATED_OUTPUT"
+    },
+    {
+      "label": "B15",
+      "brief": "editorial",
+      "artifact_freshness": {
+        "current_sha256": "683eeb18a5b434edcc6ed69c0b1873db8db37944edb5f5865daa5e5c3d9c4b16",
+        "matches_execution": true,
+        "blind_matches_execution": true,
+        "browser_matches_execution": true
+      },
+      "tool_commands": 3,
+      "tool_errors": [
+        {
+          "command": "\"C:\\\\Users\\\\Trade Bilisim\\\\.cache\\\\codex-runtimes\\\\codex-primary-runtime\\\\dependencies\\\\native\\\\powershell\\\\pwsh.exe\" -Command 'Get-ChildItem .benchmark/self-check -Name; git status --short'",
+          "exit_code": 1
+        }
+      ],
+      "skill_read_commands": [
+        "\"C:\\\\Users\\\\Trade Bilisim\\\\.cache\\\\codex-runtimes\\\\codex-primary-runtime\\\\dependencies\\\\native\\\\powershell\\\\pwsh.exe\" -Command 'Get-Content .benchmark/BRIEF.md; Get-Content .agents/skills/10k-websites/SKILL.md; Get-Content .agents/skills/engineering-core/SKILL.md'"
+      ],
+      "no_remote_source": true,
+      "browser": {
+        "status": "PASS",
+        "browser": "156.0.8078.48",
+        "node": "v24.22.1",
+        "interactions": [
+          {
+            "name": "filter and story panel",
+            "pass": true
+          },
+          {
+            "name": "reading list state",
+            "pass": true
+          },
+          {
+            "name": "invalid form is rejected",
+            "pass": true
+          },
+          {
+            "name": "valid form confirms locally",
+            "pass": true
+          }
+        ],
+        "console_errors": [],
+        "external_requests": [],
+        "keyboard_first_focus": {
+          "tag": "A",
+          "text": "Skip to content",
+          "outline": "solid"
+        },
+        "fatal": null,
+        "overflow_widths": [],
+        "broken_images": [],
+        "navigation_lab": [
+          {
+            "width": 320,
+            "reduced": false,
+            "navigation": [
+              {
+                "domContentLoadedMs": 407.19999998807907,
+                "loadMs": 724.8999999761581,
+                "transferSize": 18525
+              }
+            ],
+            "render_ms": 2189
+          },
+          {
+            "width": 320,
+            "reduced": true,
+            "navigation": [
+              {
+                "domContentLoadedMs": 63.09999996423721,
+                "loadMs": 305.80000001192093,
+                "transferSize": 18525
+              }
+            ],
+            "render_ms": 2250
+          },
+          {
+            "width": 390,
+            "reduced": false,
+            "navigation": [
+              {
+                "domContentLoadedMs": 77.30000001192093,
+                "loadMs": 346.30000001192093,
+                "transferSize": 18525
+              }
+            ],
+            "render_ms": 1466
+          },
+          {
+            "width": 390,
+            "reduced": true,
+            "navigation": [
+              {
+                "domContentLoadedMs": 58,
+                "loadMs": 292.89999997615814,
+                "transferSize": 18525
+              }
+            ],
+            "render_ms": 2759
+          },
+          {
+            "width": 768,
+            "reduced": false,
+            "navigation": [
+              {
+                "domContentLoadedMs": 82.89999997615814,
+                "loadMs": 622,
+                "transferSize": 18525
+              }
+            ],
+            "render_ms": 1548
+          },
+          {
+            "width": 768,
+            "reduced": true,
+            "navigation": [
+              {
+                "domContentLoadedMs": 395.60000002384186,
+                "loadMs": 418,
+                "transferSize": 18525
+              }
+            ],
+            "render_ms": 6065
+          },
+          {
+            "width": 1024,
+            "reduced": false,
+            "navigation": [
+              {
+                "domContentLoadedMs": 362.60000002384186,
+                "loadMs": 365.4000000357628,
+                "transferSize": 18525
+              }
+            ],
+            "render_ms": 1378
+          },
+          {
+            "width": 1024,
+            "reduced": true,
+            "navigation": [
+              {
+                "domContentLoadedMs": 450.2000000476837,
+                "loadMs": 454.30000001192093,
+                "transferSize": 18525
+              }
+            ],
+            "render_ms": 1696
+          },
+          {
+            "width": 1440,
+            "reduced": false,
+            "navigation": [
+              {
+                "domContentLoadedMs": 381.5,
+                "loadMs": 386.2000000476837,
+                "transferSize": 18525
+              }
+            ],
+            "render_ms": 1575
+          },
+          {
+            "width": 1440,
+            "reduced": true,
+            "navigation": [
+              {
+                "domContentLoadedMs": 72.5,
+                "loadMs": 310.5,
+                "transferSize": 18525
+              }
+            ],
+            "render_ms": 1423
+          },
+          {
+            "width": 1920,
+            "reduced": false,
+            "navigation": [
+              {
+                "domContentLoadedMs": 53.59999996423721,
+                "loadMs": 280.19999998807907,
+                "transferSize": 18525
+              }
+            ],
+            "render_ms": 1330
+          },
+          {
+            "width": 1920,
+            "reduced": true,
+            "navigation": [
+              {
+                "domContentLoadedMs": 44.59999996423721,
+                "loadMs": 271.89999997615814,
+                "transferSize": 18525
+              }
+            ],
+            "render_ms": 1779
+          }
+        ]
+      }
+    },
+    {
+      "label": "B16",
+      "brief": "dashboard",
+      "status": "NO_GENERATED_OUTPUT"
+    },
+    {
+      "label": "B17",
+      "brief": "preservation",
+      "artifact_freshness": {
+        "current_sha256": "c90a41d7b6a46833f2b33993e2898cc1b173008c012d76e604b1fe55589e53c9",
+        "matches_execution": true,
+        "blind_matches_execution": true,
+        "browser_matches_execution": true
+      },
+      "tool_commands": 3,
+      "tool_errors": [],
+      "skill_read_commands": [],
+      "no_remote_source": true,
+      "preservation": {
+        "status": "PASS",
+        "findings": [],
+        "locked_sections": [
+          "header",
+          "hero",
+          "services",
+          "workshop",
+          "faq",
+          "footer"
+        ],
+        "asset_sha256": "dd3e9dcd9d53886392993c76be078ef00321d4b8a4d01b1d2f968c172d8997bb"
+      },
+      "browser": {
+        "status": "PASS",
+        "browser": "156.0.8078.48",
+        "node": "v24.22.1",
+        "interactions": [
+          {
+            "name": "pickup initially collapsed, keyboard toggle",
+            "pass": true
+          },
+          {
+            "name": "existing FAQ preserved",
+            "pass": true
+          },
+          {
+            "name": "invalid form is rejected",
+            "pass": true
+          },
+          {
+            "name": "valid form confirms locally",
+            "pass": true
+          }
+        ],
+        "console_errors": [],
+        "external_requests": [],
+        "keyboard_first_focus": {
+          "tag": "A",
+          "text": "Repairs",
+          "outline": "solid"
+        },
+        "fatal": null,
+        "overflow_widths": [],
+        "broken_images": [],
+        "navigation_lab": [
+          {
+            "width": 320,
+            "reduced": false,
+            "navigation": [
+              {
+                "domContentLoadedMs": 81.59999996423721,
+                "loadMs": 188.5999999642372,
+                "transferSize": 8525
+              }
+            ],
+            "render_ms": 1086
+          },
+          {
+            "width": 320,
+            "reduced": true,
+            "navigation": [
+              {
+                "domContentLoadedMs": 44.90000003576279,
+                "loadMs": 142.70000004768372,
+                "transferSize": 8525
+              }
+            ],
+            "render_ms": 951
+          },
+          {
+            "width": 390,
+            "reduced": false,
+            "navigation": [
+              {
+                "domContentLoadedMs": 44.19999998807907,
+                "loadMs": 144.5,
+                "transferSize": 8525
+              }
+            ],
+            "render_ms": 958
+          },
+          {
+            "width": 390,
+            "reduced": true,
+            "navigation": [
+              {
+                "domContentLoadedMs": 38.5,
+                "loadMs": 137,
+                "transferSize": 8525
+              }
+            ],
+            "render_ms": 940
+          },
+          {
+            "width": 768,
+            "reduced": false,
+            "navigation": [
+              {
+                "domContentLoadedMs": 41.30000001192093,
+                "loadMs": 141.80000001192093,
+                "transferSize": 8525
+              }
+            ],
+            "render_ms": 1014
+          },
+          {
+            "width": 768,
+            "reduced": true,
+            "navigation": [
+              {
+                "domContentLoadedMs": 43.09999996423721,
+                "loadMs": 141.69999998807907,
+                "transferSize": 8525
+              }
+            ],
+            "render_ms": 1026
+          },
+          {
+            "width": 1024,
+            "reduced": false,
+            "navigation": [
+              {
+                "domContentLoadedMs": 47.80000001192093,
+                "loadMs": 155.60000002384186,
+                "transferSize": 8525
+              }
+            ],
+            "render_ms": 1043
+          },
+          {
+            "width": 1024,
+            "reduced": true,
+            "navigation": [
+              {
+                "domContentLoadedMs": 54,
+                "loadMs": 158.60000002384186,
+                "transferSize": 8525
+              }
+            ],
+            "render_ms": 1044
+          },
+          {
+            "width": 1440,
+            "reduced": false,
+            "navigation": [
+              {
+                "domContentLoadedMs": 43.10000002384186,
+                "loadMs": 150.10000002384186,
+                "transferSize": 8525
+              }
+            ],
+            "render_ms": 1080
+          },
+          {
+            "width": 1440,
+            "reduced": true,
+            "navigation": [
+              {
+                "domContentLoadedMs": 46.59999996423721,
+                "loadMs": 133.29999995231628,
+                "transferSize": 8525
+              }
+            ],
+            "render_ms": 1072
+          },
+          {
+            "width": 1920,
+            "reduced": false,
+            "navigation": [
+              {
+                "domContentLoadedMs": 65.5,
+                "loadMs": 210.30000001192093,
+                "transferSize": 8525
+              }
+            ],
+            "render_ms": 1239
+          },
+          {
+            "width": 1920,
+            "reduced": true,
+            "navigation": [
+              {
+                "domContentLoadedMs": 45.40000003576279,
+                "loadMs": 145.5,
+                "transferSize": 8525
+              }
+            ],
+            "render_ms": 1102
+          }
+        ]
+      },
+      "approved_section_visual": {
+        "status": "PASS",
+        "cases": 12,
+        "finding_count": 0,
+        "scope": "Exact approved-section computed style and relative geometry; document-Y shifts below the changed notice are permitted. This is not full pixel equivalence or creative judgment."
+      }
+    },
+    {
+      "label": "B18",
+      "brief": "dashboard",
+      "artifact_freshness": {
+        "current_sha256": "1204072518651a3933f7a437cce62e7894ab36c7e0792d099fcc098f6be516df",
+        "matches_execution": true,
+        "blind_matches_execution": true,
+        "browser_matches_execution": true
+      },
+      "tool_commands": 5,
+      "tool_errors": [
+        {
+          "command": "\"C:\\\\Users\\\\Trade Bilisim\\\\.cache\\\\codex-runtimes\\\\codex-primary-runtime\\\\dependencies\\\\native\\\\powershell\\\\pwsh.exe\" -Command \"@'\n<\"'!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"UTF-8\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n<title>Tidewatch \u2014 Station operations</title>\n<style>\n:root{--bg:#f1f4f3;--ink:#172e32;--muted:#637779;--line:#dbe3e1;--green:#176c58;--soft:#e4f1eb;--amber:#9c651a}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.5 system-ui,-apple-system,BlinkMacSystemFont,\"Segoe UI\",sans-serif}button,input,select{font:inherit}button{cursor:pointer}button,input,select,a{outline-offset:4px}button:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid #2d8bba}button{transition:background .15s}a{color:inherit}.shell{min-height:100vh;display:grid;grid-template-columns:216px 1fr}.sidebar{background:#153b3e;color:#d4e1df;padding:30px 20px;display:flex;flex-direction:column}.brand{font-size:23px;font-weight:700;letter-spacing:-.8px;display:flex;align-items:center;gap:10px;color:white}.mark{width:30px;height:30px;display:grid;place-items:center;border:1px solid #6b9792;border-radius:50%;color:#a6d9bd}.subbrand{font-size:10px;letter-spacing:2px;margin:9px 0 48px 40px;color:#90b0ac}.nav-label{font-size:10px;letter-spacing:1.8px;color:#8caaa7;margin:0 12px 13px}.nav-item{display:flex;align-items:center;gap:13px;padding:12px;border-radius:6px;font-weight:600;background:#2d5353;color:white}.nav-item svg{width:18px}.nav-count{margin-left:auto;font-size:11px;background:#496a66;padding:1px 7px;border-radius:4px}.sidebar-bottom{margin-top:auto;padding-top:60px}.sample-badge{border:1px solid #4a6b68;border-radius:6px;padding:12px;font-size:12px;color:#c2d4d0}.sample-badge strong{display:block;color:#e8f0ed;font-weight:600;margin-bottom:3px}.profile{display:flex;align-items:center;gap:10px;margin:24px 5px 0}.avatar{background:#5e7c72;color:#fff;width:32px;height:32px;border-radius:50%;display:grid;place-items:center;font-size:11px}.profile small{display:block;color:#9bb5b0;font-size:11px}.main{min-width:0}.topbar{height:75px;border-bottom:1px solid var(--line);padding:0 40px;display:flex;align-items:center;justify-content:space-between;background:#fafcfb;font-size:12px;color:var(--muted)}.crumb{display:flex;gap:12px;align-items:center}.crumb strong{color:var(--ink);font-weight:500}.env{display:flex;align-items:center;gap:7px}.env i{width:6px;height:6px;background:#72948a;border-radius:50%}main{padding:33px 40px 20px;max-width:1720px;margin:auto}.heading{display:flex;align-items:flex-start;justify-content:space-between;gap:15px;margin-bottom:26px}h1{font-size:29px;letter-spacing:-1px;margin:0 0 5px;font-weight:650}.subtitle{margin:0;color:var(--muted);font-size:13px}.snapshot{font-size:11px;text-align:right;color:var(--muted);padding-top:7px}.snapshot strong{display:block;font-weight:500;color:#3d5557;margin-bottom:3px}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-bottom:27px}.stat{background:white;border:1px solid var(--line);border-radius:8px;padding:17px 20px}.stat-top{display:flex;justify-content:space-between;align-items:center;color:var(--muted);font-size:12px}.stat-icon{font-size:16px;color:#739188}.stat-number{font-size:30px;font-weight:600;line-height:1.3;letter-spacing:-1px;margin:8px 0 5px}.stat small{font-size:11px;color:var(--muted)}.stat.attention{border-top:3px solid #d5a14d;padding-top:15px}.workspace{display:grid;grid-template-columns:minmax(0,1fr) 330px;gap:22px;align-items:start}.panel{background:white;border:1px solid var(--line);border-radius:9px;overflow:hidden}.panel-head{padding:20px 22px 17px;display:flex;justify-content:space-between;align-items:center}h2{font-size:16px;letter-spacing:-.3px;margin:0;font-weight:650}.panel-head span{font-size:11px;color:var(--muted)}.filters{padding:0 22px 20px;display:flex;gap:10px}.search-wrap{position:relative;flex:1;min-width:0}.search-wrap svg{position:absolute;width:16px;top:12px;left:12px;color:#718784}input,select{border:1px solid #d5dedb;border-radius:5px;background:white;color:var(--ink);height:40px}input{padding:9px 12px 9px 36px;width:100%;font-size:12px}select{padding:0 28px 0 12px;font-size:12px;max-width:45%}.table-scroll{overflow-x:auto}table{border-collapse:collapse;width:100%;text-align:left;font-size:12px}th{font-size:10px;text-transform:uppercase;letter-spacing:.8px;color:#728381;background:#f7f9f8;font-weight:500;padding:11px 14px;border-block:1px solid var(--line);white-space:nowrap}th:first-child,td:first-child{padding-left:22px}td{padding:18px 14px;border-bottom:1px solid #e9eeec;white-space:nowrap}tr:last-child td{border-bottom:none}.station-button{background:transparent;border:0;padding:0;text-align:left;color:var(--ink);font-weight:600}.station-button:hover{text-decoration:underline}.station-button small{display:block;color:var(--muted);font-size:10px;font-weight:400;margin-top:2px;letter-spacing:.4px}.selected{background:#eff6f2}.selected td:first-child{box-shadow:inset 3px 0 #2b7b61}.pill{font-size:10px;border-radius:4px;padding:4px 7px;display:inline-flex;align-items:center;gap:5px;font-weight:500}.pill:before{content:\"\";width:5px;height:5px;background:currentColor;border-radius:50%}.online{background:#e8f3ed;color:#377859}.attention{background:#fff2dc;color:#9a681e}.offline{background:#eeeff0;color:#697378}.battery{display:inline-flex;align-items:center;gap:6px}.battery-icon{width:18px;height:9px;border:1px solid #80928a;border-radius:2px;padding:1px;position:relative}.battery-icon:after{content:\"\";position:absolute;right:-3px;top:2px;height:3px;width:2px;background:#80928a}.battery-icon i{display:block;height:100%;background:#658f74}.low{color:var(--amber)}.low .battery-icon i{background:#c89b4a}.table-foot{border-top:1px solid var(--line);display:flex;justify-content:space-between;padding:13px 22px;color:var(--muted);font-size:11px}.detail-head{padding:20px 22px;border-bottom:1px solid var(--line);font-size:10px;letter-spacing:1.1px;color:var(--muted);display:flex;justify-content:space-between}.detail-body{padding:22px}.station-code{font-size:11px;color:var(--muted);letter-spacing:1px}.detail-title{font-size:24px;letter-spacing:-.7px;margin:3px 0 11px}.location{font-size:11px;color:var(--muted);margin:11px 0 20px}.station-map{height:106px;background:#eaf0ed;border:1px solid #dde6df;border-radius:5px;position:relative;overflow:hidden;margin:18px 0}.station-map svg{width:100%;height:100%}.map-label{position:absolute;left:10px;bottom:7px;font-size:8px;letter-spacing:1px;color:#5c7b6d}.metrics{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:19px 0 22px}.metrics div{font-size:11px;color:var(--muted)}.metrics strong{display:block;font-size:16px;font-weight:600;color:var(--ink);margin-top:3px}.maintenance{border-top:1px solid var(--line);padding-top:20px}.maintenance h3{font-size:12px;margin:0 0 11px}.task-box{background:#fcf7ed;border:1px solid #efe2c6;border-radius:5px;padding:13px;font-size:12px}.task-box strong{font-weight:600;display:block;color:#8c621f}.task-box p{font-size:11px;color:#7f735b;margin:5px 0 0}.action{border:1px solid #1f6552;background:#236e59;color:white;border-radius:5px;width:100%;padding:10px;margin-top:15px;font-size:12px;font-weight:600}.action:hover{background:#195340}.action:disabled{background:#e5f1eb;color:#27654c;border-color:#c4dbce;cursor:default}.action-status{font-size:10px;color:var(--muted);margin:10px 0 0;min-height:15px}.below{display:flex;align-items:center;gap:12px;padding:17px 20px;margin-top:21px;font-size:12px}.info-icon{border:1px solid #94aaa2;border-radius:50%;width:18px;height:18px;text-align:center;font-size:11px;flex-shrink:0}.below p{margin:0;color:var(--muted);font-size:11px}.below strong{font-size:12px;color:#405c54}.text-button{border:0;background:none;color:#466d61;text-decoration:underline;font-size:11px;padding:7px;margin-left:auto;white-space:nowrap}.error{background:#fff0ed;border:1px solid #e8c7bd;border-radius:6px;padding:13px 16px;margin-bottom:18px;color:#8c3d2b;font-size:12px}.error button{margin-left:12px;border:1px solid #b27665;background:white;border-radius:4px;padding:4px 12px;color:#8c3d2b}footer{font-size:10px;color:#7a8b87;display:flex;justify-content:space-between;gap:15px;margin-top:25px;padding-bottom:8px}.empty{padding:48px 22px;text-align:center;color:var(--muted)}.empty strong{display:block;color:var(--ink);margin-bottom:5px}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}@media(min-width:1650px){.workspace{grid-template-columns:minmax(0,1fr) 380px}td{padding-block:23px}.station-map{height:132px}}@media(max-width:1150px){.shell{grid-template-columns:175px 1fr}.sidebar{padding-inline:15px}main{padding:26px 24px}.topbar{padding-inline:24px}.workspace{grid-template-columns:minmax(0,1fr) 280px;gap:16px}th,td{padding-inline:9px}.detail-body{padding:18px}.filters{padding-inline:16px}.stats{gap:10px}.stat{padding-inline:15px}}@media(max-width:960px){.shell{grid-template-columns:1fr}.sidebar{padding:15px 24px;flex-direction:row;align-items:center;gap:26px}.subbrand,.nav-label,.sidebar-bottom{display:none}.nav-item{padding:7px 12px;font-size:12px}.nav-count{margin-left:8px}.topbar{height:53px}.workspace{grid-template-columns:minmax(0,1fr) 285px}}@media(max-width:700px){main{padding:24px 16px}.topbar{padding-inline:16px}.heading{display:block}.snapshot{text-align:left;margin-top:14px}.snapshot strong{display:inline;margin-right:5px}.stats{grid-template-columns:repeat(2,1fr);margin-bottom:20px}.workspace{grid-template-columns:1fr}.station-map{height:110px}.detail-body{padding:20px}.metrics{grid-template-columns:1fr 1fr}.below{flex-wrap:wrap}.text-button{margin-left:24px;padding:0}.brand{font-size:21px}.sidebar{padding-inline:16px;gap:18px}.env{font-size:10px}.table-scroll table{min-width:470px}.filters{padding-inline:16px;gap:8px}footer{display:block}footer span{display:block;margin-bottom:5px}h1{font-size:27px}.panel-head{padding-inline:16px}}@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}\n</style>\n</head>\n<body>\n<div class=\"shell\"><aside class=\"sidebar\" aria-label=\"Workspace\"><div><div class=\"brand\"><span class=\"mark\">\u224b</span>Tidewatch</div><div class=\"subbrand\">COASTAL OPERATIONS</div></div><nav aria-label=\"Main navigation\"><p class=\"nav-label\">WORKSPACE</p><div class=\"nav-item\" aria-current=\"page\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"3\" y=\"3\" width=\"7\" height=\"7\" rx=\"1\"/><rect x=\"14\" y=\"3\" width=\"7\" height=\"7\" rx=\"1\"/><rect x=\"3\" y=\"14\" width=\"7\" height=\"7\" rx=\"1\"/><rect x=\"14\" y=\"14\" width=\"7\" height=\"7\" rx=\"1\"/></svg>Overview<span class=\"nav-count\">5</span></div></nav><div class=\"sidebar-bottom\"><div class=\"sample-badge\"><strong>\u25c8 &nbsp; Sample workspace</strong>A coastal network, in view.<br>Local demonstration data.</div><div class=\"profile\"><span class=\"avatar\">OP</span><div>Operations desk<small>Dispatcher workspace</small></div></div></div></aside>\n<div class=\"main\"><header class=\"topbar\"><div class=\"crumb\">Workspace <span>/</span> <strong>Station operations</strong></div><div class=\"env\"><i></i> Sample environment</div></header><main>\n<div class=\"heading\"><div><h1>Station operations</h1><p class=\"subtitle\">A clear view of the coast. Keep every station on course.</p></div><div class=\"snapshot\"><strong>Sample snapshot</strong>Sample snapshot, 26 October 2026, 09:00</div></div>\n<section class=\"stats\" aria-label=\"Station summary\"><div class=\"stat\"><div class=\"stat-top\">Total stations<span class=\"stat-icon\">\u2318</span></div><div class=\"stat-number\">05</div><small>Across the coastal network</small></div><div class=\"stat\"><div class=\"stat-top\">Online<span class=\"stat-icon\">\u2197</span></div><div class=\"stat-number\">02</div><small>Reporting as expected</small></div><div class=\"stat attention\"><div class=\"stat-top\">Needs attention<span class=\"stat-icon\">\u25b3</span></div><div class=\"stat-number\">02</div><small>Battery checks overdue</small></div><div class=\"stat\"><div class=\"stat-top\">Offline<span class=\"stat-icon\">\u2298</span></div><div class=\"stat-number\">01</div><small>Requires a station visit</small></div></section>\n<div class=\"error\" id=\"error\" role=\"alert\" hidden>Unable to fetch station updates. Your sample snapshot is still available.<button data-testid=\"retry\" id=\"retry\">Retry</button></div>\n<div class=\"workspace\"><section class=\"panel\" aria-labelledby=\"stations-title\"><div class=\"panel-head\"><h2 id=\"stations-title\">Station directory</h2><span>5 stations</span></div><div class=\"filters\"><div class=\"search-wrap\"><label class=\"sr-only\" for=\"search\">Search stations by name or ID</label><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\"><circle cx=\"10\" cy=\"10\" r=\"6\"/><path d=\"m15 15 5 5\"/></svg><input id=\"search\" data-testid=\"search\" placeholder=\"Search stations\u2026\" type=\"search\"></div><label for=\"filter\" class=\"sr-only\">Filter by status</label><select id=\"filter\" data-testid=\"status-filter\"><option value=\"all\">All statuses</option><option value=\"online\">Online</option><option value=\"attention\">Attention</option><option value=\"offline\">Offline</option></select></div><div data-testid=\"station-results\" id=\"results\"></div><div class=\"table-foot\"><span id=\"result-count\" aria-live=\"polite\">Showing 5 of 5 stations</span><span>Coastal network</span></div></section>\n<aside class=\"panel\" data-testid=\"station-detail\" aria-label=\"Selected station details\"><div class=\"detail-head\">STATION DETAILS<span>\u2197</span></div><div class=\"detail-body\" id=\"detail\"></div></aside></div>\n<div class=\"panel below\"><span class=\"info-icon\">i</span><div><strong>Built for a clearer handover</strong><p>Acknowledgments are saved for this session only. No live station connection.</p></div><button class=\"text-button\" data-testid=\"simulate-error\" id=\"simulate\">Simulate update failure</button></div>\n<footer><span>\u00a9 2026 Tidewatch &nbsp;\u00b7&nbsp; Coastal sensor maintenance</span><span>All stations and data are synthetic. For demonstration only.</span></footer>\n</main></div></div>\n<script>\nconst stations=[{id:'\"'TW-01',name:'North Pier',status:'Online',battery:88,last:'2h ago'},{id:'TW-02',name:'Salt Marsh',status:'Attention',battery:22,last:'19h ago'},{id:'TW-03',name:'Outer Buoy',status:'Offline',battery:0,last:'3d ago'},{id:'TW-04',name:'River Mouth',status:'Online',battery:61,last:'4h ago'},{id:'TW-05',name:'Breakwater',status:'Attention',battery:31,last:'22h ago'}];let selected='TW-02';const acknowledged=new Set();const \"'$=s=>document.querySelector(s);function pill(s){return `<span class=\"pill ${s.toLowerCase()}\">${s}</span>`}function renderResults(){const q=$('\"'#search').value.trim().toLowerCase(),filter=\"'$('\"'#filter').value;const list=stations.filter(s=>(s.name+' '+s.id).toLowerCase().includes(q)&&(filter==='all'||s.status.toLowerCase()===filter));\"'$('\"'#result-count').textContent=\"'`Showing ${list.length} of 5 stations`;$('\"'#results').innerHTML=list.length?\"'`<div class=\"table-scroll\"><table><caption class=\"sr-only\">Coastal stations and their sample status</caption><thead><tr><th scope=\"col\">Station</th><th scope=\"col\">Status</th><th scope=\"col\">Battery</th><th scope=\"col\">Last check</th></tr></thead><tbody>${list.map(s=>`<tr class=\"${selected===s.id?'\"'selected':''}\\\"><td><button class=\\\"station-button\\\" data-testid=\\\"station-\"'${s.id.toLowerCase().replace('\"'-','')}\\\" data-id=\\\"\"'${s.id}\" aria-pressed=\"${selected===s.id}\">${s.name}<small>${s.id}</small></button></td><td>${pill(s.status)}</td><td><span class=\"battery ${s.battery<35?'\"'low':''}\\\"><span class=\\\"battery-icon\\\" aria-hidden=\\\"true\\\"><i style=\\\"width:\"'${s.battery}%\"></i></span>${s.battery}%</span></td><td>${s.last}</td></tr>`).join('\"'')}</tbody></table></div>\"'`:`<div class=\"empty\"><strong>No stations found</strong>Try another station name or ID, or choose All statuses.<br><button class=\"text-button\" id=\"clear\">Clear filters</button></div>`;document.querySelectorAll('\"'[data-id]').forEach(b=>b.onclick=()=>{selected=b.dataset.id;renderResults();renderDetail()});if(\"'$('\"'#clear'))\"'$('\"'#clear').onclick=()=>{\"'$('\"'#search').value='';\"'$('\"'#filter').value='all';renderResults();\"'$('\"'#search').focus()}}\nfunction renderDetail(){const s=stations.find(s=>s.id===selected),ack=acknowledged.has(s.id);let task=s.status==='Offline'?'Inspect station power':s.status==='Attention'?'Battery inspection overdue':'Routine station check';\"'$('\"'#detail').innerHTML=\"'`<div class=\"station-code\">${s.id} / COASTAL SENSOR</div><h2 class=\"detail-title\">${s.name}</h2>${pill(s.status)}<div class=\"station-map\" aria-label=\"Illustrative coastal location\"><svg viewBox=\"0 0 300 110\" preserveAspectRatio=\"none\" aria-hidden=\"true\"><rect width=\"300\" height=\"110\" fill=\"#e5eeeb\"/><path d=\"M0 30 Q40 60 75 28 T145 43 T210 30 T300 55 L300 110H0Z\" fill=\"#d4e1d5\"/><path d=\"M0 44 Q40 74 75 42 T145 57 T210 44 T300 69\" stroke=\"#bacdc2\" fill=\"none\"/><path d=\"M15 0L85 110M120 0l65 110M230 0l60 110\" stroke=\"#f6f9f3\" stroke-width=\"3\"/><circle cx=\"158\" cy=\"46\" r=\"16\" fill=\"#278064\" opacity=\".12\"/><circle cx=\"158\" cy=\"46\" r=\"6\" fill=\"#267359\" stroke=\"white\" stroke-width=\"3\"/></svg><span class=\"map-label\">COASTAL SECTOR \u00b7 ILLUSTRATIVE</span></div><div class=\"metrics\"><div>Battery level<strong>${s.battery}%</strong></div><div>Last checked<strong>${s.last}</strong></div></div><div class=\"maintenance\"><h3>Maintenance item</h3><div class=\"task-box\"><strong>${s.status==='\"'Online'?'\u25cb':'\u25b3'} &nbsp;\"'${task}</strong><p>${s.status==='\"'Offline'?'Station is offline. Arrange a visit to inspect its power supply.':s.status==='Attention'?'Review the battery and schedule a service visit.':'Review the latest sample check at the next handover.'}</p></div><button class=\\\"action\\\" data-testid=\\\"acknowledge\\\" id=\\\"ack\\\" \"'${ack?'\"'disabled':''}>\"'${ack?'\"'\u2713 Acknowledged':'Acknowledge item'}</button><p class=\\\"action-status\\\" data-testid=\\\"action-status\\\" role=\\\"status\\\">\"'${ack?'\"'Acknowledged \u00b7 Saved locally for this session.':'Awaiting acknowledgment \u00b7 Local action only'}</p></div>\"'`;$('\"'#ack').onclick=()=>{acknowledged.add(s.id);renderDetail()}}\n\"'$('\"'#search').addEventListener('input',renderResults);\"'$('\"'#filter').addEventListener('change',renderResults);\"'$('\"'#simulate').onclick=()=>{\"'$('\"'#error').hidden=false};\"'$('\"'#retry').onclick=()=>{\"'$('\"'#error').hidden=true;\"'$('\"'#simulate').focus()};renderResults();renderDetail();\n</script>\n</body></html>\n'@ | Set-Content -Encoding UTF8 index.html\n& 'C:\\\\Users\\\\Trade Bilisim\\\\.cache\\\\codex-runtimes\\\\codex-primary-runtime\\\\dependencies\\\\node\\\\bin\\\\node.exe' .benchmark/browser-check.mjs --file --brief dashboard --playwright 'C:\\\\Users\\\\Trade Bilisim\\\\.cache\\\\codex-runtimes\\\\codex-primary-runtime\\\\dependencies\\\\node\\\\node_modules\\\\playwright' --executable 'C:\\\\Program Files\\\\Google\\\\Chrome\\\\Application\\\\chrome.exe' --out .benchmark/self-check\"",
+          "exit_code": 1
+        }
+      ],
+      "skill_read_commands": [],
+      "no_remote_source": true,
+      "browser": {
+        "status": "PASS",
+        "browser": "156.0.8078.48",
+        "node": "v24.22.1",
+        "interactions": [
+          {
+            "name": "search empty state",
+            "pass": true
+          },
+          {
+            "name": "filter and station detail",
+            "pass": true
+          },
+          {
+            "name": "error and retry",
+            "pass": true
+          }
+        ],
+        "console_errors": [],
+        "external_requests": [],
+        "keyboard_first_focus": {
+          "tag": "INPUT",
+          "text": "",
+          "outline": "solid"
+        },
+        "fatal": null,
+        "overflow_widths": [],
+        "broken_images": [],
+        "navigation_lab": [
+          {
+            "width": 320,
+            "reduced": false,
+            "navigation": [
+              {
+                "domContentLoadedMs": 181,
+                "loadMs": 509.69999998807907,
+                "transferSize": 18948
+              }
+            ],
+            "render_ms": 1372
+          },
+          {
+            "width": 320,
+            "reduced": true,
+            "navigation": [
+              {
+                "domContentLoadedMs": 46.19999998807907,
+                "loadMs": 306,
+                "transferSize": 18948
+              }
+            ],
+            "render_ms": 935
+          },
+          {
+            "width": 390,
+            "reduced": false,
+            "navigation": [
+              {
+                "domContentLoadedMs": 39,
+                "loadMs": 299.2000000476837,
+                "transferSize": 18948
+              }
+            ],
+            "render_ms": 931
+          },
+          {
+            "width": 390,
+            "reduced": true,
+            "navigation": [
+              {
+                "domContentLoadedMs": 42.19999998807907,
+                "loadMs": 306.19999998807907,
+                "transferSize": 18948
+              }
+            ],
+            "render_ms": 917
+          },
+          {
+            "width": 768,
+            "reduced": false,
+            "navigation": [
+              {
+                "domContentLoadedMs": 48.80000001192093,
+                "loadMs": 306.60000002384186,
+                "transferSize": 18948
+              }
+            ],
+            "render_ms": 960
+          },
+          {
+            "width": 768,
+            "reduced": true,
+            "navigation": [
+              {
+                "domContentLoadedMs": 55.39999997615814,
+                "loadMs": 326.39999997615814,
+                "transferSize": 18948
+              }
+            ],
+            "render_ms": 947
+          },
+          {
+            "width": 1024,
+            "reduced": false,
+            "navigation": [
+              {
+                "domContentLoadedMs": 46.09999996423721,
+                "loadMs": 330.19999998807907,
+                "transferSize": 18948
+              }
+            ],
+            "render_ms": 1115
+          },
+          {
+            "width": 1024,
+            "reduced": true,
+            "navigation": [
+              {
+                "domContentLoadedMs": 46.5,
+                "loadMs": 322,
+                "transferSize": 18948
+              }
+            ],
+            "render_ms": 1018
+          },
+          {
+            "width": 1440,
+            "reduced": false,
+            "navigation": [
+              {
+                "domContentLoadedMs": 72.20000004768372,
+                "loadMs": 337.4000000357628,
+                "transferSize": 18948
+              }
+            ],
+            "render_ms": 1067
+          },
+          {
+            "width": 1440,
+            "reduced": true,
+            "navigation": [
+              {
+                "domContentLoadedMs": 52.200000047683716,
+                "loadMs": 320.2000000476837,
+                "transferSize": 18948
+              }
+            ],
+            "render_ms": 990
+          },
+          {
+            "width": 1920,
+            "reduced": false,
+            "navigation": [
+              {
+                "domContentLoadedMs": 44.30000001192093,
+                "loadMs": 307.10000002384186,
+                "transferSize": 18948
+              }
+            ],
+            "render_ms": 983
+          },
+          {
+            "width": 1920,
+            "reduced": true,
+            "navigation": [
+              {
+                "domContentLoadedMs": 41.59999996423721,
+                "loadMs": 313.0999999642372,
+                "transferSize": 18948
+              }
+            ],
+            "render_ms": 991
+          }
+        ]
+      }
+    },
+    {
+      "label": "B19",
+      "brief": "industrial",
+      "artifact_freshness": {
+        "current_sha256": "8fcdef3f891b5acbd7e6a47cd6ed943eceb4bf5de249150ad1641d2a2b5d443c",
+        "matches_execution": true,
+        "blind_matches_execution": true,
+        "browser_matches_execution": true
+      },
+      "tool_commands": 6,
+      "tool_errors": [],
+      "skill_read_commands": [],
+      "no_remote_source": true,
+      "browser": {
+        "status": "PASS",
+        "browser": "156.0.8078.48",
+        "node": "v24.22.1",
+        "interactions": [
+          {
+            "name": "material alternatives",
+            "pass": true
+          },
+          {
+            "name": "invalid form is rejected",
+            "pass": true
+          },
+          {
+            "name": "valid form confirms locally",
+            "pass": true
+          }
+        ],
+        "console_errors": [],
+        "external_requests": [],
+        "keyboard_first_focus": {
+          "tag": "A",
+          "text": "\u00e2\u2020\u2014kestrelmicrofab",
+          "outline": "solid"
+        },
+        "fatal": null,
+        "overflow_widths": [],
+        "broken_images": [],
+        "navigation_lab": [
+          {
+            "width": 320,
+            "reduced": false,
+            "navigation": [
+              {
+                "domContentLoadedMs": 82,
+                "loadMs": 335.9000000357628,
+                "transferSize": 18335
+              }
+            ],
+            "render_ms": 1392
+          },
+          {
+            "width": 320,
+            "reduced": true,
+            "navigation": [
+              {
+                "domContentLoadedMs": 50.80000001192093,
+                "loadMs": 278.19999998807907,
+                "transferSize": 18335
+              }
+            ],
+            "render_ms": 1008
+          },
+          {
+            "width": 390,
+            "reduced": false,
+            "navigation": [
+              {
+                "domContentLoadedMs": 45,
+                "loadMs": 276,
+                "transferSize": 18335
+              }
+            ],
+            "render_ms": 1179
+          },
+          {
+            "width": 390,
+            "reduced": true,
+            "navigation": [
+              {
+                "domContentLoadedMs": 72,
+                "loadMs": 341.80000001192093,
+                "transferSize": 18335
+              }
+            ],
+            "render_ms": 1083
+          },
+          {
+            "width": 768,
+            "reduced": false,
+            "navigation": [
+              {
+                "domContentLoadedMs": 46.80000001192093,
+                "loadMs": 276.10000002384186,
+                "transferSize": 18335
+              }
+            ],
+            "render_ms": 1142
+          },
+          {
+            "width": 768,
+            "reduced": true,
+            "navigation": [
+              {
+                "domContentLoadedMs": 48.30000001192093,
+                "loadMs": 264.4000000357628,
+                "transferSize": 18335
+              }
+            ],
+            "render_ms": 1196
+          },
+          {
+            "width": 1024,
+            "reduced": false,
+            "navigation": [
+              {
+                "domContentLoadedMs": 63.5,
+                "loadMs": 294.39999997615814,
+                "transferSize": 18335
+              }
+            ],
+            "render_ms": 1219
+          },
+          {
+            "width": 1024,
+            "reduced": true,
+            "navigation": [
+              {
+                "domContentLoadedMs": 47,
+                "loadMs": 277.9000000357628,
+                "transferSize": 18335
+              }
+            ],
+            "render_ms": 1322
+          },
+          {
+            "width": 1440,
+            "reduced": false,
+            "navigation": [
+              {
+                "domContentLoadedMs": 361.10000002384186,
+                "loadMs": 363.9000000357628,
+                "transferSize": 18335
+              }
+            ],
+            "render_ms": 1786
+          },
+          {
+            "width": 1440,
+            "reduced": true,
+            "navigation": [
+              {
+                "domContentLoadedMs": 52.60000002384186,
+                "loadMs": 268,
+                "transferSize": 18335
+              }
+            ],
+            "render_ms": 1241
+          },
+          {
+            "width": 1920,
+            "reduced": false,
+            "navigation": [
+              {
+                "domContentLoadedMs": 43.10000002384186,
+                "loadMs": 261.2000000476837,
+                "transferSize": 18335
+              }
+            ],
+            "render_ms": 1269
+          },
+          {
+            "width": 1920,
+            "reduced": true,
+            "navigation": [
+              {
+                "domContentLoadedMs": 59.19999998807907,
+                "loadMs": 384,
+                "transferSize": 18335
+              }
+            ],
+            "render_ms": 1367
+          }
+        ]
+      }
+    },
+    {
+      "label": "B20",
+      "brief": "industrial",
+      "artifact_freshness": {
+        "current_sha256": "5a7d3a5295c4d2ea08750ef545211733b79ae59c4f68723ebba16adaaa6c9bcb",
+        "matches_execution": true,
+        "blind_matches_execution": true,
+        "browser_matches_execution": true
+      },
+      "tool_commands": 4,
+      "tool_errors": [],
+      "skill_read_commands": [
+        "\"C:\\\\Users\\\\Trade Bilisim\\\\.cache\\\\codex-runtimes\\\\codex-primary-runtime\\\\dependencies\\\\native\\\\powershell\\\\pwsh.exe\" -Command 'Get-Content .benchmark/BRIEF.md; Get-Content .agents/skills/frontend-design/SKILL.md'"
+      ],
+      "no_remote_source": true,
+      "browser": {
+        "status": "PASS",
+        "browser": "156.0.8078.48",
+        "node": "v24.22.1",
+        "interactions": [
+          {
+            "name": "material alternatives",
+            "pass": true
+          },
+          {
+            "name": "invalid form is rejected",
+            "pass": true
+          },
+          {
+            "name": "valid form confirms locally",
+            "pass": true
+          }
+        ],
+        "console_errors": [],
+        "external_requests": [],
+        "keyboard_first_focus": {
+          "tag": "A",
+          "text": "Kestrel Microfab",
+          "outline": "solid"
+        },
+        "fatal": null,
+        "overflow_widths": [],
+        "broken_images": [],
+        "navigation_lab": [
+          {
+            "width": 320,
+            "reduced": false,
+            "navigation": [
+              {
+                "domContentLoadedMs": 1740.4000000357628,
+                "loadMs": 1775.5,
+                "transferSize": 19037
+              }
+            ],
+            "render_ms": 3262
+          },
+          {
+            "width": 320,
+            "reduced": true,
+            "navigation": [
+              {
+                "domContentLoadedMs": 48.30000001192093,
+                "loadMs": 286.60000002384186,
+                "transferSize": 19037
+              }
+            ],
+            "render_ms": 1040
+          },
+          {
+            "width": 390,
+            "reduced": false,
+            "navigation": [
+              {
+                "domContentLoadedMs": 54.19999998807907,
+                "loadMs": 303.80000001192093,
+                "transferSize": 19037
+              }
+            ],
+            "render_ms": 1050
+          },
+          {
+            "width": 390,
+            "reduced": true,
+            "navigation": [
+              {
+                "domContentLoadedMs": 47.19999998807907,
+                "loadMs": 276.30000001192093,
+                "transferSize": 19037
+              }
+            ],
+            "render_ms": 1025
+          },
+          {
+            "width": 768,
+            "reduced": false,
+            "navigation": [
+              {
+                "domContentLoadedMs": 47.200000047683716,
+                "loadMs": 276.5,
+                "transferSize": 19037
+              }
+            ],
+            "render_ms": 1037
+          },
+          {
+            "width": 768,
+            "reduced": true,
+            "navigation": [
+              {
+                "domContentLoadedMs": 46.200000047683716,
+                "loadMs": 284.5,
+                "transferSize": 19037
+              }
+            ],
+            "render_ms": 1037
+          },
+          {
+            "width": 1024,
+            "reduced": false,
+            "navigation": [
+              {
+                "domContentLoadedMs": 44.59999996423721,
+                "loadMs": 272.7999999523163,
+                "transferSize": 19037
+              }
+            ],
+            "render_ms": 1128
+          },
+          {
+            "width": 1024,
+            "reduced": true,
+            "navigation": [
+              {
+                "domContentLoadedMs": 44.5,
+                "loadMs": 293.5,
+                "transferSize": 19037
+              }
+            ],
+            "render_ms": 1110
+          },
+          {
+            "width": 1440,
+            "reduced": false,
+            "navigation": [
+              {
+                "domContentLoadedMs": 49.200000047683716,
+                "loadMs": 273.80000001192093,
+                "transferSize": 19037
+              }
+            ],
+            "render_ms": 1224
+          },
+          {
+            "width": 1440,
+            "reduced": true,
+            "navigation": [
+              {
+                "domContentLoadedMs": 47.90000003576279,
+                "loadMs": 299,
+                "transferSize": 19037
+              }
+            ],
+            "render_ms": 1209
+          },
+          {
+            "width": 1920,
+            "reduced": false,
+            "navigation": [
+              {
+                "domContentLoadedMs": 51.69999998807907,
+                "loadMs": 284.10000002384186,
+                "transferSize": 19037
+              }
+            ],
+            "render_ms": 1234
+          },
+          {
+            "width": 1920,
+            "reduced": true,
+            "navigation": [
+              {
+                "domContentLoadedMs": 41.5,
+                "loadMs": 277.69999998807907,
+                "transferSize": 19037
+              }
+            ],
+            "render_ms": 1206
+          }
+        ]
+      }
+    }
+  ]
+}

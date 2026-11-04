@@ -1,0 +1,6 @@
+{
+  "ownership": "All campaign inputs are original synthetic fixtures authored for this evaluation. No protected brands, copied engine implementation, real customer claims, credentials or paid generation.",
+  "video_recipe": "48 original 480x270 RGB PNG primitives at 12fps; blue four-port rectangular part morphs to orange three-port round part only in interior, returns to exact original at both ends; FFmpeg libx264 CRF0 yuv420p silent.",
+  "synthetic_provider": true,
+  "synthetic_lighthouse_report": true
+}

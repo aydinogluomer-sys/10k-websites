@@ -1,0 +1,114 @@
+{
+  "created_at": "2026-10-29T10:55:39.159Z",
+  "source_sha256": "21c2fcfe77b3b4f47604f69ecbb8f63d7c62941c84cb0873b7ac460c85c28226",
+  "results": [
+    {
+      "method": "submit",
+      "calls": 0,
+      "accepted": false,
+      "error": "INVALID_REQUEST"
+    },
+    {
+      "method": "generateImage",
+      "calls": 0,
+      "accepted": false,
+      "error": "INVALID_REQUEST"
+    },
+    {
+      "method": "generateVideo",
+      "calls": 0,
+      "accepted": false,
+      "error": "INVALID_REQUEST"
+    },
+    {
+      "method": "submit",
+      "classInstance": true,
+      "accepted": false,
+      "error": "INVALID_REQUEST"
+    },
+    {
+      "method": "generateImage",
+      "classInstance": true,
+      "accepted": false,
+      "error": "INVALID_REQUEST"
+    },
+    {
+      "method": "generateVideo",
+      "classInstance": true,
+      "accepted": false,
+      "error": "INVALID_REQUEST"
+    },
+    {
+      "method": "submit",
+      "input": "kind_accessor",
+      "calls": 0,
+      "accepted": false,
+      "error": "INVALID_REQUEST"
+    },
+    {
+      "method": "submit",
+      "input": "kind_accessor",
+      "valid_control_job": "mock-1"
+    },
+    {
+      "method": "submit",
+      "input": "nested_accessor",
+      "calls": 0,
+      "accepted": false,
+      "error": "INVALID_REQUEST"
+    },
+    {
+      "method": "submit",
+      "input": "nested_accessor",
+      "valid_control_job": "mock-1"
+    },
+    {
+      "method": "generateImage",
+      "input": "kind_accessor",
+      "calls": 0,
+      "accepted": false,
+      "error": "INVALID_REQUEST"
+    },
+    {
+      "method": "generateImage",
+      "input": "kind_accessor",
+      "valid_control_job": "mock-1"
+    },
+    {
+      "method": "generateImage",
+      "input": "nested_accessor",
+      "calls": 0,
+      "accepted": false,
+      "error": "INVALID_REQUEST"
+    },
+    {
+      "method": "generateImage",
+      "input": "nested_accessor",
+      "valid_control_job": "mock-1"
+    },
+    {
+      "method": "generateVideo",
+      "input": "kind_accessor",
+      "calls": 0,
+      "accepted": false,
+      "error": "INVALID_REQUEST"
+    },
+    {
+      "method": "generateVideo",
+      "input": "kind_accessor",
+      "valid_control_job": "mock-1"
+    },
+    {
+      "method": "generateVideo",
+      "input": "nested_accessor",
+      "calls": 0,
+      "accepted": false,
+      "error": "INVALID_REQUEST"
+    },
+    {
+      "method": "generateVideo",
+      "input": "nested_accessor",
+      "valid_control_job": "mock-1"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "schema_version": 2,
+  "status": "INSTALLED_VERIFIED",
+  "created_at": "2026-11-04T11:20:31.841703+00:00",
+  "source": "C:\\Users\\Trade Bilisim\\Documents\\Codex\\2026-10-25\\1\\outputs\\10k-websites",
+  "target": "C:\\Users\\Trade Bilisim\\.codex\\skills\\10k-websites",
+  "backup": "C:\\Users\\Trade Bilisim\\Documents\\Codex\\2026-10-25\\1\\work\\install-backups\\10k-websites-20261104T112031Z-b715b9e7",
+  "prior_archive": "C:\\Users\\Trade Bilisim\\Documents\\Codex\\2026-10-25\\1\\outputs\\10k-websites-v0.1.0.zip",
+  "prior_archive_sha256": "f335597c81e3dde97376fb99da46a9caad0b798ae75179ca89dff17011c3a4dc",
+  "prior_installed_files": 414,
+  "content_manifest_sha256": "2b9a4aa129758fe10ac48b7b6a28083d723a90e6e66b890c71e6494d2e541d27",
+  "manifest_excludes": [
+    "docs/evidence/install.json",
+    "docs/evidence/file-manifest.json"
+  ],
+  "engineering_core_modified": false,
+  "unexpected_user_changes_overwritten": false,
+  "activation": "Copy identity proof only; native experiment records carry separate frozen snapshot hashes."
+}

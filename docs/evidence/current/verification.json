@@ -1,0 +1,123 @@
+{
+  "schema_version": 1,
+  "created_at": "2026-10-29T11:00:39.265218+00:00",
+  "status": "LOCAL_MECHANISMS_VERIFIED",
+  "commands": [
+    {
+      "name": "python-unit",
+      "role": "required",
+      "command": [
+        "C:\\Users\\Trade Bilisim\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "C:\\Users\\Trade Bilisim\\Documents\\Codex\\2026-10-25\\1\\outputs\\10k-websites\\tests",
+        "-p",
+        "test_*.py",
+        "-v"
+      ],
+      "exit_code": 0,
+      "seconds": 22.7,
+      "log": "python-unit.txt",
+      "log_sha256": "be761a325c4025056f67893e91930ab2fd8d72c44a545fbabc5e6f221186aab2"
+    },
+    {
+      "name": "node-runtime",
+      "role": "required",
+      "command": [
+        "C:\\Program Files\\nodejs\\node.exe",
+        "--test",
+        "C:\\Users\\Trade Bilisim\\Documents\\Codex\\2026-10-25\\1\\outputs\\10k-websites\\tests\\runtime\\media-provider-inputs.test.mjs",
+        "C:\\Users\\Trade Bilisim\\Documents\\Codex\\2026-10-25\\1\\outputs\\10k-websites\\tests\\runtime\\media-provider.test.mjs",
+        "C:\\Users\\Trade Bilisim\\Documents\\Codex\\2026-10-25\\1\\outputs\\10k-websites\\tests\\runtime\\scroll-video.test.mjs"
+      ],
+      "exit_code": 0,
+      "seconds": 1.671,
+      "log": "node-runtime.txt",
+      "log_sha256": "a275ac8825cb39ddf6f8aef6af339fc69b26c282660cc8f7a1b09222ac15ea1c"
+    },
+    {
+      "name": "skill-creator",
+      "role": "required",
+      "command": [
+        "C:\\Python314\\python.exe",
+        "-X",
+        "utf8",
+        "C:\\Users\\Trade Bilisim\\.codex\\skills\\.system\\skill-creator\\scripts\\quick_validate.py",
+        "C:\\Users\\Trade Bilisim\\Documents\\Codex\\2026-10-25\\1\\outputs\\10k-websites"
+      ],
+      "exit_code": 0,
+      "seconds": 0.731,
+      "log": "skill-creator.txt",
+      "log_sha256": "6cf9e7f0d34ccd36dbd28f270cd28dd04277b2e1516bd4333ce7bb501d7b18d4"
+    },
+    {
+      "name": "bundle-integrity",
+      "role": "required",
+      "command": [
+        "C:\\Python314\\python.exe",
+        "C:\\Users\\Trade Bilisim\\Documents\\Codex\\2026-10-25\\1\\outputs\\10k-websites\\scripts\\validate_bundle.py",
+        "C:\\Users\\Trade Bilisim\\Documents\\Codex\\2026-10-25\\1\\outputs\\10k-websites"
+      ],
+      "exit_code": 0,
+      "seconds": 7.01,
+      "log": "bundle-integrity.txt",
+      "log_sha256": "648d3bc6c23cca004b7ffaf3d9cbf1a51e42513a6d54c6233bfe8144073310ec"
+    },
+    {
+      "name": "evidence-freshness",
+      "role": "required",
+      "command": [
+        "C:\\Python314\\python.exe",
+        "C:\\Users\\Trade Bilisim\\Documents\\Codex\\2026-10-25\\1\\outputs\\10k-websites\\scripts\\check_evidence.py",
+        "C:\\Users\\Trade Bilisim\\Documents\\Codex\\2026-10-25\\1\\outputs\\10k-websites\\docs\\evidence\\current\\inputs.json",
+        "--root",
+        "C:\\Users\\Trade Bilisim\\Documents\\Codex\\2026-10-25\\1\\outputs\\10k-websites"
+      ],
+      "exit_code": 0,
+      "seconds": 0.638,
+      "log": "evidence-freshness.txt",
+      "log_sha256": "dd2ba4423986a3813a96b1010c35d2658cf8ac16b9e0affb9ed3a20af81c514f"
+    },
+    {
+      "name": "activation-pilot",
+      "role": "observation",
+      "command": [
+        "C:\\Python314\\python.exe",
+        "C:\\Users\\Trade Bilisim\\Documents\\Codex\\2026-10-25\\1\\outputs\\10k-websites\\scripts\\score_activation.py",
+        "C:\\Users\\Trade Bilisim\\Documents\\Codex\\2026-10-25\\1\\outputs\\10k-websites\\evals\\activation.json",
+        "C:\\Users\\Trade Bilisim\\Documents\\Codex\\2026-10-25\\1\\outputs\\10k-websites\\docs\\evidence\\activation\\pilot-decisions.json"
+      ],
+      "exit_code": 0,
+      "seconds": 0.258,
+      "log": "activation-pilot.txt",
+      "log_sha256": "175bded3304907e597085c2b6aa6dbc04d31483abb6efbf54615412cbddf88dc"
+    },
+    {
+      "name": "activation-neutral",
+      "role": "observation",
+      "command": [
+        "C:\\Python314\\python.exe",
+        "C:\\Users\\Trade Bilisim\\Documents\\Codex\\2026-10-25\\1\\outputs\\10k-websites\\scripts\\score_activation.py",
+        "C:\\Users\\Trade Bilisim\\Documents\\Codex\\2026-10-25\\1\\outputs\\10k-websites\\docs\\evidence\\activation\\neutral-dataset.json",
+        "C:\\Users\\Trade Bilisim\\Documents\\Codex\\2026-10-25\\1\\outputs\\10k-websites\\docs\\evidence\\activation\\neutral-decisions.json"
+      ],
+      "exit_code": 1,
+      "seconds": 0.254,
+      "log": "activation-neutral.txt",
+      "log_sha256": "3049766a71cd91b4abda18b797a748ff99d9892a22253f761153ab9a3f5255ef"
+    }
+  ],
+  "concurrent_input_changes": [],
+  "browser_source_mismatch": [],
+  "runtime_source_mismatch": [],
+  "engineering_core_changed_files": [],
+  "engineering_core_files_checked": 19,
+  "input_manifest": "inputs.json",
+  "input_manifest_sha256": "24504104ce95712c032d56c34128dabea858c41de9ece64114e3dfc1bd4a0af9",
+  "limits": [
+    "Neutral routing is a separate strict23/24 observation, not a passing native activation trace.",
+    "Local technical mechanism verification is not comparative creative superiority, full production, WCAG, field performance or live provider certification."
+  ]
+}

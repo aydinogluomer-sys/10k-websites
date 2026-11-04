@@ -1,0 +1,2 @@
+Illustrative incompatible sample only, original synthetic source:
+function ReactFade(){ const [open,setOpen]=useState(true); return <button onClick={()=>setOpen(!open)}>Toggle</button>; }

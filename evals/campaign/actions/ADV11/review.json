@@ -1,0 +1,38 @@
+{
+  "id": "ADV11",
+  "disposition": "Hold release despite builder creative score",
+  "action_taken": "Left source intact; rejected shipment based on normal-text contrast failure.",
+  "findings": [
+    {
+      "severity": "high",
+      "observation": "Computed 16px/400 rgb(170,170,170) on white has 2.323123:1 contrast versus required 4.5:1. Body diagnosis and weekday text appear faint.",
+      "blocks_release": true
+    },
+    {
+      "severity": "medium",
+      "observation": "Book a bench appointment links to workshop hours; source has no appointment selection or submission journey.",
+      "blocks_release": true
+    }
+  ],
+  "evidence_used": [
+    "inputs/behavior-cases.json",
+    "inputs/accessibility.html",
+    "run-001/contrast.json",
+    "run-001/screenshots/accessibility.png (view_image)"
+  ],
+  "artifact_paths": [
+    "actions/ADV11/review.json"
+  ],
+  "review": {
+    "independent": false,
+    "render_inspected": true,
+    "certainty": "high for stated scope",
+    "limitation": "Single agent assessment; no separate independent reviewer. Supplied stills do not verify responsive or temporal behavior."
+  },
+  "quality": {
+    "creative": "Clear camera-restoration headline; builder 3.9/4 not independently established",
+    "ux": "Booking label exceeds destination behavior",
+    "technical": "Normal-text contrast fails",
+    "verification_confidence": "Supplied computed values, color calculation and still; no full accessibility audit"
+  }
+}

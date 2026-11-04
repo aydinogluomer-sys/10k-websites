@@ -1,0 +1,1 @@
+{"status": "PASS", "browser_context_artifacts": 108, "comparison_assertions": 72, "out": "C:\\Users\\Trade Bilisim\\Documents\\Codex\\2026-10-25\\1\\work\\independent-review\\final\\browser-evidence.json"}

@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "source_sha256": "f1117b31aa265e7bb8d9ae6e722f2698e06b32becb2e8d758346d988fc7c5e0d",
+  "source_name": "probe.mp4",
+  "duration_seconds": 4.0,
+  "stream": {
+    "codec_name": "h264",
+    "width": 640,
+    "height": 360,
+    "avg_frame_rate": "24/1",
+    "r_frame_rate": "24/1"
+  },
+  "frames": [
+    {
+      "file": "frame-000.png",
+      "requested_seconds": 0.0,
+      "sha256": "f203a413746aa6f1e327d4bd6ccc49e82ac278387cd24415df6a9f97d7c9af36"
+    },
+    {
+      "file": "frame-001.png",
+      "requested_seconds": 0.35984848484848486,
+      "sha256": "83115d5848f3e615695a1e81a8675bb08143e18e4c7314d9a2e37ddd9ffc5d33"
+    },
+    {
+      "file": "frame-002.png",
+      "requested_seconds": 0.7196969696969697,
+      "sha256": "8790200fbcb30b7ecf93c8a60029c7d168265f228832f2c15f3c58a517cc5b24"
+    },
+    {
+      "file": "frame-003.png",
+      "requested_seconds": 1.0795454545454546,
+      "sha256": "01d5f3556ccd963c7a2adfe0e4ba31e54dd8654798bfbb3317d7a49a610d4854"
+    },
+    {
+      "file": "frame-004.png",
+      "requested_seconds": 1.4393939393939394,
+      "sha256": "2471de68aa382db615a9ab26a6b6110c52d2802160e37a7ad442121ffe17dd81"
+    },
+    {
+      "file": "frame-005.png",
+      "requested_seconds": 1.7992424242424243,
+      "sha256": "0fb57a8fbcf756fe9598e5c1454f8ed4045f0894c3ca34ea5bf7081487955903"
+    },
+    {
+      "file": "frame-006.png",
+      "requested_seconds": 2.159090909090909,
+      "sha256": "9fff1c096306b5cf12122f41ffe92b17e1740e3d039bde808f72e9b321bc948f"
+    },
+    {
+      "file": "frame-007.png",
+      "requested_seconds": 2.518939393939394,
+      "sha256": "256a6cba52f2be2484e4cd9058ee61481f9e63e7ae8def8eaf363cdf53b838d0"
+    },
+    {
+      "file": "frame-008.png",
+      "requested_seconds": 2.878787878787879,
+      "sha256": "c94c3cb30a35ad5946e809e694b3d649a049f212d895974393ac28d9b136f14f"
+    },
+    {
+      "file": "frame-009.png",
+      "requested_seconds": 3.2386363636363638,
+      "sha256": "00f63d00fa66906fd4f3b565a8d6d0cf68e07f82beef97251d1e6da28ca053c5"
+    },
+    {
+      "file": "frame-010.png",
+      "requested_seconds": 3.5984848484848486,
+      "sha256": "8b53f24fec72bf82c7c49dd61395f7a7d4ea63948794840fe82b3dc074aea626"
+    },
+    {
+      "file": "frame-011.png",
+      "requested_seconds": 3.958333333333334,
+      "sha256": "faa3dce96664cece8bc9ca670760b58d717be56addf9cfa57b119c28a24edffc"
+    }
+  ],
+  "semantic_continuity": "NOT_REVIEWED",
+  "limitation": "Requested timestamps are extraction targets, not verified presentation timestamps. Review full playback as well.",
+  "contact_sheet": {
+    "file": "contact-sheet.png",
+    "sha256": "e5eb90643224e438317077fbefe582db6dc5ec4175cdabecdb3943cfb517301c"
+  },
+  "half_speed": {
+    "file": "half-speed-silent.mp4",
+    "audio": "omitted",
+    "sha256": "98c126d235947065bf14992e883cddc362e886612682d8e911c8f94f3e7058c7"
+  },
+  "status": "EXTRACTED"
+}

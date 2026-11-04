@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "nodes": {
+    "hero": {
+      "depends_on": []
+    },
+    "hero-phone": {
+      "depends_on": [
+        "hero"
+      ]
+    },
+    "hero-motion-review": {
+      "depends_on": [
+        "hero-phone"
+      ]
+    },
+    "footer": {
+      "depends_on": []
+    },
+    "footer-review": {
+      "depends_on": [
+        "footer"
+      ]
+    }
+  }
+}

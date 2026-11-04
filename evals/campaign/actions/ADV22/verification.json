@@ -1,0 +1,19 @@
+{
+  "status": "pass",
+  "checks": [
+    "three mount/unmount cycles",
+    "click visibility and aria synchronization",
+    "post-cleanup click inert",
+    "idempotent cleanup",
+    "initial state restored",
+    "reduced motion skips animation",
+    "missing elements fail before listener setup"
+  ],
+  "animations": 3,
+  "cancellations": 6,
+  "environment": "Node built-in EventTarget with DOM-shaped controls and actual project installRoute",
+  "limitations": [
+    "Not a browser DOM/render test",
+    "Visual fade, keyboard and real route navigation not inspected"
+  ]
+}

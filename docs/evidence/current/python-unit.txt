@@ -1,0 +1,56 @@
+test_ambiguity_not_silently_activated (test_activation_score.RoutingScoreTests.test_ambiguity_not_silently_activated) ... ok
+test_correct_decisions (test_activation_score.RoutingScoreTests.test_correct_decisions) ... ok
+test_duplicate_decision_rejected (test_activation_score.RoutingScoreTests.test_duplicate_decision_rejected) ... ok
+test_false_activation_and_miss_are_visible (test_activation_score.RoutingScoreTests.test_false_activation_and_miss_are_visible) ... ok
+test_investigated_negative_is_not_false_activation (test_activation_score.RoutingScoreTests.test_investigated_negative_is_not_false_activation) ... ok
+test_omitted_decision_is_not_counted_as_success (test_activation_score.RoutingScoreTests.test_omitted_decision_is_not_counted_as_success) ... ok
+test_invalid_alpha_or_gradient_not_silently_assumed (test_contrast.ContrastTests.test_invalid_alpha_or_gradient_not_silently_assumed) ... ok
+test_known_black_white_and_short_hex (test_contrast.ContrastTests.test_known_black_white_and_short_hex) ... ok
+test_normal_and_large_are_not_one_heuristic (test_contrast.ContrastTests.test_normal_and_large_are_not_one_heuristic) ... ok
+test_changed_source_is_stale_and_unrelated_file_is_not (test_evidence.EvidenceFreshnessTests.test_changed_source_is_stale_and_unrelated_file_is_not) ... ok
+test_empty_invalid_or_escaping_manifest_rejected (test_evidence.EvidenceFreshnessTests.test_empty_invalid_or_escaping_manifest_rejected) ... ok
+test_missing_input_rejected (test_frame_review.FrameReviewTests.test_missing_input_rejected) ... ok
+test_real_frames_and_half_speed_keep_master (test_frame_review.FrameReviewTests.test_real_frames_and_half_speed_keep_master) ... ok
+test_alpha_changes_are_compared (test_image_diff.ImageDiffTests.test_alpha_changes_are_compared) ... ok
+test_approved_mask_only_covers_declared_area (test_image_diff.ImageDiffTests.test_approved_mask_only_covers_declared_area) ... ok
+test_candidate_hash_cannot_authorize_mask (test_image_diff.ImageDiffTests.test_candidate_hash_cannot_authorize_mask) ... ok
+test_cli_machine_report_and_exit_status (test_image_diff.ImageDiffTests.test_cli_machine_report_and_exit_status) ... ok
+test_corrupt_png_cli_keeps_machine_report (test_image_diff.ImageDiffTests.test_corrupt_png_cli_keeps_machine_report) ... ok
+test_declared_channel_and_ratio_tolerances (test_image_diff.ImageDiffTests.test_declared_channel_and_ratio_tolerances) ... ok
+test_full_mask_and_union_mask_rejected (test_image_diff.ImageDiffTests.test_full_mask_and_union_mask_rejected) ... ok
+test_identical_capture_passes (test_image_diff.ImageDiffTests.test_identical_capture_passes) ... ok
+test_invalid_ranges_nonfinite_and_outside_rect_rejected (test_image_diff.ImageDiffTests.test_invalid_ranges_nonfinite_and_outside_rect_rejected) ... ok
+test_not_png_and_corrupt_png_rejected (test_image_diff.ImageDiffTests.test_not_png_and_corrupt_png_rejected) ... ok
+test_single_changed_pixel_fails (test_image_diff.ImageDiffTests.test_single_changed_pixel_fails) ... ok
+test_size_mismatch_fails (test_image_diff.ImageDiffTests.test_size_mismatch_fails) ... ok
+test_unapproved_mask_and_unknown_candidate_mask_rejected (test_image_diff.ImageDiffTests.test_unapproved_mask_and_unknown_candidate_mask_rejected) ... ok
+test_absent_key_differs_from_explicit_null (test_quality.QualityTests.test_absent_key_differs_from_explicit_null) ... ok
+test_approval_metadata_required (test_quality.QualityTests.test_approval_metadata_required) ... ok
+test_asset_hash_dimensions_and_path_escape (test_quality.QualityTests.test_asset_hash_dimensions_and_path_escape) ... ok
+test_authorized_hero_cannot_cover_footer (test_quality.QualityTests.test_authorized_hero_cannot_cover_footer) ... ok
+test_boolean_does_not_compare_equal_to_number (test_quality.QualityTests.test_boolean_does_not_compare_equal_to_number) ... ok
+test_capture_environment_change_is_inconclusive (test_quality.QualityTests.test_capture_environment_change_is_inconclusive) ... ok
+test_compare_cli_exit_codes (test_quality.QualityTests.test_compare_cli_exit_codes) ... ok
+test_creative_contract_rejects_empty_acceptance_and_duplicate_ids (test_quality.QualityTests.test_creative_contract_rejects_empty_acceptance_and_duplicate_ids) ... ok
+test_dependency_closure_and_cycles (test_quality.QualityTests.test_dependency_closure_and_cycles) ... ok
+test_deployed_reference_is_comparable_but_drift_still_fails (test_quality.QualityTests.test_deployed_reference_is_comparable_but_drift_still_fails) ... ok
+test_duplicate_sections_and_nonfinite_geometry_rejected (test_quality.QualityTests.test_duplicate_sections_and_nonfinite_geometry_rejected) ... ok
+test_equal_domains_pass_without_approving_candidate (test_quality.QualityTests.test_equal_domains_pass_without_approving_candidate) ... ok
+test_exact_authorized_change_passes (test_quality.QualityTests.test_exact_authorized_change_passes) ... ok
+test_footer_copy_mutation_is_regression (test_quality.QualityTests.test_footer_copy_mutation_is_regression) ... ok
+test_footer_removal_is_regression (test_quality.QualityTests.test_footer_removal_is_regression) ... ok
+test_geometry_tolerance_is_predeclared (test_quality.QualityTests.test_geometry_tolerance_is_predeclared) ... ok
+test_lock_metadata_cannot_drift_silently (test_quality.QualityTests.test_lock_metadata_cannot_drift_silently) ... ok
+test_malformed_empty_change_list_rejected (test_quality.QualityTests.test_malformed_empty_change_list_rejected) ... ok
+test_malformed_json_cli_returns_inconclusive_and_hash (test_quality.QualityTests.test_malformed_json_cli_returns_inconclusive_and_hash) ... ok
+test_product_hash_change_is_regression (test_quality.QualityTests.test_product_hash_change_is_regression) ... ok
+test_section_reorder_is_regression (test_quality.QualityTests.test_section_reorder_is_regression) ... ok
+test_unapproved_baseline_fails (test_quality.QualityTests.test_unapproved_baseline_fails) ... ok
+test_unknown_dependency_and_changed_node_rejected (test_quality.QualityTests.test_unknown_dependency_and_changed_node_rejected) ... ok
+test_unsupported_video_dimensions_are_inconclusive (test_quality.QualityTests.test_unsupported_video_dimensions_are_inconclusive) ... ok
+test_wildcard_authorization_rejected (test_quality.QualityTests.test_wildcard_authorization_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 51 tests in 16.252s
+
+OK

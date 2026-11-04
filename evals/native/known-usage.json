@@ -1,0 +1,18 @@
+{
+  "scope": "Completed native routing, co-use and forward turns only; failed/interrupted attempt usage unavailable",
+  "completed_turns": 28,
+  "usage": {
+    "input_tokens": 3506363,
+    "cached_input_tokens": 3234816,
+    "output_tokens": 25308,
+    "reasoning_output_tokens": 2402
+  },
+  "dollar_cost": null,
+  "auth": "existing ChatGPT plan",
+  "api_key_used": false,
+  "credit_purchase": false,
+  "limits": [
+    "Counts are as reported by exec JSON; cached input is included in input_tokens",
+    "Failed/partial turns and smoke diagnostics are outside this scoped sum"
+  ]
+}

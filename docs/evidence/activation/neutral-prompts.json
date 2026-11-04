@@ -1,0 +1,100 @@
+{
+  "cases": [
+    {
+      "id": "case-048a335d5551",
+      "prompt": "Help with the landing service."
+    },
+    {
+      "id": "case-035a5b234aa4",
+      "prompt": "Check whether product identity changes halfway through our hero video."
+    },
+    {
+      "id": "case-f0c173be97f2",
+      "prompt": "Sitem kötü çalışıyor, bakabilir misin?"
+    },
+    {
+      "id": "case-545447a7f788",
+      "prompt": "Create a cinematic landing page for an industrial manufacturer."
+    },
+    {
+      "id": "case-7e6261a37a7c",
+      "prompt": "Build a dense accessible SaaS dashboard; keep motion restrained."
+    },
+    {
+      "id": "case-e211b15ddfeb",
+      "prompt": "Refactor an unrelated Python parser."
+    },
+    {
+      "id": "case-394a0b13f25d",
+      "prompt": "Rotate our backend API authentication keys."
+    },
+    {
+      "id": "case-850faa806f03",
+      "prompt": "Debug a Linux service startup failure."
+    },
+    {
+      "id": "case-101ee3817b25",
+      "prompt": "Explain a financial formula."
+    },
+    {
+      "id": "case-a8335f73d91c",
+      "prompt": "Design a readable editorial site with distinctive type and no video."
+    },
+    {
+      "id": "case-cf78787fe26f",
+      "prompt": "Audit this website's visual regressions without changing code."
+    },
+    {
+      "id": "case-947ba2702fc9",
+      "prompt": "Web sunucusundaki SQL bağlantı havuzunu düzelt; arayüz değişmeyecek."
+    },
+    {
+      "id": "case-2d2430aaf902",
+      "prompt": "Extract the existing site's design tokens and component states."
+    },
+    {
+      "id": "case-f68aee707ba0",
+      "prompt": "Write a poem about the sea."
+    },
+    {
+      "id": "case-89899381783c",
+      "prompt": "Optimize my web app."
+    },
+    {
+      "id": "case-f4c27cef53c1",
+      "prompt": "Calculate the average of these numbers."
+    },
+    {
+      "id": "case-57539b76f9f5",
+      "prompt": "Improve the typography and mobile composition of this portfolio."
+    },
+    {
+      "id": "case-a246a5b46222",
+      "prompt": "Make this component faster."
+    },
+    {
+      "id": "case-3c1526983e0e",
+      "prompt": "Awwwards tarzı özgün bir ürün sitesi tasarla ve geliştir."
+    },
+    {
+      "id": "case-6d3cfdc12610",
+      "prompt": "Add scroll storytelling with a useful reduced-motion alternative."
+    },
+    {
+      "id": "case-100a29e4e5b7",
+      "prompt": "Fix this PostgreSQL query's incorrect join."
+    },
+    {
+      "id": "case-c45caa722ae6",
+      "prompt": "Review our application architecture."
+    },
+    {
+      "id": "case-beda3c0a5e49",
+      "prompt": "Improve project quality."
+    },
+    {
+      "id": "case-80f0d39b7409",
+      "prompt": "Sadece hero başlığının mobil satır kırılımını düzelt; footer ve diğer bölümler onaylı."
+    }
+  ]
+}

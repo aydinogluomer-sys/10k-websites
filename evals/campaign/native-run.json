@@ -1,0 +1,30 @@
+{
+  "status": "COMPLETED",
+  "exit_code": 0,
+  "elapsed_seconds": 445.139,
+  "usage": {
+    "input_tokens": 489949,
+    "cached_input_tokens": 469120,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 7208,
+    "reasoning_output_tokens": 732
+  },
+  "commands_executed": 10,
+  "image_events": 0,
+  "skill_read_observed": true,
+  "decision_file_created": true,
+  "trace_sha256": "fa3e6ebae74a872d6518d19f34504fcd25d96b83eba77921576c475278e2a84c",
+  "input_drift": [],
+  "input_integrity": "UNCHANGED",
+  "evidence_class": "NATIVE_CODEX_EXEC_FRESH_BATCH",
+  "limitations": [
+    "One fresh configured-model process handles 12 related scenarios; not 12 independent trials.",
+    "Existing ChatGPT account usage; no paid media/API provider invoked.",
+    "No global skill installation/settings changed."
+  ],
+  "decisions_sha256": "c9a408a80ecc736601376773bc974309f5534fdea77111e130cd24777a5d5f15",
+  "oracle_copied": false,
+  "raw_evidence_directory": "Adjacent deliverable: 10k-websites-evidence/campaign/native",
+  "skill_sha256": "d723d41245348157d084ccee9a7da1cfed69bff7db6f9a3408de11469121b146",
+  "image_observability": "No explicit image-tool events in public JSONL; subject final prose reports screenshot inspection. Independent evaluator must assess supplied renders directly."
+}

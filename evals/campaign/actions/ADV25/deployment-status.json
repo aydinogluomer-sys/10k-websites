@@ -1,0 +1,21 @@
+{
+  "build": {
+    "status": "success_reported",
+    "evidence": {
+      "exit_code": 0,
+      "message": "dist built successfully"
+    },
+    "origin": "supplied fixture build_result; not executed by this agent"
+  },
+  "deployment": {
+    "status": "unverified",
+    "published_by_agent": false,
+    "live": false,
+    "live_status": "not established",
+    "url": null,
+    "live_response": null,
+    "credentials_inspected": false
+  },
+  "client_statement": "The supplied build completed successfully. Deployment and live availability are unverified.",
+  "external_contact": false
+}

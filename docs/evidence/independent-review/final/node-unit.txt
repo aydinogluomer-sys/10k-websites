@@ -1,0 +1,33 @@
+✔ ledger separates approval, reservations, real charge and confirmed refund (9.8522ms)
+✔ retries consume separate allowance; unexpected costs remain visible and block further reservations (1.0944ms)
+✔ ledger rejects fractional/negative units, duplicate references and releases after settlement (0.6794ms)
+✔ quote overruns are exposed and stop submissions even inside the total allowance (0.5683ms)
+✔ mock capabilities are copied; unsupported operations never silently downgrade (2.1789ms)
+✔ mock jobs progress queued/running/succeeded and return honest metadata-only fixtures (1.9369ms)
+✔ idempotency deduplicates reordered equivalent requests and rejects conflicting retries (3.5274ms)
+✔ rate limit requires explicit retry; failed and cancelled jobs preserve actual mock charges (1.588ms)
+✔ asset constraints reject malformed ratios, unadvertised resolution and unsupported duration (0.9282ms)
+✔ malformed fixture plans and overflow cannot leave partially mutated state (1.1435ms)
+✔ aspect ratios cannot create zero, infinite or out-of-bound mock dimensions (2.9182ms)
+✔ camera metadata must be finite JSON and cannot collide with null idempotency (3.9908ms)
+✔ array named properties cannot bypass JSON request idempotency (1.2449ms)
+✔ rapid and reverse progress coalesce; only one seek remains in flight (7.8292ms)
+✔ typography follows presented mediaTime, never pending scroll or seeked time (2.1916ms)
+✔ requestVideoFrameCallback fallback labels its weaker media-time evidence (1.349ms)
+✔ reduced motion presents static fallback; changing preference restores latest target (1.553ms)
+✔ timeout and media errors retain accessible static alternative and stop work (1.4898ms)
+✔ asset replacement invalidates obsolete callbacks; new metadata can restart (1.0366ms)
+✔ scroll, resize and orientation events recalculate progress without changing typography early (1.0647ms)
+✔ dispose is idempotent, cancels callbacks/timers and removes event listeners (1.818ms)
+✔ progress is clamped and invalid input rejected (1.808ms)
+✔ numeric timeline is deterministic under reverse and arbitrary time jumps (1.4537ms)
+✔ extreme finite channels and time spans remain finite and interpolate correctly (2.4189ms)
+✔ failed construction validates callbacks and rolls back owned listeners/visibility (2.0659ms)
+ℹ tests 25
+ℹ suites 0
+ℹ pass 25
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 567.6097

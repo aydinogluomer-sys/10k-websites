@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "created_at_utc": "2026-10-29T10:55:40.041597+00:00",
+  "status": "BROWSER_AND_PROBE_EXECUTED",
+  "prior_proof_backup": "C:\\Users\\Trade Bilisim\\Documents\\Codex\\2026-10-25\\1\\outputs\\10k-websites-evidence\\runtime-history\\20261029T105507731331Z",
+  "raw_current_run": "C:\\Users\\Trade Bilisim\\Documents\\Codex\\2026-10-25\\1\\work\\runtime-current\\20261029T105507731331Z",
+  "source_sha256": {
+    "assets/runtime/scroll-video.mjs": "2233711b989a804ac73943a8cc572c870f9b0abf47bd629a87eba9c84d189813",
+    "assets/runtime/media-provider.mjs": "21c2fcfe77b3b4f47604f69ecbb8f63d7c62941c84cb0873b7ac460c85c28226",
+    "tests/runtime/scroll-video.test.mjs": "ce06db71695384022310e62054ece0431799767f6596293aa07442934ee2bcc5",
+    "tests/runtime/media-provider.test.mjs": "bb067b4021d337255bba119012cfa389bc2d7521862b0d4844061051cab64ab4",
+    "tests/runtime/media-provider-inputs.test.mjs": "6d1429f32de4d936f4030ea64debb387ab53cf6c29e64317d96337f7c6d17371",
+    "tests/runtime/browser-smoke.mjs": "116214937e5630780abce00ad2664281154f6c761158c8b6c8a8b40354f7fa67",
+    "examples/runtime-demo/index.html": "677824b5ce2cec37deb75b0eb73cea34e2d5e4df90c156e0ed1a284857a30c0f",
+    "examples/runtime-demo/probe.mp4": "f1117b31aa265e7bb8d9ae6e722f2698e06b32becb2e8d758346d988fc7c5e0d"
+  },
+  "commands": [
+    {
+      "label": "browser",
+      "argv": [
+        "C:\\Program Files\\nodejs\\node.exe",
+        "C:\\Users\\Trade Bilisim\\Documents\\Codex\\2026-10-25\\1\\outputs\\10k-websites\\tests\\runtime\\browser-smoke.mjs"
+      ],
+      "exit_code": 0,
+      "log_sha256": "42a64d5290ceaf1f3baebc07f074b728f1eac63733ac00f58c7d15654f2ae0dc"
+    },
+    {
+      "label": "independent-input-probe",
+      "argv": [
+        "C:\\Program Files\\nodejs\\node.exe",
+        "C:\\Users\\Trade Bilisim\\Documents\\Codex\\2026-10-25\\1\\work\\release-audit\\provider-request-probe.mjs"
+      ],
+      "exit_code": 0,
+      "log_sha256": "9274527a8524dd041e0d7aded514f625d6d054dd7f189f96037a5c006c16227b"
+    }
+  ],
+  "browser_outcome": "passed",
+  "full_runtime_unit_suite": {
+    "status": "PASS",
+    "tests": 29,
+    "record": "../current/verification.json",
+    "log_sha256": "a275ac8825cb39ddf6f8aef6af339fc69b26c282660cc8f7a1b09222ac15ea1c"
+  },
+  "limits": [
+    "Desktop Edge only; offline provider probe, no live AI provider or physical device certification.",
+    "Independent probe was authored before the correction; execution by parent is not a fresh reviewer verdict."
+  ]
+}

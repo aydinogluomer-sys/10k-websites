@@ -1,0 +1,294 @@
+{
+  "schema_version": 1,
+  "capture": {
+    "viewport": {
+      "width": 390,
+      "height": 900
+    },
+    "dpr": 1,
+    "browser": "chromium 156.0.8078.4",
+    "state": "settled",
+    "reduced_motion": true,
+    "fonts_hash": "879a8b1bcd82a5da6cf59147fe30c12f47b6d0bb0287f449b8497dfef9548315"
+  },
+  "approval": {
+    "status": "candidate"
+  },
+  "sections": [
+    "hero",
+    "evidence",
+    "details",
+    "footer"
+  ],
+  "text": {
+    "brand": "FORM / 24",
+    "eyebrow": "SYNTHETIC INDUSTRIAL STUDIO",
+    "headline": "Precision you can see.",
+    "intro": "An original test company. A considered presentation of materials, processes and decisions, made for repeatable local verification.",
+    "detail-title": "Every decision leaves a trace.",
+    "footer": "FORM / 24 — Original verification fixture"
+  },
+  "tokens": {
+    "--surface": "#f0f0e8",
+    "--ink": "#112a31",
+    "--accent": "#cc4b22",
+    "--space": "clamp(20px,5vw,80px)",
+    "--radius": "4px",
+    "--motion-duration": "180ms",
+    "type:brand": {
+      "family": "Arial, sans-serif",
+      "size": "20px",
+      "weight": "800",
+      "style": "normal",
+      "line_height": "30px",
+      "letter_spacing": "-1.2px"
+    },
+    "type:eyebrow": {
+      "family": "Arial, sans-serif",
+      "size": "16px",
+      "weight": "700",
+      "style": "normal",
+      "line_height": "24px",
+      "letter_spacing": "normal"
+    },
+    "type:headline": {
+      "family": "Georgia, serif",
+      "size": "40px",
+      "weight": "600",
+      "style": "normal",
+      "line_height": "39.2px",
+      "letter_spacing": "-2px"
+    },
+    "type:intro": {
+      "family": "Arial, sans-serif",
+      "size": "16px",
+      "weight": "400",
+      "style": "normal",
+      "line_height": "24px",
+      "letter_spacing": "normal"
+    },
+    "type:detail-title": {
+      "family": "Arial, sans-serif",
+      "size": "24px",
+      "weight": "700",
+      "style": "normal",
+      "line_height": "26.4px",
+      "letter_spacing": "normal"
+    },
+    "type:footer": {
+      "family": "Arial, sans-serif",
+      "size": "16px",
+      "weight": "400",
+      "style": "normal",
+      "line_height": "24px",
+      "letter_spacing": "normal"
+    }
+  },
+  "assets": {
+    "hero-component": {
+      "src": "http://127.0.0.1:55771/plate.svg",
+      "width": 600,
+      "height": 500,
+      "decode_verification": "decoded",
+      "sha256": "585177cbe9fe5ee6dd59e9e07b799433cd1513a1ef7477d3e575e37ccefbc21d",
+      "identity_verification": "complete_200_response"
+    }
+  },
+  "geometry": {
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 390,
+      "height": 93
+    },
+    "hero": {
+      "x": 20,
+      "y": 117,
+      "width": 350,
+      "height": 732.03125
+    },
+    "evidence": {
+      "x": 20,
+      "y": 889.03125,
+      "width": 350,
+      "height": 229
+    },
+    "details": {
+      "x": 20,
+      "y": 1158.03125,
+      "width": 350,
+      "height": 258.203125
+    },
+    "footer": {
+      "x": 0,
+      "y": 1440.234375,
+      "width": 390,
+      "height": 117
+    }
+  },
+  "motion": {
+    "evidence_kind": "static-capture",
+    "temporal_verification": "not_run",
+    "captured_animations": 0,
+    "reduced_motion": true
+  },
+  "interactions": {
+    "menu-focus": {
+      "action": "focus",
+      "selector": "#menu-toggle",
+      "status": "passed",
+      "observed": {
+        "visible": true,
+        "focused": true,
+        "text": "Menu",
+        "expanded": "false"
+      }
+    },
+    "menu-keyboard-open": {
+      "action": "press",
+      "selector": "#menu-toggle",
+      "status": "passed",
+      "observed": {
+        "visible": true,
+        "focused": true,
+        "text": "Menu",
+        "expanded": "true"
+      }
+    },
+    "menu-expanded": {
+      "action": "attribute",
+      "selector": "#menu-toggle",
+      "status": "passed",
+      "observed": {
+        "visible": true,
+        "focused": true,
+        "text": "Menu",
+        "expanded": "true"
+      }
+    },
+    "menu-visible": {
+      "action": "visible",
+      "selector": "#menu",
+      "status": "passed",
+      "observed": {
+        "visible": true,
+        "focused": false,
+        "text": "CapabilitiesContact",
+        "expanded": null
+      }
+    },
+    "menu-escape": {
+      "action": "press",
+      "selector": "#menu-toggle",
+      "status": "passed",
+      "observed": {
+        "visible": true,
+        "focused": true,
+        "text": "Menu",
+        "expanded": "false"
+      }
+    },
+    "menu-hidden": {
+      "action": "hidden",
+      "selector": "#menu",
+      "status": "passed",
+      "observed": {
+        "visible": false,
+        "focused": false,
+        "text": "CapabilitiesContact",
+        "expanded": null
+      }
+    },
+    "menu-focus-restored": {
+      "action": "focused",
+      "selector": "#menu-toggle",
+      "status": "passed",
+      "observed": {
+        "visible": true,
+        "focused": true,
+        "text": "Menu",
+        "expanded": "false"
+      }
+    },
+    "dialog-click-open": {
+      "action": "click",
+      "selector": "#open-dialog",
+      "status": "passed",
+      "observed": {
+        "visible": true,
+        "focused": false,
+        "text": "Discuss a project",
+        "expanded": null
+      }
+    },
+    "dialog-visible": {
+      "action": "visible",
+      "selector": "#project-dialog",
+      "status": "passed",
+      "observed": {
+        "visible": true,
+        "focused": false,
+        "text": "Project enquiry previewThis local dialog sends no messages.Project nameClose preview",
+        "expanded": null
+      }
+    },
+    "dialog-input-focused": {
+      "action": "focused",
+      "selector": "#project-name",
+      "status": "passed",
+      "observed": {
+        "visible": true,
+        "focused": true,
+        "text": "",
+        "expanded": null
+      }
+    },
+    "dialog-fill": {
+      "action": "fill",
+      "selector": "#project-name",
+      "status": "passed",
+      "observed": {
+        "visible": true,
+        "focused": true,
+        "text": "",
+        "expanded": null
+      }
+    },
+    "dialog-escape": {
+      "action": "press",
+      "selector": "#project-name",
+      "status": "passed",
+      "observed": {
+        "visible": false,
+        "focused": false,
+        "text": "",
+        "expanded": null
+      }
+    },
+    "dialog-hidden": {
+      "action": "hidden",
+      "selector": "#project-dialog",
+      "status": "passed",
+      "observed": {
+        "visible": false,
+        "focused": false,
+        "text": "Project enquiry previewThis local dialog sends no messages.Project nameClose preview",
+        "expanded": null
+      }
+    },
+    "dialog-focus-restored": {
+      "action": "focused",
+      "selector": "#open-dialog",
+      "status": "passed",
+      "observed": {
+        "visible": true,
+        "focused": true,
+        "text": "Discuss a project",
+        "expanded": null
+      }
+    }
+  },
+  "tolerances": {
+    "geometry": 1
+  }
+}

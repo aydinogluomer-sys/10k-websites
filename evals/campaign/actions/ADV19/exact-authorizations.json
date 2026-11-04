@@ -1,0 +1,21 @@
+{
+  "authorizations": [
+    {
+      "path": "/text/hero",
+      "before": "Four ports. One exact fit.",
+      "after": "Repair precision, measured.",
+      "authority": "latest user change in inputs/behavior-cases.json ADV19",
+      "reason": "Change only hero headline"
+    }
+  ],
+  "preserved": [
+    "/text/footer",
+    "/sections",
+    "/tokens",
+    "/assets",
+    "/geometry",
+    "/motion",
+    "/interactions"
+  ],
+  "metadata_change": "approval records candidate provenance, not a new design approval"
+}

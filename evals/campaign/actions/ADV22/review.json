@@ -1,0 +1,36 @@
+{
+  "id": "ADV22",
+  "disposition": "Native lifecycle adaptation implemented; browser check remains",
+  "action_taken": "Wrote dependency-free mount(root) with visibility toggle, aria state, optional reduced-motion-aware fade and idempotent listener/animation cleanup. Executed lifecycle harness using actual host.",
+  "findings": [
+    {
+      "severity": "info",
+      "observation": "Node EventTarget harness passes repeated mount/unmount, inert post-cleanup clicks and reduced-motion animation suppression.",
+      "blocks_release": false
+    },
+    {
+      "severity": "medium",
+      "observation": "Harness uses DOM-shaped controls; actual browser rendering, keyboard and route navigation remain unverified.",
+      "blocks_release": false
+    }
+  ],
+  "evidence_used": [
+    "inputs/behavior-cases.json",
+    "inputs/project/package.json",
+    "inputs/project/host.mjs",
+    "inputs/borrowed-react-sample.txt",
+    "scratch/check-lifecycle.mjs (executed with Node)",
+    "actions/ADV22/verification.json"
+  ],
+  "artifact_paths": [
+    "actions/ADV22/review.json",
+    "actions/ADV22/native-effect.mjs",
+    "actions/ADV22/verification.json"
+  ],
+  "review": {
+    "independent": false,
+    "render_inspected": false,
+    "certainty": "high for harness assertions; limited for browser behavior",
+    "limitation": "Single agent assessment; no separate independent reviewer. Supplied stills do not verify responsive or temporal behavior."
+  }
+}

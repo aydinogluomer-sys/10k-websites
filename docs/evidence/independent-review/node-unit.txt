@@ -1,0 +1,31 @@
+✔ ledger separates approval, reservations, real charge and confirmed refund (17.685ms)
+✔ retries consume separate allowance; unexpected costs remain visible and block further reservations (1.4557ms)
+✔ ledger rejects fractional/negative units, duplicate references and releases after settlement (0.8483ms)
+✔ quote overruns are exposed and stop submissions even inside the total allowance (0.838ms)
+✔ mock capabilities are copied; unsupported operations never silently downgrade (2.1039ms)
+✔ mock jobs progress queued/running/succeeded and return honest metadata-only fixtures (1.9716ms)
+✔ idempotency deduplicates reordered equivalent requests and rejects conflicting retries (1.732ms)
+✔ rate limit requires explicit retry; failed and cancelled jobs preserve actual mock charges (1.2609ms)
+✔ asset constraints reject malformed ratios, unadvertised resolution and unsupported duration (1.4772ms)
+✔ malformed fixture plans and overflow cannot leave partially mutated state (1.1906ms)
+✔ aspect ratios cannot create zero, infinite or out-of-bound mock dimensions (3.0735ms)
+✔ camera metadata must be finite JSON and cannot collide with null idempotency (5.0498ms)
+✔ rapid and reverse progress coalesce; only one seek remains in flight (8.6962ms)
+✔ typography follows presented mediaTime, never pending scroll or seeked time (1.9429ms)
+✔ requestVideoFrameCallback fallback labels its weaker media-time evidence (0.8906ms)
+✔ reduced motion presents static fallback; changing preference restores latest target (1.204ms)
+✔ timeout and media errors retain accessible static alternative and stop work (1.094ms)
+✔ asset replacement invalidates obsolete callbacks; new metadata can restart (0.87ms)
+✔ scroll, resize and orientation events recalculate progress without changing typography early (1.2593ms)
+✔ dispose is idempotent, cancels callbacks/timers and removes event listeners (0.6239ms)
+✔ progress is clamped and invalid input rejected (1.1721ms)
+✔ numeric timeline is deterministic under reverse and arbitrary time jumps (1.2856ms)
+✔ extreme finite channels and time spans remain finite and interpolate correctly (0.4871ms)
+ℹ tests 23
+ℹ suites 0
+ℹ pass 23
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 307.1108

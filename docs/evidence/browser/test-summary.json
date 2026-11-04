@@ -1,0 +1,112 @@
+{
+  "schema_version": 1,
+  "status": "passed",
+  "created_at": "2026-10-26T05:56:41.381Z",
+  "source_sha256": {
+    "../../scripts/browser_check.mjs": "c3ee637859a34457471b87dc05d309992a3047ba588543a15aa731359205b97d",
+    "run-tests.mjs": "c51cac60c1915f777019b626cfc9241997e049917e8c1999c6efe06635d54d21",
+    "index.html": "2bda7c83f73778b9c500c3a81f7f5e976126c923753b88c5623f74022ccc757c",
+    "recipe.json": "2221cfd4a1107bfe7e2a5dd1d5f21220b9d82397f2dddb8fd808f8bdefc3f79b",
+    "plate.svg": "585177cbe9fe5ee6dd59e9e07b799433cd1513a1ef7477d3e575e37ccefbc21d"
+  },
+  "results": [
+    {
+      "name": "argument and recipe negative paths",
+      "status": "passed",
+      "assertions": 3
+    },
+    {
+      "name": "accepted baseline overwrite refused",
+      "status": "passed",
+      "assertions": 2,
+      "note": "Synthetic approval marker only; no project baseline approved."
+    },
+    {
+      "name": "unavailable capability reports no pass",
+      "status": "passed",
+      "assertions": 3
+    },
+    {
+      "name": "industrial browser matrix",
+      "status": "passed",
+      "cases": 12,
+      "interaction_steps_per_case": 14,
+      "node": "v24.22.1",
+      "playwright": "1.62.1",
+      "browser": "156.0.8078.4"
+    },
+    {
+      "name": "product browser matrix",
+      "status": "passed",
+      "cases": 12,
+      "interaction_steps_per_case": 14,
+      "node": "v24.22.1",
+      "playwright": "1.62.1",
+      "browser": "156.0.8078.4"
+    },
+    {
+      "name": "dashboard browser matrix",
+      "status": "passed",
+      "cases": 12,
+      "interaction_steps_per_case": 14,
+      "node": "v24.22.1",
+      "playwright": "1.62.1",
+      "browser": "156.0.8078.4"
+    },
+    {
+      "name": "portfolio browser matrix",
+      "status": "passed",
+      "cases": 12,
+      "interaction_steps_per_case": 14,
+      "node": "v24.22.1",
+      "playwright": "1.62.1",
+      "browser": "156.0.8078.4"
+    },
+    {
+      "name": "injected error controls detected",
+      "status": "passed",
+      "cases": 12,
+      "expected_failures": [
+        "interaction",
+        "horizontal_overflow",
+        "broken_image",
+        "pageerrors",
+        "http_errors"
+      ],
+      "partial_response_identity": "206 retained as partial evidence; no full asset hash claimed"
+    },
+    {
+      "name": "existing-site scoped change and unrelated footer drift captured",
+      "status": "passed",
+      "cases": 24,
+      "changed": "text.headline",
+      "unauthorized_drift": "text.footer",
+      "note": "Approval-aware comparator is tested separately; candidate captures remain candidates."
+    },
+    {
+      "name": "typography changes remain design-domain differences",
+      "status": "passed",
+      "cases": 12,
+      "same_capture_fingerprint": true,
+      "changed": "tokens.type:headline; geometry.hero when flow changes",
+      "flow_changed_cases": 6,
+      "note": "Comparator must evaluate authorization; never report INCONCLUSIVE solely for CSS font-size edits."
+    },
+    {
+      "name": "below-fold lazy images stay explicitly unverified",
+      "status": "passed",
+      "cases": 12,
+      "health": "passed",
+      "image_verification": "partial",
+      "lazy_identity": "unverified_pending_image",
+      "completed_decode_errors": "still rejected by injected-failure controls"
+    }
+  ],
+  "total_browser_contexts": 108,
+  "limitations": [
+    "Synthetic fixtures only; no paid/live providers, physical devices, WCAG certification or field performance.",
+    "Four modes are local branded verification fixtures, not evidence of award-level creative output.",
+    "Static snapshots explicitly record temporal verification as not_run.",
+    "Unrequested below-fold lazy images remain unverified; health checks do not claim they decoded or have verified asset identity."
+  ]
+}

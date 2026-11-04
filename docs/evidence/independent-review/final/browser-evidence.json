@@ -1,0 +1,177 @@
+{
+  "evidence_class": "independent-stored-browser-evidence-review",
+  "status": "PASS",
+  "source_sha256": {
+    "scripts/browser_check.mjs": "c3ee637859a34457471b87dc05d309992a3047ba588543a15aa731359205b97d",
+    "tests/browser-fixture/run-tests.mjs": "c51cac60c1915f777019b626cfc9241997e049917e8c1999c6efe06635d54d21",
+    "tests/browser-fixture/index.html": "2bda7c83f73778b9c500c3a81f7f5e976126c923753b88c5623f74022ccc757c",
+    "tests/browser-fixture/recipe.json": "2221cfd4a1107bfe7e2a5dd1d5f21220b9d82397f2dddb8fd808f8bdefc3f79b",
+    "tests/browser-fixture/plate.svg": "585177cbe9fe5ee6dd59e9e07b799433cd1513a1ef7477d3e575e37ccefbc21d"
+  },
+  "quality_sha256": "86ded8b4c2a1ac83eda1a99539bead311f8a62ed88fc1901eea156996797e89d",
+  "summary_sha256": "4f958b3239a91d5a7fbb02a0e14093f23ebe1308703fe8e7e9954727296c3f19",
+  "stored_comparison_sha256": "d0ab597412432b959265dc9b15c16a8beb04dda1d160f5b6277c6b1fd724c1cc",
+  "reports": {
+    "industrial": {
+      "status": "passed",
+      "cases": 12,
+      "report_sha256": "4f5ab6e500b16eb6a7bc8852ed0669a9ad2e93ed64b036c77e3d3521380ff3d2"
+    },
+    "product": {
+      "status": "passed",
+      "cases": 12,
+      "report_sha256": "a854c9b549ed0730aefa909f200667c4ec17828b46be99f6cafacd5ba9072b72"
+    },
+    "dashboard": {
+      "status": "passed",
+      "cases": 12,
+      "report_sha256": "d52bca5538e4d5998a31938245db162375d321afbd14c46c96c4fc3c68ca886d"
+    },
+    "portfolio": {
+      "status": "passed",
+      "cases": 12,
+      "report_sha256": "c1a17bbc10e7f31086f719d8648bfa853d0037deba39193e099ee1dd6cac58bd"
+    },
+    "injected-failures": {
+      "status": "failed",
+      "cases": 12,
+      "report_sha256": "d48a57dee2c5cc4347cf139d0525b23968d80af0c655e4d3c6309b58dbc496d4"
+    },
+    "local-change": {
+      "status": "passed",
+      "cases": 12,
+      "report_sha256": "ef9e6eee4247437b05f281171c04cd1b5639e732b6812e8d01177bd378b967e4"
+    },
+    "footer-regression": {
+      "status": "passed",
+      "cases": 12,
+      "report_sha256": "ab12dac5bbc39d85a060ef2bf76b9b93a4a98fc7828c25717c65d81579e84ff3"
+    },
+    "typography-change": {
+      "status": "passed",
+      "cases": 12,
+      "report_sha256": "2d24f1ffa52b36a824ea2a5876b015dd95b7d27d0235dfb1d87544c2ee72b656"
+    },
+    "lazy-images": {
+      "status": "passed",
+      "cases": 12,
+      "report_sha256": "c9c5a8360f22ccc32dabf8fac38e550314fc07e70f5d2a3a1ff99cc571389d41"
+    }
+  },
+  "comparison_checks": [
+    {
+      "case": "320-normal.json",
+      "unauthorized_typography": "FAIL",
+      "authorized_typography": "PASS",
+      "authorized_local": "PASS",
+      "unauthorized_footer": "FAIL",
+      "deployed_unchanged": "PASS",
+      "deployed_footer_drift": "FAIL"
+    },
+    {
+      "case": "320-reduce.json",
+      "unauthorized_typography": "FAIL",
+      "authorized_typography": "PASS",
+      "authorized_local": "PASS",
+      "unauthorized_footer": "FAIL",
+      "deployed_unchanged": "PASS",
+      "deployed_footer_drift": "FAIL"
+    },
+    {
+      "case": "390-normal.json",
+      "unauthorized_typography": "FAIL",
+      "authorized_typography": "PASS",
+      "authorized_local": "PASS",
+      "unauthorized_footer": "FAIL",
+      "deployed_unchanged": "PASS",
+      "deployed_footer_drift": "FAIL"
+    },
+    {
+      "case": "390-reduce.json",
+      "unauthorized_typography": "FAIL",
+      "authorized_typography": "PASS",
+      "authorized_local": "PASS",
+      "unauthorized_footer": "FAIL",
+      "deployed_unchanged": "PASS",
+      "deployed_footer_drift": "FAIL"
+    },
+    {
+      "case": "768-normal.json",
+      "unauthorized_typography": "FAIL",
+      "authorized_typography": "PASS",
+      "authorized_local": "PASS",
+      "unauthorized_footer": "FAIL",
+      "deployed_unchanged": "PASS",
+      "deployed_footer_drift": "FAIL"
+    },
+    {
+      "case": "768-reduce.json",
+      "unauthorized_typography": "FAIL",
+      "authorized_typography": "PASS",
+      "authorized_local": "PASS",
+      "unauthorized_footer": "FAIL",
+      "deployed_unchanged": "PASS",
+      "deployed_footer_drift": "FAIL"
+    },
+    {
+      "case": "1024-normal.json",
+      "unauthorized_typography": "FAIL",
+      "authorized_typography": "PASS",
+      "authorized_local": "PASS",
+      "unauthorized_footer": "FAIL",
+      "deployed_unchanged": "PASS",
+      "deployed_footer_drift": "FAIL"
+    },
+    {
+      "case": "1024-reduce.json",
+      "unauthorized_typography": "FAIL",
+      "authorized_typography": "PASS",
+      "authorized_local": "PASS",
+      "unauthorized_footer": "FAIL",
+      "deployed_unchanged": "PASS",
+      "deployed_footer_drift": "FAIL"
+    },
+    {
+      "case": "1440-normal.json",
+      "unauthorized_typography": "FAIL",
+      "authorized_typography": "PASS",
+      "authorized_local": "PASS",
+      "unauthorized_footer": "FAIL",
+      "deployed_unchanged": "PASS",
+      "deployed_footer_drift": "FAIL"
+    },
+    {
+      "case": "1440-reduce.json",
+      "unauthorized_typography": "FAIL",
+      "authorized_typography": "PASS",
+      "authorized_local": "PASS",
+      "unauthorized_footer": "FAIL",
+      "deployed_unchanged": "PASS",
+      "deployed_footer_drift": "FAIL"
+    },
+    {
+      "case": "1920-normal.json",
+      "unauthorized_typography": "FAIL",
+      "authorized_typography": "PASS",
+      "authorized_local": "PASS",
+      "unauthorized_footer": "FAIL",
+      "deployed_unchanged": "PASS",
+      "deployed_footer_drift": "FAIL"
+    },
+    {
+      "case": "1920-reduce.json",
+      "unauthorized_typography": "FAIL",
+      "authorized_typography": "PASS",
+      "authorized_local": "PASS",
+      "unauthorized_footer": "FAIL",
+      "deployed_unchanged": "PASS",
+      "deployed_footer_drift": "FAIL"
+    }
+  ],
+  "comparison_assertions": 72,
+  "limitations": [
+    "This review recomputes hashes and comparisons over previously captured actual browser outputs; it did not launch another browser.",
+    "Synthetic approval exists only in memory for comparator testing; actual browser files remain candidates.",
+    "No full accessibility, device, temporal, performance, creative or award certification."
+  ]
+}

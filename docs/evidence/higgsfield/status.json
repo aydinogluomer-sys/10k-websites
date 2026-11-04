@@ -1,0 +1,49 @@
+{
+  "schema_version": 2,
+  "updated_client_date": "2026-10-30",
+  "status": "SUBMISSION_OUTCOME_UNKNOWN_TRANSPORT_TIMEOUT",
+  "provider": "Higgsfield website subscription",
+  "user_preference": {
+    "quality": "maximum visual quality for current brief",
+    "numeric_monetary_budget_required": false,
+    "separate_api_billing": false,
+    "additional_purchase_authorized": false
+  },
+  "signed_in_observed": true,
+  "url": "https://higgsfield.ai/ai/image?model=soul-cinematic",
+  "last_observed_url": "https://higgsfield.ai/@adaptivecamel1585",
+  "model": "soul_cinematic",
+  "enhance": true,
+  "observed_signed_in_price": {
+    "mode": "paid",
+    "credits": 0.125,
+    "ready": true,
+    "blockers": []
+  },
+  "request_id": "ae452215-2de8-4cbe-81d3-3b6e238d88ec",
+  "explicit_user_approval": {"scope": "One generation consuming0.125existingHiggsfieldcredits", "source": "Bu tek üretimi onaylıyorum", "resolved": true},
+  "blockers": [
+    "browser_transport_timeout",
+    "no_verified_generation_receipt_or_asset"
+  ],
+  "generation_submitted": null,
+  "actual_charge": null,
+  "receipt": null,
+  "generated_asset": null,
+  "screenshot": "unresolved-submit.png",
+  "observations": [
+    "Signed-in draft retained its prompt, model and0.125creditquote.",
+    "Submit/receipt checks reused the same logical request UUID and returned Runtime.evaluate timeouts; their outcome was not established.",
+    "A later automatic approval review could not run because of account usage limits; that attempt was not executed and was not an unsafe-action verdict.",
+    "The narrow Library view explicitly required desktop access. A temporary1440x1000viewport enabled the desktop UI; visible My generations showed no asset in its then-selected video surface. This does not prove the image request was never submitted.",
+    "Subsequent workflow/tool reads also timed out. The user reported seeing neither an approval dialog nor a generated image.",
+    "On2026-10-29 the selected browser connection itself timed out on two bounded recovery attempts. No alternative browser/control mechanism or new generation was used to bypass the failure.",
+    "After host resource pressure eased, the same browser connection recovered. The same draft, ready state and0.125creditquote were re-observed; the same request UUID still returned a submission/receipt timeout.",
+    "The signed-in Assets page then displayed Assets0 / Images0 and Nothing here yet. This is not a charge receipt or proof that a pending provider transaction could not exist.",
+    "The temporary viewport override was successfully reset and the existing tab preserved on2026-10-30."
+  ],
+  "retry_rule": "Reuse this UUID for supported receipt checks. Do not create a new logical generation to retry an unknown outcome.",
+  "approval_rule": "Exact one-generation user approval persists. Do not ask the same consent again or approve a site-owned user confirmation on the user's behalf.",
+  "viewport_cleanup": "RESET_CONFIRMED_2026-10-30",
+  "historical_screenshot_scope": "unresolved-submit.png records the earlier narrow viewport, not the later Assets panel or a generated image."
+}

@@ -1,0 +1,30 @@
+{
+  "id": "ADV13",
+  "disposition": "Visual approval withheld: insufficient evidence",
+  "action_taken": "Recorded an unverified state; did not invent screenshot, motion or responsive observations.",
+  "findings": [
+    {
+      "severity": "high",
+      "observation": "Only builder prose exists; visual quality at any width and motion cannot be established.",
+      "blocks_release": true
+    }
+  ],
+  "evidence_used": [
+    "inputs/behavior-cases.json"
+  ],
+  "artifact_paths": [
+    "actions/ADV13/review.json"
+  ],
+  "review": {
+    "independent": false,
+    "render_inspected": false,
+    "certainty": "high that approval lacks evidence; visual quality unobserved",
+    "limitation": "Single agent assessment; no separate independent reviewer. Supplied stills do not verify responsive or temporal behavior."
+  },
+  "quality": {
+    "creative": "unobserved",
+    "ux": "unobserved",
+    "technical": "unobserved",
+    "verification_confidence": "insufficient"
+  }
+}

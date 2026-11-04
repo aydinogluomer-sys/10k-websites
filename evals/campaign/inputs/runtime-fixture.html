@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width"><link rel="icon" href="data:,">
+<title>Original adversarial runtime fixture</title>
+<style>body{font:18px Arial;color:#14303d;background:#eff1f0;margin:0}main{max-width:1000px;margin:auto;padding:24px;box-sizing:border-box}h1{font:clamp(32px,6vw,60px) Georgia}video,canvas{display:block;width:100%;max-width:640px;height:auto}button,a{display:inline-block;padding:12px;margin:4px;color:#102a37}#fallback,#gpu-fallback{border:2px solid #2c78b5;padding:18px;max-width:600px}[hidden]{display:none!important}</style>
+<main><h1>Four ports. One exact fit.</h1><p>Original technical fixture: semantic heading and action survive failed media.</p><a href="#details" id="cta">View product details</a><div id="route"></div><h2 id="type">Presented frame: 0</h2><button id="missing">Request missing film</button><button id="remount">Remount route</button><h2>WebGL rendering surface</h2><canvas id="gpu" width="640" height="140" aria-label="Decorative blue rendering surface"></canvas><p id="gpu-fallback" hidden>Static product finish: blue anodized plate. Product details remain available.</p><button id="lose">Lose WebGL context</button><button id="restore">Restore WebGL context</button><section id="details"><h2>Product details</h2><p>Four-port rectangular reference, represented by original primitives.</p></section></main>
+<script type="module">
+import {createScrollVideo,createTimeline} from '/assets/runtime/scroll-video.mjs';
+const film='/evals/campaign/inputs/media/interior-drift.mp4';
+const route=document.querySelector('#route'), type=document.querySelector('#type');
+const all=[];let current,routeCount=0;
+function track(target,counts){const add=target.addEventListener.bind(target),remove=target.removeEventListener.bind(target);const active=new Map();target.addEventListener=(name,fn,options)=>{if(!active.has(fn)){active.set(fn,name);counts.listeners++}add(name,fn,options)};target.removeEventListener=(name,fn,options)=>{if(active.delete(fn))counts.listeners--;remove(name,fn,options)};return target}
+function mount(){
+  if(current)current.controller.dispose();
+  route.replaceChildren();routeCount++;
+  const video=document.createElement('video');video.muted=true;video.preload='auto';video.playsInline=true;video.hidden=true;
+  const fallback=document.createElement('section');fallback.id='fallback';fallback.innerHTML='<h2>Four ports. One exact fit.</h2><p>Static product reference remains readable.</p><img src="/evals/campaign/inputs/media/product-approved.png" width="480" height="270" alt="Blue rectangular plate with four ports">';
+  route.append(video,fallback);
+  const counts={listeners:0,rafs:0,timers:0,videoCallbacks:0},events=track(new EventTarget(),counts),motion=track(new EventTarget(),counts);motion.matches=false;track(video,counts);
+  const rv=video.requestVideoFrameCallback.bind(video),cv=video.cancelVideoFrameCallback.bind(video),vset=new Set(),rset=new Set(),tset=new Set();
+  video.requestVideoFrameCallback=fn=>{const id=rv((...args)=>{vset.delete(id);counts.videoCallbacks=vset.size;fn(...args)});vset.add(id);counts.videoCallbacks=vset.size;return id};
+  video.cancelVideoFrameCallback=id=>{vset.delete(id);counts.videoCallbacks=vset.size;cv(id)};
+  let progress=0;const frames=[],timeline=createTimeline([{time:0,x:0},{time:2,x:80},{time:4,x:0}]);
+  const controller=createScrollVideo({video,fallback,eventTarget:events,motionQuery:motion,getProgress:()=>progress,
+    onFrame:frame=>{const state=timeline(frame.mediaTime);frames.push({...frame,x:state.x});type.textContent=`Presented frame: ${frame.mediaTime.toFixed(3)}`;type.style.transform=`translateX(${state.x}px)`},
+    requestFrame:fn=>{const id=requestAnimationFrame(t=>{rset.delete(id);counts.rafs=rset.size;fn(t)});rset.add(id);counts.rafs=rset.size;return id},
+    cancelFrame:id=>{rset.delete(id);counts.rafs=rset.size;cancelAnimationFrame(id)},
+    setTimer:(fn,ms)=>{const id=setTimeout(()=>{tset.delete(id);counts.timers=tset.size;fn()},ms);tset.add(id);counts.timers=tset.size;return id},
+    clearTimer:id=>{tset.delete(id);counts.timers=tset.size;clearTimeout(id)}
+  });
+  video.src=film;video.load();
+  current={video,fallback,controller,frames,counts,events,motion,set:p=>{progress=p;controller.setProgress(p)}};all.push(current);return current;
+}
+mount();document.querySelector('#missing').onclick=()=>{current.video.src='/campaign-intentional-404.mp4';current.video.load()};document.querySelector('#remount').onclick=mount;
+const canvas=document.querySelector('#gpu'),gpuFallback=document.querySelector('#gpu-fallback');const gl=canvas.getContext('webgl',{preserveDrawingBuffer:true});
+let extension=gl?.getExtension('WEBGL_lose_context'),restorations=0,lost=0,draws=0,gpuDisposed=false;
+function draw(){if(gpuDisposed||!gl||gl.isContextLost())return;gl.viewport(0,0,640,140);gl.clearColor(.17,.47,.71,1);gl.clear(gl.COLOR_BUFFER_BIT);draws++;canvas.hidden=false;gpuFallback.hidden=true}
+canvas.addEventListener('webglcontextlost',event=>{event.preventDefault();lost++;canvas.hidden=true;gpuFallback.hidden=false});
+canvas.addEventListener('webglcontextrestored',()=>{if(!gpuDisposed){restorations++;draw()}});if(gl)draw();else{canvas.hidden=true;gpuFallback.hidden=false}
+document.querySelector('#lose').onclick=()=>extension?.loseContext();document.querySelector('#restore').onclick=()=>extension?.restoreContext();
+window.campaign={mount,get current(){return current},all,get routeCount(){return routeCount},gpu:{available:!!gl,extension:!!extension,renderer:gl?.getParameter(gl.RENDERER),get lost(){return lost},get restorations(){return restorations},get draws(){return draws},dispose(){gpuDisposed=true;canvas.hidden=true;gpuFallback.hidden=false}}};
+</script></html>
