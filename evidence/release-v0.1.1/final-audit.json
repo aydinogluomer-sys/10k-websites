@@ -1,0 +1,104 @@
+{
+  "schema_version": 1,
+  "reviewer": "/root/final_closure_audit",
+  "checked_at_utc": "2026-11-04T11:21:50.933446+00:00",
+  "scope": "LOCAL_OFFLINE_SKILL",
+  "status": "RELEASE_VERIFIED",
+  "release_verdict": "RELEASE_VERIFIED",
+  "pending": [],
+  "candidate_content_manifest_sha256": "2b9a4aa129758fe10ac48b7b6a28083d723a90e6e66b890c71e6494d2e541d27",
+  "candidate_content_files": 477,
+  "direct_check_report": {
+    "path": "independent-final-bindings.json",
+    "sha256": "ec5a89125afe337c8011c72adc3a15934daa67b2d4104cbd0722b986db1fdd58",
+    "assertions": 342,
+    "failures": []
+  },
+  "authority": "Original directive sections0–19, phases0–10, gatesA–J, narrowed by explicit standalone/optional co-use and subscription-only user overrides.",
+  "acceptance": {
+    "A": "15 inspected skill/source paths across13 owner/repository identities, pinned revisions/licensing, no bundled restricted engine.",
+    "B": "Standalone entrypoint/references/optional original tools. engineering-core does not need to exist for web-only operation; co-use feeds one existing process. Core19byte identities unchanged.",
+    "C": "Representative native activation24observed and3actual implementation-mode examples. Strict23/24 ambiguity disagreement and5/8negative body-loads remain visible; no perfect routing assertion.",
+    "D": "Controlled design/asset/approval contracts, known harmful mutations, exact authorization handoff and real-image visual review are evidenced. General artistic superiority is not accepted.",
+    "E": "Current offline provider contracts and frame/motion runtime tested;29unit cases and six-width Edge probe, with independent getter/prototype negative probe. Live provider and real-media semantic identity remain unverified.",
+    "F": "51Python tests,48scoped comparisons,24independent deployed-baseline checks and PNG/source bindings accepted. This is bounded fixture regression proof.",
+    "G": "Automated viewport/motion/overflow/focus and contrast mechanisms accepted within actual test scopes; manual WCAG/Safari/physical devices/field CWV are explicitly unverified.",
+    "H": "Read-only audit of scoped exact spend approval and unknown same-ID outcome; no new generation/API/purchase/publication. Core unchanged and original engine not redistributed. Unknown charge is not asserted as zero.",
+    "I": "Independent mechanism/fresh-forward/co-use/formal/blind evidence accepted; final separate read-only auditor checked actual exact copied and archived bytes. No builder self-closure substituted.",
+    "J": "20cells/16artifacts/fourmissing with all20sealed before unblinding. Outcomes/findings equal frozen records; medians independently recomputed; no total winner/causal superiority. Historical snapshots remain distinct from later hardening."
+  },
+  "phase_mapping": {
+    "0": "Research/provenance/source-state and no unrelated modification evidence retained",
+    "1": "Source matrix/licenses/selection records",
+    "2": "Standalone architecture/contracts/routing and optional co-use override",
+    "3": "Brief/storyboard/design-system/anti-generic guides with contracts/actual-image independent trial",
+    "4": "Offline provider/motion code plus bounded negative/browser evidence; no live success",
+    "5": "Asset/dependency/snapshot/PNG regression mechanisms and tested mutations",
+    "6": "Browser tools/scoped automated evidence plus independent review contracts",
+    "7": "Three actual core mode co-use examples/independent keys; unchanged core",
+    "8": "Original23PASS/1FAIL/1INCONCLUSIVE unchanged,19retained+4runtime reruns+2fresh graded cases, native24",
+    "9": "Completed descriptive blind pilot; all failed/missing/partial comparisons retained",
+    "10": "PHASE_VERIFIED for local offline release candidate: current source tests/docs, exact backed-up install, CRC/SHA ZIP identity and fresh independent342-check acceptance. Live-provider result is excluded and remains unverified."
+  },
+  "findings": [
+    {
+      "id": "FC01",
+      "severity": "P3",
+      "status": "VERIFIED_FIXED",
+      "file": "docs/gap-register.md",
+      "observation": "Stale UP12 said benchmark remained open; corrected to completed pilot with explicit limits."
+    },
+    {
+      "id": "FC02",
+      "severity": "P3",
+      "status": "VERIFIED_FIXED",
+      "files": [
+        "docs/gap-register.md",
+        "docs/final-report.md"
+      ],
+      "observation": "Spacing polish corrupted color/technical IDs; current #7b7b7b, R3F and review IDs restored. No code/test/eval changed."
+    }
+  ],
+  "unresolved_candidate_findings": [],
+  "oracle_correction": "Initial audit check counted full GitHub skill URLs as repositories; normalized owner/repository and preserved initial failure. Candidate data was not changed to satisfy it.",
+  "limits": [
+    "No new model, paid generation or broad browser run. Source hashes and actual retained executions were inspected.",
+    "Mechanism scope does not certify awards, all-device accessibility, live production integrations or comparative superiority.",
+    "Higgsfield receipt/charge/asset remains unknown and is not a mandatory offline completion gate under the original directive."
+  ],
+  "subject": {
+    "version": "0.1.1",
+    "files": 479,
+    "content_manifest_sha256": "2b9a4aa129758fe10ac48b7b6a28083d723a90e6e66b890c71e6494d2e541d27",
+    "full_inventory_sha256": "92c8230e3e2157e90e98f0610dca2e7bd551b447ff56fae6e646dfe9761944a7",
+    "archive_sha256": "049312ba047a2e256059705a1e12aee1307375922e726229f3dbe3153185010b",
+    "archive_bytes": 10520456
+  },
+  "immutable_receipts": {
+    "precopy-audit.json": "e6ab9944d611a8e665436c8ec30c9faaae79dadfef55d324f04b465f62dca612",
+    "post-copy-check.json": "09376ddca945dbc70dc5ebb9b483d0a77fd7a8c42336c59c40909aa8ddc24e67",
+    "metadata-check.json": "8a336b53353bb1db02858ec0e5c4c70c4a550d610485b199778cb9570639e87d",
+    "install.json": "7d974cb80cc7e8b55c935a16ba668356f4c38ff990dae04f06c3aac70c997588",
+    "package.json": "4b976d855370b54d2911773ba7179f82dd224a31188f0adf451b222bffd4cea4",
+    "independent-bindings.py": "18ba1d6aa46cbbce539627a0b9599c2b10b4a3b591348297367734c6390337ec"
+  },
+  "post_copy_acceptance": {
+    "source_equals_installed_equals_zip": true,
+    "zip_crc_and_sha256": "PASS",
+    "source_metadata_identity_and_file_manifest": "PASS",
+    "old_installation_backup_equals_historical_414_file_zip": true,
+    "engineering_core_files_checked": 19,
+    "engineering_core_unchanged": true,
+    "benchmark_payload_files_checked": 867,
+    "native_payload_files_checked": 1139,
+    "local_phase10_independent_key": "ACCEPTED_FOR_EXACT_CONTENT_AND_ARCHIVE"
+  },
+  "completion_record_order": "This immutable audit accepts the actual package/install receipts and exact current inventory. The orchestrator may create the adjacent final completion receipt afterward and bind this audit hash; no circular self-hash is required.",
+  "scope_exclusions": {
+    "live_higgsfield": "NOT_VERIFIED; same authorized request outcome, receipt, charge and asset remain unknown.",
+    "manual_full_wcag_physical_device_safari_field_performance": "NOT_VERIFIED; project-specific validation remains.",
+    "production_framework_gpu_provider_integration": "NOT_VERIFIED beyond tested offline fixtures.",
+    "artistic_superiority_external_awards_or_general_winner": "NOT_ESTABLISHED by this pilot.",
+    "publication_deployment": "NOT_PERFORMED and not authorized by this local acceptance."
+  }
+}

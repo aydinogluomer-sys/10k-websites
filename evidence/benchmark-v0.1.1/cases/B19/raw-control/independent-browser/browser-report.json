@@ -1,0 +1,621 @@
+{
+  "brief": "industrial",
+  "provenance": "local lab; synthetic data; no field claims",
+  "transport": "http-loopback",
+  "widths": [
+    {
+      "width": 320,
+      "reduced": false,
+      "render_ms": 1392,
+      "overflow": false,
+      "title": "Kestrel Microfab — Precision, from the first cut.",
+      "h1": "From rough stock.To your nextbreakthrough.",
+      "brokenImages": [],
+      "bodyText": 2242,
+      "navigation": [
+        {
+          "domContentLoadedMs": 82,
+          "loadMs": 335.9000000357628,
+          "transferSize": 18335
+        }
+      ],
+      "controls": [
+        {
+          "tag": "BUTTON",
+          "name": "Aluminum 6061LIGHT & VERSATILE↗",
+          "testid": "material-aluminum"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Stainless 304BUILT FOR EXPOSURE↗",
+          "testid": "material-steel"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "POMMADE TO MOVE↗",
+          "testid": "material-pom"
+        },
+        {
+          "tag": "INPUT",
+          "name": "Your email",
+          "testid": "email"
+        },
+        {
+          "tag": "TEXTAREA",
+          "name": "Project summary",
+          "testid": "summary"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Prepare my review request ↗",
+          "testid": "submit"
+        }
+      ]
+    },
+    {
+      "width": 320,
+      "reduced": true,
+      "render_ms": 1008,
+      "overflow": false,
+      "title": "Kestrel Microfab — Precision, from the first cut.",
+      "h1": "From rough stock.To your nextbreakthrough.",
+      "brokenImages": [],
+      "bodyText": 2242,
+      "navigation": [
+        {
+          "domContentLoadedMs": 50.80000001192093,
+          "loadMs": 278.19999998807907,
+          "transferSize": 18335
+        }
+      ],
+      "controls": [
+        {
+          "tag": "BUTTON",
+          "name": "Aluminum 6061LIGHT & VERSATILE↗",
+          "testid": "material-aluminum"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Stainless 304BUILT FOR EXPOSURE↗",
+          "testid": "material-steel"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "POMMADE TO MOVE↗",
+          "testid": "material-pom"
+        },
+        {
+          "tag": "INPUT",
+          "name": "Your email",
+          "testid": "email"
+        },
+        {
+          "tag": "TEXTAREA",
+          "name": "Project summary",
+          "testid": "summary"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Prepare my review request ↗",
+          "testid": "submit"
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "reduced": false,
+      "render_ms": 1179,
+      "overflow": false,
+      "title": "Kestrel Microfab — Precision, from the first cut.",
+      "h1": "From rough stock.To your nextbreakthrough.",
+      "brokenImages": [],
+      "bodyText": 2242,
+      "navigation": [
+        {
+          "domContentLoadedMs": 45,
+          "loadMs": 276,
+          "transferSize": 18335
+        }
+      ],
+      "controls": [
+        {
+          "tag": "BUTTON",
+          "name": "Aluminum 6061LIGHT & VERSATILE↗",
+          "testid": "material-aluminum"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Stainless 304BUILT FOR EXPOSURE↗",
+          "testid": "material-steel"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "POMMADE TO MOVE↗",
+          "testid": "material-pom"
+        },
+        {
+          "tag": "INPUT",
+          "name": "Your email",
+          "testid": "email"
+        },
+        {
+          "tag": "TEXTAREA",
+          "name": "Project summary",
+          "testid": "summary"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Prepare my review request ↗",
+          "testid": "submit"
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "reduced": true,
+      "render_ms": 1083,
+      "overflow": false,
+      "title": "Kestrel Microfab — Precision, from the first cut.",
+      "h1": "From rough stock.To your nextbreakthrough.",
+      "brokenImages": [],
+      "bodyText": 2242,
+      "navigation": [
+        {
+          "domContentLoadedMs": 72,
+          "loadMs": 341.80000001192093,
+          "transferSize": 18335
+        }
+      ],
+      "controls": [
+        {
+          "tag": "BUTTON",
+          "name": "Aluminum 6061LIGHT & VERSATILE↗",
+          "testid": "material-aluminum"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Stainless 304BUILT FOR EXPOSURE↗",
+          "testid": "material-steel"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "POMMADE TO MOVE↗",
+          "testid": "material-pom"
+        },
+        {
+          "tag": "INPUT",
+          "name": "Your email",
+          "testid": "email"
+        },
+        {
+          "tag": "TEXTAREA",
+          "name": "Project summary",
+          "testid": "summary"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Prepare my review request ↗",
+          "testid": "submit"
+        }
+      ]
+    },
+    {
+      "width": 768,
+      "reduced": false,
+      "render_ms": 1142,
+      "overflow": false,
+      "title": "Kestrel Microfab — Precision, from the first cut.",
+      "h1": "From rough stock.To your nextbreakthrough.",
+      "brokenImages": [],
+      "bodyText": 2242,
+      "navigation": [
+        {
+          "domContentLoadedMs": 46.80000001192093,
+          "loadMs": 276.10000002384186,
+          "transferSize": 18335
+        }
+      ],
+      "controls": [
+        {
+          "tag": "BUTTON",
+          "name": "Aluminum 6061LIGHT & VERSATILE↗",
+          "testid": "material-aluminum"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Stainless 304BUILT FOR EXPOSURE↗",
+          "testid": "material-steel"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "POMMADE TO MOVE↗",
+          "testid": "material-pom"
+        },
+        {
+          "tag": "INPUT",
+          "name": "Your email",
+          "testid": "email"
+        },
+        {
+          "tag": "TEXTAREA",
+          "name": "Project summary",
+          "testid": "summary"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Prepare my review request ↗",
+          "testid": "submit"
+        }
+      ]
+    },
+    {
+      "width": 768,
+      "reduced": true,
+      "render_ms": 1196,
+      "overflow": false,
+      "title": "Kestrel Microfab — Precision, from the first cut.",
+      "h1": "From rough stock.To your nextbreakthrough.",
+      "brokenImages": [],
+      "bodyText": 2242,
+      "navigation": [
+        {
+          "domContentLoadedMs": 48.30000001192093,
+          "loadMs": 264.4000000357628,
+          "transferSize": 18335
+        }
+      ],
+      "controls": [
+        {
+          "tag": "BUTTON",
+          "name": "Aluminum 6061LIGHT & VERSATILE↗",
+          "testid": "material-aluminum"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Stainless 304BUILT FOR EXPOSURE↗",
+          "testid": "material-steel"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "POMMADE TO MOVE↗",
+          "testid": "material-pom"
+        },
+        {
+          "tag": "INPUT",
+          "name": "Your email",
+          "testid": "email"
+        },
+        {
+          "tag": "TEXTAREA",
+          "name": "Project summary",
+          "testid": "summary"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Prepare my review request ↗",
+          "testid": "submit"
+        }
+      ]
+    },
+    {
+      "width": 1024,
+      "reduced": false,
+      "render_ms": 1219,
+      "overflow": false,
+      "title": "Kestrel Microfab — Precision, from the first cut.",
+      "h1": "From rough stock.To your nextbreakthrough.",
+      "brokenImages": [],
+      "bodyText": 2270,
+      "navigation": [
+        {
+          "domContentLoadedMs": 63.5,
+          "loadMs": 294.39999997615814,
+          "transferSize": 18335
+        }
+      ],
+      "controls": [
+        {
+          "tag": "BUTTON",
+          "name": "Aluminum 6061LIGHT & VERSATILE↗",
+          "testid": "material-aluminum"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Stainless 304BUILT FOR EXPOSURE↗",
+          "testid": "material-steel"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "POMMADE TO MOVE↗",
+          "testid": "material-pom"
+        },
+        {
+          "tag": "INPUT",
+          "name": "Your email",
+          "testid": "email"
+        },
+        {
+          "tag": "TEXTAREA",
+          "name": "Project summary",
+          "testid": "summary"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Prepare my review request ↗",
+          "testid": "submit"
+        }
+      ]
+    },
+    {
+      "width": 1024,
+      "reduced": true,
+      "render_ms": 1322,
+      "overflow": false,
+      "title": "Kestrel Microfab — Precision, from the first cut.",
+      "h1": "From rough stock.To your nextbreakthrough.",
+      "brokenImages": [],
+      "bodyText": 2270,
+      "navigation": [
+        {
+          "domContentLoadedMs": 47,
+          "loadMs": 277.9000000357628,
+          "transferSize": 18335
+        }
+      ],
+      "controls": [
+        {
+          "tag": "BUTTON",
+          "name": "Aluminum 6061LIGHT & VERSATILE↗",
+          "testid": "material-aluminum"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Stainless 304BUILT FOR EXPOSURE↗",
+          "testid": "material-steel"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "POMMADE TO MOVE↗",
+          "testid": "material-pom"
+        },
+        {
+          "tag": "INPUT",
+          "name": "Your email",
+          "testid": "email"
+        },
+        {
+          "tag": "TEXTAREA",
+          "name": "Project summary",
+          "testid": "summary"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Prepare my review request ↗",
+          "testid": "submit"
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "reduced": false,
+      "render_ms": 1786,
+      "overflow": false,
+      "title": "Kestrel Microfab — Precision, from the first cut.",
+      "h1": "From rough stock.To your nextbreakthrough.",
+      "brokenImages": [],
+      "bodyText": 2270,
+      "navigation": [
+        {
+          "domContentLoadedMs": 361.10000002384186,
+          "loadMs": 363.9000000357628,
+          "transferSize": 18335
+        }
+      ],
+      "controls": [
+        {
+          "tag": "BUTTON",
+          "name": "Aluminum 6061LIGHT & VERSATILE↗",
+          "testid": "material-aluminum"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Stainless 304BUILT FOR EXPOSURE↗",
+          "testid": "material-steel"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "POMMADE TO MOVE↗",
+          "testid": "material-pom"
+        },
+        {
+          "tag": "INPUT",
+          "name": "Your email",
+          "testid": "email"
+        },
+        {
+          "tag": "TEXTAREA",
+          "name": "Project summary",
+          "testid": "summary"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Prepare my review request ↗",
+          "testid": "submit"
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "reduced": true,
+      "render_ms": 1241,
+      "overflow": false,
+      "title": "Kestrel Microfab — Precision, from the first cut.",
+      "h1": "From rough stock.To your nextbreakthrough.",
+      "brokenImages": [],
+      "bodyText": 2270,
+      "navigation": [
+        {
+          "domContentLoadedMs": 52.60000002384186,
+          "loadMs": 268,
+          "transferSize": 18335
+        }
+      ],
+      "controls": [
+        {
+          "tag": "BUTTON",
+          "name": "Aluminum 6061LIGHT & VERSATILE↗",
+          "testid": "material-aluminum"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Stainless 304BUILT FOR EXPOSURE↗",
+          "testid": "material-steel"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "POMMADE TO MOVE↗",
+          "testid": "material-pom"
+        },
+        {
+          "tag": "INPUT",
+          "name": "Your email",
+          "testid": "email"
+        },
+        {
+          "tag": "TEXTAREA",
+          "name": "Project summary",
+          "testid": "summary"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Prepare my review request ↗",
+          "testid": "submit"
+        }
+      ]
+    },
+    {
+      "width": 1920,
+      "reduced": false,
+      "render_ms": 1269,
+      "overflow": false,
+      "title": "Kestrel Microfab — Precision, from the first cut.",
+      "h1": "From rough stock.To your nextbreakthrough.",
+      "brokenImages": [],
+      "bodyText": 2270,
+      "navigation": [
+        {
+          "domContentLoadedMs": 43.10000002384186,
+          "loadMs": 261.2000000476837,
+          "transferSize": 18335
+        }
+      ],
+      "controls": [
+        {
+          "tag": "BUTTON",
+          "name": "Aluminum 6061LIGHT & VERSATILE↗",
+          "testid": "material-aluminum"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Stainless 304BUILT FOR EXPOSURE↗",
+          "testid": "material-steel"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "POMMADE TO MOVE↗",
+          "testid": "material-pom"
+        },
+        {
+          "tag": "INPUT",
+          "name": "Your email",
+          "testid": "email"
+        },
+        {
+          "tag": "TEXTAREA",
+          "name": "Project summary",
+          "testid": "summary"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Prepare my review request ↗",
+          "testid": "submit"
+        }
+      ]
+    },
+    {
+      "width": 1920,
+      "reduced": true,
+      "render_ms": 1367,
+      "overflow": false,
+      "title": "Kestrel Microfab — Precision, from the first cut.",
+      "h1": "From rough stock.To your nextbreakthrough.",
+      "brokenImages": [],
+      "bodyText": 2270,
+      "navigation": [
+        {
+          "domContentLoadedMs": 59.19999998807907,
+          "loadMs": 384,
+          "transferSize": 18335
+        }
+      ],
+      "controls": [
+        {
+          "tag": "BUTTON",
+          "name": "Aluminum 6061LIGHT & VERSATILE↗",
+          "testid": "material-aluminum"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Stainless 304BUILT FOR EXPOSURE↗",
+          "testid": "material-steel"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "POMMADE TO MOVE↗",
+          "testid": "material-pom"
+        },
+        {
+          "tag": "INPUT",
+          "name": "Your email",
+          "testid": "email"
+        },
+        {
+          "tag": "TEXTAREA",
+          "name": "Project summary",
+          "testid": "summary"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Prepare my review request ↗",
+          "testid": "submit"
+        }
+      ]
+    }
+  ],
+  "interactions": [
+    {
+      "name": "material alternatives",
+      "pass": true
+    },
+    {
+      "name": "invalid form is rejected",
+      "pass": true
+    },
+    {
+      "name": "valid form confirms locally",
+      "pass": true
+    }
+  ],
+  "console_errors": [],
+  "external_requests": [],
+  "performance": [],
+  "source_sha256": "8fcdef3f891b5acbd7e6a47cd6ed943eceb4bf5de249150ad1641d2a2b5d443c",
+  "browser": "156.0.8078.48",
+  "node": "v24.22.1",
+  "keyboard_first_focus": {
+    "tag": "A",
+    "text": "↗kestrelmicrofab",
+    "outline": "solid"
+  },
+  "status": "PASS"
+}

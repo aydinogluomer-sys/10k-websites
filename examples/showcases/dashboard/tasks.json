@@ -1,0 +1,6 @@
+[
+ {"id":"FD—1042","title":"Sevkiyat etiketlerini kontrol et","owner":"Deniz Kaya","priority":"Yüksek","due":"Bugün, 14.00","description":"Çıkış öncesinde dört paletin etiket kodlarını çalışma listesiyle karşılaştır.","completed":false},
+ {"id":"FD—1043","title":"Numune paketini hazırla","owner":"Ece Yılmaz","priority":"Yüksek","due":"Bugün, 16.30","description":"Konsept numune paketinin içerik listesini ve koruyucu ambalajını gözden geçir.","completed":false},
+ {"id":"FD—1044","title":"Haftalık stok notlarını güncelle","owner":"Deniz Kaya","priority":"Normal","due":"Yarın, 10.00","description":"Bu örnek çalışma alanındaki stok notlarını ekip özeti için düzenle.","completed":false},
+ {"id":"FD—1045","title":"Atölye yerleşimini gözden geçir","owner":"Arda Şen","priority":"Normal","due":"Yarın, 15.00","description":"Ortak çalışma alanındaki geçişleri ve malzeme yerleşimini bir sonraki toplantı için değerlendir.","completed":false}
+]

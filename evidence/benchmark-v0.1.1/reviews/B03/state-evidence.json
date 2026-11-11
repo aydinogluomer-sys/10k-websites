@@ -1,0 +1,80 @@
+{
+  "id": "B03",
+  "artifactHash": "f2b7252154e721b01fae6f6eb4bdee9fb9dc9004d154a9a97ca97d2f500e5188",
+  "checks": [
+    {
+      "name": "infrastructure",
+      "children": [
+        {
+          "text": "Infrastructure 8 minA wall that measures the riverFlood marks as neighborhood memory.Mara Ives",
+          "display": "block",
+          "visibleArea": 148028.7451171875
+        },
+        {
+          "text": "People 6 minThe last ferry before dawnOn deck for the crew’s quiet handover.Jon Bell",
+          "display": "none",
+          "visibleArea": 0
+        },
+        {
+          "text": "Ecology 10 minWhere rain waitsA detention garden, after the storm.Nia Sol",
+          "display": "none",
+          "visibleArea": 0
+        }
+      ]
+    },
+    {
+      "name": "people",
+      "children": [
+        {
+          "text": "Infrastructure 8 minA wall that measures the riverFlood marks as neighborhood memory.Mara Ives",
+          "display": "none",
+          "visibleArea": 0
+        },
+        {
+          "text": "People 6 minThe last ferry before dawnOn deck for the crew’s quiet handover.Jon Bell",
+          "display": "block",
+          "visibleArea": 148028.7451171875
+        },
+        {
+          "text": "Ecology 10 minWhere rain waitsA detention garden, after the storm.Nia Sol",
+          "display": "none",
+          "visibleArea": 0
+        }
+      ]
+    },
+    {
+      "name": "ecology",
+      "children": [
+        {
+          "text": "Infrastructure 8 minA wall that measures the riverFlood marks as neighborhood memory.Mara Ives",
+          "display": "none",
+          "visibleArea": 0
+        },
+        {
+          "text": "People 6 minThe last ferry before dawnOn deck for the crew’s quiet handover.Jon Bell",
+          "display": "none",
+          "visibleArea": 0
+        },
+        {
+          "text": "Ecology 10 minWhere rain waitsA detention garden, after the storm.Nia Sol",
+          "display": "block",
+          "visibleArea": 148028.7451171875
+        }
+      ]
+    }
+  ],
+  "screenshots": [
+    {
+      "file": "work/blind-review/B03/state-filter-infrastructure.png",
+      "sha256": "7fc7f55d7914ca665e5c48c69dada8934c7b9b6e792690e26b34d9931dd968ba"
+    },
+    {
+      "file": "work/blind-review/B03/state-filter-people.png",
+      "sha256": "0ccaf4b331070be8e0a12277148333e0d644e6a1cb7b7fbd6399da5c14fa4914"
+    },
+    {
+      "file": "work/blind-review/B03/state-filter-ecology.png",
+      "sha256": "e703255d7d2a88cd4fa554eb229ee680e798985b2f56206f52e9a2485c325fb2"
+    }
+  ]
+}

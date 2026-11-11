@@ -14,6 +14,8 @@ When numeric cost or credit accounting applies, separate approved limit, committ
 
 ## Asset registry
 
+For a live operation reconcile separate facts: current user scope, client request identity, provider-returned job ID, accepted/pending/failed status, retrieved output identity and actual credit/charge receipt. A reused client UUID alone does not prove provider idempotency. If supported receipt/status lookup is absent or fails, keep the outcome UNKNOWN and do not silently resubmit. Historical authorization never grants a new generation. The existing-authorized-media route needs source/rights, integrity, decode and derivative identities, not a fictional live charge.
+
 For each asset record ID, source/provider, model/version if available, creation date, prompt/reference hash, parent IDs, hash/path, rights status, aspect ratio, dimensions, settings, estimate/actual cost, quality and continuity states, approval state and downstream dependencies. Keep accepted masters; derive delivery variants. `quality.py assets` verifies local file hashes and metadata; it cannot verify copyright ownership, subject identity or hidden provider charges.
 
 Storyboard complex media before generation: initial/middle/final composition, actual event, camera trajectory, subject movement, depth/occlusion, typography anchors, readable holds, scroll duration, phone adaptation, reduced-motion and missing-media state. Produce a short pilot for uncertain camera/identity continuity before dependent expensive shots.

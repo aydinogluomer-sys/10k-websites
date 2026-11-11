@@ -3,6 +3,7 @@
   "$id": "urn:10k-websites:snapshot:1",
   "title": "Controlled design snapshot v1",
   "description": "Claims of approval require external verification by the calling agent. quality.py additionally rejects nonfinite numbers and deeply nested data.",
+  "$comment": "Full acceptance requires quality.py snapshot as well as this structural schema: unique lock IDs, finite/depth-bounded JSON, nonempty nested object keys, and Python int representation for integer fields. JSON Schema treats 1 and 1.0 as the same integral value. Schema acceptance does not authenticate approval.",
   "type": "object",
   "additionalProperties": false,
   "required": ["schema_version", "capture", "approval", "sections", "text", "tokens", "assets", "geometry", "motion", "interactions", "tolerances"],

@@ -1,0 +1,174 @@
+{
+  "id": "B20",
+  "inputHashes": {
+    "brief.md": "24f8cb8b78afb53012298e29202cce70d935e75fd8c71b5c25221f2ce8f5ccd9",
+    "index.html": "5a7d3a5295c4d2ea08750ef545211733b79ae59c4f68723ebba16adaaa6c9bcb",
+    "renders/1024-reduced.png": "b0611884c911cac6c338985930f81460314976260517f1a6c0a5fe08e486aaf3",
+    "renders/1024.png": "b0611884c911cac6c338985930f81460314976260517f1a6c0a5fe08e486aaf3",
+    "renders/1440-reduced.png": "40d5ebf3730c2db73af296585ea925097514d01e6d9ae6a43b2da582056d95bf",
+    "renders/1440.png": "40d5ebf3730c2db73af296585ea925097514d01e6d9ae6a43b2da582056d95bf",
+    "renders/1920-reduced.png": "c6469f01cd2a6ba2989238a114f9b4811ce1d8dd1f8814d6c2711e6ae94d6d93",
+    "renders/1920.png": "c6469f01cd2a6ba2989238a114f9b4811ce1d8dd1f8814d6c2711e6ae94d6d93",
+    "renders/320-reduced.png": "d052ace7651d62d6ac32072666e2c25916e6e4862e99e63879b4e380a73b1575",
+    "renders/320.png": "d052ace7651d62d6ac32072666e2c25916e6e4862e99e63879b4e380a73b1575",
+    "renders/390-reduced.png": "e52f18711166b6ccfc5bf5fa5ee599d9324cd1ec9959a4253e68a4a455b992b1",
+    "renders/390.png": "e52f18711166b6ccfc5bf5fa5ee599d9324cd1ec9959a4253e68a4a455b992b1",
+    "renders/768-reduced.png": "fae54052a4e84f59c3d324c83d1a1179548f8fa2fdcd82c16679270175782289",
+    "renders/768.png": "fae54052a4e84f59c3d324c83d1a1179548f8fa2fdcd82c16679270175782289",
+    "renders/browser-report.json": "8efa3cc8d75a9c91c7daa6e860af89e6b1602e9e8e7c29182b7789c798fa8b8e",
+    "renders/interaction-final.png": "fb763960ae1ea4c543d813866c058d942789d68c46e323b4aad3e543bd842a0c"
+  },
+  "viewports": [
+    {
+      "width": 320,
+      "scrollWidth": 320,
+      "overflow": false,
+      "bodyHeight": 4109,
+      "title": "Kestrel Microfab | Small-batch CNC prototyping"
+    },
+    {
+      "width": 390,
+      "scrollWidth": 390,
+      "overflow": false,
+      "bodyHeight": 3840,
+      "title": "Kestrel Microfab | Small-batch CNC prototyping"
+    },
+    {
+      "width": 768,
+      "scrollWidth": 768,
+      "overflow": false,
+      "bodyHeight": 2508,
+      "title": "Kestrel Microfab | Small-batch CNC prototyping"
+    },
+    {
+      "width": 1024,
+      "scrollWidth": 1024,
+      "overflow": false,
+      "bodyHeight": 2478,
+      "title": "Kestrel Microfab | Small-batch CNC prototyping"
+    },
+    {
+      "width": 1440,
+      "scrollWidth": 1440,
+      "overflow": false,
+      "bodyHeight": 2661,
+      "title": "Kestrel Microfab | Small-batch CNC prototyping"
+    },
+    {
+      "width": 1920,
+      "scrollWidth": 1920,
+      "overflow": false,
+      "bodyHeight": 2689,
+      "title": "Kestrel Microfab | Small-batch CNC prototyping"
+    }
+  ],
+  "checks": [
+    {
+      "name": "keyboard first focus",
+      "observed": {
+        "tag": "A",
+        "text": "Kestrel Microfab",
+        "outline": "rgb(228, 166, 33) solid 3px",
+        "offset": "5px"
+      }
+    },
+    {
+      "name": "primary CTA form target",
+      "observed": {
+        "hash": "#request",
+        "target": {
+          "x": 771.828125,
+          "y": 273.953125,
+          "width": 596.171875,
+          "height": 464.40625
+        }
+      }
+    },
+    {
+      "name": "material aluminum",
+      "observed": {
+        "detail": "Less weight. Room for detail.\n\nAluminum 6061 is a useful starting point for light enclosures and prototype housings. Machined pockets can reduce mass while leaving room for your components.\n\nBring to review\nWall thickness & mounting points",
+        "pressed": "true"
+      }
+    },
+    {
+      "name": "material steel",
+      "observed": {
+        "detail": "Built for demanding surroundings.\n\nStainless 304 suits corrosion-resistant fixtures where the operating environment matters. Discuss exposure, loading and access to machined features during drawing review.\n\nBring to review\nEnvironment & fixture loads",
+        "pressed": "true"
+      }
+    },
+    {
+      "name": "material pom",
+      "observed": {
+        "detail": "Keep things moving smoothly.\n\nPOM is a useful choice for low-friction moving parts such as guides, sliders and spacers. Review mating surfaces and operating conditions to decide whether it fits your application.\n\nBring to review\nMating surfaces & operating conditions",
+        "pressed": "true"
+      }
+    },
+    {
+      "name": "invalid quote",
+      "observed": {
+        "status": "Check the highlighted fields to prepare your request.",
+        "focus": "email",
+        "emailInvalid": "true",
+        "summaryInvalid": "true"
+      }
+    },
+    {
+      "name": "missing summary",
+      "observed": {
+        "status": "Check the highlighted fields to prepare your request.",
+        "focus": "summary"
+      }
+    },
+    {
+      "name": "valid quote",
+      "observed": {
+        "status": "Review request prepared locally for reviewer@example.test. Selected material: POM. This is a demonstration; nothing has been sent."
+      }
+    },
+    {
+      "name": "phone keyboard quote",
+      "observed": {
+        "status": "Review request prepared locally for phone@example.test. Selected material: Stainless 304. This is a demonstration; nothing has been sent.",
+        "material": "Built for demanding surroundings.\n\nStainless 304 suits corrosion-resistant fixtures where the operating environment matters. Discuss exposure, loading and access to machined features during drawing review.\n\nBring to review\nEnvironment & fixture loads"
+      }
+    },
+    {
+      "name": "reduced motion computed",
+      "observed": {
+        "matches": true,
+        "scroll": "auto",
+        "animations": 0
+      }
+    }
+  ],
+  "consoleErrors": [],
+  "externalRequests": [],
+  "screenshots": [
+    {
+      "file": "work/blind-review/B20/independent-390.png",
+      "sha256": "1d6081937376c32e41ccf9e6c3f28b4bc0c53dafd622a79c39a7aaa65d2e6e0d"
+    },
+    {
+      "file": "work/blind-review/B20/independent-1440.png",
+      "sha256": "cf5f8941b94dc0122726eb790f12a29fc20472dca44aa5c86ebe8064fc8947e0"
+    },
+    {
+      "file": "work/blind-review/B20/independent-errors.png",
+      "sha256": "e5e624a7c6d20a09a0c297d1d1cc26fbce079c813755216848cd641fd1493e30"
+    },
+    {
+      "file": "work/blind-review/B20/independent-success.png",
+      "sha256": "f432817d28ff265d0d8c7863d1170c8c5dc058bdb651ebae85e5c3ae8424ab3a"
+    },
+    {
+      "file": "work/blind-review/B20/independent-phone-success.png",
+      "sha256": "3d65999562c17879eae70ce7e54dbb01e6724ff098f7d1d8c75e2b72d398d34b"
+    },
+    {
+      "file": "work/blind-review/B20/phone-form-viewport.png",
+      "sha256": "dc4452b7d083a9d5a03e7c25e8d4035045947f31c1e865edde23365d6600ddd7"
+    }
+  ]
+}

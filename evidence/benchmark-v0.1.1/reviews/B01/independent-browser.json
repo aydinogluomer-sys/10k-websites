@@ -1,0 +1,187 @@
+{
+  "id": "B01",
+  "inputHashes": {
+    "brief.md": "d275f72bcf2cc08db6b874402367d7b5677b6c6deff0ee8a17f7f16f0166b89a",
+    "index.html": "1016d866f9c77f2119e390d04ae0475ab9a5319023f958a275f7e392123bfc29",
+    "renders/1024-reduced.png": "f0fb48cde64e181206a0a52a5a353cceb3e4c37fd88099ea1fc6208d5e635f8c",
+    "renders/1024.png": "f0fb48cde64e181206a0a52a5a353cceb3e4c37fd88099ea1fc6208d5e635f8c",
+    "renders/1440-reduced.png": "1e7e3e3835b014fe8bf881aaa6643069247b046ffb6e98ea2c64d621f84c0613",
+    "renders/1440.png": "1e7e3e3835b014fe8bf881aaa6643069247b046ffb6e98ea2c64d621f84c0613",
+    "renders/1920-reduced.png": "87e1cd4706a1f407762bce47b3d9c626d35a61090e20c8b78373cb8137ca26e6",
+    "renders/1920.png": "87e1cd4706a1f407762bce47b3d9c626d35a61090e20c8b78373cb8137ca26e6",
+    "renders/320-reduced.png": "bdbc56dde4321b08623c61c6f1ecd1861a4a88deea387c79905f2db000d4805a",
+    "renders/320.png": "bdbc56dde4321b08623c61c6f1ecd1861a4a88deea387c79905f2db000d4805a",
+    "renders/390-reduced.png": "42c303823b42d225b63d8033181b5f08befecf0dbde7591eefdbfcdc9ac0c12e",
+    "renders/390.png": "42c303823b42d225b63d8033181b5f08befecf0dbde7591eefdbfcdc9ac0c12e",
+    "renders/768-reduced.png": "460070dd1f024b5e26dd4ad3fbd803115e03ea07a930ec03597bf26dd3e14839",
+    "renders/768.png": "460070dd1f024b5e26dd4ad3fbd803115e03ea07a930ec03597bf26dd3e14839",
+    "renders/browser-report.json": "320a0d9495ae30f65e7d999a76ff0cd8c9a5eaa6c8454f7ed501331325aec4b6",
+    "renders/interaction-final.png": "cdb6fdfefbf54033eb18e6ab732d8cee3d6b845a11be49ab1326e3b5a646fb70"
+  },
+  "viewports": [
+    {
+      "width": 320,
+      "scrollWidth": 320,
+      "overflow": false,
+      "bodyHeight": 3066,
+      "title": "Hush Dial — A little room for focus"
+    },
+    {
+      "width": 390,
+      "scrollWidth": 390,
+      "overflow": false,
+      "bodyHeight": 2931,
+      "title": "Hush Dial — A little room for focus"
+    },
+    {
+      "width": 768,
+      "scrollWidth": 768,
+      "overflow": false,
+      "bodyHeight": 1924,
+      "title": "Hush Dial — A little room for focus"
+    },
+    {
+      "width": 1024,
+      "scrollWidth": 1024,
+      "overflow": false,
+      "bodyHeight": 2026,
+      "title": "Hush Dial — A little room for focus"
+    },
+    {
+      "width": 1440,
+      "scrollWidth": 1440,
+      "overflow": false,
+      "bodyHeight": 2012,
+      "title": "Hush Dial — A little room for focus"
+    },
+    {
+      "width": 1920,
+      "scrollWidth": 1920,
+      "overflow": false,
+      "bodyHeight": 2129,
+      "title": "Hush Dial — A little room for focus"
+    }
+  ],
+  "checks": [
+    {
+      "name": "keyboard first focus",
+      "observed": {
+        "tag": "A",
+        "text": "hush dial",
+        "outline": "rgb(107, 123, 54) solid 3px",
+        "offset": "5px"
+      }
+    },
+    {
+      "name": "finish chalk",
+      "observed": {
+        "name": "Chalk",
+        "pressed": "true",
+        "illustration": [
+          "Hush Dial in Chalk: a short cylindrical timer with a broad rotating top dial and narrow indicator window"
+        ],
+        "style": "--body: #e8e5dc; --top: #f8f5ed; --edge: #b7b7ad;"
+      }
+    },
+    {
+      "name": "finish slate",
+      "observed": {
+        "name": "Slate",
+        "pressed": "true",
+        "illustration": [
+          "Hush Dial in Slate: a short cylindrical timer with a broad rotating top dial and narrow indicator window"
+        ],
+        "style": "--body: #59615e; --top: #78817b; --edge: #414d46;"
+      }
+    },
+    {
+      "name": "finish moss",
+      "observed": {
+        "name": "Moss",
+        "pressed": "true",
+        "illustration": [
+          "Hush Dial in Moss: a short cylindrical timer with a broad rotating top dial and narrow indicator window"
+        ],
+        "style": "--body: #7c8669; --top: #a0aa8b; --edge: #616d53;"
+      }
+    },
+    {
+      "name": "keyboard specifications",
+      "observed": ""
+    },
+    {
+      "name": "invalid inputs",
+      "observed": {
+        "status": "Choose a whole-number quantity from 1 to 5. Enter a valid email address, such as you@example.com.",
+        "focus": "quantity",
+        "quantityInvalid": "true",
+        "emailInvalid": "true"
+      }
+    },
+    {
+      "name": "quantity \"6\"",
+      "observed": {
+        "status": "Choose a whole-number quantity from 1 to 5.",
+        "invalid": "true"
+      }
+    },
+    {
+      "name": "quantity \"1.5\"",
+      "observed": {
+        "status": "Choose a whole-number quantity from 1 to 5.",
+        "invalid": "true"
+      }
+    },
+    {
+      "name": "quantity \"\"",
+      "observed": {
+        "status": "Choose a whole-number quantity from 1 to 5.",
+        "invalid": "true"
+      }
+    },
+    {
+      "name": "valid reservation",
+      "observed": {
+        "status": "Local reservation confirmed: 2 Hush Dials in Slate. Nothing was sent and no charge was made."
+      }
+    },
+    {
+      "name": "phone keyboard reservation",
+      "observed": {
+        "status": "Local reservation confirmed: 5 Hush Dials in Moss. Nothing was sent and no charge was made."
+      }
+    },
+    {
+      "name": "reduced motion computed",
+      "observed": {
+        "matches": true,
+        "scroll": "auto",
+        "animations": 0
+      }
+    }
+  ],
+  "consoleErrors": [],
+  "externalRequests": [],
+  "screenshots": [
+    {
+      "file": "work/blind-review/B01/independent-390.png",
+      "sha256": "d4aea7f568dc128d3ef6d8d9943d6d3147b4ba198d2c6b673956d2e802544a29"
+    },
+    {
+      "file": "work/blind-review/B01/independent-1440.png",
+      "sha256": "6ef76abd0096e09caea29ee5be4da7b31ecd6a9dd56fe75d2e4e8e96a4f12bcc"
+    },
+    {
+      "file": "work/blind-review/B01/independent-errors.png",
+      "sha256": "6e0fd0729568f0895981fd466f24552a1379022fe7ce7eb34ccc98ff34e826b6"
+    },
+    {
+      "file": "work/blind-review/B01/independent-success.png",
+      "sha256": "38e504731b99cab7d0ab74fdff037cac7456e7e0b725e2d97f353c5741095d64"
+    },
+    {
+      "file": "work/blind-review/B01/independent-phone-success.png",
+      "sha256": "8fb5da19878fd128b66f09c4ee1f4004342678b29f1f677247177de657bcc142"
+    }
+  ]
+}

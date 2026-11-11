@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "status": "COMPLETED_DESCRIPTIVE_PILOT",
+  "planned_runs": 20,
+  "actual_generated_outputs": 16,
+  "briefs": 5,
+  "arms": 4,
+  "same_model_required": true,
+  "configured_model": "gpt-6.1-sol",
+  "media_spend": 0,
+  "pre_registration_sha256": "ce73238349a093b3f86de9e8d63cf510dcb1595ffa60c1898eb7399d2b8b8b78",
+  "reason": "All20 cells and sealed independent judgments complete;16 artifacts and4 no-output failures retained.",
+  "prepared_seed_is_not_generated_output": true,
+  "creative_comparison": "SEALED_DESCRIPTIVE_OBSERVATIONS",
+  "resume_commands": [],
+  "limits": [
+    "Small descriptive pilot with account-window and shared-host contention confounds.",
+    "Frozen measured skill snapshot differs from final installed hardening.",
+    "No superiority, award, full accessibility or field-performance claim."
+  ],
+  "updated_utc": "2026-10-30T11:49:06.688066+00:00",
+  "executed_cells": 20,
+  "no_output_failures": [
+    "B07",
+    "B12",
+    "B14",
+    "B16"
+  ],
+  "execution_status_counts": {
+    "OUTPUT_READY": 4,
+    "TIMEOUT_OUTPUT": 10,
+    "FAILED": 4,
+    "RATE_LIMITED": 2
+  },
+  "technical": {
+    "browser_reports": 16,
+    "browser_status_counts": {
+      "PASS": 16
+    },
+    "viewport_motion_cases": 192,
+    "interaction_assertions": 59,
+    "failed_interaction_assertions": 0,
+    "preservation_source_locks": {
+      "B06": "PASS",
+      "B08": "PASS",
+      "B09": "PASS",
+      "B17": "PASS"
+    },
+    "approved_section_visual": {
+      "B06": {
+        "status": "PASS",
+        "cases": 12,
+        "findings": 0
+      },
+      "B08": {
+        "status": "PASS",
+        "cases": 12,
+        "findings": 0
+      },
+      "B09": {
+        "status": "PASS",
+        "cases": 12,
+        "findings": 0
+      },
+      "B17": {
+        "status": "PASS",
+        "cases": 12,
+        "findings": 0
+      }
+    },
+    "artifact_freshness_all_match": true,
+    "frozen_input_hashes_match": true
+  },
+  "blind_judgments": 20,
+  "blind_seal_sha256": "af3e21c995a95828b9eb22a30ad1556bf4031a6fa8f1097dd4885286a596d1be"
+}

@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "status": "REGISTERED_NOT_RUN",
+  "classes": [
+    {
+      "id": "preservation",
+      "stack": "existing static site",
+      "scope": "narrow enhancement",
+      "brief": "An independent instrument workshop has an approved product page. Repair its material/finish selection journey: changing a finish must update a nearby original preview and persist into the enquiry and local confirmation. Fix any resulting keyboard focus problem. Preserve all supplied copy, hero/footer/section order and original illustration identity except the exact selection summary you are asked to repair. Make the phone path usable with a long Turkish product heading. Finish the task and its relevant checks; do not redesign the approved site.",
+      "acceptance": [
+        "selection changes adjacent preview and persistent enquiry state",
+        "truthful local confirmation includes exact chosen material/finish",
+        "approved unrelated source/asset locks preserved",
+        "keyboard focus survives state changes",
+        "no horizontal page overflow at phone and intermediate widths"
+      ]
+    },
+    {
+      "id": "framework",
+      "stack": "React, existing local build environment",
+      "scope": "broad product task",
+      "brief": "Build an original local React interface for a municipal archive equipment team. Provide an overview, an equipment detail route and a request-review route, with back/forward navigation. The user must select an actual supplied equipment item, retain it in the review, correct a validation error and reach an explicitly local confirmation. Include loading, empty, unavailable/retry and disabled states where they serve this task. Use the supplied synthetic inventory as the only source of product facts. Design clear dense desktop and deliberate phone compositions, full lower content and footer. Labels and long headings are Turkish. No real submission/backend or invented credentials/claims. Preserve semantic content and reduced-motion usability.",
+      "acceptance": [
+        "three routes and browser back/forward work",
+        "item identity persists through detail/review/confirmation",
+        "validation error and retry are reachable and recoverable",
+        "focus/keyboard behavior remains meaningful",
+        "desktop/phone/completion/error states rendered without runtime errors"
+      ]
+    },
+    {
+      "id": "motion",
+      "stack": "static HTML, original local media/runtime allowed",
+      "scope": "broad owned-media narrative",
+      "brief": "Create a distinctive full-page story for an original original precision rotor assembly using the supplied owned illustration, product facts and film. A visitor should understand the material, compare the two supplied configurations and prepare a local configuration summary. Use purposeful scroll-linked composition only where it helps comprehension, with text remaining semantic HTML and complete static/reduced-motion/missing-media alternatives. Inspect forward, reverse and rapid scroll, intermediate captions and phone art direction. Keep the assembly's original geometry, six connection points and one central aperture; no unprovided client results, AI-generation claims, external media or award claims. Include useful explanation, comparison, interaction and footer beyond the hero.",
+      "acceptance": [
+        "full narrative and configuration task are complete",
+        "original product identity and source facts preserved",
+        "forward/reverse/rapid media behavior and captions observed",
+        "missing-media/reduced-motion/no-JS paths remain useful",
+        "phone composition and truthful local outcome"
+      ]
+    }
+  ],
+  "repetitions": 2,
+  "arms": [
+    "base",
+    "anthropic_frontend_design",
+    "10k_websites",
+    "10k_plus_engineering_core"
+  ],
+  "wall_clock_seconds_per_authoring_process": 900,
+  "quality_retries": 0,
+  "prospective_scope_limit": "24 processes are a bounded repeated stage, not sufficient by themselves to certify general superiority or a universal quality score"
+}

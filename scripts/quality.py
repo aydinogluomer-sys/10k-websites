@@ -18,6 +18,7 @@ DOMAINS = ("text", "tokens", "assets", "geometry", "motion", "interactions")
 STATUSES = {"candidate", "proposed", "reviewed", "approved", "deployed"}
 MAX_JSON = 8 * 1024 * 1024
 MAX_ASSET = 512 * 1024 * 1024
+CREATIVE_MODES = ("cinematic", "premium-business", "product", "dashboard", "editorial", "enhancement", "audit")
 
 
 class ContractError(ValueError):
@@ -136,7 +137,7 @@ def creative(data):
     require(type(data["schema_version"]) is int and data["schema_version"] == 1, "creative schema_version must be 1")
     for key in ("brand_premise", "target_visitor", "desired_action"):
         nonempty(data[key], key)
-    require(data["mode"] in {"cinematic", "premium-business", "product", "dashboard", "editorial", "enhancement", "audit"}, "creative mode invalid")
+    require(data["mode"] in CREATIVE_MODES, "creative mode invalid")
     keys(data["dials"], ("experimentation", "motion", "density", "performance"), label="dials")
     for key, value in data["dials"].items():
         integer(value, "dials." + key, 1, 10)
@@ -192,6 +193,36 @@ def assets_contract(data):
     for asset in data["assets"]:
         require(set(asset["parents"]) <= seen, "unknown parent asset")
         require(asset["id"] not in asset["parents"], "asset cannot parent itself")
+    # Media derivation is a directed acyclic lineage, unlike the separately
+    # reported component dependency graph. Use an explicit DFS stack so a valid
+    # long derivation chain does not depend on Python's recursion limit.
+    parents = {asset["id"]: asset["parents"] for asset in data["assets"]}
+    states = {}
+    for start in parents:
+        if states.get(start) == "done":
+            continue
+        trail = [start]
+        positions = {start: 0}
+        states[start] = "visiting"
+        pending = [(start, iter(parents[start]))]
+        while pending:
+            current, ancestors = pending[-1]
+            try:
+                parent = next(ancestors)
+            except StopIteration:
+                pending.pop()
+                states[current] = "done"
+                positions.pop(current)
+                trail.pop()
+                continue
+            if states.get(parent) == "visiting":
+                cycle = trail[positions[parent]:] + [parent]
+                raise ContractError("asset lineage cycle: " + " -> ".join(cycle))
+            if states.get(parent) != "done":
+                states[parent] = "visiting"
+                positions[parent] = len(trail)
+                trail.append(parent)
+                pending.append((parent, iter(parents[parent])))
     json_tree(data)
     return data
 

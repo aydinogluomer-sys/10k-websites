@@ -1,0 +1,24 @@
+{
+  "label": "B16",
+  "brief": "dashboard",
+  "started_utc": "2026-10-29T10:55:09.468483+00:00",
+  "elapsed_seconds": 193.657,
+  "exit_code": 1,
+  "timed_out": true,
+  "rate_limited": false,
+  "html_exists": false,
+  "output_produced": false,
+  "html_sha256": null,
+  "initial_html_sha256": null,
+  "notes_exists": false,
+  "tokens": null,
+  "runtime_errors": [],
+  "event_types": {
+    "item.completed": 4,
+    "turn.started": 1,
+    "thread.started": 1,
+    "item.started": 3
+  },
+  "media_spend": 0,
+  "status": "FAILED"
+}

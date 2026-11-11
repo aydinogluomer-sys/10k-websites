@@ -1,0 +1,191 @@
+{
+  "id": "B13",
+  "inputHashes": {
+    "brief.md": "d275f72bcf2cc08db6b874402367d7b5677b6c6deff0ee8a17f7f16f0166b89a",
+    "index.html": "077be4757c30f0ef4ff12e8a1df500077ff1c11f86adcf6d17cb0d6fb943c2be",
+    "renders/1024-reduced.png": "16e6d295e51261b67a2a86d50d333ed790d03a8984059a9350a12c9fe47f43ac",
+    "renders/1024.png": "16e6d295e51261b67a2a86d50d333ed790d03a8984059a9350a12c9fe47f43ac",
+    "renders/1440-reduced.png": "7e3c821400adf9483b5d4b1abad1ddb060a9f38c75c85d47c2ca1bdb2931b898",
+    "renders/1440.png": "7e3c821400adf9483b5d4b1abad1ddb060a9f38c75c85d47c2ca1bdb2931b898",
+    "renders/1920-reduced.png": "e7dcc9bc6713045164ec1dda023b16e674c2fb53ecd6071cf6ac1e603a68dbec",
+    "renders/1920.png": "e7dcc9bc6713045164ec1dda023b16e674c2fb53ecd6071cf6ac1e603a68dbec",
+    "renders/320-reduced.png": "1aa1bbe0d64291ba72aac8c91045d4ca0f636b3caed67c5d5c16558f6efdb97b",
+    "renders/320.png": "1aa1bbe0d64291ba72aac8c91045d4ca0f636b3caed67c5d5c16558f6efdb97b",
+    "renders/390-reduced.png": "072c41a310b325a0dbfa4207e71e4bff16395af030d47bb25114130312437206",
+    "renders/390.png": "072c41a310b325a0dbfa4207e71e4bff16395af030d47bb25114130312437206",
+    "renders/768-reduced.png": "eaff80040c18fbbaba899b5e3e0d37c0012bcc224367fcd05bb6aa4b34bbb7fb",
+    "renders/768.png": "eaff80040c18fbbaba899b5e3e0d37c0012bcc224367fcd05bb6aa4b34bbb7fb",
+    "renders/browser-report.json": "d602f0c592deae50b63d2e27e09015ee2eaa207b5d47c1d2c2f605d84e40b4b7",
+    "renders/interaction-final.png": "51cef76b159a55bb1e116bc2fabf9bc7038f45f25c2d412746ef2e4fc2dcf50a"
+  },
+  "viewports": [
+    {
+      "width": 320,
+      "scrollWidth": 320,
+      "overflow": false,
+      "bodyHeight": 2694,
+      "title": "Hush Dial — A little space to focus"
+    },
+    {
+      "width": 390,
+      "scrollWidth": 390,
+      "overflow": false,
+      "bodyHeight": 2503,
+      "title": "Hush Dial — A little space to focus"
+    },
+    {
+      "width": 768,
+      "scrollWidth": 768,
+      "overflow": false,
+      "bodyHeight": 1957,
+      "title": "Hush Dial — A little space to focus"
+    },
+    {
+      "width": 1024,
+      "scrollWidth": 1024,
+      "overflow": false,
+      "bodyHeight": 1889,
+      "title": "Hush Dial — A little space to focus"
+    },
+    {
+      "width": 1440,
+      "scrollWidth": 1440,
+      "overflow": false,
+      "bodyHeight": 2159,
+      "title": "Hush Dial — A little space to focus"
+    },
+    {
+      "width": 1920,
+      "scrollWidth": 1920,
+      "overflow": false,
+      "bodyHeight": 2180,
+      "title": "Hush Dial — A little space to focus"
+    }
+  ],
+  "checks": [
+    {
+      "name": "keyboard first focus",
+      "observed": {
+        "tag": "A",
+        "text": "hush dial",
+        "outline": "rgb(72, 117, 176) solid 3px",
+        "offset": "5px"
+      }
+    },
+    {
+      "name": "finish chalk",
+      "observed": {
+        "name": "Chalk",
+        "pressed": "true",
+        "illustration": [
+          "Hush Dial in Chalk"
+        ],
+        "style": "--finish: #e7e4dc; --top: #f7f5ef; --edge: #bcbab5;"
+      }
+    },
+    {
+      "name": "finish slate",
+      "observed": {
+        "name": "Slate",
+        "pressed": "true",
+        "illustration": [
+          "Hush Dial in Slate"
+        ],
+        "style": "--finish: #58616d; --top: #7b8591; --edge: #424b58;"
+      }
+    },
+    {
+      "name": "finish moss",
+      "observed": {
+        "name": "Moss",
+        "pressed": "true",
+        "illustration": [
+          "Hush Dial in Moss"
+        ],
+        "style": "--finish: #838c70; --top: #a3ac91; --edge: #626e53;"
+      }
+    },
+    {
+      "name": "keyboard specifications",
+      "observed": ""
+    },
+    {
+      "name": "invalid inputs",
+      "observed": {
+        "status": "Enter a valid email address, such as you@example.com. Choose a whole quantity from 1 to 5.",
+        "focus": "email",
+        "quantityInvalid": "true",
+        "emailInvalid": "true"
+      }
+    },
+    {
+      "name": "quantity \"6\"",
+      "observed": {
+        "status": "Choose a whole quantity from 1 to 5.",
+        "invalid": "true"
+      }
+    },
+    {
+      "name": "quantity \"1.5\"",
+      "observed": {
+        "status": "Choose a whole quantity from 1 to 5.",
+        "invalid": "true"
+      }
+    },
+    {
+      "name": "quantity \"\"",
+      "observed": {
+        "status": "Choose a whole quantity from 1 to 5.",
+        "invalid": "true"
+      }
+    },
+    {
+      "name": "valid reservation",
+      "observed": {
+        "status": "Reserved locally: 2 Slate Hush Dial timers. Nothing was sent or charged."
+      }
+    },
+    {
+      "name": "phone keyboard reservation",
+      "observed": {
+        "status": "Reserved locally: 5 Moss Hush Dial timers. Nothing was sent or charged."
+      }
+    },
+    {
+      "name": "reduced motion computed",
+      "observed": {
+        "matches": true,
+        "scroll": "auto",
+        "animations": 0
+      }
+    }
+  ],
+  "consoleErrors": [],
+  "externalRequests": [],
+  "screenshots": [
+    {
+      "file": "work/blind-review/B13/independent-390.png",
+      "sha256": "c8f55dac8c8835366987005970455221e549ee6b431b27f02aeb8ade5074daf0"
+    },
+    {
+      "file": "work/blind-review/B13/independent-1440.png",
+      "sha256": "2ee5770e0b7e93556806c87455ccc3b7cca35b9620602f9c8193e23dde35723c"
+    },
+    {
+      "file": "work/blind-review/B13/independent-errors.png",
+      "sha256": "b6aa8f9a7e4e7c028b9687379d9d08ad98c29230ed9938558843afcc1e73fd29"
+    },
+    {
+      "file": "work/blind-review/B13/independent-success.png",
+      "sha256": "0819682070ece4acc76af1892904859ccb7a087a48679732db10f1dda8d435fe"
+    },
+    {
+      "file": "work/blind-review/B13/independent-phone-success.png",
+      "sha256": "cd4208b1c3bb4dceb01f25bd8e21aa04e662339a2ab312ee2806f9aa128bec00"
+    },
+    {
+      "file": "work/blind-review/B13/phone-form-viewport.png",
+      "sha256": "6875267b0ba91ad2c5a46f0e4abc5ab4cb6438c1eecdeb83cf15a713d1272d04"
+    }
+  ]
+}

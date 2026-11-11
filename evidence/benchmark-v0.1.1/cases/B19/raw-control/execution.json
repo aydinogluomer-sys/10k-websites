@@ -1,0 +1,31 @@
+{
+  "label": "B19",
+  "brief": "industrial",
+  "started_utc": "2026-10-29T20:15:54.183284+00:00",
+  "elapsed_seconds": 166.289,
+  "exit_code": 0,
+  "timed_out": false,
+  "rate_limited": false,
+  "html_exists": true,
+  "output_produced": true,
+  "html_sha256": "8fcdef3f891b5acbd7e6a47cd6ed943eceb4bf5de249150ad1641d2a2b5d443c",
+  "initial_html_sha256": null,
+  "notes_exists": true,
+  "tokens": {
+    "input_tokens": 170934,
+    "cached_input_tokens": 159872,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 6524,
+    "reasoning_output_tokens": 44
+  },
+  "runtime_errors": [],
+  "event_types": {
+    "turn.started": 1,
+    "thread.started": 1,
+    "item.completed": 9,
+    "turn.completed": 1,
+    "item.started": 6
+  },
+  "media_spend": 0,
+  "status": "OUTPUT_READY"
+}

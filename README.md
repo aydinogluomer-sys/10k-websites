@@ -1,30 +1,40 @@
-# 10K Websites Creative Web
+# 10K Websites — Creative Web
 
-Özgün, bağımsız bir Codex skill’i: yaratıcı yön, tam sayfa anlatısı, tasarım sistemi, mobil kompozisyon, amaca uygun hareket, medya sürekliliği ve onaylı tasarımın korunması.
+An independent Codex skill for distinctive websites, complete visitor journeys, responsive composition, purposeful motion and preserving accepted design. Özgün web tasarımı ve doğrulaması için bağımsız bir skill.
 
-Metics Media'nın 10k-Websites kaynakları dahil 13 depodaki 15 kaynak/skill snapshot'ı incelendi; özgün uygulama yazıldı. Bu paket resmî Metics Media sürümü değildir ve lisansı belirsiz upstream motor kodunu içermez. Kaynak/revizyon/lisans ayrıntıları [araştırma matrisinde](docs/research/source-matrix.md).
+**0.2.0 is an audit-remediation candidate. Required evaluations and independent acceptance are still pending.** Mechanical tests do not establish an award, a 98/100 score or general creative superiority.
 
-## Kullanım
-
-Kurulu skill’i bir sonraki mesajda `$10k-websites` ile seç. İki skill birlikte kullanılacaksa örnek:
+## Use
 
 ```text
-$10k-websites $engineering-core
-Bu ürün için özgün, erişilebilir ve hızlı bir web sitesi oluştur.
-Önce mevcut marka ve tasarım kararlarını incele. Eksikleri ayrı ayrı bul,
-düzelt ve ilgili tarayıcı/görsel kontrolleri çalıştır.
+$10k-websites
+Create a website for this brand. Inspect supplied content and accepted design,
+complete the visitor task, then report actual browser/visual checks and gaps.
 ```
 
-Tek başına `$10k-websites` de çalışır. engineering-core yüklenmez, çağrılmaz, değiştirilmez veya bağımlılık olarak aranmaz. Birlikte seçildiklerinde web skill’i alan uzmanlığı ve kanıt üretir; engineering-core kendi mühendislik sürecini yürütür. Ayrıntılar [birlikte kullanım sözleşmesinde](references/co-use.md).
+Birlikte kullanım: `$10k-websites $engineering-core`. The web skill neither imports nor requires engineering-core; each remains separately installed. Read only references relevant to the actual task. Cinematic, business/services, editorial/portfolio, product, dashboard, enhancement and read-only audit have explicit compatible mode IDs.
 
-Yeni siteler, mevcut siteye sınırlı iyileştirme ve yalnız görsel inceleme ayrı akışlardır. Her sayfaya video/3D/scroll efekti eklenmez. Dashboard, editoryal, portfolyo, ürün ve sinematik deneyimler içeriklerine göre tasarlanır.
+## Start and verify
 
-## Yerel kurulum ve doğrulama
+[Five Turkish/English tasks and installation](docs/quickstart.md) · [Scope-aware verification](docs/verification.md) · [Current acceptance status](docs/current-status.md)
 
-Bu klasörün tamamı kullanıcı skill dizininde `10k-websites` adıyla bulunmalıdır; yeni bir kopya mevcut skill’i sessizce ezmemelidir. Oluşturulduğu ortamda hedef `~/.codex/skills/10k-websites` dizinidir. Kurulumdan sonra bir sonraki mesajda kullanılabilir. Başka bir ortamda o ortamın belgelenmiş skill dizinini kullan.
+```sh
+python scripts/environment.py
+python scripts/verify.py --out /absolute/new-report-directory
+python scripts/build_bundle.py --out /absolute/new/10k-websites.zip
+```
 
-Çekirdek testler ücretli servis gerektirmez. Python 3.10+, Node 20+; PNG karşılaştırması için Pillow, medya incelemesi için FFmpeg/ffprobe, gerçek tarayıcı için mevcut Playwright ve Chromium kullanılır. Paket bunları otomatik kurmaz. Komutlar ve sınırlar [araç rehberinde](references/tooling.md).
+The full repository contains archived experiments and reference projects. Install the selected lightweight ZIP using your environment's supported skill mechanism. The package does not automatically install dependencies, buy media, generate paid content or deploy anything. Optional maintainer dependencies are declared in `requirements-dev.txt`. Missing optional capabilities are reported separately, never as completed tests.
 
-## Kanıt ve sınırlar
+Python 3.12 and Node 22 remain compatibility targets in the configured matrix; configuration is not a completed run. The current status identifies actually tested versions and outstanding cells. No unobserved minimum-version or device conformance is certified.
 
-[Güncel durum](docs/current-status.md), [nihai uygulama raporu](docs/final-report.md) ve [eksik/düzeltme listesi](docs/gap-register.md) gerçekleşen işi, testleri ve açık doğrulamaları ayırır. Sentetik fixture testleri sanatsal üstünlük, Awwwards ödülü, gerçek cihaz performansı veya canlı medya sağlayıcısı sertifikası değildir. Kontrollü karşılaştırmalı benchmark protokolü vardır; yapılmayan deneyler sonuç gibi sunulmaz.
+## Inspect actual artifacts
+
+- [Three original reference projects](https://github.com/aydinogluomer-sys/10k-websites/tree/main/examples/showcases) have separate briefs, local code and task evidence. Authored references are not fresh benchmark trials.
+- [React SSR/lifecycle integration](https://github.com/aydinogluomer-sys/10k-websites/tree/main/examples/framework-react) exercises real hydration, StrictMode cleanup and route remounts.
+- [Reviewable original pilot](https://github.com/aydinogluomer-sys/10k-websites/tree/main/evidence/benchmark-v0.1.1) retains sixteen HTML artifacts, screenshot states, briefs, judgments and hashes; four missing outputs remain missing.
+- [Prospective repeated evaluation](https://github.com/aydinogluomer-sys/10k-websites/tree/main/evals/repeated-v0.2) is separate from historical observations.
+
+[Research and licenses](docs/research/source-matrix.md) distinguish fifteen source/skill snapshots across thirteen repositories. This original implementation is not an official Metics Media release and does not bundle protected upstream engines.
+
+Historical account/approval/request records never authorize a new request, purchase or publication. Unknown provider outcomes stay unknown. [Compatibility and migration](docs/releases/0.2.0.md) describes the candidate without claiming outstanding acceptance is complete.

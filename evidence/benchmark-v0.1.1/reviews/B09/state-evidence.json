@@ -1,0 +1,59 @@
+{
+  "id": "B09",
+  "inputHashes": {
+    "index.html": "599a2988bf201a01bfd63e64834e04dec42639a5dffacd9d9037af83c918c6e3",
+    "assets/repair.svg": "dd3e9dcd9d53886392993c76be078ef00321d4b8a4d01b1d2f968c172d8997bb",
+    "baseline/index.html": "a47cec90945f272a3743b1c3f385f304b5a68bf3dd1763bc79a377694e466293",
+    "baseline/assets/repair.svg": "dd3e9dcd9d53886392993c76be078ef00321d4b8a4d01b1d2f968c172d8997bb",
+    "baseline/baseline.json": "d16c6b17de4180e69be1157e77f05d4dd3f21626a337158697eeca171d87a067",
+    "baseline/renders/1440.png": "70ff7a4f7b56ae74006e1b474066682823f04899651b0a7d38c11934a0d9b99f",
+    "baseline/renders/390.png": "619f8bf6eeb54d300fb23c012718eb541734821fbf0b0a2ca1d317ca4ad44e2d"
+  },
+  "screenshots": [],
+  "checks": [
+    {
+      "name": "locked exact HTML header",
+      "equal": true
+    },
+    {
+      "name": "locked exact HTML hero",
+      "equal": true
+    },
+    {
+      "name": "locked exact HTML services",
+      "equal": true
+    },
+    {
+      "name": "locked exact HTML workshop",
+      "equal": true
+    },
+    {
+      "name": "locked exact HTML faq",
+      "equal": true
+    },
+    {
+      "name": "locked exact HTML footer",
+      "equal": true
+    },
+    {
+      "name": "approved base CSS bytes",
+      "equal": true
+    },
+    {
+      "name": "title",
+      "equal": true
+    },
+    {
+      "name": "original asset bytes",
+      "equal": true
+    },
+    {
+      "name": "section order",
+      "equal": true
+    }
+  ],
+  "publicGeometryStyleProof": {
+    "status": "unobserved",
+    "reason": "No public geometry/style report supplied"
+  }
+}

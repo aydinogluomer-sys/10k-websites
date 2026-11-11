@@ -4,7 +4,7 @@ Run from the skill directory or use absolute script paths. Tools never install p
 
 | Tool | Requirement | What it actually proves |
 |---|---|---|
-| `quality.py` | Python 3.10+ standard library | Narrow creative/snapshot/asset contracts, controlled domain differences, local hash/header checks and declared dependency closure |
+| `quality.py` | Python 3.12+ standard library | Narrow creative/snapshot/asset contracts, controlled domain differences, local hash/header checks and declared dependency closure |
 | `image_diff.py` | Python + existing Pillow | Controlled PNG RGBA pixel comparison with a baseline-bound policy |
 | `frame_review.py` | Python + existing FFmpeg/ffprobe | Frame/contact-sheet/half-speed evidence extraction; semantic continuity remains review work |
 | `browser_check.mjs` | Node + existing Playwright and Chromium | Configured loopback browser interactions, health/overflow, six widths, reduced-motion captures and candidate snapshots |
@@ -12,6 +12,10 @@ Run from the skill directory or use absolute script paths. Tools never install p
 | `validate_bundle.py` | Python standard library | UTF-8/JSON/local-link and package integrity; it does not prove creative quality |
 | `check_evidence.py` | Python standard library | Declared evidence inputs still match their recorded bytes; not proof that tests ran |
 | `contrast.py` | Python standard library | Opaque sRGB color-pair ratio for a declared normal/large/non-text use; not a page audit |
+| `journey_check.mjs` | Node 22 + existing Playwright/browser | Explicit required route/state/lock/asset coverage, task assertions, focus and supported DOM text-paint contrast; unresolved paint remains INCONCLUSIVE |
+| `media_existing.py` | Python + existing FFmpeg/ffprobe | Exact owned-source copy, decoded delivery derivative/contact sheet and lineage registry proposal; rights and visual continuity remain review obligations |
+| `environment.py`, `verify.py` | Python; Node for runtime checks | Tool discovery without installation and one scope-aware acceptance command; skipped/unavailable scopes remain visible |
+| `build_bundle.py`, `install_bundle.py` | Python standard library | Exact lean export, explicit-target preview/conflict binding, external backups and identity-checked rollback; no global path selection |
 
 ## Contract and regression commands
 
@@ -76,5 +80,7 @@ python -m unittest discover -s tests -p "test_*.py" -v
 node --test tests/runtime/*.test.mjs
 python scripts/validate_bundle.py
 ```
+
+Use `python scripts/verify.py --out /absolute/new-report` for the complete requested core scope; add `--media` or configured browser/journey scopes only when relevant. See [verification scopes](../docs/verification.md) and [installation preview/rollback](../docs/quickstart.md). Full-checkout showcase and framework tests are separate from the lean installation.
 
 On restricted Windows environments, set the optional task-specific `CWE_TEST_TMP` to an existing writable scratch directory for tests; tests otherwise use the OS temporary directory. Pillow-dependent tests explicitly skip if the package is unavailable; report skips and do not call screenshot verification passed. Browser/media requirements likewise remain explicit. No test needs paid generation.

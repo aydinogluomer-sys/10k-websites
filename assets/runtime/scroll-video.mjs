@@ -167,7 +167,8 @@ export function createScrollVideo({
     if (getProgress) for (const type of ['scroll', 'resize', 'orientationchange']) listen(eventTarget, type, schedule, { passive: true });
     video.pause();
     setMode('fallback', reduced ? 'reduced-motion' : 'media-loading');
-    if (!reduced) mediaReady();
+    if (video.error) fail('media-error');
+    else if (!reduced) mediaReady();
   } catch (error) {
     dispose(true);
     throw error;

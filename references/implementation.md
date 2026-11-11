@@ -12,6 +12,10 @@ Finish every route and component the requested journey needs: navigation and mob
 
 Plan loading, empty, validation error, failure/recovery, disabled and success states. Include title/meta description/canonical/social image/favicon and structured data only where accurate and useful. Localize language, reading order, text expansion, formats and hreflang when multilingual scope requires them. Do not add invented claims for SEO.
 
+Specify how long local state should survive: an interaction, an in-app data refresh, a full page reload, the current tab session or later visits. Test the lifetime the visitor expects; a successful fetch-refresh is not proof of F5 preservation. When local storage is appropriate, validate restored records, prevent duplicate identifiers and preserve the useful task if storage is unavailable. Label local-only outcomes and storage limits clearly. Do not add persistence universally to a demo or substitute it for a required backend.
+
+Where restoration is required, show validated retained work even if the next data request fails. Identify cached or partial data and derive counters from what is actually known; static default numbers must not appear to describe an unavailable dataset.
+
 ## Delivery mechanics
 
 Keep content in HTML or accessible framework output. Use responsive images, intentional crop/focal points, intrinsic dimensions, appropriate preload/fetch priority and lazy loading. Avoid lazy loading the actual LCP image. Subset/self-host fonts when rights and project setup allow; define fallback metrics and verify layout stability. Split deferred routes/effects rather than adding a large bundle for one decoration.

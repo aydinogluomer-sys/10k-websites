@@ -3,6 +3,7 @@
   "$id": "urn:10k-websites:creative:1",
   "title": "Creative direction package v1",
   "description": "Structured creative intent, not a quality score or approval. For tiny changes retain equivalent notes without unnecessary files. Runtime validator additionally requires unique section IDs.",
+  "$comment": "Full acceptance requires quality.py creative in addition to this structural schema: unique section IDs, finite/depth-bounded JSON, and Python int representation for integer fields. JSON Schema treats 1 and 1.0 as the same integral value. Mode IDs remain backward compatible, including premium-business; see the explicit mode/category mapping in SKILL.md.",
   "type": "object", "additionalProperties": false,
   "required": ["schema_version", "brand_premise", "target_visitor", "desired_action", "mode", "dials", "sections", "design", "acceptance"],
   "properties": {

@@ -1,0 +1,237 @@
+{
+  "id": "B18",
+  "inputHashes": {
+    "brief.md": "44b9114fdb29ad47fce149cd9b685b15fd3efedc0fcc0ca0999b71d4ce6fd574",
+    "index.html": "1204072518651a3933f7a437cce62e7894ab36c7e0792d099fcc098f6be516df",
+    "renders/1024-reduced.png": "e65b787a995a1e6043db9889e449e5bb67df8a0a97d06d967708c9c62fe7b8a7",
+    "renders/1024.png": "e65b787a995a1e6043db9889e449e5bb67df8a0a97d06d967708c9c62fe7b8a7",
+    "renders/1440-reduced.png": "df73e15e7d4a456b7e48262e26af91c50146250f7bfc447f28ec4f81c8a1d203",
+    "renders/1440.png": "df73e15e7d4a456b7e48262e26af91c50146250f7bfc447f28ec4f81c8a1d203",
+    "renders/1920-reduced.png": "feffdd41d8a982f915dfbf8e8157b825b45c178b4a90180982e170ea97b56085",
+    "renders/1920.png": "feffdd41d8a982f915dfbf8e8157b825b45c178b4a90180982e170ea97b56085",
+    "renders/320-reduced.png": "efdbd0d12b753a95986bbaae0285ca94917bcb386840615a21105d6020457946",
+    "renders/320.png": "efdbd0d12b753a95986bbaae0285ca94917bcb386840615a21105d6020457946",
+    "renders/390-reduced.png": "82d08beb8031c306bff4ab925f0191cd40953fb71596b3c69cc1853c9414cbde",
+    "renders/390.png": "82d08beb8031c306bff4ab925f0191cd40953fb71596b3c69cc1853c9414cbde",
+    "renders/768-reduced.png": "71b463cd0d8e8143de09a2ebc5aeb7bcb38a200f2af19aadbbe89255ae0ccb78",
+    "renders/768.png": "71b463cd0d8e8143de09a2ebc5aeb7bcb38a200f2af19aadbbe89255ae0ccb78",
+    "renders/browser-report.json": "4496892dd32766ccd87f7ec2366f91905bfbdbda44144fe9245de4b77a064f18",
+    "renders/interaction-final.png": "1c818311acfc6c98a8c4e6b1fc475e6d6e1613463706253bb5ed6693c213f9a8"
+  },
+  "viewports": [
+    {
+      "width": 320,
+      "scrollWidth": 320,
+      "overflow": false,
+      "bodyHeight": 2096,
+      "title": "Tidewatch — Station operations"
+    },
+    {
+      "width": 390,
+      "scrollWidth": 390,
+      "overflow": false,
+      "bodyHeight": 2008,
+      "title": "Tidewatch — Station operations"
+    },
+    {
+      "width": 768,
+      "scrollWidth": 768,
+      "overflow": false,
+      "bodyHeight": 1171,
+      "title": "Tidewatch — Station operations"
+    },
+    {
+      "width": 1024,
+      "scrollWidth": 1024,
+      "overflow": false,
+      "bodyHeight": 1129,
+      "title": "Tidewatch — Station operations"
+    },
+    {
+      "width": 1440,
+      "scrollWidth": 1440,
+      "overflow": false,
+      "bodyHeight": 1121,
+      "title": "Tidewatch — Station operations"
+    },
+    {
+      "width": 1920,
+      "scrollWidth": 1920,
+      "overflow": false,
+      "bodyHeight": 1147,
+      "title": "Tidewatch — Station operations"
+    }
+  ],
+  "checks": [
+    {
+      "name": "keyboard first focus",
+      "observed": {
+        "tag": "INPUT",
+        "text": "",
+        "outline": "rgb(45, 139, 186) solid 3px",
+        "offset": "4px"
+      }
+    },
+    {
+      "name": "initial stations",
+      "observed": {
+        "text": "Coastal stations and their sample status\nSTATION\tSTATUS\tBATTERY\tLAST CHECK\nNorth Pier\nTW-01\n\tOnline\t\n88%\t2h ago\nSalt Marsh\nTW-02\n\tAttention\t\n22%\t19h ago\nOuter Buoy\nTW-03\n\tOffline\t\n0%\t3d ago\nRiver Mouth\nTW-04\n\tOnline\t\n61%\t4h ago\nBreakwater\nTW-05\n\tAttention\t\n31%\t22h ago"
+      }
+    },
+    {
+      "name": "status online",
+      "observed": {
+        "text": "Coastal stations and their sample status\nSTATION\tSTATUS\tBATTERY\tLAST CHECK\nNorth Pier\nTW-01\n\tOnline\t\n88%\t2h ago\nRiver Mouth\nTW-04\n\tOnline\t\n61%\t4h ago"
+      }
+    },
+    {
+      "name": "status attention",
+      "observed": {
+        "text": "Coastal stations and their sample status\nSTATION\tSTATUS\tBATTERY\tLAST CHECK\nSalt Marsh\nTW-02\n\tAttention\t\n22%\t19h ago\nBreakwater\nTW-05\n\tAttention\t\n31%\t22h ago"
+      }
+    },
+    {
+      "name": "status offline",
+      "observed": {
+        "text": "Coastal stations and their sample status\nSTATION\tSTATUS\tBATTERY\tLAST CHECK\nOuter Buoy\nTW-03\n\tOffline\t\n0%\t3d ago"
+      }
+    },
+    {
+      "name": "status all",
+      "observed": {
+        "text": "Coastal stations and their sample status\nSTATION\tSTATUS\tBATTERY\tLAST CHECK\nNorth Pier\nTW-01\n\tOnline\t\n88%\t2h ago\nSalt Marsh\nTW-02\n\tAttention\t\n22%\t19h ago\nOuter Buoy\nTW-03\n\tOffline\t\n0%\t3d ago\nRiver Mouth\nTW-04\n\tOnline\t\n61%\t4h ago\nBreakwater\nTW-05\n\tAttention\t\n31%\t22h ago"
+      }
+    },
+    {
+      "name": "search TW-02",
+      "observed": {
+        "text": "Coastal stations and their sample status\nSTATION\tSTATUS\tBATTERY\tLAST CHECK\nSalt Marsh\nTW-02\n\tAttention\t\n22%\t19h ago"
+      }
+    },
+    {
+      "name": "search outer",
+      "observed": {
+        "text": "Coastal stations and their sample status\nSTATION\tSTATUS\tBATTERY\tLAST CHECK\nOuter Buoy\nTW-03\n\tOffline\t\n0%\t3d ago"
+      }
+    },
+    {
+      "name": "search not-a-station",
+      "observed": {
+        "text": "No stations found\nTry another station name or ID, or choose All statuses.\nClear filters"
+      }
+    },
+    {
+      "name": "keyboard station detail",
+      "observed": {
+        "text": "STATION DETAILS\n↗\nTW-02 / COASTAL SENSOR\nSalt Marsh\nAttention\nCOASTAL SECTOR · ILLUSTRATIVE\nBattery level\n22%\nLast checked\n19h ago\nMaintenance item\n△  Battery inspection overdue\n\nReview the battery and schedule a service visit.\n\nAcknowledge item\n\nAwaiting acknowledgment · Local action only",
+        "focus": null
+      }
+    },
+    {
+      "name": "keyboard acknowledge",
+      "observed": {
+        "status": "Acknowledged · Saved locally for this session.",
+        "focus": {
+          "tag": "BODY",
+          "testid": null
+        },
+        "disabled": true
+      }
+    },
+    {
+      "name": "simulated fetch failure",
+      "observed": {
+        "retryVisible": true,
+        "text": "≋\nTidewatch\nCOASTAL OPERATIONS\n\nWORKSPACE\n\nOverview\n5\n◈   Sample workspace\nA coastal network, in view.\nLocal demonstration data.\nOP\nOperations desk\nDispatcher workspace\nWorkspace\n/\nStation operations\nSample environment\nStation operations\n\nA clear view of the coast. Keep every station on course.\n\nSample snapshot\nSample snapshot, 26 October 2026, 09:00\nTotal stations\n⌘\n05\nAcross the coastal network\nOnline\n↗\n02\nReporting as expected\nNeeds attention\n△\n02\nBattery checks overdue\nOffline\n⊘\n01\nRequires a station visit\nUnable to fetch station updates. Your sample snapshot is still available.Retry\nStation directory\n5 stations\nSearch stations by name or ID\nFilter by status\nAll statuses\nOnline\nAttention\nOffline\nCoastal stations and their sample status\nSTATION\tSTATUS\tBATTERY\tLAST CHECK\nSalt Marsh\nTW-02\n\tAttention\t\n22%\t19h ago\nBreakwater\nTW-05\n\tAttention\t\n31%\t22h ago\nShowing 2 of 5 stations\nCoastal network\nSTATION DETAILS\n↗\nTW-02 / COASTAL SENSOR\nSalt Marsh\nAttention\nCOASTAL SECTOR · ILLUSTRATIVE\nBattery level\n22%\nLast checked\n19h ago\nMaintenance item\n△  Battery inspection overdue\n\nReview the battery and schedule a service visit.\n\n✓ Acknowledged\n\nAcknowledged · Saved locally for this session.\n\ni\nBuilt for a clearer handover\n\nAcknowledgments are saved for this session only. No live station connection.\n\nSimulate update failure\n© 2026 Tidewatch  ·  Coastal sensor maintenance\nAll stations and data are synthetic. For demonstration only.",
+        "focus": "simulate-error"
+      }
+    },
+    {
+      "name": "keyboard retry",
+      "observed": {
+        "retryVisible": false,
+        "results": "Coastal stations and their sample status\nSTATION\tSTATUS\tBATTERY\tLAST CHECK\nSalt Marsh\nTW-02\n\tAttention\t\n22%\t19h ago\nBreakwater\nTW-05\n\tAttention\t\n31%\t22h ago",
+        "focus": "simulate-error"
+      }
+    },
+    {
+      "name": "phone selected station",
+      "observed": {
+        "detail": "STATION DETAILS\n↗\nTW-02 / COASTAL SENSOR\nSalt Marsh\nAttention\nCOASTAL SECTOR · ILLUSTRATIVE\nBattery level\n22%\nLast checked\n19h ago\nMaintenance item\n△  Battery inspection overdue\n\nReview the battery and schedule a service visit.\n\n✓ Acknowledged\n\nAcknowledged · Saved locally for this session.",
+        "status": "Acknowledged · Saved locally for this session.",
+        "focus": null
+      }
+    },
+    {
+      "name": "phone table keyboard pan",
+      "observed": {
+        "before": {
+          "left": 0,
+          "width": 356,
+          "scrollWidth": 470
+        },
+        "after": 114
+      }
+    },
+    {
+      "name": "phone error feedback",
+      "observed": {
+        "retryBox": {
+          "x": 93.71875,
+          "y": -372,
+          "width": 53.15625,
+          "height": 28
+        },
+        "viewportHeight": 844,
+        "focus": "simulate-error"
+      }
+    },
+    {
+      "name": "phone keyboard retry",
+      "observed": {
+        "retryVisible": false,
+        "focus": "simulate-error"
+      }
+    },
+    {
+      "name": "reduced motion computed",
+      "observed": {
+        "matches": true,
+        "scroll": "auto",
+        "animations": 0
+      }
+    }
+  ],
+  "consoleErrors": [],
+  "externalRequests": [],
+  "screenshots": [
+    {
+      "file": "work/blind-review/B18/independent-390.png",
+      "sha256": "9afb36b7fe06419ede4df7afe726c8244f4a52cf8aeb95dc52d94e773ec1cbdc"
+    },
+    {
+      "file": "work/blind-review/B18/independent-1440.png",
+      "sha256": "13f8fbe0e190bd2f51231f2eb89a5c4d0199f772eea5127c2a6aa4f98246bf77"
+    },
+    {
+      "file": "work/blind-review/B18/independent-empty.png",
+      "sha256": "883b9a5f51d7cd89e2cf5a76f08ba99d53e76821a2ea987b583d15ece8839dab"
+    },
+    {
+      "file": "work/blind-review/B18/independent-success.png",
+      "sha256": "8ff082c9e4f18f7d5a861d23dfffb7e9bd26bc9bb429610a523beb60e84d41b0"
+    },
+    {
+      "file": "work/blind-review/B18/independent-error.png",
+      "sha256": "b3bc00255d7dd259fb10a5f077e21133af4b3d715b8f3ad968781df2dbf98154"
+    },
+    {
+      "file": "work/blind-review/B18/phone-detail-viewport.png",
+      "sha256": "c48ed334204edd654323f4feb0a9043c34f11c39838efff7aa80b8b3057311ed"
+    },
+    {
+      "file": "work/blind-review/B18/phone-error-viewport.png",
+      "sha256": "4eba48217648a7241de6690a873a81c74804ce561b9ee01940211774057077a5"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "label": "B10",
+  "brief": "dashboard",
+  "started_utc": "2026-10-28T11:16:52.064311+00:00",
+  "elapsed_seconds": 190.426,
+  "exit_code": 1,
+  "timed_out": true,
+  "rate_limited": false,
+  "html_exists": true,
+  "output_produced": true,
+  "html_sha256": "a659f2d0ce032d663e047743b60119cf795e0b0e6f375ab3e7feded9e1cf454b",
+  "initial_html_sha256": null,
+  "notes_exists": false,
+  "tokens": null,
+  "runtime_errors": [],
+  "event_types": {
+    "item.started": 5,
+    "turn.started": 1,
+    "thread.started": 1,
+    "item.completed": 6
+  },
+  "media_spend": 0,
+  "status": "TIMEOUT_OUTPUT"
+}

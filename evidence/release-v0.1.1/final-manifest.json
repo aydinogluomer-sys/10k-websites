@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "files": {
+    "completion.json": {
+      "sha256": "cbf52f94fe887c607900f4f35e240261b5e46e91752c7fe4b3cec60cad8c0f53",
+      "bytes": 8579
+    },
+    "completion.md": {
+      "sha256": "190244ce19e29e18fa23ff5093d8fd707dd0f6d60f3b85f193a86642148f1d8f",
+      "bytes": 2135
+    },
+    "final-audit.json": {
+      "sha256": "50399f11ca8e47fdaeaf1e5b3e89341172e26a3673ae130921f8032e67ab8ff8",
+      "bytes": 7547
+    },
+    "final-audit.md": {
+      "sha256": "633a0ac33ee4adfd03828df2978179448368efc93d170b1cb79fb7c9cd8c3dd5",
+      "bytes": 1902
+    },
+    "github-push.json": {
+      "sha256": "ca3a3afd71194dcd7f51d3622d7f26ebc62fb827b1da17b833d8e750528b6f53",
+      "bytes": 719
+    },
+    "post-copy-check.json": {
+      "sha256": "9052254199f6b984b8195af5734744fa1753f4df074dd5363d647233d3dcd62a",
+      "bytes": 3137
+    },
+    "source-index.json": {
+      "sha256": "78c8db9aab19724f2757ba4a6547cfa3f94de0edafc027a71be86aed25653bca",
+      "bytes": 3316
+    }
+  }
+}

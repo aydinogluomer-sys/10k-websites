@@ -1,0 +1,212 @@
+{
+  "id": "B06",
+  "inputHashes": {
+    "brief.md": "84e55c6f88c00c142cc8f20c35c9b67abf0ac985ad8d1bc651da0b11b9335ece",
+    "index.html": "53aa00592d6b40ca10bd02e5eaae2a931720157dc6ebbb8a12f700e1b82281fa",
+    "assets/repair.svg": "dd3e9dcd9d53886392993c76be078ef00321d4b8a4d01b1d2f968c172d8997bb"
+  },
+  "viewports": [
+    {
+      "width": 320,
+      "scrollWidth": 320,
+      "overflow": false,
+      "bodyHeight": 2504,
+      "title": "Rill Repair — neighborhood workshop"
+    },
+    {
+      "width": 390,
+      "scrollWidth": 390,
+      "overflow": false,
+      "bodyHeight": 2341,
+      "title": "Rill Repair — neighborhood workshop"
+    },
+    {
+      "width": 768,
+      "scrollWidth": 768,
+      "overflow": false,
+      "bodyHeight": 1729,
+      "title": "Rill Repair — neighborhood workshop"
+    },
+    {
+      "width": 1024,
+      "scrollWidth": 1024,
+      "overflow": false,
+      "bodyHeight": 1714,
+      "title": "Rill Repair — neighborhood workshop"
+    },
+    {
+      "width": 1440,
+      "scrollWidth": 1440,
+      "overflow": false,
+      "bodyHeight": 1723,
+      "title": "Rill Repair — neighborhood workshop"
+    },
+    {
+      "width": 1920,
+      "scrollWidth": 1920,
+      "overflow": false,
+      "bodyHeight": 1723,
+      "title": "Rill Repair — neighborhood workshop"
+    }
+  ],
+  "checks": [
+    {
+      "name": "keyboard first focus",
+      "observed": {
+        "tag": "A",
+        "text": "Repairs",
+        "outline": "rgb(191, 74, 48) solid 3px",
+        "offset": "4px"
+      }
+    },
+    {
+      "name": "initial pickup collapsed",
+      "observed": {
+        "visible": false,
+        "expanded": "false"
+      }
+    },
+    {
+      "name": "keyboard pickup expanded",
+      "observed": {
+        "visible": true,
+        "expanded": "true",
+        "text": "Weekly pickup windows\nTuesday 17:00–19:00\nSaturday 10:00–13:00\n\nCheck your request here before visiting. Nothing is sent or booked.\n\nEmail address\nItem description\n\nTell us what the item is and what needs attention.\n\nCheck my request"
+      }
+    },
+    {
+      "name": "expanded geometry 320",
+      "observed": {
+        "width": 320,
+        "scrollWidth": 320,
+        "overflow": false
+      }
+    },
+    {
+      "name": "expanded geometry 390",
+      "observed": {
+        "width": 390,
+        "scrollWidth": 390,
+        "overflow": false
+      }
+    },
+    {
+      "name": "expanded geometry 768",
+      "observed": {
+        "width": 768,
+        "scrollWidth": 768,
+        "overflow": false
+      }
+    },
+    {
+      "name": "expanded geometry 1024",
+      "observed": {
+        "width": 1024,
+        "scrollWidth": 1024,
+        "overflow": false
+      }
+    },
+    {
+      "name": "expanded geometry 1440",
+      "observed": {
+        "width": 1440,
+        "scrollWidth": 1440,
+        "overflow": false
+      }
+    },
+    {
+      "name": "expanded geometry 1920",
+      "observed": {
+        "width": 1920,
+        "scrollWidth": 1920,
+        "overflow": false
+      }
+    },
+    {
+      "name": "invalid pickup request",
+      "observed": {
+        "status": "Please correct the highlighted fields, then check your request again.",
+        "focus": "email",
+        "emailInvalid": "true",
+        "summaryInvalid": "true",
+        "errors": [
+          "Enter a complete email address, such as you@example.com.",
+          "Describe the item and what needs attention."
+        ]
+      }
+    },
+    {
+      "name": "valid pickup request",
+      "observed": {
+        "status": "Your request details look ready. This is a local confirmation only: nothing has been sent and no pickup is booked. Pickup windows are Tuesday 17:00–19:00 and Saturday 10:00–13:00."
+      }
+    },
+    {
+      "name": "existing FAQ 0",
+      "observed": {
+        "open": "",
+        "text": "Do I need an appointment?\n\nYou can drop in during workshop hours. For a bulky item, contact the workshop first."
+      }
+    },
+    {
+      "name": "existing FAQ 1",
+      "observed": {
+        "open": "",
+        "text": "Can every object be repaired?\n\nNo. Safety, spare parts and the condition of the object determine what is practical."
+      }
+    },
+    {
+      "name": "phone pickup collapse",
+      "observed": {
+        "visible": false,
+        "expanded": "false"
+      }
+    },
+    {
+      "name": "phone keyboard pickup",
+      "observed": {
+        "status": "Your request details look ready. This is a local confirmation only: nothing has been sent and no pickup is booked. Pickup windows are Tuesday 17:00–19:00 and Saturday 10:00–13:00."
+      }
+    },
+    {
+      "name": "reduced motion computed",
+      "observed": {
+        "matches": true,
+        "scroll": "auto",
+        "animations": 0
+      }
+    }
+  ],
+  "consoleErrors": [],
+  "externalRequests": [],
+  "screenshots": [
+    {
+      "file": "work/blind-review/B06/independent-390.png",
+      "sha256": "0a91f2b65a08d4f547239114ad638c5822815fa3a0214fb02e78eb4407df1c3b"
+    },
+    {
+      "file": "work/blind-review/B06/independent-1440.png",
+      "sha256": "76081cf90735393d77c58844c3b8b1f719014c40c4dbf0dfa10b6d8ae38cb12f"
+    },
+    {
+      "file": "work/blind-review/B06/independent-expanded.png",
+      "sha256": "5ea46b620868145ae4e253945b391c28913ec48f8f34ad5799171d98be2df87f"
+    },
+    {
+      "file": "work/blind-review/B06/independent-errors.png",
+      "sha256": "0ec27fdbb98f596c333dcbf465394678500a5071e8b1c020fbc114e5d0e022ec"
+    },
+    {
+      "file": "work/blind-review/B06/independent-success.png",
+      "sha256": "9bfb99cb8006288a7a04f8a9bbbabfea5d3e7f379ff26d71a844979d25fa21da"
+    },
+    {
+      "file": "work/blind-review/B06/independent-phone-success.png",
+      "sha256": "80d8bc709ed4906d7c6c0dd3c3e1c0a57756180840c48c67716f5f5df6dc4e1b"
+    },
+    {
+      "file": "work/blind-review/B06/phone-form-viewport.png",
+      "sha256": "7c5d6104212b710c49b6a0c98076a772c198d472511dae55baaf9ae21d8c4fc2"
+    }
+  ]
+}

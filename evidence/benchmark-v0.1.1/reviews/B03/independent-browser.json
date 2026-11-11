@@ -1,0 +1,216 @@
+{
+  "id": "B03",
+  "inputHashes": {
+    "brief.md": "71d3fe9efd17263c1e335c53876a5bbc5d7ecf414b39816952c5151289180363",
+    "index.html": "f2b7252154e721b01fae6f6eb4bdee9fb9dc9004d154a9a97ca97d2f500e5188",
+    "renders/1024-reduced.png": "c6952c7afc44d3b0bd0add62e9dd38b7285212bdecdfb5037c46b5bef2335032",
+    "renders/1024.png": "c6952c7afc44d3b0bd0add62e9dd38b7285212bdecdfb5037c46b5bef2335032",
+    "renders/1440-reduced.png": "3549170b574d53cd8d64cc9373038cc8ebc070627d164cf88e2d00eaeca68e19",
+    "renders/1440.png": "3549170b574d53cd8d64cc9373038cc8ebc070627d164cf88e2d00eaeca68e19",
+    "renders/1920-reduced.png": "32742c5c2ff625fbb96867c4c086d966bb50b15688bbf3ce15ab7763d46a572b",
+    "renders/1920.png": "32742c5c2ff625fbb96867c4c086d966bb50b15688bbf3ce15ab7763d46a572b",
+    "renders/320-reduced.png": "3f1da6bbda569c8d9cebc0e725d22424fd9da79771961ef2ab04278cff7cc5ac",
+    "renders/320.png": "3f1da6bbda569c8d9cebc0e725d22424fd9da79771961ef2ab04278cff7cc5ac",
+    "renders/390-reduced.png": "69ae9a768e48752596b57c593e4cc12e627637d385d66fc0ce19be7ee536c758",
+    "renders/390.png": "69ae9a768e48752596b57c593e4cc12e627637d385d66fc0ce19be7ee536c758",
+    "renders/768-reduced.png": "1df6a1237c3bf71af1a13675e52438e0ca83f43b1d9628592ca006173042ccee",
+    "renders/768.png": "1df6a1237c3bf71af1a13675e52438e0ca83f43b1d9628592ca006173042ccee",
+    "renders/browser-report.json": "f3a4be3cd1a64a180abd528aa349864bb081163dd269143c61a3ee90f4d73741",
+    "renders/interaction-final.png": "e9ce7320982b31b9c03ab2dd1358ec3538eb28233d66dae95a338aea520c49f8"
+  },
+  "viewports": [
+    {
+      "width": 320,
+      "scrollWidth": 320,
+      "overflow": false,
+      "bodyHeight": 3770,
+      "title": "Estuary Field Notes"
+    },
+    {
+      "width": 390,
+      "scrollWidth": 390,
+      "overflow": false,
+      "bodyHeight": 3477,
+      "title": "Estuary Field Notes"
+    },
+    {
+      "width": 768,
+      "scrollWidth": 768,
+      "overflow": false,
+      "bodyHeight": 2245,
+      "title": "Estuary Field Notes"
+    },
+    {
+      "width": 1024,
+      "scrollWidth": 1024,
+      "overflow": false,
+      "bodyHeight": 1958,
+      "title": "Estuary Field Notes"
+    },
+    {
+      "width": 1440,
+      "scrollWidth": 1440,
+      "overflow": false,
+      "bodyHeight": 1902,
+      "title": "Estuary Field Notes"
+    },
+    {
+      "width": 1920,
+      "scrollWidth": 1920,
+      "overflow": false,
+      "bodyHeight": 1953,
+      "title": "Estuary Field Notes"
+    }
+  ],
+  "checks": [
+    {
+      "name": "keyboard first focus",
+      "observed": {
+        "tag": "A",
+        "text": "Estuary Field Notes",
+        "outline": "rgb(179, 74, 38) solid 3px",
+        "offset": "5px"
+      }
+    },
+    {
+      "name": "filter all",
+      "observed": {
+        "text": "Infrastructure\n8 min\nA wall that measures the river\n\nFlood marks as neighborhood memory.\n\nMara Ives\nPeople\n6 min\nThe last ferry before dawn\n\nOn deck for the crew’s quiet handover.\n\nJon Bell\nEcology\n10 min\nWhere rain waits\n\nA detention garden, after the storm.\n\nNia Sol",
+        "pressed": "true"
+      }
+    },
+    {
+      "name": "filter infrastructure",
+      "observed": {
+        "text": "Infrastructure\n8 min\nA wall that measures the river\n\nFlood marks as neighborhood memory.\n\nMara Ives",
+        "pressed": "true"
+      }
+    },
+    {
+      "name": "filter people",
+      "observed": {
+        "text": "People\n6 min\nThe last ferry before dawn\n\nOn deck for the crew’s quiet handover.\n\nJon Bell",
+        "pressed": "true"
+      }
+    },
+    {
+      "name": "filter ecology",
+      "observed": {
+        "text": "Ecology\n10 min\nWhere rain waits\n\nA detention garden, after the storm.\n\nNia Sol",
+        "pressed": "true"
+      }
+    },
+    {
+      "name": "open story",
+      "observed": {
+        "visible": true,
+        "text": "Close ×\nInfrastructure\n8 min read\nA wall that measures the river\nBy Mara Ives\n\nAt walking pace, the wall looks ordinary. Then you notice the dates: small inscriptions cut into the stone, each one a measure of how high the river once rose.\n\nFor the people who live beside it, these are more than measurements. A line recalls a closed shop, a borrowed boat, a neighbor’s open door. The river leaves a level; the neighborhood supplies the story.\n\nWe follow those marks along the embankment, looking at how a practical structure becomes a shared memory.\n\nExcerpt from a synthetic editorial story."
+      }
+    },
+    {
+      "name": "escape story",
+      "observed": {
+        "visible": false,
+        "focus": "open-lead"
+      }
+    },
+    {
+      "name": "close story",
+      "observed": {
+        "visible": false,
+        "focus": "open-lead"
+      }
+    },
+    {
+      "name": "save action 1",
+      "observed": {
+        "status": "Saved: A wall that measures the river.",
+        "button": "Remove from list −"
+      }
+    },
+    {
+      "name": "save action 2",
+      "observed": {
+        "status": "Story removed. Your reading list is empty.",
+        "button": "Save for later +"
+      }
+    },
+    {
+      "name": "save action 3",
+      "observed": {
+        "status": "Saved: A wall that measures the river.",
+        "button": "Remove from list −"
+      }
+    },
+    {
+      "name": "invalid reading email",
+      "observed": {
+        "status": "Enter a valid email address, such as you@example.com.",
+        "focus": "email",
+        "invalid": "true"
+      }
+    },
+    {
+      "name": "valid reading email",
+      "observed": {
+        "status": "Your reading list is ready with 1 saved story. Demo complete; nothing was sent."
+      }
+    },
+    {
+      "name": "phone story",
+      "observed": {
+        "visible": true
+      }
+    },
+    {
+      "name": "phone keyboard reading list",
+      "observed": {
+        "status": "Your reading list is ready with 1 saved story. Demo complete; nothing was sent."
+      }
+    },
+    {
+      "name": "reduced motion computed",
+      "observed": {
+        "matches": true,
+        "scroll": "auto",
+        "animations": 0
+      }
+    }
+  ],
+  "consoleErrors": [],
+  "externalRequests": [],
+  "screenshots": [
+    {
+      "file": "work/blind-review/B03/independent-390.png",
+      "sha256": "8c546af3004c57bbf1d644f6afc32ccf9a9b078bc49496b607c3b95a51652508"
+    },
+    {
+      "file": "work/blind-review/B03/independent-1440.png",
+      "sha256": "5ffd0e082da36cd02f82c056ffc6a728366ea912cc53640b7ca37ab57be0a83b"
+    },
+    {
+      "file": "work/blind-review/B03/independent-detail.png",
+      "sha256": "bb066983910c1a5e4cb1c9359829232744533ca589b88d3034d02e23da1126f5"
+    },
+    {
+      "file": "work/blind-review/B03/independent-errors.png",
+      "sha256": "f9809bf226540b6f1e3d011329fc87512f1b147503834e90d0fdc2e6194bf969"
+    },
+    {
+      "file": "work/blind-review/B03/independent-success.png",
+      "sha256": "69fa9109b8dc9094784abe43ef85cbf70a3fe871793da04474db4c9e5f5c8672"
+    },
+    {
+      "file": "work/blind-review/B03/phone-detail-viewport.png",
+      "sha256": "d0b241cafeacc56119e1e8b947c7e9260561daf6d8ba62ac4b415db0c297f190"
+    },
+    {
+      "file": "work/blind-review/B03/independent-phone-success.png",
+      "sha256": "be07b6915ee4007dd2de9648ca7a54edfc0531e200976fc61f18ec230fe03928"
+    },
+    {
+      "file": "work/blind-review/B03/phone-form-viewport.png",
+      "sha256": "a3f436735a3135fd33dad5b602f46fa7b622728730d1c472699602251940b1d1"
+    }
+  ]
+}

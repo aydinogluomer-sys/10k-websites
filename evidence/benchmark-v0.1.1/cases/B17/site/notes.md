@@ -1,0 +1,3 @@
+Implemented the scoped pickup notice enhancement, retaining the approved page structure, copy, base styles, and original illustration. The panel starts collapsed, uses a native keyboard-operable toggle with aria-expanded, and lists both pickup windows. The form validates email and a nonblank item description locally, associates actionable errors with fields, focuses the first invalid field, and explicitly confirms that no request is sent or booked. New styles are scoped to the notice; no motion is added.
+
+Checks: browser verification pending. No network services, booking storage, or message delivery are implemented; this is synthetic demonstration content.

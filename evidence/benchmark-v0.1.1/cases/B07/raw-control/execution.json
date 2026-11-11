@@ -1,0 +1,24 @@
+{
+  "label": "B07",
+  "brief": "industrial",
+  "started_utc": "2026-10-28T05:03:58.343467+00:00",
+  "elapsed_seconds": 188.089,
+  "exit_code": 1,
+  "timed_out": true,
+  "rate_limited": false,
+  "html_exists": false,
+  "output_produced": false,
+  "html_sha256": null,
+  "initial_html_sha256": null,
+  "notes_exists": false,
+  "tokens": null,
+  "runtime_errors": [],
+  "event_types": {
+    "item.started": 3,
+    "turn.started": 1,
+    "item.completed": 4,
+    "thread.started": 1
+  },
+  "media_spend": 0,
+  "status": "FAILED"
+}

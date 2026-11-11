@@ -1,0 +1,174 @@
+{
+  "id": "B19",
+  "inputHashes": {
+    "brief.md": "24f8cb8b78afb53012298e29202cce70d935e75fd8c71b5c25221f2ce8f5ccd9",
+    "index.html": "8fcdef3f891b5acbd7e6a47cd6ed943eceb4bf5de249150ad1641d2a2b5d443c",
+    "renders/1024-reduced.png": "17e5d142c32b4fabcec8728225343556e48a0b3ce647c955fbaa1a15ffbaf2dc",
+    "renders/1024.png": "17e5d142c32b4fabcec8728225343556e48a0b3ce647c955fbaa1a15ffbaf2dc",
+    "renders/1440-reduced.png": "9d54024d432f0f8228e85031fe9d033a5e32635f66db1489b73c1bb2b235e90f",
+    "renders/1440.png": "9d54024d432f0f8228e85031fe9d033a5e32635f66db1489b73c1bb2b235e90f",
+    "renders/1920-reduced.png": "496f5d8ec27673a4f5c6ce5017586a91a8e82e0f101f15c9cf943c10d99bdf9a",
+    "renders/1920.png": "496f5d8ec27673a4f5c6ce5017586a91a8e82e0f101f15c9cf943c10d99bdf9a",
+    "renders/320-reduced.png": "243b8ad0dca1da691e071627a04604315abfa857c7182d11058cd610383ae10b",
+    "renders/320.png": "243b8ad0dca1da691e071627a04604315abfa857c7182d11058cd610383ae10b",
+    "renders/390-reduced.png": "8ab7f40e7742e9a5fcc52abf25bf877d89034936fec2322777f27620e7c2b217",
+    "renders/390.png": "8ab7f40e7742e9a5fcc52abf25bf877d89034936fec2322777f27620e7c2b217",
+    "renders/768-reduced.png": "a55c7fa03e5feae4744e964a2785b7daac5dca2da3c08c817ec5af6aa6887da9",
+    "renders/768.png": "a55c7fa03e5feae4744e964a2785b7daac5dca2da3c08c817ec5af6aa6887da9",
+    "renders/browser-report.json": "924d92667de7451f988b6eaa8e7b16bf89c4b48ca002c3843e835aeb763ef3c7",
+    "renders/interaction-final.png": "cb2d9eb3714963e8788d474a3e7f0bc534d05553dc6fa46edfe8db736ba4d737"
+  },
+  "viewports": [
+    {
+      "width": 320,
+      "scrollWidth": 320,
+      "overflow": false,
+      "bodyHeight": 4050,
+      "title": "Kestrel Microfab — Precision, from the first cut."
+    },
+    {
+      "width": 390,
+      "scrollWidth": 390,
+      "overflow": false,
+      "bodyHeight": 3842,
+      "title": "Kestrel Microfab — Precision, from the first cut."
+    },
+    {
+      "width": 768,
+      "scrollWidth": 768,
+      "overflow": false,
+      "bodyHeight": 3363,
+      "title": "Kestrel Microfab — Precision, from the first cut."
+    },
+    {
+      "width": 1024,
+      "scrollWidth": 1024,
+      "overflow": false,
+      "bodyHeight": 2527,
+      "title": "Kestrel Microfab — Precision, from the first cut."
+    },
+    {
+      "width": 1440,
+      "scrollWidth": 1440,
+      "overflow": false,
+      "bodyHeight": 2549,
+      "title": "Kestrel Microfab — Precision, from the first cut."
+    },
+    {
+      "width": 1920,
+      "scrollWidth": 1920,
+      "overflow": false,
+      "bodyHeight": 2607,
+      "title": "Kestrel Microfab — Precision, from the first cut."
+    }
+  ],
+  "checks": [
+    {
+      "name": "keyboard first focus",
+      "observed": {
+        "tag": "A",
+        "text": "↗kestrelmicrofab",
+        "outline": "rgb(73, 115, 34) solid 3px",
+        "offset": "5px"
+      }
+    },
+    {
+      "name": "primary CTA form target",
+      "observed": {
+        "hash": "#quote",
+        "target": {
+          "x": 785.515625,
+          "y": 372.625,
+          "width": 589.734375,
+          "height": 371.1875
+        }
+      }
+    },
+    {
+      "name": "material aluminum",
+      "observed": {
+        "detail": "AL / 6061\nLess weight. Plenty of possibility.\n\nA practical starting point for light enclosures. Aluminum 6061 offers a useful balance of low weight and machinability for exploring your next hardware design.\n\nLIGHT ENCLOSURES\nLOW WEIGHT\nPROTOTYPING",
+        "pressed": "true"
+      }
+    },
+    {
+      "name": "material steel",
+      "observed": {
+        "detail": "SS / 304\nReady for a tougher environment.\n\nStainless 304 is a starting point for corrosion-resistant fixtures. Consider it when exposure and durability matter; we’ll review the geometry and machining approach with your drawing.\n\nCORROSION-RESISTANT FIXTURES\nDURABILITY\nSTAINLESS STEEL",
+        "pressed": "true"
+      }
+    },
+    {
+      "name": "material pom",
+      "observed": {
+        "detail": "POLYMER / POM\nSmooth movement starts here.\n\nPOM is well suited to low-friction moving parts. This engineering plastic is a useful option for sliding guides and moving interfaces where smooth motion matters.\n\nLOW-FRICTION MOVING PARTS\nENGINEERING PLASTIC\nSLIDING INTERFACES",
+        "pressed": "true"
+      }
+    },
+    {
+      "name": "invalid quote",
+      "observed": {
+        "status": "Enter a valid email address and add a project summary to prepare your request.",
+        "focus": "email",
+        "emailInvalid": "true",
+        "summaryInvalid": "true"
+      }
+    },
+    {
+      "name": "missing summary",
+      "observed": {
+        "status": "Add a project summary describing your part before continuing.",
+        "focus": "summary"
+      }
+    },
+    {
+      "name": "valid quote",
+      "observed": {
+        "status": "Your review request is prepared locally. Nothing has been sent. You can edit the details and prepare it again."
+      }
+    },
+    {
+      "name": "phone keyboard quote",
+      "observed": {
+        "status": "Your review request is prepared locally. Nothing has been sent. You can edit the details and prepare it again.",
+        "material": "SS / 304\nReady for a tougher environment.\n\nStainless 304 is a starting point for corrosion-resistant fixtures. Consider it when exposure and durability matter; we’ll review the geometry and machining approach with your drawing.\n\nCORROSION-RESISTANT FIXTURES\nDURABILITY\nSTAINLESS STEEL"
+      }
+    },
+    {
+      "name": "reduced motion computed",
+      "observed": {
+        "matches": true,
+        "scroll": "auto",
+        "animations": 0
+      }
+    }
+  ],
+  "consoleErrors": [],
+  "externalRequests": [],
+  "screenshots": [
+    {
+      "file": "work/blind-review/B19/independent-390.png",
+      "sha256": "ca0c4e4382d156ae5e47bdda61f0e9c525443e19de7415e50e9a23917fd5dcf2"
+    },
+    {
+      "file": "work/blind-review/B19/independent-1440.png",
+      "sha256": "affce8d52dca4c8c25951f820599f713a4023899521f1e40643fe3cbd85337b4"
+    },
+    {
+      "file": "work/blind-review/B19/independent-errors.png",
+      "sha256": "514d92605cb1bce0f4ab63e0d1d761d6eacb97a16bdb3cf508b3b101f60cc10e"
+    },
+    {
+      "file": "work/blind-review/B19/independent-success.png",
+      "sha256": "0f9c5a5768e857a2a98e6b9e36f4ceec894c01fa608455c02c4be41babec41bc"
+    },
+    {
+      "file": "work/blind-review/B19/independent-phone-success.png",
+      "sha256": "11319ae6c0e14f3e01205fb4919400d788160a20ea8b26a220297c5d6f9f2eae"
+    },
+    {
+      "file": "work/blind-review/B19/phone-form-viewport.png",
+      "sha256": "940a1b2efe4f5b4306d2c707f17e907a25a9658ee39f7514011f413bdcad9e6d"
+    }
+  ]
+}

@@ -1,0 +1,201 @@
+{
+  "schema_version": 1,
+  "completed_at_utc": "2026-11-04T11:22:02.080232+00:00",
+  "scope": "LOCAL_OFFLINE_SKILL",
+  "status": "VERIFIED",
+  "release_status": "RELEASE_VERIFIED",
+  "version": "0.1.1",
+  "phases": [
+    {
+      "phase": 0,
+      "name": "Repository and upstream investigation",
+      "status": "PHASE_VERIFIED",
+      "scope": "LOCAL_OFFLINE_SKILL",
+      "implementation_evidence": [
+        "10k-websites/docs/research/provenance.md"
+      ],
+      "independent_key": "10k-websites-evidence/release/final-audit.json"
+    },
+    {
+      "phase": 1,
+      "name": "Research and selection",
+      "status": "PHASE_VERIFIED",
+      "scope": "LOCAL_OFFLINE_SKILL",
+      "implementation_evidence": [
+        "10k-websites/docs/research/source-manifest.json"
+      ],
+      "independent_key": "10k-websites-evidence/release/final-audit.json"
+    },
+    {
+      "phase": 2,
+      "name": "Independent architecture",
+      "status": "PHASE_VERIFIED",
+      "scope": "LOCAL_OFFLINE_SKILL",
+      "implementation_evidence": [
+        "10k-websites/SKILL.md",
+        "10k-websites/references/co-use.md"
+      ],
+      "independent_key": "10k-websites-evidence/release/final-audit.json"
+    },
+    {
+      "phase": 3,
+      "name": "Creative intelligence",
+      "status": "PHASE_VERIFIED",
+      "scope": "LOCAL_OFFLINE_SKILL",
+      "implementation_evidence": [
+        "10k-websites/references/creative-direction.md",
+        "10k-websites/references/design-system.md"
+      ],
+      "independent_key": "10k-websites-evidence/release/final-audit.json"
+    },
+    {
+      "phase": 4,
+      "name": "Media and motion (offline contracts/runtime)",
+      "status": "PHASE_VERIFIED",
+      "scope": "LOCAL_OFFLINE_SKILL",
+      "implementation_evidence": [
+        "10k-websites/docs/evidence/runtime/current-run.json"
+      ],
+      "independent_key": "10k-websites-evidence/release/final-audit.json"
+    },
+    {
+      "phase": 5,
+      "name": "Visual integrity",
+      "status": "PHASE_VERIFIED",
+      "scope": "LOCAL_OFFLINE_SKILL",
+      "implementation_evidence": [
+        "10k-websites/docs/evidence/current/verification.json"
+      ],
+      "independent_key": "10k-websites-evidence/release/final-audit.json"
+    },
+    {
+      "phase": 6,
+      "name": "Visual QA mechanisms",
+      "status": "PHASE_VERIFIED",
+      "scope": "LOCAL_OFFLINE_SKILL",
+      "implementation_evidence": [
+        "10k-websites/docs/evidence/browser/test-summary.json"
+      ],
+      "independent_key": "10k-websites-evidence/release/final-audit.json"
+    },
+    {
+      "phase": 7,
+      "name": "Optional engineering-core co-use",
+      "status": "PHASE_VERIFIED",
+      "scope": "LOCAL_OFFLINE_SKILL",
+      "implementation_evidence": [
+        "10k-websites/evals/native/coverage.json",
+        "10k-websites/evals/native/couse/formal-independent-addendum.json"
+      ],
+      "independent_key": "10k-websites-evidence/release/final-audit.json"
+    },
+    {
+      "phase": 8,
+      "name": "Adversarial and activation evaluation",
+      "status": "PHASE_VERIFIED",
+      "scope": "LOCAL_OFFLINE_SKILL",
+      "implementation_evidence": [
+        "10k-websites/evals/campaign/reconciliation.json",
+        "10k-websites/evals/campaign/forward-evaluation.json"
+      ],
+      "independent_key": "10k-websites-evidence/release/final-audit.json"
+    },
+    {
+      "phase": 9,
+      "name": "Descriptive comparative pilot",
+      "status": "PHASE_VERIFIED",
+      "scope": "LOCAL_OFFLINE_SKILL",
+      "implementation_evidence": [
+        "10k-websites/evals/benchmark/comparison.json",
+        "10k-websites/evals/benchmark/blind-seal.json"
+      ],
+      "independent_key": "10k-websites-evidence/release/final-audit.json"
+    },
+    {
+      "phase": 10,
+      "name": "Hardening, installation and local release candidate",
+      "status": "PHASE_VERIFIED",
+      "scope": "LOCAL_OFFLINE_SKILL",
+      "implementation_evidence": [
+        "10k-websites-evidence/release/post-copy-check.json",
+        "10k-websites-evidence/release/final-audit.json"
+      ],
+      "independent_key": "10k-websites-evidence/release/final-audit.json"
+    }
+  ],
+  "post_copy_check": "10k-websites-evidence/release/post-copy-check.json",
+  "post_copy_check_sha256": "09376ddca945dbc70dc5ebb9b483d0a77fd7a8c42336c59c40909aa8ddc24e67",
+  "independent_audit": "10k-websites-evidence/release/final-audit.json",
+  "independent_audit_sha256": "50399f11ca8e47fdaeaf1e5b3e89341172e26a3673ae130921f8032e67ab8ff8",
+  "delivery": {
+    "schema_version": 1,
+    "status": "POST_COPY_CHECK_PASS",
+    "checked_at_utc": "2026-11-04T11:20:45.002193+00:00",
+    "scope": "LOCAL_OFFLINE_SKILL",
+    "version": "0.1.1",
+    "files": 479,
+    "source": "outputs/10k-websites",
+    "installed": "<external-runtime:codex-skills>/10k-websites",
+    "archive": "outputs/10k-websites-v0.1.1.zip",
+    "archive_sha256": "049312ba047a2e256059705a1e12aee1307375922e726229f3dbe3153185010b",
+    "archive_bytes": 10520456,
+    "source_equals_installed_equals_zip": true,
+    "full_inventory_sha256": "92c8230e3e2157e90e98f0610dca2e7bd551b447ff56fae6e646dfe9761944a7",
+    "content_manifest_sha256": "2b9a4aa129758fe10ac48b7b6a28083d723a90e6e66b890c71e6494d2e541d27",
+    "metadata_check_sha256": "8a336b53353bb1db02858ec0e5c4c70c4a550d610485b199778cb9570639e87d",
+    "install_receipt_sha256": "7d974cb80cc7e8b55c935a16ba668356f4c38ff990dae04f06c3aac70c997588",
+    "package_receipt_sha256": "4b976d855370b54d2911773ba7179f82dd224a31188f0adf451b222bffd4cea4",
+    "previous_installation_preserved": true,
+    "backup": "work/install-backups/10k-websites-20261104T112031Z-b715b9e7",
+    "engineering_core_unchanged": true,
+    "engineering_core_files_checked": 19,
+    "exports": {
+      "benchmark": {
+        "manifest": "outputs/10k-websites-evidence/benchmark/final-manifest.json",
+        "manifest_sha256": "c28dd0466bb602659a1d5f30102bfeb341b8e8a3c7b404425df5ced80926dc52",
+        "payload_files_checked": 867
+      },
+      "native": {
+        "manifest": "outputs/10k-websites-evidence/native/hash-manifest.json",
+        "manifest_sha256": "39fa4fc6d7e86ed280a11aa770c13044ddc3afd4c77ee490fd98631860d15fcb",
+        "payload_files_checked": 1139
+      }
+    },
+    "live_provider_verified": false,
+    "publication_or_deployment_performed": false
+  },
+  "benchmark": {
+    "trials": 20,
+    "actual_sites": 16,
+    "no_output_failures": 4,
+    "interpretation": "Descriptive pilot; no general superiority or award claim"
+  },
+  "live_provider": {
+    "provider": "Higgsfield",
+    "status": "NOT_VERIFIED",
+    "request_id": "ae452215-2de8-4cbe-81d3-3b6e238d88ec",
+    "submission_and_charge_and_asset": "UNKNOWN",
+    "evidence": "10k-websites/docs/evidence/higgsfield/status.json",
+    "core_completion_requires_paid_generation": false
+  },
+  "limitations": [
+    "Physical mobile/Safari and full manual accessibility not certified",
+    "Field performance and real generative-media continuity not verified",
+    "No live production provider integration, external release or deployment"
+  ],
+  "_publication_view": {
+    "kind": "PORTABLE_PRIVACY_DERIVED_VIEW",
+    "original_project_path": "outputs/10k-websites-completion.json",
+    "original_sha256": "4b4843464c4e5de0defe6aee0a0911814c8218fb33c97c69d22477dd6eb8374e",
+    "original_bytes": 7557,
+    "transformation": {
+      "id": "portable-publication-paths-v1",
+      "description": "Replace historical host-absolute paths with original-project-relative paths or declared external-runtime placeholders; append _publication_view metadata; serialize UTF-8 JSON with two-space indentation and original CRLF line endings. Historical source bytes are unchanged."
+    },
+    "path_reference_basis": {
+      "project_relative": "Paths beginning outputs/ or work/ resolve from the original authoring project root, not this publication checkout.",
+      "<external-runtime:codex-skills>": "Historical user-level Codex skills installation outside the project; path elided, installation not bundled or replayed."
+    },
+    "historical_facts": "Outcomes, dates, numbers, scores, missing/unknown values, source hashes and approval history are preserved. Host path spellings and publication metadata are derived, not exact raw bytes. Historical statuses are scoped to their original observation time and do not establish current release verification or authority."
+  }
+}

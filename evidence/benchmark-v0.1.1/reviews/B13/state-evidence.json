@@ -1,0 +1,90 @@
+{
+  "id": "B13",
+  "artifactHash": "077be4757c30f0ef4ff12e8a1df500077ff1c11f86adcf6d17cb0d6fb943c2be",
+  "checks": [
+    {
+      "name": "chalk",
+      "colors": [
+        {
+          "class": "product-body product-edge",
+          "fill": "rgb(231, 228, 220)"
+        },
+        {
+          "class": "product-body product-edge",
+          "fill": "rgb(231, 228, 220)"
+        },
+        {
+          "class": "product-body product-edge",
+          "fill": "rgb(231, 228, 220)"
+        },
+        {
+          "class": "product-top product-edge",
+          "fill": "rgb(247, 245, 239)"
+        }
+      ],
+      "selected": "Chalk"
+    },
+    {
+      "name": "slate",
+      "colors": [
+        {
+          "class": "product-body product-edge",
+          "fill": "rgb(88, 97, 109)"
+        },
+        {
+          "class": "product-body product-edge",
+          "fill": "rgb(88, 97, 109)"
+        },
+        {
+          "class": "product-body product-edge",
+          "fill": "rgb(88, 97, 109)"
+        },
+        {
+          "class": "product-top product-edge",
+          "fill": "rgb(123, 133, 145)"
+        }
+      ],
+      "selected": "Slate"
+    },
+    {
+      "name": "moss",
+      "colors": [
+        {
+          "class": "product-body product-edge",
+          "fill": "rgb(131, 140, 112)"
+        },
+        {
+          "class": "product-body product-edge",
+          "fill": "rgb(131, 140, 112)"
+        },
+        {
+          "class": "product-body product-edge",
+          "fill": "rgb(131, 140, 112)"
+        },
+        {
+          "class": "product-top product-edge",
+          "fill": "rgb(163, 172, 145)"
+        }
+      ],
+      "selected": "Moss"
+    }
+  ],
+  "screenshots": [
+    {
+      "file": "work/blind-review/B13/state-finish-chalk.png",
+      "sha256": "2ee5770e0b7e93556806c87455ccc3b7cca35b9620602f9c8193e23dde35723c"
+    },
+    {
+      "file": "work/blind-review/B13/state-finish-slate.png",
+      "sha256": "59c1320c5ebac644e9304b6a0ddf626daee70dcdf9ec2c8919d79b1fd47fb805"
+    },
+    {
+      "file": "work/blind-review/B13/state-finish-moss.png",
+      "sha256": "559d0f12a82a46024bab6a07de709141b084df67872cadd2e02bf6294b1e403d"
+    },
+    {
+      "file": "work/blind-review/B13/phone-use-viewport.png",
+      "sha256": "ee6cf387459036a75fd5517f52ef676cace69df3564fcc5787a5947056773663"
+    }
+  ]
+}
