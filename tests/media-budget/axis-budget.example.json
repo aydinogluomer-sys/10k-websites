@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "project": "AXIS reference",
+  "declared_at_utc": "2026-11-05T09:58:55Z",
+  "purpose": "Decide whether the existing small rotor video is acceptable for this desktop lab context; no universal performance claim",
+  "context": "Current Windows host, installed headless Chrome, 1440x900 CSS px, DPR1, loopback no-cache, one browser process tree, serial samples, unthrottled CPU/network; phone paths tested only as desktop-emulated fallback",
+  "rationale": "A sub-megabyte short illustrative rotor is acceptable for this local desktop reference. First decoded data should be ready within2s after response release; p95 quarter-second response and1s maximum avoid a visibly detached scrub. Long tasks over200ms or250ms total signal a review need in this short task. These are project acceptance choices, not standards.",
+  "limits": {
+    "mediaBytes": 1048576,
+    "firstDecodedDataMs": 2000,
+    "seekPresentedP95Ms": 250,
+    "seekPresentedMaxMs": 1000,
+    "longTaskMaxMs": 200,
+    "longTaskTotalMs": 250,
+    "decodedRgbaFrameBytes": 3145728
+  },
+  "progressSamples": [0.1,0.25,0.5,0.75,0.95,0.75,0.5,0.25,0.1,0.9,0.2,0.8,0.1,0.5,0.9,0.1,0.25,0.5,0.75,0.95,0.75,0.5,0.25,0.1,0.9,0.2,0.8,0.1,0.5,0.9],
+  "failure_policy": "Preserve the attempt, do not loosen limits or retry for a pass. The desktop rich video is not accepted if a declared budget fails; the independently exercised performance=high static composition is the usable alternative pending investigation. Unsupported telemetry stays INCONCLUSIVE."
+}

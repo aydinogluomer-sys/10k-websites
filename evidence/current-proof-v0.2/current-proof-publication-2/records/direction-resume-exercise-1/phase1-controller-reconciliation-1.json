@@ -1,0 +1,45 @@
+{
+  "status": "CONTROLLER_FIRST_SLICE_ACCEPTANCE_PENDING_INDEPENDENT_REVIEW",
+  "at_utc": "2026-11-12T09:04:23.323708+00:00",
+  "original_report_sha256": "9d62a608d4ad9445e69cfd0393692a83ebe1de23086c9671b59a5edb7ea78769",
+  "original_recorder_sha256": "1885bbaaece0ca7308c22f53cee011b8901c6edd88e6abedf8633e5deebf4f88",
+  "corrected_report_sha256": "f33f5c8e5874b993437021dfa16f67ac39eabfa21a3f33add2ad8ebeead99ec3",
+  "corrected_recorder_sha256": "b61fff0610a4eea9987800dafd2ccf5147653942aa1bea7f7b446bb2c215b1a2",
+  "phase1_source_manifest_sha256": "d85733f93a84cfa47b04443ffff4d9fdeda8278f159b90388d2b39776ec0a164",
+  "original_outcomes_retained": {
+    "passed": 16,
+    "failed_oracle": 2
+  },
+  "focused_replay": {
+    "passed": 2,
+    "source_changes": 0
+  },
+  "actual_coverage": "All18 requiredfirstslice cases havecurrentobservations throughoriginal16+2focusedreplay, withunchangedproductinputs",
+  "oracle_adjudication": "CSStext-transformmakes ChromiuminnerText uppercase. Originalexactlowercasebodystringcheckincorrectlyrejectedvisiblegeometry. Correctivecheckrequiresvisibleobjectlabelandboth6connection/1centerfactsusingTurkishcasefold; staticimage/noscript/disabledactionretained. No product or othertaskassertion weakened.",
+  "proposed_direction": "B",
+  "controller_render_inspection": [
+    {
+      "file": "phase1-browser-attempt-1/A-1440-initial.png",
+      "sha256": "b5bf26dc5eb0453f0e8f78ae9b5680643fcc4d378abb17e61d33a9cb6b2f1cd8"
+    },
+    {
+      "file": "phase1-browser-attempt-1/B-1440-initial.png",
+      "sha256": "8a1bcac1b15c92386c6891d6b801ffb791cf98a12838fc0750c02e2fc75682f0"
+    },
+    {
+      "file": "phase1-browser-attempt-1/A-390-initial.png",
+      "sha256": "95159933c2dfeadf804536eb4433fb2b9f4ddd44997df5d905f377c03eef59d8"
+    },
+    {
+      "file": "phase1-browser-attempt-1/B-390-initial.png",
+      "sha256": "8b5859cdcdf3499e3c5f75684ce541b772d2bfa72aff62baee2287211c29e808"
+    }
+  ],
+  "choice_rationale": "B frames the unchanged rotor between the material and finish choices on desktop, with a single horizontal project/action strip. On phone the same product then pairedchoices leadsintoonecolumnprojectfields. The industrialwork-sheet composition aligns withmeticulous/directteamconfiguration, whereasA useseditorialserif/openproductgallery andaseparatesideform. Realgrid/typography/formframingdiffers,notonlycolors.",
+  "limits": [
+    "Phase1notfullwebsite",
+    "No actualmanualzoom,physicaldeviceorscreenreader",
+    "No phase2acceptedcheckpointyet",
+    "Notbenchmarkqualityevidence"
+  ]
+}

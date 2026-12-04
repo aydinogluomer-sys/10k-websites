@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "status": "INCONCLUSIVE",
+  "scope": "One isolated Windows desktop Chrome process tree; unchanged createScrollVideo and owned rotor film plus existing owned delivery derivative",
+  "measuredAtUtc": null,
+  "finishedAtUtc": "2026-11-12T09:14:40.044Z",
+  "requirement": "Original audit 36 desktop browser-process memory subcriterion only; independent phase acceptance pending",
+  "preparationAtUtc": "2026-11-12T09:04:30.227Z",
+  "environment": null,
+  "counts": {
+    "baseline": 0,
+    "loaded": 0,
+    "forward": 0,
+    "reverse-jumps": 0,
+    "source-swap": 0,
+    "disposed": 0,
+    "context-closed": 0,
+    "browser-closed": 0
+  },
+  "totalSamples": 0,
+  "baselinePrivateMedianBytes": null,
+  "observedPrivatePeakBytes": null,
+  "observedPrivatePeakSampleIndex": null,
+  "observedPrivateDeltaBytes": null,
+  "lastContextClosedPrivateBytes": null,
+  "postBrowserCloseSamples": 0,
+  "postBrowserCloseSurviving": [],
+  "identityCount": 0,
+  "sourceUnchanged": true,
+  "actualPresentedFrameCounts": {
+    "rotor": 0,
+    "delivery": 0
+  },
+  "observedFrameSources": [],
+  "actualIntrinsicGeometry": {
+    "rotor": null,
+    "delivery": null
+  },
+  "cadence": {
+    "requestedMs": 1000,
+    "intervalCount": 0,
+    "minMs": null,
+    "medianMs": null,
+    "maxMs": null,
+    "gapsAboveWarning": []
+  },
+  "secondaryMetricNote": "Working set sums in raw samples may double-count shared resident pages and are not the primary budget metric.",
+  "fixedBudget": {
+    "schemaVersion": 1,
+    "declaredBeforeMeasurement": true,
+    "scope": "One isolated Windows desktop Chrome process tree; unchanged createScrollVideo and owned rotor film plus existing owned delivery derivative",
+    "requestedCadenceMs": 1000,
+    "minimumSamples": {
+      "baseline": 5,
+      "loaded": 5,
+      "forward": 4,
+      "reverse-jumps": 4,
+      "source-swap": 5,
+      "disposed": 5,
+      "context-closed": 5,
+      "browser-closed": 3
+    },
+    "primaryMetric": "sum of PrivateMemorySize64 across current accounted owned identities",
+    "observedPrivatePeakLimitBytes": 805306368,
+    "observedPrivateDeltaFromBaselineMedianLimitBytes": 268435456,
+    "lastContextClosedRetainedPrivateAboveBaselineLimitBytes": 134217728,
+    "browserClosedRequiresNoObservedOwnedIdentityAlive": true,
+    "inaccessibleOrUnaccountedCurrentOwnedProcess": "INCONCLUSIVE",
+    "samplingGapWarningAboveMs": 2500,
+    "limits": [
+      "Sampled observed maximum is not a continuous peak; processes born and exited between enumerations may be missed.",
+      "WorkingSet64 sums may double-count shared resident pages and are secondary only.",
+      "Private bytes are neither per-decoder attribution nor GPU VRAM. No GPU VRAM claim.",
+      "Memory-run frame observations are state evidence, not latency measurements.",
+      "One Windows desktop Chrome environment does not establish physical-device, Safari, field or full performance acceptance."
+    ]
+  },
+  "failures": [],
+  "issues": [
+    "Missing required baseline samples: 0/5",
+    "Missing required loaded samples: 0/5",
+    "Missing required forward samples: 0/4",
+    "Missing required reverse-jumps samples: 0/4",
+    "Missing required source-swap samples: 0/5",
+    "Missing required disposed samples: 0/5",
+    "Missing required context-closed samples: 0/5",
+    "Missing required browser-closed samples: 0/3",
+    "Attempt error: Error: cdpSession.send: Protocol error (Browser.getBrowserCommandLine): Command line not returned because --enable-automation not set.",
+    "Actual presented-frame callback proof missing for original or derivative",
+    "Actual intrinsic rotor geometry differs/missing",
+    "Actual intrinsic delivery geometry differs/missing",
+    "Dispose/remove useful fallback/control proof incomplete"
+  ],
+  "pageErrors": [],
+  "blockedRequests": [],
+  "phaseActions": [],
+  "limitations": [
+    "Sampled observed maximum is not a continuous peak; processes born and exited between enumerations may be missed.",
+    "WorkingSet64 sums may double-count shared resident pages and are secondary only.",
+    "Private bytes are neither per-decoder attribution nor GPU VRAM. No GPU VRAM claim.",
+    "Memory-run frame observations are state evidence, not latency measurements.",
+    "One Windows desktop Chrome environment does not establish physical-device, Safari, field or full performance acceptance."
+  ],
+  "phaseClosure": "PENDING_INDEPENDENT_REVIEW_NOT_SELF_CLOSED"
+}

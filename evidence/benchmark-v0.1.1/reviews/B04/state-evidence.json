@@ -1,0 +1,90 @@
+{
+  "id": "B04",
+  "artifactHash": "ef781eae3676ed961642d98f5110d5ec667617b6738d932f7200655311e6af05",
+  "checks": [
+    {
+      "name": "chalk",
+      "colors": [
+        {
+          "class": "product-body",
+          "fill": "rgb(223, 223, 213)"
+        },
+        {
+          "class": "product-body",
+          "fill": "rgb(223, 223, 213)"
+        },
+        {
+          "class": "product-body",
+          "fill": "rgb(223, 223, 213)"
+        },
+        {
+          "class": "product-top",
+          "fill": "rgb(238, 238, 228)"
+        }
+      ],
+      "selected": "Chalk"
+    },
+    {
+      "name": "slate",
+      "colors": [
+        {
+          "class": "product-body",
+          "fill": "rgb(82, 92, 89)"
+        },
+        {
+          "class": "product-body",
+          "fill": "rgb(82, 92, 89)"
+        },
+        {
+          "class": "product-body",
+          "fill": "rgb(82, 92, 89)"
+        },
+        {
+          "class": "product-top",
+          "fill": "rgb(107, 117, 113)"
+        }
+      ],
+      "selected": "Slate"
+    },
+    {
+      "name": "moss",
+      "colors": [
+        {
+          "class": "product-body",
+          "fill": "rgb(123, 136, 107)"
+        },
+        {
+          "class": "product-body",
+          "fill": "rgb(123, 136, 107)"
+        },
+        {
+          "class": "product-body",
+          "fill": "rgb(123, 136, 107)"
+        },
+        {
+          "class": "product-top",
+          "fill": "rgb(150, 162, 132)"
+        }
+      ],
+      "selected": "Moss"
+    }
+  ],
+  "screenshots": [
+    {
+      "file": "work/blind-review/B04/state-finish-chalk.png",
+      "sha256": "e64f99afd415332631eff0e21441888a53a7949a09e422a2ec7e9c0afcddf826"
+    },
+    {
+      "file": "work/blind-review/B04/state-finish-slate.png",
+      "sha256": "c210259c1173e85ce6fcbf881d8b558b6c76c811c49c99a8761578724c569176"
+    },
+    {
+      "file": "work/blind-review/B04/state-finish-moss.png",
+      "sha256": "f7ae3c553a816ed7b893502c4eeead79855199884b508994c59e791e7fc0988f"
+    },
+    {
+      "file": "work/blind-review/B04/phone-use-viewport.png",
+      "sha256": "19488e668e0b7ea169aad82f5e5919b219e5dd5278a54d50c2306e72f2cdd25f"
+    }
+  ]
+}

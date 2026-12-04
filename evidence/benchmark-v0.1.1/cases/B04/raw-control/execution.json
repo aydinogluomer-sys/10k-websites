@@ -1,0 +1,31 @@
+{
+  "label": "B04",
+  "brief": "product",
+  "started_utc": "2026-10-28T04:55:26.069476+00:00",
+  "elapsed_seconds": 148.838,
+  "exit_code": 0,
+  "timed_out": false,
+  "rate_limited": false,
+  "html_exists": true,
+  "output_produced": true,
+  "html_sha256": "ef781eae3676ed961642d98f5110d5ec667617b6738d932f7200655311e6af05",
+  "initial_html_sha256": null,
+  "notes_exists": true,
+  "tokens": {
+    "input_tokens": 167610,
+    "cached_input_tokens": 143360,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 5724,
+    "reasoning_output_tokens": 44
+  },
+  "runtime_errors": [],
+  "event_types": {
+    "turn.started": 1,
+    "item.completed": 9,
+    "item.started": 6,
+    "turn.completed": 1,
+    "thread.started": 1
+  },
+  "media_spend": 0,
+  "status": "OUTPUT_READY"
+}

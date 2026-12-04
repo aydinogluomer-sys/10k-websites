@@ -1,0 +1,4 @@
+interface:
+  display_name: "10K Websites Creative Web"
+  short_description: "Distinctive websites, motion and visual integrity"
+  default_prompt: "Use $10k-websites to design, build or improve this website while preserving approved design decisions."

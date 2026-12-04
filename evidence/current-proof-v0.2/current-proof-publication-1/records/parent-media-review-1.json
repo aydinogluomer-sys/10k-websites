@@ -1,0 +1,24 @@
+{
+  "status": "ACCEPTED_WITHIN_DECLARED_DESKTOP_LAB_SCOPE",
+  "reviewed_at_utc": "2026-11-11T14:56:15.438439+00:00",
+  "reviewer": "Parent; not the media-budget script author",
+  "raw_report_sha256": "fcb892ecddbc05866550d0224b2fd8f5ab23b4428dfa1b57b4c3061e98cb22b0",
+  "current_declared_sources_match": true,
+  "actual_presented_samples": 30,
+  "p95_ms": 31.100000001490116,
+  "max_ms": 44.80000000447035,
+  "judgment": "Existing video is sufficient in the declared measured desktop context; no measured need to add canvas or WebGL",
+  "all49_frame_sheet_review": {
+    "artifact": "media-all-frames-1/all49-row-major.png",
+    "frame_receipt_sha256": "94f4eb7a01d2fc53cda09556d998e1d8a652dc3d9614c2b163a668c4da341dac",
+    "observation": "Viewed all49 chronological cells. Same illustrated component, six attachment points and one central aperture remain visible; gradual intended rotation and light gray/olive treatment remain consistent. No visible component addition/removal or gross shape discontinuity in these decoded frames.",
+    "limits": "240px-wide cells; fine tiny marks/lettering not certified. This is complete frame sampling, not realtime playback listening or filmed hardware proof."
+  },
+  "limits": [
+    "Original measured environment and source hashes define the scope, not all future browser versions",
+    "Request-to-presented is combined scheduling/seek/decode/compositor callback time",
+    "Zero observed long tasks covers only the measured page interval",
+    "RGBA frame arithmetic is not GPU/decoder memory measurement",
+    "No physical phone, Safari, low-power-device, constrained-network or field-performance acceptance"
+  ]
+}

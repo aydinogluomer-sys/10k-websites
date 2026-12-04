@@ -1,0 +1,913 @@
+{
+  "review_started_utc": "2026-11-12T08:33:57.5984893Z",
+  "status": "REVIEW_COMPLETE",
+  "browser_or_test_launch": false,
+  "completed": [
+    "AUD-06",
+    "AUD-07"
+  ],
+  "candidate_edits": false,
+  "original_12_files_preserved": true,
+  "original_review_preservation_baseline": [
+    {
+      "path": "coverage.json",
+      "sha256": "e55a1d45437366de9531cbb0ca1a721451fa66982d4394a02a4886b737f2003b"
+    },
+    {
+      "path": "review.md",
+      "sha256": "d1cc3a79e9600a4ed7550824cd60f013e51d1ef5a3b6b5c344ed8d73de028762"
+    },
+    {
+      "path": "receipt.json",
+      "sha256": "7fd0d947fe0582e4d6c6b2f403ccd32b7b626529f2c09afb22238acb6415af5b"
+    },
+    {
+      "path": "progress.json",
+      "sha256": "cf7f962d23cdc9d188259e3be0591d18a34bc5146c6143bb31b2d6c5c308b0a0"
+    }
+  ],
+  "full9_current_frozen_checks": [
+    {
+      "path": "examples/showcases/behavior-manifest.json",
+      "expected": "4a9e89e1f7bb1b5e2913d07556075f955f6b6a0d1e8977431b21608aa92a43d0",
+      "current": "4a9e89e1f7bb1b5e2913d07556075f955f6b6a0d1e8977431b21608aa92a43d0",
+      "frozen": "4a9e89e1f7bb1b5e2913d07556075f955f6b6a0d1e8977431b21608aa92a43d0",
+      "match": true
+    },
+    {
+      "path": "examples/showcases/BRIEF.md",
+      "expected": "e63652f5c23cd5194696ef6a2b7c1c0808ea2525de9610ec30d982b3589e6d5e",
+      "current": "e63652f5c23cd5194696ef6a2b7c1c0808ea2525de9610ec30d982b3589e6d5e",
+      "frozen": "e63652f5c23cd5194696ef6a2b7c1c0808ea2525de9610ec30d982b3589e6d5e",
+      "match": true
+    },
+    {
+      "path": "examples/showcases/cinematic/app.mjs",
+      "expected": "dee098bd0622af98a385b4912a5ffb4cafebcd0d7c9afc19c44541c3d5ac902b",
+      "current": "dee098bd0622af98a385b4912a5ffb4cafebcd0d7c9afc19c44541c3d5ac902b",
+      "frozen": "dee098bd0622af98a385b4912a5ffb4cafebcd0d7c9afc19c44541c3d5ac902b",
+      "match": true
+    },
+    {
+      "path": "examples/showcases/cinematic/index.html",
+      "expected": "0105d3111b487191f9647b0c81c55f2279b75ed5403dad522459106860874d6f",
+      "current": "0105d3111b487191f9647b0c81c55f2279b75ed5403dad522459106860874d6f",
+      "frozen": "0105d3111b487191f9647b0c81c55f2279b75ed5403dad522459106860874d6f",
+      "match": true
+    },
+    {
+      "path": "examples/showcases/cinematic/media-build.json",
+      "expected": "2834ed14e32dcc42aa0b2208c3b885119ca811ac203c88f505a59243ed31003e",
+      "current": "2834ed14e32dcc42aa0b2208c3b885119ca811ac203c88f505a59243ed31003e",
+      "frozen": "2834ed14e32dcc42aa0b2208c3b885119ca811ac203c88f505a59243ed31003e",
+      "match": true
+    },
+    {
+      "path": "examples/showcases/cinematic/rotor.mp4",
+      "expected": "6f52513f7c78fe8c68967ccdbd8a96ed1cb18d0d0ebe501731323df3bf7d3f9c",
+      "current": "6f52513f7c78fe8c68967ccdbd8a96ed1cb18d0d0ebe501731323df3bf7d3f9c",
+      "frozen": "6f52513f7c78fe8c68967ccdbd8a96ed1cb18d0d0ebe501731323df3bf7d3f9c",
+      "match": true
+    },
+    {
+      "path": "examples/showcases/cinematic/rotor.svg",
+      "expected": "52ce453683a92a28e06f62e4012642476e8b075331f9bdd3369c0edc1457efbe",
+      "current": "52ce453683a92a28e06f62e4012642476e8b075331f9bdd3369c0edc1457efbe",
+      "frozen": "52ce453683a92a28e06f62e4012642476e8b075331f9bdd3369c0edc1457efbe",
+      "match": true
+    },
+    {
+      "path": "examples/showcases/cinematic/style.css",
+      "expected": "e85dcaa5d6abfcca034f4542313be35022c6f93ff4cf7c0ed115322b5922ef32",
+      "current": "e85dcaa5d6abfcca034f4542313be35022c6f93ff4cf7c0ed115322b5922ef32",
+      "frozen": "e85dcaa5d6abfcca034f4542313be35022c6f93ff4cf7c0ed115322b5922ef32",
+      "match": true
+    },
+    {
+      "path": "examples/showcases/dashboard/app.mjs",
+      "expected": "30068243788ebf2e2b7f1eb6af307b7914bc1efb1f69c1c04b2e34ad3a01b64a",
+      "current": "30068243788ebf2e2b7f1eb6af307b7914bc1efb1f69c1c04b2e34ad3a01b64a",
+      "frozen": "30068243788ebf2e2b7f1eb6af307b7914bc1efb1f69c1c04b2e34ad3a01b64a",
+      "match": true
+    },
+    {
+      "path": "examples/showcases/dashboard/index.html",
+      "expected": "2f54c82c1ddf9ee55dfa2789acf3cd3f3fde0ef9d8fb2b4a843fe99de9cf4193",
+      "current": "2f54c82c1ddf9ee55dfa2789acf3cd3f3fde0ef9d8fb2b4a843fe99de9cf4193",
+      "frozen": "2f54c82c1ddf9ee55dfa2789acf3cd3f3fde0ef9d8fb2b4a843fe99de9cf4193",
+      "match": true
+    },
+    {
+      "path": "examples/showcases/dashboard/style.css",
+      "expected": "68dbc59a8038492027843b5c2480f083ff5354655814d15f464ff72eba4612aa",
+      "current": "68dbc59a8038492027843b5c2480f083ff5354655814d15f464ff72eba4612aa",
+      "frozen": "68dbc59a8038492027843b5c2480f083ff5354655814d15f464ff72eba4612aa",
+      "match": true
+    },
+    {
+      "path": "examples/showcases/dashboard/tasks.json",
+      "expected": "1fbac767dce9500cc320fec52929645e8bf94f2d436cfb0baca4c6ade47060f0",
+      "current": "1fbac767dce9500cc320fec52929645e8bf94f2d436cfb0baca4c6ade47060f0",
+      "frozen": "1fbac767dce9500cc320fec52929645e8bf94f2d436cfb0baca4c6ade47060f0",
+      "match": true
+    },
+    {
+      "path": "examples/showcases/editorial/app.mjs",
+      "expected": "b95f5f24c9cdfd4ca7d94f7b59341ff9f9ea96b9e400ddda15043784c05b3289",
+      "current": "b95f5f24c9cdfd4ca7d94f7b59341ff9f9ea96b9e400ddda15043784c05b3289",
+      "frozen": "b95f5f24c9cdfd4ca7d94f7b59341ff9f9ea96b9e400ddda15043784c05b3289",
+      "match": true
+    },
+    {
+      "path": "examples/showcases/editorial/articles.json",
+      "expected": "e9de7a7ad341bd2c958f1723b129c1220df4a24386e76f464d3a6ad4815b4cfc",
+      "current": "e9de7a7ad341bd2c958f1723b129c1220df4a24386e76f464d3a6ad4815b4cfc",
+      "frozen": "e9de7a7ad341bd2c958f1723b129c1220df4a24386e76f464d3a6ad4815b4cfc",
+      "match": true
+    },
+    {
+      "path": "examples/showcases/editorial/index.html",
+      "expected": "0cb91e2dda89c1f21c2ecfb2816666c45bfc26b3b25752ad5dab800f0679af25",
+      "current": "0cb91e2dda89c1f21c2ecfb2816666c45bfc26b3b25752ad5dab800f0679af25",
+      "frozen": "0cb91e2dda89c1f21c2ecfb2816666c45bfc26b3b25752ad5dab800f0679af25",
+      "match": true
+    },
+    {
+      "path": "examples/showcases/editorial/style.css",
+      "expected": "24117b3aa62c55bae32e6f118f759bc4f0239dc76744e9b71d51100ee304bc31",
+      "current": "24117b3aa62c55bae32e6f118f759bc4f0239dc76744e9b71d51100ee304bc31",
+      "frozen": "24117b3aa62c55bae32e6f118f759bc4f0239dc76744e9b71d51100ee304bc31",
+      "match": true
+    },
+    {
+      "path": "examples/showcases/index.html",
+      "expected": "d3952f9d4f1c2bef0af608a09bda26554725cd0ee5496d950033a00abb892cfc",
+      "current": "d3952f9d4f1c2bef0af608a09bda26554725cd0ee5496d950033a00abb892cfc",
+      "frozen": "d3952f9d4f1c2bef0af608a09bda26554725cd0ee5496d950033a00abb892cfc",
+      "match": true
+    },
+    {
+      "path": "tests/showcases/build-media.mjs",
+      "expected": "af62630d3f915c95b7226323491037a9755d761c0c3f2672b0f170e3fe574508",
+      "current": "af62630d3f915c95b7226323491037a9755d761c0c3f2672b0f170e3fe574508",
+      "frozen": "af62630d3f915c95b7226323491037a9755d761c0c3f2672b0f170e3fe574508",
+      "match": true
+    },
+    {
+      "path": "tests/showcases/focus-review.mjs",
+      "expected": "e3dd801e23d07483d163e7b8b0597b5d5e6f6b811993d4c95d644a2e6d989391",
+      "current": "e3dd801e23d07483d163e7b8b0597b5d5e6f6b811993d4c95d644a2e6d989391",
+      "frozen": "e3dd801e23d07483d163e7b8b0597b5d5e6f6b811993d4c95d644a2e6d989391",
+      "match": true
+    },
+    {
+      "path": "tests/showcases/offline-session.mjs",
+      "expected": "b53476b9a63833d2610145dcc15b5a6decd50d1b796e28001467aee7196542ff",
+      "current": "b53476b9a63833d2610145dcc15b5a6decd50d1b796e28001467aee7196542ff",
+      "frozen": "b53476b9a63833d2610145dcc15b5a6decd50d1b796e28001467aee7196542ff",
+      "match": true
+    },
+    {
+      "path": "tests/showcases/run.mjs",
+      "expected": "1604ab4c32891543a55d3e37c7bbb05bea4ff96f717556ff0265555c9703333c",
+      "current": "1604ab4c32891543a55d3e37c7bbb05bea4ff96f717556ff0265555c9703333c",
+      "frozen": "1604ab4c32891543a55d3e37c7bbb05bea4ff96f717556ff0265555c9703333c",
+      "match": true
+    },
+    {
+      "path": "tests/showcases/user-manual.mjs",
+      "expected": "5d4d0b2ff3325f288fee7ff784514b6e999713fa80c7636f71956b3f208643ab",
+      "current": "5d4d0b2ff3325f288fee7ff784514b6e999713fa80c7636f71956b3f208643ab",
+      "frozen": "5d4d0b2ff3325f288fee7ff784514b6e999713fa80c7636f71956b3f208643ab",
+      "match": true
+    },
+    {
+      "path": "assets/runtime/media-provider.mjs",
+      "expected": "21c2fcfe77b3b4f47604f69ecbb8f63d7c62941c84cb0873b7ac460c85c28226",
+      "current": "21c2fcfe77b3b4f47604f69ecbb8f63d7c62941c84cb0873b7ac460c85c28226",
+      "frozen": "21c2fcfe77b3b4f47604f69ecbb8f63d7c62941c84cb0873b7ac460c85c28226",
+      "match": true
+    },
+    {
+      "path": "assets/runtime/scroll-video.mjs",
+      "expected": "eaf407bc8eb6ed0639ac23d6acf1a72926fc8b5e94b19160432017d12da7ae7d",
+      "current": "eaf407bc8eb6ed0639ac23d6acf1a72926fc8b5e94b19160432017d12da7ae7d",
+      "frozen": "eaf407bc8eb6ed0639ac23d6acf1a72926fc8b5e94b19160432017d12da7ae7d",
+      "match": true
+    }
+  ],
+  "current_source_hashes": [
+    {
+      "path": "scripts/journey_check.mjs",
+      "sha256": "f0e4803eb0c8867097f498d2e41e0611d2eb5822b450d196dd1b46019dd9b8e7"
+    },
+    {
+      "path": "scripts/verify.py",
+      "sha256": "41eaeca0823a4810ad9e12663dea71c33a9373337daa58da0cf05a51317ca37f"
+    },
+    {
+      "path": "tests/journey/coverage.test.mjs",
+      "sha256": "4e9f20f0769ee4fe439d7a62ef8051c21c6aafeea10eed8aec63b3463717851c"
+    },
+    {
+      "path": "tests/journey/browser.mjs",
+      "sha256": "a9d67f77291602e2162467e162e94646e947037837e09f4f32f9b0476583b44b"
+    },
+    {
+      "path": "tests/test_verification_command.py",
+      "sha256": "2af066e977c0be6e749143c4041d001d0fa08f19c416e00a283d834d46205fb3"
+    },
+    {
+      "path": "references/quality.md",
+      "sha256": "ebe3bd5697bd573a6c9fa7614a08379d4c364a95ed15fabc2b2bd064e2c90e53"
+    },
+    {
+      "path": "references/tooling.md",
+      "sha256": "6d410b2c46d25b3117f5383b73974a3e82dc41cbd2cc1937c629ac13a87ae02f"
+    },
+    {
+      "path": "docs/verification.md",
+      "sha256": "0360de23baed9cab12ef9858aab0bd40bbfd8f8499195f4087b8750f4d9cdac9"
+    }
+  ],
+  "actual_browser_controls": [
+    {
+      "name": "positive",
+      "status": "PASS",
+      "verifier_sha256": "f0e4803eb0c8867097f498d2e41e0611d2eb5822b450d196dd1b46019dd9b8e7",
+      "matches_current_verifier": true,
+      "coverage": {
+        "status": "PASS",
+        "required": {
+          "routes": [
+            "dashboard"
+          ],
+          "states": [
+            "dashboard/acknowledged"
+          ],
+          "locks": [
+            "title"
+          ],
+          "assets": [
+            "part"
+          ]
+        },
+        "missing": {
+          "routes": [],
+          "states": [],
+          "locks": [],
+          "assets": []
+        },
+        "failed": {
+          "routes": [],
+          "states": [],
+          "locks": [],
+          "assets": []
+        },
+        "inconclusive": {
+          "routes": [],
+          "states": [],
+          "locks": [],
+          "assets": []
+        },
+        "meaning": "Only declared task coverage; not baseline approval, artistic quality or full accessibility conformance"
+      },
+      "results": [
+        {
+          "id": "dashboard/acknowledged",
+          "status": "PASS",
+          "steps": [
+            {
+              "id": "act",
+              "status": "PASS"
+            },
+            {
+              "id": "status",
+              "status": "PASS"
+            },
+            {
+              "id": "next",
+              "status": "PASS"
+            }
+          ],
+          "contrast": [
+            {
+              "selector": "h1",
+              "status": "PASS",
+              "ratio": 18.883060964594996,
+              "threshold": 3,
+              "large": true,
+              "observed": {
+                "foreground": [
+                  17,
+                  17,
+                  17,
+                  1
+                ],
+                "background": [
+                  255,
+                  255,
+                  255,
+                  1
+                ]
+              },
+              "limitation": "Solid text colors only; not full WCAG assessment"
+            }
+          ],
+          "screenshot": {
+            "path": "dashboard-acknowledged.png",
+            "sha256": "3f157d2731f59e1b54b12f554d42d88edaf81302373c0dbef30fa2ab44461cac"
+          },
+          "focus": {
+            "tag": "BUTTON",
+            "id": "next"
+          }
+        }
+      ]
+    },
+    {
+      "name": "unknown-contrast",
+      "status": "INCONCLUSIVE",
+      "verifier_sha256": "f0e4803eb0c8867097f498d2e41e0611d2eb5822b450d196dd1b46019dd9b8e7",
+      "matches_current_verifier": true,
+      "coverage": {
+        "status": "INCONCLUSIVE",
+        "required": {
+          "routes": [
+            "dashboard"
+          ],
+          "states": [
+            "dashboard/acknowledged"
+          ],
+          "locks": [
+            "title"
+          ],
+          "assets": [
+            "part"
+          ]
+        },
+        "missing": {
+          "routes": [],
+          "states": [],
+          "locks": [],
+          "assets": []
+        },
+        "failed": {
+          "routes": [],
+          "states": [],
+          "locks": [],
+          "assets": []
+        },
+        "inconclusive": {
+          "routes": [],
+          "states": [
+            "dashboard/acknowledged"
+          ],
+          "locks": [],
+          "assets": []
+        },
+        "meaning": "Only declared task coverage; not baseline approval, artistic quality or full accessibility conformance"
+      },
+      "results": [
+        {
+          "id": "dashboard/acknowledged",
+          "status": "INCONCLUSIVE",
+          "steps": [
+            {
+              "id": "act",
+              "status": "PASS"
+            },
+            {
+              "id": "status",
+              "status": "PASS"
+            },
+            {
+              "id": "next",
+              "status": "PASS"
+            }
+          ],
+          "contrast": [
+            {
+              "selector": ".gradient",
+              "status": "INCONCLUSIVE",
+              "reason": "Image/gradient/opacity/filter/blending needs pixel or manual review"
+            }
+          ],
+          "screenshot": {
+            "path": "dashboard-acknowledged.png",
+            "sha256": "3f157d2731f59e1b54b12f554d42d88edaf81302373c0dbef30fa2ab44461cac"
+          },
+          "focus": {
+            "tag": "BUTTON",
+            "id": "next"
+          }
+        }
+      ]
+    },
+    {
+      "name": "missing-contrast",
+      "status": "INCONCLUSIVE",
+      "verifier_sha256": "f0e4803eb0c8867097f498d2e41e0611d2eb5822b450d196dd1b46019dd9b8e7",
+      "matches_current_verifier": true,
+      "coverage": {
+        "status": "INCONCLUSIVE",
+        "required": {
+          "routes": [
+            "dashboard"
+          ],
+          "states": [
+            "dashboard/acknowledged"
+          ],
+          "locks": [
+            "title"
+          ],
+          "assets": [
+            "part"
+          ]
+        },
+        "missing": {
+          "routes": [],
+          "states": [],
+          "locks": [],
+          "assets": []
+        },
+        "failed": {
+          "routes": [],
+          "states": [],
+          "locks": [],
+          "assets": []
+        },
+        "inconclusive": {
+          "routes": [],
+          "states": [
+            "dashboard/acknowledged"
+          ],
+          "locks": [],
+          "assets": []
+        },
+        "meaning": "Only declared task coverage; not baseline approval, artistic quality or full accessibility conformance"
+      },
+      "results": [
+        {
+          "id": "dashboard/acknowledged",
+          "status": "INCONCLUSIVE",
+          "steps": [
+            {
+              "id": "act",
+              "status": "PASS"
+            },
+            {
+              "id": "status",
+              "status": "PASS"
+            },
+            {
+              "id": "next",
+              "status": "PASS"
+            }
+          ],
+          "contrast": [
+            {
+              "selector": "#unobserved",
+              "status": "INCONCLUSIVE",
+              "reason": "Required contrast selector has no visible observed element"
+            }
+          ],
+          "screenshot": {
+            "path": "dashboard-acknowledged.png",
+            "sha256": "3f157d2731f59e1b54b12f554d42d88edaf81302373c0dbef30fa2ab44461cac"
+          },
+          "focus": {
+            "tag": "BUTTON",
+            "id": "next"
+          }
+        }
+      ]
+    },
+    {
+      "name": "wrong-text-fill",
+      "status": "FAIL",
+      "verifier_sha256": "f0e4803eb0c8867097f498d2e41e0611d2eb5822b450d196dd1b46019dd9b8e7",
+      "matches_current_verifier": true,
+      "coverage": {
+        "status": "FAIL",
+        "required": {
+          "routes": [
+            "dashboard"
+          ],
+          "states": [
+            "dashboard/acknowledged"
+          ],
+          "locks": [
+            "title"
+          ],
+          "assets": [
+            "part"
+          ]
+        },
+        "missing": {
+          "routes": [],
+          "states": [],
+          "locks": [],
+          "assets": []
+        },
+        "failed": {
+          "routes": [],
+          "states": [
+            "dashboard/acknowledged"
+          ],
+          "locks": [],
+          "assets": []
+        },
+        "inconclusive": {
+          "routes": [],
+          "states": [],
+          "locks": [],
+          "assets": []
+        },
+        "meaning": "Only declared task coverage; not baseline approval, artistic quality or full accessibility conformance"
+      },
+      "results": [
+        {
+          "id": "dashboard/acknowledged",
+          "status": "FAIL",
+          "steps": [
+            {
+              "id": "act",
+              "status": "PASS"
+            },
+            {
+              "id": "status",
+              "status": "PASS"
+            },
+            {
+              "id": "next",
+              "status": "PASS"
+            }
+          ],
+          "contrast": [
+            {
+              "selector": "#paint",
+              "status": "FAIL",
+              "ratio": 1,
+              "threshold": 4.5,
+              "large": false,
+              "observed": {
+                "foreground": [
+                  255,
+                  255,
+                  255,
+                  1
+                ],
+                "background": [
+                  255,
+                  255,
+                  255,
+                  1
+                ]
+              },
+              "limitation": "Solid text colors only; not full WCAG assessment"
+            }
+          ],
+          "screenshot": {
+            "path": "dashboard-acknowledged.png",
+            "sha256": "3f157d2731f59e1b54b12f554d42d88edaf81302373c0dbef30fa2ab44461cac"
+          },
+          "focus": {
+            "tag": "BUTTON",
+            "id": "next"
+          }
+        }
+      ]
+    },
+    {
+      "name": "lost-focus",
+      "status": "FAIL",
+      "verifier_sha256": "f0e4803eb0c8867097f498d2e41e0611d2eb5822b450d196dd1b46019dd9b8e7",
+      "matches_current_verifier": true,
+      "coverage": {
+        "status": "FAIL",
+        "required": {
+          "routes": [
+            "dashboard"
+          ],
+          "states": [
+            "dashboard/acknowledged"
+          ],
+          "locks": [
+            "title"
+          ],
+          "assets": [
+            "part"
+          ]
+        },
+        "missing": {
+          "routes": [],
+          "states": [],
+          "locks": [
+            "title"
+          ],
+          "assets": [
+            "part"
+          ]
+        },
+        "failed": {
+          "routes": [],
+          "states": [
+            "dashboard/acknowledged"
+          ],
+          "locks": [],
+          "assets": []
+        },
+        "inconclusive": {
+          "routes": [],
+          "states": [],
+          "locks": [],
+          "assets": []
+        },
+        "meaning": "Only declared task coverage; not baseline approval, artistic quality or full accessibility conformance"
+      },
+      "results": [
+        {
+          "id": "dashboard/acknowledged",
+          "status": "FAIL",
+          "steps": [
+            {
+              "id": "act",
+              "status": "PASS"
+            },
+            {
+              "id": "status",
+              "status": "PASS"
+            },
+            {
+              "id": "next",
+              "status": "FAIL",
+              "error": "page.waitForFunction: Timeout 5000ms exceeded."
+            }
+          ],
+          "contrast": [],
+          "error": "page.waitForFunction: Timeout 5000ms exceeded.",
+          "screenshot": {
+            "path": "dashboard-acknowledged.png",
+            "sha256": "3f157d2731f59e1b54b12f554d42d88edaf81302373c0dbef30fa2ab44461cac"
+          },
+          "focus": {
+            "tag": "BUTTON",
+            "id": "next"
+          }
+        }
+      ]
+    },
+    {
+      "name": "wrong-asset",
+      "status": "FAIL",
+      "verifier_sha256": "f0e4803eb0c8867097f498d2e41e0611d2eb5822b450d196dd1b46019dd9b8e7",
+      "matches_current_verifier": true,
+      "coverage": {
+        "status": "FAIL",
+        "required": {
+          "routes": [
+            "dashboard"
+          ],
+          "states": [
+            "dashboard/acknowledged"
+          ],
+          "locks": [
+            "title"
+          ],
+          "assets": [
+            "part"
+          ]
+        },
+        "missing": {
+          "routes": [],
+          "states": [],
+          "locks": [],
+          "assets": []
+        },
+        "failed": {
+          "routes": [],
+          "states": [],
+          "locks": [],
+          "assets": [
+            "part"
+          ]
+        },
+        "inconclusive": {
+          "routes": [],
+          "states": [],
+          "locks": [],
+          "assets": []
+        },
+        "meaning": "Only declared task coverage; not baseline approval, artistic quality or full accessibility conformance"
+      },
+      "results": [
+        {
+          "id": "dashboard/acknowledged",
+          "status": "PASS",
+          "steps": [
+            {
+              "id": "act",
+              "status": "PASS"
+            },
+            {
+              "id": "status",
+              "status": "PASS"
+            },
+            {
+              "id": "next",
+              "status": "PASS"
+            }
+          ],
+          "contrast": [
+            {
+              "selector": "h1",
+              "status": "PASS",
+              "ratio": 18.883060964594996,
+              "threshold": 3,
+              "large": true,
+              "observed": {
+                "foreground": [
+                  17,
+                  17,
+                  17,
+                  1
+                ],
+                "background": [
+                  255,
+                  255,
+                  255,
+                  1
+                ]
+              },
+              "limitation": "Solid text colors only; not full WCAG assessment"
+            }
+          ],
+          "screenshot": {
+            "path": "dashboard-acknowledged.png",
+            "sha256": "3f157d2731f59e1b54b12f554d42d88edaf81302373c0dbef30fa2ab44461cac"
+          },
+          "focus": {
+            "tag": "BUTTON",
+            "id": "next"
+          }
+        }
+      ]
+    }
+  ],
+  "evidence_hashes": [
+    {
+      "path": "original-audit.md",
+      "sha256": "fa0ae3ccdd5224fc8d98f7608ace198b7591af77db97d39e7794b5cc77d16049"
+    },
+    {
+      "path": "showcases-9/report.json",
+      "sha256": "b40e4d5aeeaba46001d32063c397f96c9539209d1b2ca826a040375b7206bbee"
+    },
+    {
+      "path": "reference-ux-review/probe-results.json",
+      "sha256": "f32f1affb0b974a23f4d21a3d1faf82f0facd076fbb90d7bd94c249a4b9b7a8b"
+    },
+    {
+      "path": "reference-ux-review/reacceptance-1/report.json",
+      "sha256": "9d24b88c0199fa04deb439cfe95c31e9e8d9efc4655237cfeb822bae929e0376"
+    },
+    {
+      "path": "reference-ux-review/reacceptance-1/addendum.md",
+      "sha256": "a319f8021e84600c3bd4083ee8c238a562c425bdacb6c39efea265541be801d3"
+    },
+    {
+      "path": "independent-user-review-2/report.json",
+      "sha256": "632d03e90940ebdaa1d566c40d1e282f9558c670946f952b8886809e36eab564"
+    },
+    {
+      "path": "independent-user-review-2/source-identity.json",
+      "sha256": "343295bac5439ef1859e14d4561319d913c1169e4a59cb93a8cbca86642a0550"
+    },
+    {
+      "path": "manual-user-report-1.md",
+      "sha256": "3801468cf7cc17bb22d05683a32c57fc6eb9ca3aed3e1abd3f6d968d173636e4"
+    },
+    {
+      "path": "manual-user-retest-2.json",
+      "sha256": "8a5072d2339a1beb484ced6541d9a6faca9654c56fb4f9e233a24b05cb1ae021"
+    },
+    {
+      "path": "independent-code-review/postfix-addendum.md",
+      "sha256": "a733b2119495f26475a847144e2e1a19f692ca7e9c7f78f74694351d881a6452"
+    },
+    {
+      "path": "independent-code-review/postfix2/input-hashes.json",
+      "sha256": "a830f57684bff6f6215775187aff62aad435c0c7e62a35b4421c3dad1d752769"
+    },
+    {
+      "path": "independent-code-review/postfix2/node-focused.log",
+      "sha256": "900a39263a246e1dd183afdf6111b880d72839501ba3896216d512f57da8792e"
+    },
+    {
+      "path": "local-phase-coverage-1/receipt.json",
+      "sha256": "05d6ec3f4fb8b60dbb2b1dfa1ade6c01d7234f366913e5853d6f47f217825ddd"
+    },
+    {
+      "path": "journey-browser-4-guard.json",
+      "sha256": "5a9c0203cea3728590767a1dd7c30059bda0165ad47463a2775970e88124c106"
+    },
+    {
+      "path": "journey-browser-4/summary.json",
+      "sha256": "8015382163eaa6dca0552b0142ac2a185fbe83a32f754edf227e1ecbba8e5243"
+    }
+  ],
+  "current_entry_gate_binding": {
+    "verify_sha256": "41eaeca0823a4810ad9e12663dea71c33a9373337daa58da0cf05a51317ca37f",
+    "current_matches": true,
+    "tests_sha256": "2af066e977c0be6e749143c4041d001d0fa08f19c416e00a283d834d46205fb3",
+    "current_tests_match": true,
+    "independent_test_count": 7,
+    "skipped": 0,
+    "status": "PASS",
+    "probes": [
+      {
+        "name": "skip-tap",
+        "status": "PARTIAL",
+        "exit_code": 0,
+        "node_reported_tests": 1,
+        "node_reported_passed": 0,
+        "skipped": 1,
+        "todo": 0
+      },
+      {
+        "name": "skip-spec",
+        "status": "PARTIAL",
+        "exit_code": 0,
+        "node_reported_tests": 1,
+        "node_reported_passed": 0,
+        "skipped": 1,
+        "todo": 0
+      },
+      {
+        "name": "todo-tap",
+        "status": "PARTIAL",
+        "exit_code": 0,
+        "node_reported_tests": 1,
+        "node_reported_passed": 0,
+        "skipped": 0,
+        "todo": 1
+      },
+      {
+        "name": "todo-spec",
+        "status": "PARTIAL",
+        "exit_code": 0,
+        "node_reported_tests": 1,
+        "node_reported_passed": 0,
+        "skipped": 0,
+        "todo": 1
+      },
+      {
+        "name": "empty-discovery",
+        "status": "PARTIAL",
+        "exit_code": 0,
+        "node_reported_tests": 0,
+        "node_reported_passed": 0,
+        "skipped": 0,
+        "todo": 0
+      }
+    ]
+  },
+  "finished_at_utc": "2026-11-12T08:43:59.4410302Z",
+  "original_review_preservation_final": [
+    {
+      "path": "coverage.json",
+      "baseline": "e55a1d45437366de9531cbb0ca1a721451fa66982d4394a02a4886b737f2003b",
+      "actual": "e55a1d45437366de9531cbb0ca1a721451fa66982d4394a02a4886b737f2003b",
+      "match": true
+    },
+    {
+      "path": "review.md",
+      "baseline": "d1cc3a79e9600a4ed7550824cd60f013e51d1ef5a3b6b5c344ed8d73de028762",
+      "actual": "d1cc3a79e9600a4ed7550824cd60f013e51d1ef5a3b6b5c344ed8d73de028762",
+      "match": true
+    },
+    {
+      "path": "receipt.json",
+      "baseline": "7fd0d947fe0582e4d6c6b2f403ccd32b7b626529f2c09afb22238acb6415af5b",
+      "actual": "7fd0d947fe0582e4d6c6b2f403ccd32b7b626529f2c09afb22238acb6415af5b",
+      "match": true
+    },
+    {
+      "path": "progress.json",
+      "baseline": "cf7f962d23cdc9d188259e3be0591d18a34bc5146c6143bb31b2d6c5c308b0a0",
+      "actual": "cf7f962d23cdc9d188259e3be0591d18a34bc5146c6143bb31b2d6c5c308b0a0",
+      "match": true
+    }
+  ],
+  "output_hashes": [
+    {
+      "path": "journey-addendum-coverage.json",
+      "sha256": "7dd495bd388eb6520dd342a3ad9b154804bff10e7f4145a443810def85cf7507"
+    },
+    {
+      "path": "journey-addendum-review.md",
+      "sha256": "85303d873ffc18dcaedf400a95e5e1ce2414bfbd29af86eebaaa073d0077d7de"
+    }
+  ]
+}

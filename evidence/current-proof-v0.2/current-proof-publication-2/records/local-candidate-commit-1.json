@@ -1,0 +1,9 @@
+{
+  "status": "LOCAL_CANDIDATE_COMMITTED_NOT_RELEASED",
+  "commit": "1203d8cb517dd066587de84d6c74693331f7383c",
+  "branch": "audit-remediation-2026-11-04",
+  "files": 1094,
+  "working_tree_clean": true,
+  "pushed": false,
+  "tagged": false
+}

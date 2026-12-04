@@ -1,0 +1,320 @@
+{
+  "schema_version": 1,
+  "review": "Prospective memory method/source review",
+  "risk": "High",
+  "scope": "Original AUD-36 declared Windows desktop browser-tree process-memory subscope only",
+  "state": "PREFLIGHT_ACCEPTED_FOR_FIRST_MEASUREMENT_NOT_MEMORY_ACCEPTED",
+  "reviewed_at_utc": "2026-11-12T09:11:11.888799+00:00",
+  "no_browser_or_server_executed": true,
+  "attempt1_exists_at_check": false,
+  "method_and_budget_are_prospective": true,
+  "preparation_sha256": "d2e79efd5eda4c7404f6cf7d1975ec51be1497c63af61c2733fb60e04cddac84",
+  "preparation_bindings": [
+    {
+      "group": "source",
+      "name": "runtime",
+      "path": "work/github-push/10k-websites/assets/runtime/scroll-video.mjs",
+      "bytes_expected": 10324,
+      "bytes_current": 10324,
+      "expected": "eaf407bc8eb6ed0639ac23d6acf1a72926fc8b5e94b19160432017d12da7ae7d",
+      "current": "eaf407bc8eb6ed0639ac23d6acf1a72926fc8b5e94b19160432017d12da7ae7d",
+      "match": true
+    },
+    {
+      "group": "source",
+      "name": "runtimeApi",
+      "path": "work/github-push/10k-websites/references/runtime-api.md",
+      "bytes_expected": 12327,
+      "bytes_current": 12327,
+      "expected": "abb76c9b0a39b7d0707102bbe9e921a2eed85a2dc724a229f71ee4812104265d",
+      "current": "abb76c9b0a39b7d0707102bbe9e921a2eed85a2dc724a229f71ee4812104265d",
+      "match": true
+    },
+    {
+      "group": "source",
+      "name": "motion",
+      "path": "work/github-push/10k-websites/references/motion.md",
+      "bytes_expected": 3205,
+      "bytes_current": 3205,
+      "expected": "850d4b9a2190bb36e1f17f26590eee29ed58a6abc9e8e4d1eab7d92b4352d9cd",
+      "current": "850d4b9a2190bb36e1f17f26590eee29ed58a6abc9e8e4d1eab7d92b4352d9cd",
+      "match": true
+    },
+    {
+      "group": "source",
+      "name": "rotor",
+      "path": "work/github-push/10k-websites/examples/showcases/cinematic/rotor.mp4",
+      "bytes_expected": 812712,
+      "bytes_current": 812712,
+      "expected": "6f52513f7c78fe8c68967ccdbd8a96ed1cb18d0d0ebe501731323df3bf7d3f9c",
+      "current": "6f52513f7c78fe8c68967ccdbd8a96ed1cb18d0d0ebe501731323df3bf7d3f9c",
+      "match": true
+    },
+    {
+      "group": "source",
+      "name": "fallback",
+      "path": "work/github-push/10k-websites/examples/showcases/cinematic/rotor.svg",
+      "bytes_expected": 3007,
+      "bytes_current": 3007,
+      "expected": "52ce453683a92a28e06f62e4012642476e8b075331f9bdd3369c0edc1457efbe",
+      "current": "52ce453683a92a28e06f62e4012642476e8b075331f9bdd3369c0edc1457efbe",
+      "match": true
+    },
+    {
+      "group": "source",
+      "name": "delivery",
+      "path": "work/audit-remediation/existing-media-1/delivery.mp4",
+      "bytes_expected": 150307,
+      "bytes_current": 150307,
+      "expected": "d83e6098dec261fdd0e10aab4e435cc2c23231d54bfa1998c2f184c689a35671",
+      "current": "d83e6098dec261fdd0e10aab4e435cc2c23231d54bfa1998c2f184c689a35671",
+      "match": true
+    },
+    {
+      "group": "source",
+      "name": "operation",
+      "path": "work/audit-remediation/existing-media-1/operation.json",
+      "bytes_expected": 4630,
+      "bytes_current": 4630,
+      "expected": "53ca24624f4fc3e3c29eeb6999cfc52527e05f36a78e84603d37e2095e0a4b0d",
+      "current": "53ca24624f4fc3e3c29eeb6999cfc52527e05f36a78e84603d37e2095e0a4b0d",
+      "match": true
+    },
+    {
+      "group": "source",
+      "name": "registry",
+      "path": "work/audit-remediation/existing-media-1/assets.json",
+      "bytes_expected": 1163,
+      "bytes_current": 1163,
+      "expected": "d65f685872aece0233f741d70c2c0747e1db831cd7d05efe95c3311d429f005b",
+      "current": "d65f685872aece0233f741d70c2c0747e1db831cd7d05efe95c3311d429f005b",
+      "match": true
+    },
+    {
+      "group": "implementation",
+      "name": "budget.json",
+      "path": "work/audit-remediation/media-memory-lab-1/budget.json",
+      "bytes_expected": 1354,
+      "bytes_current": 1354,
+      "expected": "b3b205dac651934610163f56721b3b9ca2a15092018d87d30eff68a324107b32",
+      "current": "b3b205dac651934610163f56721b3b9ca2a15092018d87d30eff68a324107b32",
+      "match": true
+    },
+    {
+      "group": "implementation",
+      "name": "METHOD.md",
+      "path": "work/audit-remediation/media-memory-lab-1/METHOD.md",
+      "bytes_expected": 5135,
+      "bytes_current": 5135,
+      "expected": "dd34c5be8b21fa81841e65839c4e14de9adb53740a5767dfaed0230cd854d240",
+      "current": "dd34c5be8b21fa81841e65839c4e14de9adb53740a5767dfaed0230cd854d240",
+      "match": true
+    },
+    {
+      "group": "implementation",
+      "name": "collector.ps1",
+      "path": "work/audit-remediation/media-memory-lab-1/collector.ps1",
+      "bytes_expected": 6582,
+      "bytes_current": 6582,
+      "expected": "bb102f863c8f65a29d11a707189df25ec5c3b4a1c7a5098f0907b4323533e771",
+      "current": "bb102f863c8f65a29d11a707189df25ec5c3b4a1c7a5098f0907b4323533e771",
+      "match": true
+    },
+    {
+      "group": "implementation",
+      "name": "fixture.html",
+      "path": "work/audit-remediation/media-memory-lab-1/fixture.html",
+      "bytes_expected": 1249,
+      "bytes_current": 1249,
+      "expected": "c1bd0ae39da3cd3d64ed17ee868b44c124ede301414837ae086ea194a9959397",
+      "current": "c1bd0ae39da3cd3d64ed17ee868b44c124ede301414837ae086ea194a9959397",
+      "match": true
+    },
+    {
+      "group": "implementation",
+      "name": "fixture.mjs",
+      "path": "work/audit-remediation/media-memory-lab-1/fixture.mjs",
+      "bytes_expected": 2530,
+      "bytes_current": 2530,
+      "expected": "87d308023b98788ea0c099341a53e1152255dcb528d097ab4b5cc33469e42959",
+      "current": "87d308023b98788ea0c099341a53e1152255dcb528d097ab4b5cc33469e42959",
+      "match": true
+    },
+    {
+      "group": "implementation",
+      "name": "common.mjs",
+      "path": "work/audit-remediation/media-memory-lab-1/common.mjs",
+      "bytes_expected": 4452,
+      "bytes_current": 4452,
+      "expected": "b17346e71c9676ffdde723f29325589ac983b2c83d94dc061133bdc77f1857d2",
+      "current": "b17346e71c9676ffdde723f29325589ac983b2c83d94dc061133bdc77f1857d2",
+      "match": true
+    },
+    {
+      "group": "implementation",
+      "name": "prepare.mjs",
+      "path": "work/audit-remediation/media-memory-lab-1/prepare.mjs",
+      "bytes_expected": 2612,
+      "bytes_current": 2612,
+      "expected": "8fd88eca5ff8c09f663022c80f773ed9113316c7fb91816efcec99b1e17b088e",
+      "current": "8fd88eca5ff8c09f663022c80f773ed9113316c7fb91816efcec99b1e17b088e",
+      "match": true
+    },
+    {
+      "group": "implementation",
+      "name": "run.mjs",
+      "path": "work/audit-remediation/media-memory-lab-1/run.mjs",
+      "bytes_expected": 11648,
+      "bytes_current": 11648,
+      "expected": "9926b490cd7ea694cc8b924bf8829829f131b1337fbf13f3c657b5c8de8fe45e",
+      "current": "9926b490cd7ea694cc8b924bf8829829f131b1337fbf13f3c657b5c8de8fe45e",
+      "match": true
+    },
+    {
+      "group": "implementation",
+      "name": "report.mjs",
+      "path": "work/audit-remediation/media-memory-lab-1/report.mjs",
+      "bytes_expected": 5715,
+      "bytes_current": 5715,
+      "expected": "66b2dd24ba138edd2489179cbb91716aaecd7c1504791349cc3a26bcc0089283",
+      "current": "66b2dd24ba138edd2489179cbb91716aaecd7c1504791349cc3a26bcc0089283",
+      "match": true
+    },
+    {
+      "group": "implementation",
+      "name": "offline-check.mjs",
+      "path": "work/audit-remediation/media-memory-lab-1/offline-check.mjs",
+      "bytes_expected": 3135,
+      "bytes_current": 3135,
+      "expected": "24958e09a2c305342280a968822cd93edbe34ddd8f0f01cc87adb44c442191c1",
+      "current": "24958e09a2c305342280a968822cd93edbe34ddd8f0f01cc87adb44c442191c1",
+      "match": true
+    }
+  ],
+  "environment_hashes": [
+    {
+      "name": "node",
+      "path": "work/audit-remediation/runtimes/node22/node.exe",
+      "expected": "dccc52de28d8df2ee22d2062424f8c563070d95d8ad70c54c4bf01d590dec14f",
+      "current": "dccc52de28d8df2ee22d2062424f8c563070d95d8ad70c54c4bf01d590dec14f",
+      "match": true
+    },
+    {
+      "name": "chrome",
+      "path": "<external-runtime:chrome>/chrome.exe",
+      "expected": "8dba1817c94e66b21f1d14152280a05497ee4f8d3a92b34f500da68c57d5aba0",
+      "current": "8dba1817c94e66b21f1d14152280a05497ee4f8d3a92b34f500da68c57d5aba0",
+      "match": true
+    },
+    {
+      "name": "playwrightPackage",
+      "path": "<external-runtime:user-home>/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules/playwright/package.json",
+      "expected": "ca170ec143a88ed3043ac953eb3b2377b2b97304104f4e1e23316684ce2c35af",
+      "current": "ca170ec143a88ed3043ac953eb3b2377b2b97304104f4e1e23316684ce2c35af",
+      "match": true
+    },
+    {
+      "name": "protocolTypes",
+      "path": "<external-runtime:user-home>/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules/playwright-core/types/protocol.d.ts",
+      "expected": "b836eed98b79fabb54f1df73252a0ce178b8df4a89794251ade2fa0c5e52b678",
+      "current": "b836eed98b79fabb54f1df73252a0ce178b8df4a89794251ade2fa0c5e52b678",
+      "match": true
+    }
+  ],
+  "offline_controlled_probe": {
+    "status": "PASS",
+    "kind": "REAL_OWN_NODE_PROCESS_COLLECTOR_CHECK_NOT_CHROME",
+    "raw_samples": 3,
+    "enumeration_all_succeeded": true,
+    "root_alive_first_two": true,
+    "child_alive_first_two": true,
+    "child_stable_identity": true,
+    "child_terminal_third": [
+      [
+        "7704@2026-11-12T09:04:16.7540675Z",
+        "missing"
+      ]
+    ]
+  },
+  "offline_first_failure": {
+    "status": "FAIL",
+    "error": "Error: Own root/child enumeration absent",
+    "classification": "CIM enumeration unavailable in first sandboxed controlled check; no Chrome/product measurement"
+  },
+  "budget": {
+    "schemaVersion": 1,
+    "declaredBeforeMeasurement": true,
+    "scope": "One isolated Windows desktop Chrome process tree; unchanged createScrollVideo and owned rotor film plus existing owned delivery derivative",
+    "requestedCadenceMs": 1000,
+    "minimumSamples": {
+      "baseline": 5,
+      "loaded": 5,
+      "forward": 4,
+      "reverse-jumps": 4,
+      "source-swap": 5,
+      "disposed": 5,
+      "context-closed": 5,
+      "browser-closed": 3
+    },
+    "primaryMetric": "sum of PrivateMemorySize64 across current accounted owned identities",
+    "observedPrivatePeakLimitBytes": 805306368,
+    "observedPrivateDeltaFromBaselineMedianLimitBytes": 268435456,
+    "lastContextClosedRetainedPrivateAboveBaselineLimitBytes": 134217728,
+    "browserClosedRequiresNoObservedOwnedIdentityAlive": true,
+    "inaccessibleOrUnaccountedCurrentOwnedProcess": "INCONCLUSIVE",
+    "samplingGapWarningAboveMs": 2500,
+    "limits": [
+      "Sampled observed maximum is not a continuous peak; processes born and exited between enumerations may be missed.",
+      "WorkingSet64 sums may double-count shared resident pages and are secondary only.",
+      "Private bytes are neither per-decoder attribution nor GPU VRAM. No GPU VRAM claim.",
+      "Memory-run frame observations are state evidence, not latency measurements.",
+      "One Windows desktop Chrome environment does not establish physical-device, Safari, field or full performance acceptance."
+    ]
+  },
+  "budget_matches_preparation": true,
+  "new_memory_result": null,
+  "independent_memory_key_available": false,
+  "existing_main_review_hashes_before": [
+    {
+      "path": "coverage.json",
+      "sha256": "926235c5673013798d7efdc73d9dbe3f4da5cc2dcbc353ff036954fbc760ed88"
+    },
+    {
+      "path": "review.md",
+      "sha256": "15f85bd9c1d66c81c61f7c098d52cc3420a050d176e4b5516202582dcb4f7299"
+    },
+    {
+      "path": "receipt.json",
+      "sha256": "cd283a9eeff8a87812b4de71979f044b909fceb81db62958d90175c1a740c914"
+    },
+    {
+      "path": "progress.json",
+      "sha256": "826a84a129ebbcf7fc42598b4ae8a09c500062c04a9a8cfd9e97a01ca98cdb87"
+    }
+  ],
+  "source_files_reviewed": [
+    "METHOD.md",
+    "budget.json",
+    "preparation.json",
+    "common.mjs",
+    "collector.ps1",
+    "fixture.html",
+    "fixture.mjs",
+    "run.mjs",
+    "report.mjs",
+    "prepare.mjs",
+    "offline-check.mjs",
+    "offline-check.json",
+    "offline-check-2.json"
+  ],
+  "limitations": [
+    "Observed sample peaks are not continuous peaks; short-lived processes between enumerations may be missed.",
+    "Process-private totals are not per-decoder attribution, GPU VRAM, physical-device or field results.",
+    "Preflight current hashes match; run.mjs does not recheck prepared Playwright package/protocol hash at launch, so these must remain unchanged and be checked with actual-run evidence.",
+    "Phase forward/reverse samples run concurrently with each seek; labels do not guarantee each memory row is post-settle for a particular target. Actions retain actual settled snapshots; actual review must inspect action/sample ordering.",
+    "Controlled helper receipt is real own-Node-tree evidence, not Chrome and not a self-contained historical final-source hash receipt. Actual run preparation/input/output bindings must remain inspectable."
+  ],
+  "review_document_sha256": "9e88175aecd4b857b6ff4eec56e428c9f908ae0c3c0e2719136bfdd2961fc0cb",
+  "main_review_files_unchanged": true,
+  "completed_at_utc": "2026-11-12T09:12:38.508751+00:00"
+}

@@ -1,0 +1,188 @@
+{
+  "staged_utc": "2026-10-30T06:41:36.491009+00:00",
+  "cases": [
+    {
+      "label": "B01",
+      "brief": "product",
+      "status": "OUTPUT_READY",
+      "output_produced": true,
+      "timed_out": false,
+      "rate_limited": false,
+      "notes_exists": true
+    },
+    {
+      "label": "B02",
+      "brief": "industrial",
+      "status": "TIMEOUT_OUTPUT",
+      "output_produced": true,
+      "timed_out": true,
+      "rate_limited": false,
+      "notes_exists": false
+    },
+    {
+      "label": "B03",
+      "brief": "editorial",
+      "status": "TIMEOUT_OUTPUT",
+      "output_produced": true,
+      "timed_out": true,
+      "rate_limited": false,
+      "notes_exists": true
+    },
+    {
+      "label": "B04",
+      "brief": "product",
+      "status": "OUTPUT_READY",
+      "output_produced": true,
+      "timed_out": false,
+      "rate_limited": false,
+      "notes_exists": true
+    },
+    {
+      "label": "B05",
+      "brief": "product",
+      "status": "TIMEOUT_OUTPUT",
+      "output_produced": true,
+      "timed_out": true,
+      "rate_limited": false,
+      "notes_exists": false
+    },
+    {
+      "label": "B06",
+      "brief": "preservation",
+      "status": "TIMEOUT_OUTPUT",
+      "output_produced": true,
+      "timed_out": true,
+      "rate_limited": false,
+      "notes_exists": true
+    },
+    {
+      "label": "B07",
+      "brief": "industrial",
+      "status": "FAILED",
+      "output_produced": false,
+      "timed_out": true,
+      "rate_limited": false,
+      "notes_exists": false
+    },
+    {
+      "label": "B08",
+      "brief": "preservation",
+      "status": "TIMEOUT_OUTPUT",
+      "output_produced": true,
+      "timed_out": true,
+      "rate_limited": false,
+      "notes_exists": false
+    },
+    {
+      "label": "B09",
+      "brief": "preservation",
+      "status": "TIMEOUT_OUTPUT",
+      "output_produced": true,
+      "timed_out": true,
+      "rate_limited": false,
+      "notes_exists": true
+    },
+    {
+      "label": "B10",
+      "brief": "dashboard",
+      "status": "TIMEOUT_OUTPUT",
+      "output_produced": true,
+      "timed_out": true,
+      "rate_limited": false,
+      "notes_exists": false
+    },
+    {
+      "label": "B11",
+      "brief": "editorial",
+      "status": "RATE_LIMITED",
+      "output_produced": true,
+      "timed_out": false,
+      "rate_limited": true,
+      "notes_exists": false
+    },
+    {
+      "label": "B12",
+      "brief": "editorial",
+      "status": "FAILED",
+      "output_produced": false,
+      "timed_out": true,
+      "rate_limited": false,
+      "notes_exists": false
+    },
+    {
+      "label": "B13",
+      "brief": "product",
+      "status": "TIMEOUT_OUTPUT",
+      "output_produced": true,
+      "timed_out": true,
+      "rate_limited": false,
+      "notes_exists": false
+    },
+    {
+      "label": "B14",
+      "brief": "dashboard",
+      "status": "FAILED",
+      "output_produced": false,
+      "timed_out": true,
+      "rate_limited": false,
+      "notes_exists": false
+    },
+    {
+      "label": "B15",
+      "brief": "editorial",
+      "status": "TIMEOUT_OUTPUT",
+      "output_produced": true,
+      "timed_out": true,
+      "rate_limited": false,
+      "notes_exists": false
+    },
+    {
+      "label": "B16",
+      "brief": "dashboard",
+      "status": "FAILED",
+      "output_produced": false,
+      "timed_out": true,
+      "rate_limited": false,
+      "notes_exists": false
+    },
+    {
+      "label": "B17",
+      "brief": "preservation",
+      "status": "TIMEOUT_OUTPUT",
+      "output_produced": true,
+      "timed_out": true,
+      "rate_limited": false,
+      "notes_exists": true
+    },
+    {
+      "label": "B18",
+      "brief": "dashboard",
+      "status": "RATE_LIMITED",
+      "output_produced": true,
+      "timed_out": false,
+      "rate_limited": true,
+      "notes_exists": false
+    },
+    {
+      "label": "B19",
+      "brief": "industrial",
+      "status": "OUTPUT_READY",
+      "output_produced": true,
+      "timed_out": false,
+      "rate_limited": false,
+      "notes_exists": true
+    },
+    {
+      "label": "B20",
+      "brief": "industrial",
+      "status": "OUTPUT_READY",
+      "output_produced": true,
+      "timed_out": false,
+      "rate_limited": false,
+      "notes_exists": true
+    }
+  ],
+  "generated": 16,
+  "planned": 20,
+  "blind_ratings_sealed": false
+}

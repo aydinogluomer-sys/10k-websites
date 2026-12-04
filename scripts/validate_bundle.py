@@ -5,15 +5,22 @@ import json
 from pathlib import Path
 import re
 import sys
+from distribution import DistributionError, distribution_files
 
 
 def validate(root):
     root = Path(root).resolve()
     errors = []
-    files = sorted(p for p in root.rglob('*') if p.is_file() and '__pycache__' not in p.parts)
-    required = ['SKILL.md', 'agents/openai.yaml', 'docs/current-status.md', 'docs/research/source-manifest.json']
+    try:
+        files = distribution_files(root)
+    except (DistributionError, OSError, ValueError, TypeError, KeyError) as error:
+        return {'status': 'FAIL', 'files': 0, 'errors': [str(error)],
+                'selection': 'distribution.json',
+                'limitation': 'Structural validation does not prove activation, aesthetics or runtime correctness.'}
+    selected = set(files)
+    required = ['SKILL.md', 'agents/openai.yaml', 'distribution.json']
     for name in required:
-        if not (root / name).is_file():
+        if root / name not in selected:
             errors.append(f'Missing: {name}')
     for path in files:
         if path.suffix.lower() in ('.md', '.json', '.yaml', '.mjs', '.py', '.html', '.css', '.svg'):
@@ -35,11 +42,12 @@ def validate(root):
                     if not target or re.match(r'^[a-zA-Z][a-zA-Z0-9+.-]*:', target) or target.startswith('/'):
                         continue
                     destination = (path.parent / target).resolve()
-                    if not destination.is_relative_to(root) or not destination.exists():
-                        errors.append(f'Broken/outside reference in {path.relative_to(root)}: {target}')
-    if len(files) > 500:
-        errors.append('More than 500 skill files')
+                    included = destination in selected or (destination.is_dir() and any(
+                        item.is_relative_to(destination) for item in selected))
+                    if not destination.is_relative_to(root) or not included:
+                        errors.append(f'Broken/outside distribution reference in {path.relative_to(root)}: {target}')
     return {'status': 'PASS' if not errors else 'FAIL', 'files': len(files), 'errors': errors,
+            'selection': 'distribution.json',
             'limitation': 'Structural validation does not prove activation, aesthetics or runtime correctness.'}
 
 

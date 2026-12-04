@@ -1,0 +1,16 @@
+✔ independent: invalid dimensions are rejected before accepting a mock job (7.8448ms)
+✔ independent: invalid camera metadata cannot collide with valid null or mutate IDs (3.4956ms)
+✔ independent: JSON request shape rejects decorated arrays at root and in camera metadata (0.9351ms)
+✔ independent: finite timeline extremes have exact sensible midpoint/endpoints (1.0826ms)
+✔ independent: accounting failures are atomic and real overrun evidence persists (3.6306ms)
+✔ independent: failed construction restores owned resources and original visibility (2.1591ms)
+✔ independent: stale compositor callback cannot mutate after disposal (0.4983ms)
+✔ independent: mock results are expressly metadata fixtures with no quality/billing verification claim (0.7067ms)
+ℹ tests 8
+ℹ suites 0
+ℹ pass 8
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 181.1612

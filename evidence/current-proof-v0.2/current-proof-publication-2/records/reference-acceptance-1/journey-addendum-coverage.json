@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "review_role": "independent-local-journey-addendum",
+  "status": "REVIEW_COMPLETE",
+  "original_audit_sha256": "fa0ae3ccdd5224fc8d98f7608ace198b7591af77db97d39e7794b5cc77d16049",
+  "criteria": [
+    {
+      "id": "AUD-06",
+      "source_lines": "132-145;233",
+      "acceptance": "Convert B10/B02/B01/B11 task failure types into new actual scenarios: preserve logical focus; carry material/finish choice into form and outcome; keep change visible beside preview; adapt single-result composition.",
+      "status": "VERIFIED",
+      "risk": "Moderate",
+      "scope": "New authored local task regressions of the original failure types; not repair/re-execution of missing historical B01/B02/B10/B11 pages",
+      "implementation": [
+        "examples/showcases/cinematic/app.mjs updateSelection/form submit: checked material/finish affect preview/alt/caption, form summary, confirmation and actual local Blob",
+        "examples/showcases/cinematic/style.css responsive adjacent preview/controls",
+        "examples/showcases/dashboard/app.mjs completeTask: surviving-row/new-task focus; select sets detail focus; load handles enabled refresh/retry and intervening focus moves",
+        "examples/showcases/editorial/style.css count-specific single-result layout; editorial/app.mjs real filter/search/read/save/remove",
+        "tests/showcases/run.mjs: cinematic/editorial/dashboard branch assertions, not just returned stateCoverage labels"
+      ],
+      "behavior_mapping": [
+        {
+          "original_type": "B10 removed acknowledge control loses focus; default 900px height constraint",
+          "actual_assertions": "Runner selects row, asserts detail-title focus, completes real row, asserts three remaining tasks and a surviving task focused, exactly one pressed selection, then completes all remaining rows and asserts #new-open focus. Desktop initial geometry must be <=900px.",
+          "observations": "Current9 dashboard1440 reports defaultHeight900, all required journey states PASS; prior independent raw field-phone-and-final-empty-focus transitions record FD1044 then1045 then1046 then #new-open, no BODY. Independent initial overview is900px.",
+          "current_bridge": "Current24 sources match full9. Existing next-focus logic remains in current completeTask; later FIELD storage/catalog changes have current4 independent affected-group and full9 evidence.",
+          "limits": "The original historical B10 document1085px is an audit-recorded failure, not reproduced here. The one-screen lock applies to the default desktop overview."
+        },
+        {
+          "original_type": "B02 material choice omitted from form/confirmation",
+          "actual_assertions": "Checks Çelik/Grafit, asserts selected caption and form summary; submits a long project name, asserts confirmation includes name plus both choices; reads actual Blob text for both labels and triggers real download event/filename.",
+          "observations": "Current9 cinematic390 and all six widths report downloadedSelection Çelik/Grafit. Prior independent axis-selection-and-download records actual UTF8 payload with selected material/finish and disclaimer.",
+          "current_bridge": "Cinematic app/runtime hashes in current9 match current candidate and relevant earlier independent AXIS source.",
+          "limits": "This is an honestly local project file, not an enquiry backend or purchase."
+        },
+        {
+          "original_type": "B01 finish selection distant from preview",
+          "actual_assertions": "At widths>600 controls' top must be within preview vertical span and at/right of preview edge; phone controls immediately follow preview with gap<50px. Actual selected caption asserted.",
+          "observations": "Current9 cinematic390 preview bottom333.125/control y333.125; actual viewed1024 selected PNG shows graphite preview directly beside steel/graphite controls. Current phone confirmation and complete page viewed in main review.",
+          "current_bridge": "Full9 24 source bindings and the main review's actual image hashes remain current.",
+          "limits": "Adjacency geometry supports context; it is not an aesthetic score."
+        },
+        {
+          "original_type": "B11 single result remains one third of archive",
+          "actual_assertions": "Click Söyleşi, assert one article, compare card/available width >=95%; verify own title/body on open, zero-result message and six-card reset, saved removal count and next focus.",
+          "observations": "Current9 editorial1440 ratio0.9999882058781903; raw independent phone geometry343.21875/343.21875. Actual current one-result calibration pair viewed in main review shows broad image/text spread.",
+          "current_bridge": "Current full9 binds changed visible save/remove source. Earlier independent selected-content/filter behavior is preserved; current full9 re-executes it and manual retest is only a separately classified user report.",
+          "limits": "Constructed bad variant is educational, not the original B11 artifact."
+        }
+      ],
+      "evidence": [
+        "showcases-9/report.json actual50 groups/168 captures with required coverage PASS and zero source mutations",
+        "reference-ux-review/probe-results.json independent raw tasks, including historical UX01/02 failures rather than treating every PASS group as finding-free",
+        "reference-ux-review/reacceptance-1/report.json ten independent focused groups close UX01/02, including moved-focus negatives",
+        "independent-user-review-2/report.json four current affected offline/F5 groups with exact24 frozen sources",
+        "reference-acceptance-1/receipt.json existing22 actual PNG inspections and exact identity records"
+      ],
+      "independent_key": "This additional independent read maps concrete assertions to observations and current source identities; prior separate DOM probes establish bounded independent task behavior. No new runtime execution is claimed.",
+      "freshness": "Fresh current24/full9 comparison recorded in addendum receipt. Earlier source-bound probes remain historical when relevant bytes differ; current affected independent review supplies the bridge.",
+      "open_gates": [],
+      "limits": [
+        "Actual user report1/retset2 remains user-reported and does not replace automated/independent direct observations.",
+        "No physical device, actual AT listening, full WCAG, production-stack or release certification.",
+        "Main12 open AUD10/26/33 unchanged."
+      ]
+    },
+    {
+      "id": "AUD-07",
+      "source_lines": "163-168;234",
+      "acceptance": "Compare required route/state/lock/asset coverage with actual observations. Missing required checks must prevent claiming requested delivery coverage verified, and unobserved sections must be reported.",
+      "status": "VERIFIED",
+      "risk": "Moderate",
+      "scope": "Declared task coverage and requested-local verification mechanism; no full-delivery or manual-AT certification inferred",
+      "schema_source": "The journey shape is implemented by validateJourney in scripts/journey_check.mjs, exercised by tests/journey/coverage.test.mjs and tests/journey/browser.mjs. No standalone journey.schema.json is present or required by the controlling audit; no missing-schema defect is inferred.",
+      "implementation": [
+        "validateJourney requires nonempty origin-relative routes and observable states, safe unique IDs, supported actions, at least one assertion per state, locks/assets bound to declared route/state, exact asset SHA256",
+        "assessCoverage enumerates required routes/states/locks/assets and independently reports missing, failed and inconclusive IDs; failed wins, missing/unknown cannot become PASS",
+        "runJourney executes actual user actions/assertions, collects real text/attributes, response-body asset hash+decode state, focus and supported contrast; catches failure as FAIL; unobserved asset hash is INCONCLUSIVE; CLI PASS/FAIL/INCONCLUSIVE exit0/1/2",
+        "tests/showcases/run.mjs directly asserts concrete task behavior before returning stateCoverage; computes required50 cases and per-width missing states against behavior-manifest; missing scope/source drift sets failures/nonzero exit",
+        "scripts/verify.py accepts journey contract+URL as a pair, distinguishes NOT_REQUESTED and UNAVAILABLE, maps journey exit2 to PARTIAL; required skip/TODO/empty/missing summaries do not become full PASS; output scope is REQUESTED_LOCAL_CHECKS"
+      ],
+      "behavior_mapping": [
+        {
+          "level": "Missing required observations unit control",
+          "actual_assertion": "With a passing route and healthPASS but no state/lock/asset observations, assessCoverage must be INCONCLUSIVE and list missing state product/selected and asset part. All declared scopes PASS only when each present; explicit failed lock yields FAIL; unresolved asset yields INCONCLUSIVE.",
+          "observation": "Independent-code-review/postfix2/node-focused.log records all14 combined focused tests passed, including current six journey units; current coverage.test hash4e9f20f0 matches its independently recorded hash.",
+          "limit": "Unit-level absence control, not an additional browser run."
+        },
+        {
+          "level": "Actual browser positive and negative controls",
+          "actual_assertion": "Real fixture click removes acknowledge, sets status and focuses #next; title lock and response asset identity are checked. Modified contracts request gradient/missing text, white text-fill, wrong focused element or wrong asset hash.",
+          "observation": "Six current-verifier reports: positivePASS; gradientINCONCLUSIVE; absentselectorINCONCLUSIVE; wrongtextfillFAIL ratio1; wrongfocusassertionFAIL; wrongassetFAIL with failed.assets[part].",
+          "limit": "The so-called lost-focus control deliberately asks for #state focus while actual #next is focused; this proves rejection of an incorrect focus assertion, not a reproduced BODY-focus runtime bug."
+        },
+        {
+          "level": "Declared showcase coverage",
+          "actual_assertion": "After actual scenario assertions succeed, runner returns named states; final reconciliation compares manifest required cases/per-width states and current frozen sources. Assertion throws prevent the successful return and are recordedFAIL.",
+          "observation": "Full9 taskCoverage requiredCases50/observed50/missingCases[]/missingStates[]/PASS; summary50PASS,0FAIL,168captures;24/24 source copies/current bytes match.",
+          "limit": "Manifest completeness must still be reconciled to the actual brief by reviewer; no tool can infer undeclared requirements. This review maps the relevant original criterion6 requirements to actual assertions separately."
+        },
+        {
+          "level": "Current top-level entry gate",
+          "actual_assertion": "Missing browser recordsUNAVAILABLE; selected unavailable/partial scopes aggregatePARTIAL; required skipped/TODO/zero/missing Node summaries cannot be fullPASS. Unrequested scopes remain named NOT_REQUESTED.",
+          "observation": "Current verify41eaeca0 and test2af066e9 match local-phase-coverage1 independent receipt:7 units run,0skipped, raw skip/TODO/empty probes expectedPARTIAL.",
+          "limit": "The seven gate units are gate-integrity evidence, not fifty new journey runs, a visual oracle or manual-device/AT proof."
+        }
+      ],
+      "evidence": [
+        "Current source hashes and six report verifier hashes independently bound in journey-addendum-receipt.json",
+        "journey-browser-4 actual six groups and guard exit0/no timeout",
+        "independent-code-review/postfix-addendum.md current-unchanged journey property-omission closure; independent14 focused tests and raw hash receipt",
+        "local-phase-coverage-1/receipt.json actual independent seven units on current41ea verifier gate",
+        "showcases-9 behavior-manifest/report/source snapshot and current24 matching files"
+      ],
+      "independent_key": "This read-only reviewer independently reconciled executable contract, assertions, raw observations, negative expected outcomes and current byte identities. Existing distinct independent code/UX/user reacceptances supply actual execution evidence; neither builder summaries nor stateCoverage labels alone close acceptance.",
+      "freshness": "Journey checker f0e4803e and journey-unit4e9f20f0 remain byte-identical to independent focused/browser receipts. Current verify41eaeca0 and verifier-test2af066e9 match later seven-unit independent gate receipt. Full9 sources current24/24.",
+      "open_gates": [],
+      "limits": [
+        "A core-only requested-local PASS with journeyNOT_REQUESTED does not claim requested site delivery verified; consumers must read scope/not_verified and require the appropriate task contract.",
+        "Physical iOS/Android, screen-reader listening, actual zoom and broader acceptance remain NOT_RUN/UNAVAILABLE or separately user-reported as previously recorded.",
+        "Full9 50/50 and this scoped criterion7 closure do not close original AUD10/26/33 or authorize release/push."
+      ]
+    }
+  ]
+}

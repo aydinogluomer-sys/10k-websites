@@ -1,0 +1,3 @@
+Direction: River-chart palette (pale blue #e7edf0, ink #183942, water #bdd3d8, green #325d50, chalk #f7f8f3). Georgia story typography and quiet Arial navigation. Asymmetric lead illustration, varied supporting diagrams and open editorial spacing. Plan review: avoided a cream newspaper treatment; the flood-level wall is the main visual signature. Original inline SVG art, no remote assets.
+Checks: Browser verification pending.
+Limits: Synthetic editorial excerpts. Reading-list and email confirmation are local to this page and reset on reload; no email is sent. Only the lead story has an excerpt, as required.

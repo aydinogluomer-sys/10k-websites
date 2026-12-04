@@ -1,0 +1,52 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:10k-websites:snapshot:1",
+  "title": "Controlled design snapshot v1",
+  "description": "Claims of approval require external verification by the calling agent. quality.py additionally rejects nonfinite numbers and deeply nested data.",
+  "$comment": "Full acceptance requires quality.py snapshot as well as this structural schema: unique lock IDs, finite/depth-bounded JSON, nonempty nested object keys, and Python int representation for integer fields. JSON Schema treats 1 and 1.0 as the same integral value. Schema acceptance does not authenticate approval.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "capture", "approval", "sections", "text", "tokens", "assets", "geometry", "motion", "interactions", "tolerances"],
+  "properties": {
+    "schema_version": {"const": 1},
+    "capture": {
+      "type": "object", "additionalProperties": false,
+      "required": ["viewport", "dpr", "browser", "fonts_hash", "state", "reduced_motion"],
+      "properties": {
+        "viewport": {"type": "object", "additionalProperties": false, "required": ["width", "height"], "properties": {"width": {"type": "integer", "minimum": 1, "maximum": 16384}, "height": {"type": "integer", "minimum": 1, "maximum": 16384}}},
+        "dpr": {"type": "number", "minimum": 0.1, "maximum": 10},
+        "browser": {"$ref": "#/$defs/text"},
+        "fonts_hash": {"$ref": "#/$defs/text"},
+        "state": {"$ref": "#/$defs/text"},
+        "reduced_motion": {"type": "boolean"},
+        "network": {}, "data_hash": {}, "animation_time": {}
+      }
+    },
+    "approval": {"$ref": "#/$defs/approval"},
+    "sections": {"type": "array", "uniqueItems": true, "items": {"$ref": "#/$defs/text"}},
+    "text": {"$ref": "#/$defs/domain"},
+    "tokens": {"$ref": "#/$defs/domain"},
+    "assets": {"$ref": "#/$defs/domain"},
+    "motion": {"$ref": "#/$defs/domain"},
+    "interactions": {"$ref": "#/$defs/domain"},
+    "geometry": {"type": "object", "propertyNames": {"$ref": "#/$defs/text"}, "additionalProperties": {"$ref": "#/$defs/rect"}},
+    "tolerances": {"type": "object", "additionalProperties": false, "required": ["geometry"], "properties": {"geometry": {"type": "number", "minimum": 0, "maximum": 100}}},
+    "locks": {"type": "array", "items": {"$ref": "#/$defs/lock"}, "description": "Runtime validator also requires unique lock IDs."}
+  },
+  "$defs": {
+    "text": {"type": "string", "pattern": "\\S"},
+    "domain": {"type": "object", "propertyNames": {"$ref": "#/$defs/text"}},
+    "approval": {
+      "type": "object", "additionalProperties": false, "required": ["status"],
+      "properties": {"status": {"enum": ["candidate", "proposed", "reviewed", "approved", "deployed"]}, "by": {"$ref": "#/$defs/text"}, "source": {"$ref": "#/$defs/text"}, "version": {"$ref": "#/$defs/text"}},
+      "if": {"properties": {"status": {"enum": ["approved", "deployed"]}}}, "then": {"required": ["by", "source", "version"]}
+    },
+    "rect": {"type": "object", "additionalProperties": false, "required": ["x", "y", "width", "height"], "properties": {"x": {"type": "number"}, "y": {"type": "number"}, "width": {"type": "number", "minimum": 0}, "height": {"type": "number", "minimum": 0}}},
+    "strings": {"type": "array", "uniqueItems": true, "items": {"$ref": "#/$defs/text"}},
+    "lock": {
+      "type": "object", "additionalProperties": false,
+      "required": ["id", "description", "by", "source", "version", "allowed", "forbidden", "dependencies", "verification"],
+      "properties": {"id": {"$ref": "#/$defs/text"}, "description": {"$ref": "#/$defs/text"}, "by": {"$ref": "#/$defs/text"}, "source": {"$ref": "#/$defs/text"}, "version": {"$ref": "#/$defs/text"}, "allowed": {"$ref": "#/$defs/strings"}, "forbidden": {"$ref": "#/$defs/strings"}, "dependencies": {"$ref": "#/$defs/strings"}, "verification": {"$ref": "#/$defs/text"}}
+    }
+  }
+}

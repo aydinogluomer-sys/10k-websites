@@ -1,0 +1,12 @@
+{
+  "source": "Synthetic municipal archive equipment inventory; no actual institution or vendor",
+  "team": "Kent Belleği / Ekipman Birimi",
+  "items": [
+    {"id":"KB-014","name":"Büyük boy kırılgan belgeler için ayarlanabilir açılı masaüstü inceleme sehpası","category":"İnceleme","location":"Hazırlık odası","status":"available","units":2,"description":"Belge inceleme sırasında açı seçimini kolaylaştıran kurgusal destek. Taşıma kapasitesi veya koruma sertifikası beyanı yoktur."},
+    {"id":"KB-027","name":"Işık dağıtıcı inceleme paneli","category":"Görüntüleme","location":"Görüntüleme masası","status":"unavailable","units":0,"description":"Kurgusal görsel inceleme yardımcısı. Bu örnekte talep edilemez; bakım tarihi bilinmiyor."},
+    {"id":"KB-038","name":"Kataloglama parçaları için üç bölmeli düzenleyici","category":"Düzenleme","location":"Kayıt alanı","status":"available","units":4,"description":"Küçük kataloglama parçalarını ayırmaya yarayan özgün örnek. Arşiv belgesine doğrudan temas uygunluğu iddia edilmez."}
+  ],
+  "request_fields":{"project_name":"required, maximum 100 characters","note":"optional, maximum 500 characters"},
+  "transport":"Local synthetic state only; never submit externally",
+  "fixture_states":{"loading":"first local inventory load","empty":"search without a match","retry":"locally simulated first failed load followed by successful retry","disabled":"unavailable equipment cannot be requested"}
+}

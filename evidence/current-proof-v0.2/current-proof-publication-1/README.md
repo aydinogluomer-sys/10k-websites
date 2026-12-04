@@ -1,0 +1,9 @@
+# Current local proof: review staging
+
+Start with index.json for results and their exact scope. This is supporting evidence assembled for independent review; it does not close a phase or release, authorize execution, or perform a push.
+
+All168 final showcase PNGs and their24 pre-launch source files are included byte-for-byte. The14 earlier manual groups retain their different19-input source snapshot; three changed inputs are explicit. Later offline6, independent4/UQA-1, final full50 and the separately classified USER_REPORTED answer `geçt` establish their own bounded evidence. Matrix4 has six actual Windows runtime cells; the later documentation-only delta is preserved. Hosted CI is NOT_RUN. Physical devices and assistive-technology operation remain UNAVAILABLE without waiver.
+
+source-index.json binds every included original SHA-256/byte count to its published SHA-256/byte count. Only records labeled PORTABLE_PRIVACY_DERIVED_VIEW have host path substitutions; their original hashes and transformation are explicit. Exact PNG/media/source snapshots stay exact. Original dates, numbers, outcomes, errors, unknowns and user answers are retained. Internal report hashes identify originals even when a linked publication copy is derived; consult source-index.json for the derived hash. Relative source paths refer to the original authoring project root and are mapped by the index, not assumed to resolve here.
+
+exclusions.json identifies deliberate omissions and hash-bound original pointers. Raw native/auth/config/catalog/private evaluation material, caches, dependencies, runtime executables and install archives are absent. No evaluation outcomes are claimed. reproduce.md and command-pointers.json explain meaningful replay pointers without running anything. final-manifest.json binds the accepted staging payload; validation.json records only the scoped assembly validation, not new execution of the underlying tests.

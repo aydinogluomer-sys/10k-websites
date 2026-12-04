@@ -1,0 +1,25 @@
+{
+  "id": "B16",
+  "observedAt": "2026-10-30T01:33:23.992Z",
+  "artifactPresent": false,
+  "inputHashes": {
+    "brief.md": "44b9114fdb29ad47fce149cd9b685b15fd3efedc0fcc0ca0999b71d4ce6fd574",
+    "execution.json": "2c3568b231dec189d20b09cbcaf0e29e69f4d7f2950005b939319c328034d62b"
+  },
+  "files": [
+    "brief.md",
+    "execution.json"
+  ],
+  "viewports": [],
+  "checks": [
+    {
+      "name": "required index.html artifact",
+      "observed": "absent in supplied blind folder"
+    }
+  ],
+  "screenshots": [],
+  "unobserved": [
+    "visual desktop/phone quality",
+    "functional contract execution"
+  ]
+}

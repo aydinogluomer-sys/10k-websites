@@ -1,0 +1,17 @@
+{
+  "id":"B01",
+  "brief":"product",
+  "rubric":"blind-rubric-v1",
+  "outcomes":{"CreativeQuality":3,"UXQuality":3,"TechnicalQuality":4,"VerificationConfidence":4},
+  "criterionNotes":{
+    "CreativeQuality":"The quiet ivory/sage composition, substantial serif opening and carefully shaded short cylindrical object fit the tactile, calm, precise brief. Broad top dial and one narrow front window remain consistent in Chalk, Slate and Moss. Lower sections maintain the same spacing and typographic hierarchy, and the phone layout is considered rather than merely compressed. Product surface markings are fairly faint, especially in darker finishes.",
+    "UXQuality":"The page clearly explains the object, its use, price and local reservation. Named swatches, pressed state, disclosed specifications, labeled fields, actionable error text and explicit local confirmation support the task. Phone layout remains readable through the footer. The finish controls sit a long scroll from the only illustration, so visitors cannot inspect the changing finish while choosing it, particularly on phone.",
+    "TechnicalQuality":"Independently reproduced all three finish updates, keyboard specification disclosure, rejection of quantity 0/6/1.5/blank and invalid email, correct local finish-and-quantity confirmations at desktop and phone. Visible focus and invalid-field targeting observed. No horizontal overflow at all six required widths, no runtime errors or external requests, and reduced motion changes smooth scrolling to auto with no running animations.",
+    "VerificationConfidence":"Actual supplied desktop/390/320/success images and independently generated error/phone-success images were viewed. Local Chrome reproduced the contract, six-width geometry and reduced-motion behavior against the exact hashed HTML. This is bounded functional and visual review, not a full assistive-technology or automated accessibility audit."
+  },
+  "materialFindings":[{"severity":"minor","finding":"Finish selector and object preview are separated by the use section; changing the finish does not bring the illustration into view.","evidence":["renders/390.png","independent-phone-success.png","index.html #reserve and .stage"]}],
+  "taskCompletion":{"observed":"complete requested page and functional contract","unobserved":["Builder notes output is outside reviewer protocol","Screen-reader operation and contrast measurement were not independently tested"]},
+  "visuallyInspected":["renders/1440.png","renders/390.png","renders/320.png","renders/interaction-final.png","review/independent-errors.png","review/independent-phone-success.png"],
+  "evidenceFile":"work/blind-review/B01/independent-browser.json",
+  "decisionFrozen":true
+}

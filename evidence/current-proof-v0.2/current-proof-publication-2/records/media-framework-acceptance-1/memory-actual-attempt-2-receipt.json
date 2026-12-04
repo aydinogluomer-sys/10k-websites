@@ -1,0 +1,2042 @@
+{
+  "schema_version": 1,
+  "review": "Independent actual memory attempt-2 review",
+  "state": "REVIEWED_ACTUAL_MEMORY_TESTED_BUDGET_INCONCLUSIVE",
+  "risk": "High",
+  "original_verdict_preserved": "INCONCLUSIVE",
+  "original_budget_unchanged": true,
+  "recomputed": {
+    "total_samples": 38,
+    "all_index_contiguous": true,
+    "phase_counts": {
+      "identity-initialization": 2,
+      "baseline": 5,
+      "loaded": 5,
+      "forward": 4,
+      "reverse-jumps": 4,
+      "source-swap": 5,
+      "disposed": 5,
+      "context-closed": 5,
+      "browser-closed": 3
+    },
+    "baseline_values": [
+      82513920,
+      82513920,
+      82452480,
+      82452480,
+      82513920
+    ],
+    "baseline_median_bytes": 82513920,
+    "peak_bytes": 313917440,
+    "peak_index": 11,
+    "delta_bytes": 231403520,
+    "last_context_closed_bytes": 162820096,
+    "last_context_closed_above_baseline_bytes": 80306176,
+    "cadence_min_ms": 999.3071000000054,
+    "cadence_median_ms": 1010.9354999999996,
+    "cadence_max_ms": 4976.525600000001,
+    "cadence_warning_gaps": [
+      {
+        "afterSample": 0,
+        "gapMs": 4976.525600000001
+      }
+    ],
+    "collector_duration_max_ms": 4952.9571,
+    "row_status_counts": {
+      "alive": 244,
+      "missing": 41
+    },
+    "cdp_errors": 0,
+    "enumeration_failures": 0
+  },
+  "per_sample_sums": [
+    {
+      "index": 0,
+      "private_sum": 82444288,
+      "stored_private_sum": 82444288,
+      "working_sum": 201420800,
+      "sum_match": true,
+      "alive_count": 5,
+      "missing_count": 0
+    },
+    {
+      "index": 1,
+      "private_sum": 82460672,
+      "stored_private_sum": 82460672,
+      "working_sum": 201596928,
+      "sum_match": true,
+      "alive_count": 5,
+      "missing_count": 0
+    },
+    {
+      "index": 2,
+      "private_sum": 82513920,
+      "stored_private_sum": 82513920,
+      "working_sum": 201633792,
+      "sum_match": true,
+      "alive_count": 5,
+      "missing_count": 0
+    },
+    {
+      "index": 3,
+      "private_sum": 82513920,
+      "stored_private_sum": 82513920,
+      "working_sum": 201637888,
+      "sum_match": true,
+      "alive_count": 5,
+      "missing_count": 0
+    },
+    {
+      "index": 4,
+      "private_sum": 82452480,
+      "stored_private_sum": 82452480,
+      "working_sum": 201691136,
+      "sum_match": true,
+      "alive_count": 5,
+      "missing_count": 0
+    },
+    {
+      "index": 5,
+      "private_sum": 82452480,
+      "stored_private_sum": 82452480,
+      "working_sum": 201691136,
+      "sum_match": true,
+      "alive_count": 5,
+      "missing_count": 0
+    },
+    {
+      "index": 6,
+      "private_sum": 82513920,
+      "stored_private_sum": 82513920,
+      "working_sum": 201867264,
+      "sum_match": true,
+      "alive_count": 5,
+      "missing_count": 0
+    },
+    {
+      "index": 7,
+      "private_sum": 237223936,
+      "stored_private_sum": 237223936,
+      "working_sum": 509313024,
+      "sum_match": true,
+      "alive_count": 8,
+      "missing_count": 0
+    },
+    {
+      "index": 8,
+      "private_sum": 258084864,
+      "stored_private_sum": 258084864,
+      "working_sum": 534396928,
+      "sum_match": true,
+      "alive_count": 8,
+      "missing_count": 0
+    },
+    {
+      "index": 9,
+      "private_sum": 310173696,
+      "stored_private_sum": 310173696,
+      "working_sum": 565407744,
+      "sum_match": true,
+      "alive_count": 8,
+      "missing_count": 1
+    },
+    {
+      "index": 10,
+      "private_sum": 313913344,
+      "stored_private_sum": 313913344,
+      "working_sum": 568999936,
+      "sum_match": true,
+      "alive_count": 8,
+      "missing_count": 0
+    },
+    {
+      "index": 11,
+      "private_sum": 313917440,
+      "stored_private_sum": 313917440,
+      "working_sum": 569044992,
+      "sum_match": true,
+      "alive_count": 8,
+      "missing_count": 0
+    },
+    {
+      "index": 12,
+      "private_sum": 277721088,
+      "stored_private_sum": 277721088,
+      "working_sum": 562110464,
+      "sum_match": true,
+      "alive_count": 8,
+      "missing_count": 0
+    },
+    {
+      "index": 13,
+      "private_sum": 278188032,
+      "stored_private_sum": 278188032,
+      "working_sum": 563867648,
+      "sum_match": true,
+      "alive_count": 8,
+      "missing_count": 0
+    },
+    {
+      "index": 14,
+      "private_sum": 278298624,
+      "stored_private_sum": 278298624,
+      "working_sum": 564670464,
+      "sum_match": true,
+      "alive_count": 8,
+      "missing_count": 0
+    },
+    {
+      "index": 15,
+      "private_sum": 262852608,
+      "stored_private_sum": 262852608,
+      "working_sum": 550576128,
+      "sum_match": true,
+      "alive_count": 8,
+      "missing_count": 0
+    },
+    {
+      "index": 16,
+      "private_sum": 279719936,
+      "stored_private_sum": 279719936,
+      "working_sum": 559124480,
+      "sum_match": true,
+      "alive_count": 8,
+      "missing_count": 0
+    },
+    {
+      "index": 17,
+      "private_sum": 280985600,
+      "stored_private_sum": 280985600,
+      "working_sum": 556621824,
+      "sum_match": true,
+      "alive_count": 8,
+      "missing_count": 0
+    },
+    {
+      "index": 18,
+      "private_sum": 281223168,
+      "stored_private_sum": 281223168,
+      "working_sum": 557088768,
+      "sum_match": true,
+      "alive_count": 8,
+      "missing_count": 0
+    },
+    {
+      "index": 19,
+      "private_sum": 278257664,
+      "stored_private_sum": 278257664,
+      "working_sum": 554266624,
+      "sum_match": true,
+      "alive_count": 8,
+      "missing_count": 0
+    },
+    {
+      "index": 20,
+      "private_sum": 280514560,
+      "stored_private_sum": 280514560,
+      "working_sum": 554549248,
+      "sum_match": true,
+      "alive_count": 8,
+      "missing_count": 0
+    },
+    {
+      "index": 21,
+      "private_sum": 280547328,
+      "stored_private_sum": 280547328,
+      "working_sum": 554479616,
+      "sum_match": true,
+      "alive_count": 8,
+      "missing_count": 0
+    },
+    {
+      "index": 22,
+      "private_sum": 279097344,
+      "stored_private_sum": 279097344,
+      "working_sum": 553324544,
+      "sum_match": true,
+      "alive_count": 8,
+      "missing_count": 0
+    },
+    {
+      "index": 23,
+      "private_sum": 279097344,
+      "stored_private_sum": 279097344,
+      "working_sum": 552849408,
+      "sum_match": true,
+      "alive_count": 8,
+      "missing_count": 0
+    },
+    {
+      "index": 24,
+      "private_sum": 279097344,
+      "stored_private_sum": 279097344,
+      "working_sum": 537092096,
+      "sum_match": true,
+      "alive_count": 8,
+      "missing_count": 0
+    },
+    {
+      "index": 25,
+      "private_sum": 277733376,
+      "stored_private_sum": 277733376,
+      "working_sum": 535711744,
+      "sum_match": true,
+      "alive_count": 8,
+      "missing_count": 0
+    },
+    {
+      "index": 26,
+      "private_sum": 278810624,
+      "stored_private_sum": 278810624,
+      "working_sum": 538787840,
+      "sum_match": true,
+      "alive_count": 8,
+      "missing_count": 1
+    },
+    {
+      "index": 27,
+      "private_sum": 276832256,
+      "stored_private_sum": 276832256,
+      "working_sum": 536776704,
+      "sum_match": true,
+      "alive_count": 8,
+      "missing_count": 0
+    },
+    {
+      "index": 28,
+      "private_sum": 266575872,
+      "stored_private_sum": 266575872,
+      "working_sum": 526639104,
+      "sum_match": true,
+      "alive_count": 8,
+      "missing_count": 0
+    },
+    {
+      "index": 29,
+      "private_sum": 266575872,
+      "stored_private_sum": 266575872,
+      "working_sum": 526639104,
+      "sum_match": true,
+      "alive_count": 8,
+      "missing_count": 0
+    },
+    {
+      "index": 30,
+      "private_sum": 174583808,
+      "stored_private_sum": 174583808,
+      "working_sum": 338337792,
+      "sum_match": true,
+      "alive_count": 5,
+      "missing_count": 3
+    },
+    {
+      "index": 31,
+      "private_sum": 174583808,
+      "stored_private_sum": 174583808,
+      "working_sum": 338350080,
+      "sum_match": true,
+      "alive_count": 5,
+      "missing_count": 3
+    },
+    {
+      "index": 32,
+      "private_sum": 174583808,
+      "stored_private_sum": 174583808,
+      "working_sum": 338350080,
+      "sum_match": true,
+      "alive_count": 5,
+      "missing_count": 3
+    },
+    {
+      "index": 33,
+      "private_sum": 162820096,
+      "stored_private_sum": 162820096,
+      "working_sum": 337747968,
+      "sum_match": true,
+      "alive_count": 5,
+      "missing_count": 3
+    },
+    {
+      "index": 34,
+      "private_sum": 162820096,
+      "stored_private_sum": 162820096,
+      "working_sum": 337747968,
+      "sum_match": true,
+      "alive_count": 5,
+      "missing_count": 3
+    },
+    {
+      "index": 35,
+      "private_sum": 0,
+      "stored_private_sum": 0,
+      "working_sum": 0,
+      "sum_match": true,
+      "alive_count": 0,
+      "missing_count": 8
+    },
+    {
+      "index": 36,
+      "private_sum": 0,
+      "stored_private_sum": 0,
+      "working_sum": 0,
+      "sum_match": true,
+      "alive_count": 0,
+      "missing_count": 8
+    },
+    {
+      "index": 37,
+      "private_sum": 0,
+      "stored_private_sum": 0,
+      "working_sum": 0,
+      "sum_match": true,
+      "alive_count": 0,
+      "missing_count": 8
+    }
+  ],
+  "transient_row_analysis": [
+    {
+      "index": 9,
+      "phase": "loaded",
+      "sample_at_utc": "2026-11-12T14:55:10.423Z",
+      "counter_started_utc": "2026-11-12T14:55:10.4260081Z",
+      "counter_finished_utc": "2026-11-12T14:55:10.8331956Z",
+      "cdp_entry": {
+        "id": 28808,
+        "type": "chrome.mojom.ProcessorMetrics"
+      },
+      "row": {
+        "pid": 28808,
+        "startUtc": null,
+        "identity": null,
+        "parentPid": 9944,
+        "name": "chrome.exe",
+        "creationTimeUtc": "2026-11-12T14:55:10.2790820Z",
+        "ownership": [
+          "cdp:chrome.mojom.ProcessorMetrics"
+        ],
+        "status": "missing",
+        "privateBytes": null,
+        "workingSetBytes": null,
+        "sampledAtUtc": "2026-11-12T14:55:10.7506409Z",
+        "errorType": null
+      },
+      "earlier_row_presence": [],
+      "later_row_presence": [],
+      "earlier_cdp_presence": [],
+      "later_cdp_presence": [],
+      "raw_incomplete_rows": [
+        {
+          "pid": 28808,
+          "status": "missing"
+        }
+      ],
+      "raw_cdp_unaccounted": [
+        {
+          "id": 28808,
+          "type": "chrome.mojom.ProcessorMetrics"
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "phase": "disposed",
+      "sample_at_utc": "2026-11-12T14:55:27.585Z",
+      "counter_started_utc": "2026-11-12T14:55:27.5888854Z",
+      "counter_finished_utc": "2026-11-12T14:55:27.8775420Z",
+      "cdp_entry": {
+        "id": 20932,
+        "type": "chrome.mojom.UtilWin"
+      },
+      "row": {
+        "pid": 20932,
+        "startUtc": null,
+        "identity": null,
+        "parentPid": 9944,
+        "name": "chrome.exe",
+        "creationTimeUtc": "2026-11-12T14:55:27.1452480Z",
+        "ownership": [
+          "cdp:chrome.mojom.UtilWin"
+        ],
+        "status": "missing",
+        "privateBytes": null,
+        "workingSetBytes": null,
+        "sampledAtUtc": "2026-11-12T14:55:27.8466275Z",
+        "errorType": null
+      },
+      "earlier_row_presence": [],
+      "later_row_presence": [],
+      "earlier_cdp_presence": [],
+      "later_cdp_presence": [],
+      "raw_incomplete_rows": [
+        {
+          "pid": 20932,
+          "status": "missing"
+        }
+      ],
+      "raw_cdp_unaccounted": [
+        {
+          "id": 20932,
+          "type": "chrome.mojom.UtilWin"
+        }
+      ]
+    }
+  ],
+  "cleanup_analysis": {
+    "indices": [
+      35,
+      36,
+      37
+    ],
+    "identity_count": 8,
+    "identities": [
+      "13756@2026-11-12T14:54:57.1377958Z",
+      "15984@2026-11-12T14:54:57.2208139Z",
+      "21972@2026-11-12T14:54:56.7506776Z",
+      "22852@2026-11-12T14:54:57.1227347Z",
+      "25232@2026-11-12T14:55:07.7677337Z",
+      "26900@2026-11-12T14:55:07.8265674Z",
+      "30740@2026-11-12T14:55:07.8359541Z",
+      "9944@2026-11-12T14:54:56.6727647Z"
+    ],
+    "each_postclose_exact_known_identity_set": [
+      true,
+      true,
+      true
+    ],
+    "each_postclose_all_missing": [
+      true,
+      true,
+      true
+    ],
+    "each_current_owned_empty": [
+      true,
+      true,
+      true
+    ],
+    "each_private_zero": [
+      true,
+      true,
+      true
+    ],
+    "each_accounting_complete": [
+      true,
+      true,
+      true
+    ]
+  },
+  "current_original_report_sha256": "ab576ca0176b7ed45b91f7728587340316abbbedbe65e87bc319f9ae749d04a9",
+  "reviewed_at_utc": "2026-11-12T15:00:37.464493+00:00",
+  "independent_memory_phase_key": false,
+  "new_execution_by_reviewer": false,
+  "original_report_metric_matches": {
+    "totalSamples": true,
+    "baselinePrivateMedianBytes": true,
+    "observedPrivatePeakBytes": true,
+    "observedPrivatePeakSampleIndex": true,
+    "observedPrivateDeltaBytes": true,
+    "lastContextClosedPrivateBytes": true
+  },
+  "budget_numeric_observations": [
+    {
+      "metric": "observedPrivatePeakBytes",
+      "observed": 313917440,
+      "limit": 805306368,
+      "observed_excess": false
+    },
+    {
+      "metric": "observedPrivateDeltaBytes",
+      "observed": 231403520,
+      "limit": 268435456,
+      "observed_excess": false
+    },
+    {
+      "metric": "retainedAboveBaselineBytes",
+      "observed": 80306176,
+      "limit": 134217728,
+      "observed_excess": false
+    }
+  ],
+  "phase_action_alignment": [
+    {
+      "label": "forward",
+      "values": [
+        0.15
+      ],
+      "settled_monotonic_ms": 19868.5516,
+      "next_seek_request_monotonic_ms": 20752.4371,
+      "post_settle_sample_indices_before_next_seek": [
+        12
+      ],
+      "settled_media": {
+        "connected": true,
+        "currentSrc": "http://127.0.0.1:54358/rotor.mp4",
+        "readyState": 4,
+        "seeking": false,
+        "paused": true,
+        "currentTime": 0.612349,
+        "duration": 4.083333,
+        "videoWidth": 960,
+        "videoHeight": 720,
+        "displayedWidth": 960,
+        "displayedHeight": 720,
+        "hidden": false,
+        "errorCode": null
+      },
+      "settled_controller": {
+        "mode": "active",
+        "disposed": false,
+        "desiredProgress": 0.15,
+        "inFlight": false,
+        "reduced": false,
+        "failed": false,
+        "pendingFrame": true
+      }
+    },
+    {
+      "label": "forward",
+      "values": [
+        0.35
+      ],
+      "settled_monotonic_ms": 20774.9735,
+      "next_seek_request_monotonic_ms": 21772.8817,
+      "post_settle_sample_indices_before_next_seek": [
+        13
+      ],
+      "settled_media": {
+        "connected": true,
+        "currentSrc": "http://127.0.0.1:54358/rotor.mp4",
+        "readyState": 4,
+        "seeking": false,
+        "paused": true,
+        "currentTime": 1.428816,
+        "duration": 4.083333,
+        "videoWidth": 960,
+        "videoHeight": 720,
+        "displayedWidth": 960,
+        "displayedHeight": 720,
+        "hidden": false,
+        "errorCode": null
+      },
+      "settled_controller": {
+        "mode": "active",
+        "disposed": false,
+        "desiredProgress": 0.35,
+        "inFlight": false,
+        "reduced": false,
+        "failed": false,
+        "pendingFrame": true
+      }
+    },
+    {
+      "label": "forward",
+      "values": [
+        0.65
+      ],
+      "settled_monotonic_ms": 21796.4242,
+      "next_seek_request_monotonic_ms": 22781.2195,
+      "post_settle_sample_indices_before_next_seek": [
+        14
+      ],
+      "settled_media": {
+        "connected": true,
+        "currentSrc": "http://127.0.0.1:54358/rotor.mp4",
+        "readyState": 4,
+        "seeking": false,
+        "paused": true,
+        "currentTime": 2.653516,
+        "duration": 4.083333,
+        "videoWidth": 960,
+        "videoHeight": 720,
+        "displayedWidth": 960,
+        "displayedHeight": 720,
+        "hidden": false,
+        "errorCode": null
+      },
+      "settled_controller": {
+        "mode": "active",
+        "disposed": false,
+        "desiredProgress": 0.65,
+        "inFlight": false,
+        "reduced": false,
+        "failed": false,
+        "pendingFrame": true
+      }
+    },
+    {
+      "label": "forward",
+      "values": [
+        0.9
+      ],
+      "settled_monotonic_ms": 22796.8153,
+      "next_seek_request_monotonic_ms": 23682.9259,
+      "post_settle_sample_indices_before_next_seek": [
+        15
+      ],
+      "settled_media": {
+        "connected": true,
+        "currentSrc": "http://127.0.0.1:54358/rotor.mp4",
+        "readyState": 4,
+        "seeking": false,
+        "paused": true,
+        "currentTime": 3.674099,
+        "duration": 4.083333,
+        "videoWidth": 960,
+        "videoHeight": 720,
+        "displayedWidth": 960,
+        "displayedHeight": 720,
+        "hidden": false,
+        "errorCode": null
+      },
+      "settled_controller": {
+        "mode": "active",
+        "disposed": false,
+        "desiredProgress": 0.9,
+        "inFlight": false,
+        "reduced": false,
+        "failed": false,
+        "pendingFrame": true
+      }
+    },
+    {
+      "label": "reverse-or-rapid-jumps",
+      "values": [
+        0.7
+      ],
+      "settled_monotonic_ms": 23695.1124,
+      "next_seek_request_monotonic_ms": 24788.583,
+      "post_settle_sample_indices_before_next_seek": [
+        16
+      ],
+      "settled_media": {
+        "connected": true,
+        "currentSrc": "http://127.0.0.1:54358/rotor.mp4",
+        "readyState": 4,
+        "seeking": false,
+        "paused": true,
+        "currentTime": 2.857633,
+        "duration": 4.083333,
+        "videoWidth": 960,
+        "videoHeight": 720,
+        "displayedWidth": 960,
+        "displayedHeight": 720,
+        "hidden": false,
+        "errorCode": null
+      },
+      "settled_controller": {
+        "mode": "active",
+        "disposed": false,
+        "desiredProgress": 0.7,
+        "inFlight": false,
+        "reduced": false,
+        "failed": false,
+        "pendingFrame": true
+      }
+    },
+    {
+      "label": "reverse-or-rapid-jumps",
+      "values": [
+        0.3
+      ],
+      "settled_monotonic_ms": 24804.4618,
+      "next_seek_request_monotonic_ms": 25784.7782,
+      "post_settle_sample_indices_before_next_seek": [
+        17
+      ],
+      "settled_media": {
+        "connected": true,
+        "currentSrc": "http://127.0.0.1:54358/rotor.mp4",
+        "readyState": 4,
+        "seeking": false,
+        "paused": true,
+        "currentTime": 1.224699,
+        "duration": 4.083333,
+        "videoWidth": 960,
+        "videoHeight": 720,
+        "displayedWidth": 960,
+        "displayedHeight": 720,
+        "hidden": false,
+        "errorCode": null
+      },
+      "settled_controller": {
+        "mode": "active",
+        "disposed": false,
+        "desiredProgress": 0.3,
+        "inFlight": false,
+        "reduced": false,
+        "failed": false,
+        "pendingFrame": true
+      }
+    },
+    {
+      "label": "reverse-or-rapid-jumps",
+      "values": [
+        0.95,
+        0.05,
+        0.8,
+        0.2
+      ],
+      "settled_monotonic_ms": 25818.5058,
+      "next_seek_request_monotonic_ms": 26774.6941,
+      "post_settle_sample_indices_before_next_seek": [
+        18
+      ],
+      "settled_media": {
+        "connected": true,
+        "currentSrc": "http://127.0.0.1:54358/rotor.mp4",
+        "readyState": 4,
+        "seeking": false,
+        "paused": true,
+        "currentTime": 0.816466,
+        "duration": 4.083333,
+        "videoWidth": 960,
+        "videoHeight": 720,
+        "displayedWidth": 960,
+        "displayedHeight": 720,
+        "hidden": false,
+        "errorCode": null
+      },
+      "settled_controller": {
+        "mode": "active",
+        "disposed": false,
+        "desiredProgress": 0.2,
+        "inFlight": false,
+        "reduced": false,
+        "failed": false,
+        "pendingFrame": true
+      }
+    },
+    {
+      "label": "reverse-or-rapid-jumps",
+      "values": [
+        0.1,
+        0.9,
+        0.4
+      ],
+      "settled_monotonic_ms": 26795.6601,
+      "next_seek_request_monotonic_ms": 27826.1957,
+      "post_settle_sample_indices_before_next_seek": [
+        19
+      ],
+      "settled_media": {
+        "connected": true,
+        "currentSrc": "http://127.0.0.1:54358/rotor.mp4",
+        "readyState": 4,
+        "seeking": false,
+        "paused": true,
+        "currentTime": 1.632933,
+        "duration": 4.083333,
+        "videoWidth": 960,
+        "videoHeight": 720,
+        "displayedWidth": 960,
+        "displayedHeight": 720,
+        "hidden": false,
+        "errorCode": null
+      },
+      "settled_controller": {
+        "mode": "active",
+        "disposed": false,
+        "desiredProgress": 0.4,
+        "inFlight": false,
+        "reduced": false,
+        "failed": false,
+        "pendingFrame": true
+      }
+    },
+    {
+      "label": "delivery",
+      "values": [
+        0.5
+      ],
+      "settled_monotonic_ms": 27837.9914,
+      "next_seek_request_monotonic_ms": 29787.1236,
+      "post_settle_sample_indices_before_next_seek": [
+        20,
+        21
+      ],
+      "settled_media": {
+        "connected": true,
+        "currentSrc": "http://127.0.0.1:54358/delivery.mp4",
+        "readyState": 4,
+        "seeking": false,
+        "paused": true,
+        "currentTime": 2.041166,
+        "duration": 4.083333,
+        "videoWidth": 640,
+        "videoHeight": 480,
+        "displayedWidth": 960,
+        "displayedHeight": 720,
+        "hidden": false,
+        "errorCode": null
+      },
+      "settled_controller": {
+        "mode": "active",
+        "disposed": false,
+        "desiredProgress": 0.5,
+        "inFlight": false,
+        "reduced": false,
+        "failed": false,
+        "pendingFrame": true
+      }
+    },
+    {
+      "label": "delivery-reverse-jump",
+      "values": [
+        0.8,
+        0.2
+      ],
+      "settled_monotonic_ms": 29814.2306,
+      "next_seek_request_monotonic_ms": null,
+      "post_settle_sample_indices_before_next_seek": [
+        22,
+        23,
+        24
+      ],
+      "settled_media": {
+        "connected": true,
+        "currentSrc": "http://127.0.0.1:54358/delivery.mp4",
+        "readyState": 4,
+        "seeking": false,
+        "paused": true,
+        "currentTime": 0.816466,
+        "duration": 4.083333,
+        "videoWidth": 640,
+        "videoHeight": 480,
+        "displayedWidth": 960,
+        "displayedHeight": 720,
+        "hidden": false,
+        "errorCode": null
+      },
+      "settled_controller": {
+        "mode": "active",
+        "disposed": false,
+        "desiredProgress": 0.2,
+        "inFlight": false,
+        "reduced": false,
+        "failed": false,
+        "pendingFrame": true
+      }
+    }
+  ],
+  "current_source_control_bindings": [
+    {
+      "group": "source",
+      "name": "runtime",
+      "sha_expected": "eaf407bc8eb6ed0639ac23d6acf1a72926fc8b5e94b19160432017d12da7ae7d",
+      "sha_current": "eaf407bc8eb6ed0639ac23d6acf1a72926fc8b5e94b19160432017d12da7ae7d",
+      "match": true
+    },
+    {
+      "group": "source",
+      "name": "runtimeApi",
+      "sha_expected": "abb76c9b0a39b7d0707102bbe9e921a2eed85a2dc724a229f71ee4812104265d",
+      "sha_current": "abb76c9b0a39b7d0707102bbe9e921a2eed85a2dc724a229f71ee4812104265d",
+      "match": true
+    },
+    {
+      "group": "source",
+      "name": "motion",
+      "sha_expected": "850d4b9a2190bb36e1f17f26590eee29ed58a6abc9e8e4d1eab7d92b4352d9cd",
+      "sha_current": "850d4b9a2190bb36e1f17f26590eee29ed58a6abc9e8e4d1eab7d92b4352d9cd",
+      "match": true
+    },
+    {
+      "group": "source",
+      "name": "rotor",
+      "sha_expected": "6f52513f7c78fe8c68967ccdbd8a96ed1cb18d0d0ebe501731323df3bf7d3f9c",
+      "sha_current": "6f52513f7c78fe8c68967ccdbd8a96ed1cb18d0d0ebe501731323df3bf7d3f9c",
+      "match": true
+    },
+    {
+      "group": "source",
+      "name": "fallback",
+      "sha_expected": "52ce453683a92a28e06f62e4012642476e8b075331f9bdd3369c0edc1457efbe",
+      "sha_current": "52ce453683a92a28e06f62e4012642476e8b075331f9bdd3369c0edc1457efbe",
+      "match": true
+    },
+    {
+      "group": "source",
+      "name": "delivery",
+      "sha_expected": "d83e6098dec261fdd0e10aab4e435cc2c23231d54bfa1998c2f184c689a35671",
+      "sha_current": "d83e6098dec261fdd0e10aab4e435cc2c23231d54bfa1998c2f184c689a35671",
+      "match": true
+    },
+    {
+      "group": "source",
+      "name": "operation",
+      "sha_expected": "53ca24624f4fc3e3c29eeb6999cfc52527e05f36a78e84603d37e2095e0a4b0d",
+      "sha_current": "53ca24624f4fc3e3c29eeb6999cfc52527e05f36a78e84603d37e2095e0a4b0d",
+      "match": true
+    },
+    {
+      "group": "source",
+      "name": "registry",
+      "sha_expected": "d65f685872aece0233f741d70c2c0747e1db831cd7d05efe95c3311d429f005b",
+      "sha_current": "d65f685872aece0233f741d70c2c0747e1db831cd7d05efe95c3311d429f005b",
+      "match": true
+    },
+    {
+      "group": "implementation",
+      "name": "budget.json",
+      "sha_expected": "b3b205dac651934610163f56721b3b9ca2a15092018d87d30eff68a324107b32",
+      "sha_current": "b3b205dac651934610163f56721b3b9ca2a15092018d87d30eff68a324107b32",
+      "match": true
+    },
+    {
+      "group": "implementation",
+      "name": "METHOD.md",
+      "sha_expected": "dd34c5be8b21fa81841e65839c4e14de9adb53740a5767dfaed0230cd854d240",
+      "sha_current": "dd34c5be8b21fa81841e65839c4e14de9adb53740a5767dfaed0230cd854d240",
+      "match": true
+    },
+    {
+      "group": "implementation",
+      "name": "collector.ps1",
+      "sha_expected": "bb102f863c8f65a29d11a707189df25ec5c3b4a1c7a5098f0907b4323533e771",
+      "sha_current": "bb102f863c8f65a29d11a707189df25ec5c3b4a1c7a5098f0907b4323533e771",
+      "match": true
+    },
+    {
+      "group": "implementation",
+      "name": "fixture.html",
+      "sha_expected": "c1bd0ae39da3cd3d64ed17ee868b44c124ede301414837ae086ea194a9959397",
+      "sha_current": "c1bd0ae39da3cd3d64ed17ee868b44c124ede301414837ae086ea194a9959397",
+      "match": true
+    },
+    {
+      "group": "implementation",
+      "name": "fixture.mjs",
+      "sha_expected": "87d308023b98788ea0c099341a53e1152255dcb528d097ab4b5cc33469e42959",
+      "sha_current": "87d308023b98788ea0c099341a53e1152255dcb528d097ab4b5cc33469e42959",
+      "match": true
+    },
+    {
+      "group": "implementation",
+      "name": "common.mjs",
+      "sha_expected": "b17346e71c9676ffdde723f29325589ac983b2c83d94dc061133bdc77f1857d2",
+      "sha_current": "b17346e71c9676ffdde723f29325589ac983b2c83d94dc061133bdc77f1857d2",
+      "match": true
+    },
+    {
+      "group": "implementation",
+      "name": "prepare.mjs",
+      "sha_expected": "8fd88eca5ff8c09f663022c80f773ed9113316c7fb91816efcec99b1e17b088e",
+      "sha_current": "8fd88eca5ff8c09f663022c80f773ed9113316c7fb91816efcec99b1e17b088e",
+      "match": true
+    },
+    {
+      "group": "implementation",
+      "name": "run.mjs",
+      "sha_expected": "8b687e4261307d1e25d58b6e98f4ed9d64d1bf1a4704c9b3c02c3c6d96b4b6fd",
+      "sha_current": "8b687e4261307d1e25d58b6e98f4ed9d64d1bf1a4704c9b3c02c3c6d96b4b6fd",
+      "match": true
+    },
+    {
+      "group": "implementation",
+      "name": "report.mjs",
+      "sha_expected": "66b2dd24ba138edd2489179cbb91716aaecd7c1504791349cc3a26bcc0089283",
+      "sha_current": "66b2dd24ba138edd2489179cbb91716aaecd7c1504791349cc3a26bcc0089283",
+      "match": true
+    },
+    {
+      "group": "implementation",
+      "name": "offline-check.mjs",
+      "sha_expected": "24958e09a2c305342280a968822cd93edbe34ddd8f0f01cc87adb44c442191c1",
+      "sha_current": "24958e09a2c305342280a968822cd93edbe34ddd8f0f01cc87adb44c442191c1",
+      "match": true
+    },
+    {
+      "group": "controlArtifacts",
+      "name": "METHOD-v2-ADDENDUM.md",
+      "sha_expected": "b281dbe321021fc8cd3e739ecf52fafc62bd1641a038fa89f7ba0bc4162a9f08",
+      "sha_current": "b281dbe321021fc8cd3e739ecf52fafc62bd1641a038fa89f7ba0bc4162a9f08",
+      "match": true
+    },
+    {
+      "group": "controlArtifacts",
+      "name": "metadata-control-v2.mjs",
+      "sha_expected": "3861ac129354e1f9e4b64718a5b86c8dcdfa29be0f0a970413267ae8206bfb88",
+      "sha_current": "3861ac129354e1f9e4b64718a5b86c8dcdfa29be0f0a970413267ae8206bfb88",
+      "match": true
+    },
+    {
+      "group": "controlArtifacts",
+      "name": "offline-control-v2.mjs",
+      "sha_expected": "fa21c6f3ad51a0918120351984d4ea290cda5f4649768087fbff9902a069915c",
+      "sha_current": "fa21c6f3ad51a0918120351984d4ea290cda5f4649768087fbff9902a069915c",
+      "match": true
+    },
+    {
+      "group": "controlArtifacts",
+      "name": "prepare-v2.mjs",
+      "sha_expected": "7dc798ab9de9d690d7ff01b221c74a97c0a3a3a064b2a18de375a77a0e8fdf95",
+      "sha_current": "7dc798ab9de9d690d7ff01b221c74a97c0a3a3a064b2a18de375a77a0e8fdf95",
+      "match": true
+    },
+    {
+      "group": "controlArtifacts",
+      "name": "sidecar-identities-v2.mjs",
+      "sha_expected": "a8637d892f1631b775bd8c0d177001973bd9e70726b91b04a65f54a9a267c121",
+      "sha_current": "a8637d892f1631b775bd8c0d177001973bd9e70726b91b04a65f54a9a267c121",
+      "match": true
+    }
+  ],
+  "actual_before_after_sidecars": [
+    {
+      "path": "identity-v2-before-launch.json",
+      "sha256": "0dba1db6106c076be2e822aa085e00b9e837069a7fc063d322987f01039fe1c7",
+      "preparation_sha_match": true,
+      "row_count": 27,
+      "all_rows_match": true,
+      "rows": [
+        {
+          "path": "work/github-push/10k-websites/assets/runtime/scroll-video.mjs",
+          "expected": "eaf407bc8eb6ed0639ac23d6acf1a72926fc8b5e94b19160432017d12da7ae7d",
+          "recorded": "eaf407bc8eb6ed0639ac23d6acf1a72926fc8b5e94b19160432017d12da7ae7d",
+          "current": "eaf407bc8eb6ed0639ac23d6acf1a72926fc8b5e94b19160432017d12da7ae7d",
+          "match": true
+        },
+        {
+          "path": "work/github-push/10k-websites/references/runtime-api.md",
+          "expected": "abb76c9b0a39b7d0707102bbe9e921a2eed85a2dc724a229f71ee4812104265d",
+          "recorded": "abb76c9b0a39b7d0707102bbe9e921a2eed85a2dc724a229f71ee4812104265d",
+          "current": "abb76c9b0a39b7d0707102bbe9e921a2eed85a2dc724a229f71ee4812104265d",
+          "match": true
+        },
+        {
+          "path": "work/github-push/10k-websites/references/motion.md",
+          "expected": "850d4b9a2190bb36e1f17f26590eee29ed58a6abc9e8e4d1eab7d92b4352d9cd",
+          "recorded": "850d4b9a2190bb36e1f17f26590eee29ed58a6abc9e8e4d1eab7d92b4352d9cd",
+          "current": "850d4b9a2190bb36e1f17f26590eee29ed58a6abc9e8e4d1eab7d92b4352d9cd",
+          "match": true
+        },
+        {
+          "path": "work/github-push/10k-websites/examples/showcases/cinematic/rotor.mp4",
+          "expected": "6f52513f7c78fe8c68967ccdbd8a96ed1cb18d0d0ebe501731323df3bf7d3f9c",
+          "recorded": "6f52513f7c78fe8c68967ccdbd8a96ed1cb18d0d0ebe501731323df3bf7d3f9c",
+          "current": "6f52513f7c78fe8c68967ccdbd8a96ed1cb18d0d0ebe501731323df3bf7d3f9c",
+          "match": true
+        },
+        {
+          "path": "work/github-push/10k-websites/examples/showcases/cinematic/rotor.svg",
+          "expected": "52ce453683a92a28e06f62e4012642476e8b075331f9bdd3369c0edc1457efbe",
+          "recorded": "52ce453683a92a28e06f62e4012642476e8b075331f9bdd3369c0edc1457efbe",
+          "current": "52ce453683a92a28e06f62e4012642476e8b075331f9bdd3369c0edc1457efbe",
+          "match": true
+        },
+        {
+          "path": "work/audit-remediation/existing-media-1/delivery.mp4",
+          "expected": "d83e6098dec261fdd0e10aab4e435cc2c23231d54bfa1998c2f184c689a35671",
+          "recorded": "d83e6098dec261fdd0e10aab4e435cc2c23231d54bfa1998c2f184c689a35671",
+          "current": "d83e6098dec261fdd0e10aab4e435cc2c23231d54bfa1998c2f184c689a35671",
+          "match": true
+        },
+        {
+          "path": "work/audit-remediation/existing-media-1/operation.json",
+          "expected": "53ca24624f4fc3e3c29eeb6999cfc52527e05f36a78e84603d37e2095e0a4b0d",
+          "recorded": "53ca24624f4fc3e3c29eeb6999cfc52527e05f36a78e84603d37e2095e0a4b0d",
+          "current": "53ca24624f4fc3e3c29eeb6999cfc52527e05f36a78e84603d37e2095e0a4b0d",
+          "match": true
+        },
+        {
+          "path": "work/audit-remediation/existing-media-1/assets.json",
+          "expected": "d65f685872aece0233f741d70c2c0747e1db831cd7d05efe95c3311d429f005b",
+          "recorded": "d65f685872aece0233f741d70c2c0747e1db831cd7d05efe95c3311d429f005b",
+          "current": "d65f685872aece0233f741d70c2c0747e1db831cd7d05efe95c3311d429f005b",
+          "match": true
+        },
+        {
+          "path": "work/audit-remediation/media-memory-lab-1/budget.json",
+          "expected": "b3b205dac651934610163f56721b3b9ca2a15092018d87d30eff68a324107b32",
+          "recorded": "b3b205dac651934610163f56721b3b9ca2a15092018d87d30eff68a324107b32",
+          "current": "b3b205dac651934610163f56721b3b9ca2a15092018d87d30eff68a324107b32",
+          "match": true
+        },
+        {
+          "path": "work/audit-remediation/media-memory-lab-1/METHOD.md",
+          "expected": "dd34c5be8b21fa81841e65839c4e14de9adb53740a5767dfaed0230cd854d240",
+          "recorded": "dd34c5be8b21fa81841e65839c4e14de9adb53740a5767dfaed0230cd854d240",
+          "current": "dd34c5be8b21fa81841e65839c4e14de9adb53740a5767dfaed0230cd854d240",
+          "match": true
+        },
+        {
+          "path": "work/audit-remediation/media-memory-lab-1/collector.ps1",
+          "expected": "bb102f863c8f65a29d11a707189df25ec5c3b4a1c7a5098f0907b4323533e771",
+          "recorded": "bb102f863c8f65a29d11a707189df25ec5c3b4a1c7a5098f0907b4323533e771",
+          "current": "bb102f863c8f65a29d11a707189df25ec5c3b4a1c7a5098f0907b4323533e771",
+          "match": true
+        },
+        {
+          "path": "work/audit-remediation/media-memory-lab-1/fixture.html",
+          "expected": "c1bd0ae39da3cd3d64ed17ee868b44c124ede301414837ae086ea194a9959397",
+          "recorded": "c1bd0ae39da3cd3d64ed17ee868b44c124ede301414837ae086ea194a9959397",
+          "current": "c1bd0ae39da3cd3d64ed17ee868b44c124ede301414837ae086ea194a9959397",
+          "match": true
+        },
+        {
+          "path": "work/audit-remediation/media-memory-lab-1/fixture.mjs",
+          "expected": "87d308023b98788ea0c099341a53e1152255dcb528d097ab4b5cc33469e42959",
+          "recorded": "87d308023b98788ea0c099341a53e1152255dcb528d097ab4b5cc33469e42959",
+          "current": "87d308023b98788ea0c099341a53e1152255dcb528d097ab4b5cc33469e42959",
+          "match": true
+        },
+        {
+          "path": "work/audit-remediation/media-memory-lab-1/common.mjs",
+          "expected": "b17346e71c9676ffdde723f29325589ac983b2c83d94dc061133bdc77f1857d2",
+          "recorded": "b17346e71c9676ffdde723f29325589ac983b2c83d94dc061133bdc77f1857d2",
+          "current": "b17346e71c9676ffdde723f29325589ac983b2c83d94dc061133bdc77f1857d2",
+          "match": true
+        },
+        {
+          "path": "work/audit-remediation/media-memory-lab-1/prepare.mjs",
+          "expected": "8fd88eca5ff8c09f663022c80f773ed9113316c7fb91816efcec99b1e17b088e",
+          "recorded": "8fd88eca5ff8c09f663022c80f773ed9113316c7fb91816efcec99b1e17b088e",
+          "current": "8fd88eca5ff8c09f663022c80f773ed9113316c7fb91816efcec99b1e17b088e",
+          "match": true
+        },
+        {
+          "path": "work/audit-remediation/media-memory-lab-1/run-v2.mjs",
+          "expected": "8b687e4261307d1e25d58b6e98f4ed9d64d1bf1a4704c9b3c02c3c6d96b4b6fd",
+          "recorded": "8b687e4261307d1e25d58b6e98f4ed9d64d1bf1a4704c9b3c02c3c6d96b4b6fd",
+          "current": "8b687e4261307d1e25d58b6e98f4ed9d64d1bf1a4704c9b3c02c3c6d96b4b6fd",
+          "match": true
+        },
+        {
+          "path": "work/audit-remediation/media-memory-lab-1/report.mjs",
+          "expected": "66b2dd24ba138edd2489179cbb91716aaecd7c1504791349cc3a26bcc0089283",
+          "recorded": "66b2dd24ba138edd2489179cbb91716aaecd7c1504791349cc3a26bcc0089283",
+          "current": "66b2dd24ba138edd2489179cbb91716aaecd7c1504791349cc3a26bcc0089283",
+          "match": true
+        },
+        {
+          "path": "work/audit-remediation/media-memory-lab-1/offline-check.mjs",
+          "expected": "24958e09a2c305342280a968822cd93edbe34ddd8f0f01cc87adb44c442191c1",
+          "recorded": "24958e09a2c305342280a968822cd93edbe34ddd8f0f01cc87adb44c442191c1",
+          "current": "24958e09a2c305342280a968822cd93edbe34ddd8f0f01cc87adb44c442191c1",
+          "match": true
+        },
+        {
+          "path": "work/audit-remediation/media-memory-lab-1/METHOD-v2-ADDENDUM.md",
+          "expected": "b281dbe321021fc8cd3e739ecf52fafc62bd1641a038fa89f7ba0bc4162a9f08",
+          "recorded": "b281dbe321021fc8cd3e739ecf52fafc62bd1641a038fa89f7ba0bc4162a9f08",
+          "current": "b281dbe321021fc8cd3e739ecf52fafc62bd1641a038fa89f7ba0bc4162a9f08",
+          "match": true
+        },
+        {
+          "path": "work/audit-remediation/media-memory-lab-1/metadata-control-v2.mjs",
+          "expected": "3861ac129354e1f9e4b64718a5b86c8dcdfa29be0f0a970413267ae8206bfb88",
+          "recorded": "3861ac129354e1f9e4b64718a5b86c8dcdfa29be0f0a970413267ae8206bfb88",
+          "current": "3861ac129354e1f9e4b64718a5b86c8dcdfa29be0f0a970413267ae8206bfb88",
+          "match": true
+        },
+        {
+          "path": "work/audit-remediation/media-memory-lab-1/offline-control-v2.mjs",
+          "expected": "fa21c6f3ad51a0918120351984d4ea290cda5f4649768087fbff9902a069915c",
+          "recorded": "fa21c6f3ad51a0918120351984d4ea290cda5f4649768087fbff9902a069915c",
+          "current": "fa21c6f3ad51a0918120351984d4ea290cda5f4649768087fbff9902a069915c",
+          "match": true
+        },
+        {
+          "path": "work/audit-remediation/media-memory-lab-1/prepare-v2.mjs",
+          "expected": "7dc798ab9de9d690d7ff01b221c74a97c0a3a3a064b2a18de375a77a0e8fdf95",
+          "recorded": "7dc798ab9de9d690d7ff01b221c74a97c0a3a3a064b2a18de375a77a0e8fdf95",
+          "current": "7dc798ab9de9d690d7ff01b221c74a97c0a3a3a064b2a18de375a77a0e8fdf95",
+          "match": true
+        },
+        {
+          "path": "work/audit-remediation/media-memory-lab-1/sidecar-identities-v2.mjs",
+          "expected": "a8637d892f1631b775bd8c0d177001973bd9e70726b91b04a65f54a9a267c121",
+          "recorded": "a8637d892f1631b775bd8c0d177001973bd9e70726b91b04a65f54a9a267c121",
+          "current": "a8637d892f1631b775bd8c0d177001973bd9e70726b91b04a65f54a9a267c121",
+          "match": true
+        },
+        {
+          "path": "work/audit-remediation/runtimes/node22/node.exe",
+          "expected": "dccc52de28d8df2ee22d2062424f8c563070d95d8ad70c54c4bf01d590dec14f",
+          "recorded": "dccc52de28d8df2ee22d2062424f8c563070d95d8ad70c54c4bf01d590dec14f",
+          "current": "dccc52de28d8df2ee22d2062424f8c563070d95d8ad70c54c4bf01d590dec14f",
+          "match": true
+        },
+        {
+          "path": "<external-runtime:chrome>/chrome.exe",
+          "expected": "8dba1817c94e66b21f1d14152280a05497ee4f8d3a92b34f500da68c57d5aba0",
+          "recorded": "8dba1817c94e66b21f1d14152280a05497ee4f8d3a92b34f500da68c57d5aba0",
+          "current": "8dba1817c94e66b21f1d14152280a05497ee4f8d3a92b34f500da68c57d5aba0",
+          "match": true
+        },
+        {
+          "path": "<external-runtime:user-home>/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules/playwright/package.json",
+          "expected": "ca170ec143a88ed3043ac953eb3b2377b2b97304104f4e1e23316684ce2c35af",
+          "recorded": "ca170ec143a88ed3043ac953eb3b2377b2b97304104f4e1e23316684ce2c35af",
+          "current": "ca170ec143a88ed3043ac953eb3b2377b2b97304104f4e1e23316684ce2c35af",
+          "match": true
+        },
+        {
+          "path": "<external-runtime:user-home>/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules/playwright-core/types/protocol.d.ts",
+          "expected": "b836eed98b79fabb54f1df73252a0ce178b8df4a89794251ade2fa0c5e52b678",
+          "recorded": "b836eed98b79fabb54f1df73252a0ce178b8df4a89794251ade2fa0c5e52b678",
+          "current": "b836eed98b79fabb54f1df73252a0ce178b8df4a89794251ade2fa0c5e52b678",
+          "match": true
+        }
+      ]
+    },
+    {
+      "path": "identity-v2-after-close.json",
+      "sha256": "d4091c8270d8f7a9d50d11ef3402635286b20bc934d21480b269ad988b43a84e",
+      "preparation_sha_match": true,
+      "row_count": 27,
+      "all_rows_match": true,
+      "rows": [
+        {
+          "path": "work/github-push/10k-websites/assets/runtime/scroll-video.mjs",
+          "expected": "eaf407bc8eb6ed0639ac23d6acf1a72926fc8b5e94b19160432017d12da7ae7d",
+          "recorded": "eaf407bc8eb6ed0639ac23d6acf1a72926fc8b5e94b19160432017d12da7ae7d",
+          "current": "eaf407bc8eb6ed0639ac23d6acf1a72926fc8b5e94b19160432017d12da7ae7d",
+          "match": true
+        },
+        {
+          "path": "work/github-push/10k-websites/references/runtime-api.md",
+          "expected": "abb76c9b0a39b7d0707102bbe9e921a2eed85a2dc724a229f71ee4812104265d",
+          "recorded": "abb76c9b0a39b7d0707102bbe9e921a2eed85a2dc724a229f71ee4812104265d",
+          "current": "abb76c9b0a39b7d0707102bbe9e921a2eed85a2dc724a229f71ee4812104265d",
+          "match": true
+        },
+        {
+          "path": "work/github-push/10k-websites/references/motion.md",
+          "expected": "850d4b9a2190bb36e1f17f26590eee29ed58a6abc9e8e4d1eab7d92b4352d9cd",
+          "recorded": "850d4b9a2190bb36e1f17f26590eee29ed58a6abc9e8e4d1eab7d92b4352d9cd",
+          "current": "850d4b9a2190bb36e1f17f26590eee29ed58a6abc9e8e4d1eab7d92b4352d9cd",
+          "match": true
+        },
+        {
+          "path": "work/github-push/10k-websites/examples/showcases/cinematic/rotor.mp4",
+          "expected": "6f52513f7c78fe8c68967ccdbd8a96ed1cb18d0d0ebe501731323df3bf7d3f9c",
+          "recorded": "6f52513f7c78fe8c68967ccdbd8a96ed1cb18d0d0ebe501731323df3bf7d3f9c",
+          "current": "6f52513f7c78fe8c68967ccdbd8a96ed1cb18d0d0ebe501731323df3bf7d3f9c",
+          "match": true
+        },
+        {
+          "path": "work/github-push/10k-websites/examples/showcases/cinematic/rotor.svg",
+          "expected": "52ce453683a92a28e06f62e4012642476e8b075331f9bdd3369c0edc1457efbe",
+          "recorded": "52ce453683a92a28e06f62e4012642476e8b075331f9bdd3369c0edc1457efbe",
+          "current": "52ce453683a92a28e06f62e4012642476e8b075331f9bdd3369c0edc1457efbe",
+          "match": true
+        },
+        {
+          "path": "work/audit-remediation/existing-media-1/delivery.mp4",
+          "expected": "d83e6098dec261fdd0e10aab4e435cc2c23231d54bfa1998c2f184c689a35671",
+          "recorded": "d83e6098dec261fdd0e10aab4e435cc2c23231d54bfa1998c2f184c689a35671",
+          "current": "d83e6098dec261fdd0e10aab4e435cc2c23231d54bfa1998c2f184c689a35671",
+          "match": true
+        },
+        {
+          "path": "work/audit-remediation/existing-media-1/operation.json",
+          "expected": "53ca24624f4fc3e3c29eeb6999cfc52527e05f36a78e84603d37e2095e0a4b0d",
+          "recorded": "53ca24624f4fc3e3c29eeb6999cfc52527e05f36a78e84603d37e2095e0a4b0d",
+          "current": "53ca24624f4fc3e3c29eeb6999cfc52527e05f36a78e84603d37e2095e0a4b0d",
+          "match": true
+        },
+        {
+          "path": "work/audit-remediation/existing-media-1/assets.json",
+          "expected": "d65f685872aece0233f741d70c2c0747e1db831cd7d05efe95c3311d429f005b",
+          "recorded": "d65f685872aece0233f741d70c2c0747e1db831cd7d05efe95c3311d429f005b",
+          "current": "d65f685872aece0233f741d70c2c0747e1db831cd7d05efe95c3311d429f005b",
+          "match": true
+        },
+        {
+          "path": "work/audit-remediation/media-memory-lab-1/budget.json",
+          "expected": "b3b205dac651934610163f56721b3b9ca2a15092018d87d30eff68a324107b32",
+          "recorded": "b3b205dac651934610163f56721b3b9ca2a15092018d87d30eff68a324107b32",
+          "current": "b3b205dac651934610163f56721b3b9ca2a15092018d87d30eff68a324107b32",
+          "match": true
+        },
+        {
+          "path": "work/audit-remediation/media-memory-lab-1/METHOD.md",
+          "expected": "dd34c5be8b21fa81841e65839c4e14de9adb53740a5767dfaed0230cd854d240",
+          "recorded": "dd34c5be8b21fa81841e65839c4e14de9adb53740a5767dfaed0230cd854d240",
+          "current": "dd34c5be8b21fa81841e65839c4e14de9adb53740a5767dfaed0230cd854d240",
+          "match": true
+        },
+        {
+          "path": "work/audit-remediation/media-memory-lab-1/collector.ps1",
+          "expected": "bb102f863c8f65a29d11a707189df25ec5c3b4a1c7a5098f0907b4323533e771",
+          "recorded": "bb102f863c8f65a29d11a707189df25ec5c3b4a1c7a5098f0907b4323533e771",
+          "current": "bb102f863c8f65a29d11a707189df25ec5c3b4a1c7a5098f0907b4323533e771",
+          "match": true
+        },
+        {
+          "path": "work/audit-remediation/media-memory-lab-1/fixture.html",
+          "expected": "c1bd0ae39da3cd3d64ed17ee868b44c124ede301414837ae086ea194a9959397",
+          "recorded": "c1bd0ae39da3cd3d64ed17ee868b44c124ede301414837ae086ea194a9959397",
+          "current": "c1bd0ae39da3cd3d64ed17ee868b44c124ede301414837ae086ea194a9959397",
+          "match": true
+        },
+        {
+          "path": "work/audit-remediation/media-memory-lab-1/fixture.mjs",
+          "expected": "87d308023b98788ea0c099341a53e1152255dcb528d097ab4b5cc33469e42959",
+          "recorded": "87d308023b98788ea0c099341a53e1152255dcb528d097ab4b5cc33469e42959",
+          "current": "87d308023b98788ea0c099341a53e1152255dcb528d097ab4b5cc33469e42959",
+          "match": true
+        },
+        {
+          "path": "work/audit-remediation/media-memory-lab-1/common.mjs",
+          "expected": "b17346e71c9676ffdde723f29325589ac983b2c83d94dc061133bdc77f1857d2",
+          "recorded": "b17346e71c9676ffdde723f29325589ac983b2c83d94dc061133bdc77f1857d2",
+          "current": "b17346e71c9676ffdde723f29325589ac983b2c83d94dc061133bdc77f1857d2",
+          "match": true
+        },
+        {
+          "path": "work/audit-remediation/media-memory-lab-1/prepare.mjs",
+          "expected": "8fd88eca5ff8c09f663022c80f773ed9113316c7fb91816efcec99b1e17b088e",
+          "recorded": "8fd88eca5ff8c09f663022c80f773ed9113316c7fb91816efcec99b1e17b088e",
+          "current": "8fd88eca5ff8c09f663022c80f773ed9113316c7fb91816efcec99b1e17b088e",
+          "match": true
+        },
+        {
+          "path": "work/audit-remediation/media-memory-lab-1/run-v2.mjs",
+          "expected": "8b687e4261307d1e25d58b6e98f4ed9d64d1bf1a4704c9b3c02c3c6d96b4b6fd",
+          "recorded": "8b687e4261307d1e25d58b6e98f4ed9d64d1bf1a4704c9b3c02c3c6d96b4b6fd",
+          "current": "8b687e4261307d1e25d58b6e98f4ed9d64d1bf1a4704c9b3c02c3c6d96b4b6fd",
+          "match": true
+        },
+        {
+          "path": "work/audit-remediation/media-memory-lab-1/report.mjs",
+          "expected": "66b2dd24ba138edd2489179cbb91716aaecd7c1504791349cc3a26bcc0089283",
+          "recorded": "66b2dd24ba138edd2489179cbb91716aaecd7c1504791349cc3a26bcc0089283",
+          "current": "66b2dd24ba138edd2489179cbb91716aaecd7c1504791349cc3a26bcc0089283",
+          "match": true
+        },
+        {
+          "path": "work/audit-remediation/media-memory-lab-1/offline-check.mjs",
+          "expected": "24958e09a2c305342280a968822cd93edbe34ddd8f0f01cc87adb44c442191c1",
+          "recorded": "24958e09a2c305342280a968822cd93edbe34ddd8f0f01cc87adb44c442191c1",
+          "current": "24958e09a2c305342280a968822cd93edbe34ddd8f0f01cc87adb44c442191c1",
+          "match": true
+        },
+        {
+          "path": "work/audit-remediation/media-memory-lab-1/METHOD-v2-ADDENDUM.md",
+          "expected": "b281dbe321021fc8cd3e739ecf52fafc62bd1641a038fa89f7ba0bc4162a9f08",
+          "recorded": "b281dbe321021fc8cd3e739ecf52fafc62bd1641a038fa89f7ba0bc4162a9f08",
+          "current": "b281dbe321021fc8cd3e739ecf52fafc62bd1641a038fa89f7ba0bc4162a9f08",
+          "match": true
+        },
+        {
+          "path": "work/audit-remediation/media-memory-lab-1/metadata-control-v2.mjs",
+          "expected": "3861ac129354e1f9e4b64718a5b86c8dcdfa29be0f0a970413267ae8206bfb88",
+          "recorded": "3861ac129354e1f9e4b64718a5b86c8dcdfa29be0f0a970413267ae8206bfb88",
+          "current": "3861ac129354e1f9e4b64718a5b86c8dcdfa29be0f0a970413267ae8206bfb88",
+          "match": true
+        },
+        {
+          "path": "work/audit-remediation/media-memory-lab-1/offline-control-v2.mjs",
+          "expected": "fa21c6f3ad51a0918120351984d4ea290cda5f4649768087fbff9902a069915c",
+          "recorded": "fa21c6f3ad51a0918120351984d4ea290cda5f4649768087fbff9902a069915c",
+          "current": "fa21c6f3ad51a0918120351984d4ea290cda5f4649768087fbff9902a069915c",
+          "match": true
+        },
+        {
+          "path": "work/audit-remediation/media-memory-lab-1/prepare-v2.mjs",
+          "expected": "7dc798ab9de9d690d7ff01b221c74a97c0a3a3a064b2a18de375a77a0e8fdf95",
+          "recorded": "7dc798ab9de9d690d7ff01b221c74a97c0a3a3a064b2a18de375a77a0e8fdf95",
+          "current": "7dc798ab9de9d690d7ff01b221c74a97c0a3a3a064b2a18de375a77a0e8fdf95",
+          "match": true
+        },
+        {
+          "path": "work/audit-remediation/media-memory-lab-1/sidecar-identities-v2.mjs",
+          "expected": "a8637d892f1631b775bd8c0d177001973bd9e70726b91b04a65f54a9a267c121",
+          "recorded": "a8637d892f1631b775bd8c0d177001973bd9e70726b91b04a65f54a9a267c121",
+          "current": "a8637d892f1631b775bd8c0d177001973bd9e70726b91b04a65f54a9a267c121",
+          "match": true
+        },
+        {
+          "path": "work/audit-remediation/runtimes/node22/node.exe",
+          "expected": "dccc52de28d8df2ee22d2062424f8c563070d95d8ad70c54c4bf01d590dec14f",
+          "recorded": "dccc52de28d8df2ee22d2062424f8c563070d95d8ad70c54c4bf01d590dec14f",
+          "current": "dccc52de28d8df2ee22d2062424f8c563070d95d8ad70c54c4bf01d590dec14f",
+          "match": true
+        },
+        {
+          "path": "<external-runtime:chrome>/chrome.exe",
+          "expected": "8dba1817c94e66b21f1d14152280a05497ee4f8d3a92b34f500da68c57d5aba0",
+          "recorded": "8dba1817c94e66b21f1d14152280a05497ee4f8d3a92b34f500da68c57d5aba0",
+          "current": "8dba1817c94e66b21f1d14152280a05497ee4f8d3a92b34f500da68c57d5aba0",
+          "match": true
+        },
+        {
+          "path": "<external-runtime:user-home>/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules/playwright/package.json",
+          "expected": "ca170ec143a88ed3043ac953eb3b2377b2b97304104f4e1e23316684ce2c35af",
+          "recorded": "ca170ec143a88ed3043ac953eb3b2377b2b97304104f4e1e23316684ce2c35af",
+          "current": "ca170ec143a88ed3043ac953eb3b2377b2b97304104f4e1e23316684ce2c35af",
+          "match": true
+        },
+        {
+          "path": "<external-runtime:user-home>/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules/playwright-core/types/protocol.d.ts",
+          "expected": "b836eed98b79fabb54f1df73252a0ce178b8df4a89794251ade2fa0c5e52b678",
+          "recorded": "b836eed98b79fabb54f1df73252a0ce178b8df4a89794251ade2fa0c5e52b678",
+          "current": "b836eed98b79fabb54f1df73252a0ce178b8df4a89794251ade2fa0c5e52b678",
+          "match": true
+        }
+      ]
+    }
+  ],
+  "prospective_copy_hash_matches_preparation_v2": true,
+  "source_before_after_matches_prepared": true,
+  "actual_media_evidence": {
+    "frame_counts": {
+      "rotor": 9,
+      "delivery": 3
+    },
+    "frame_evidence_sources": [
+      "presented-frame"
+    ],
+    "before_dispose": {
+      "sourceLabel": "delivery",
+      "controller": {
+        "mode": "active",
+        "disposed": false,
+        "desiredProgress": 0.2,
+        "inFlight": false,
+        "reduced": false,
+        "failed": false,
+        "pendingFrame": true
+      },
+      "media": {
+        "connected": true,
+        "currentSrc": "http://127.0.0.1:54358/delivery.mp4",
+        "readyState": 4,
+        "seeking": false,
+        "paused": true,
+        "currentTime": 0.816466,
+        "duration": 4.083333,
+        "videoWidth": 640,
+        "videoHeight": 480,
+        "displayedWidth": 960,
+        "displayedHeight": 720,
+        "hidden": false,
+        "errorCode": null
+      },
+      "fallback": {
+        "connected": true,
+        "hidden": true,
+        "complete": true,
+        "naturalWidth": 960,
+        "alt": "Exploded mechanical rotor assembly with concentric circular components"
+      },
+      "controls": {
+        "connected": true,
+        "value": "20",
+        "disabled": false,
+        "caption": "Rotor assembly: the same owned subject is available as a complete still illustration when motion is unavailable."
+      },
+      "counts": {
+        "frames": 12,
+        "states": 6,
+        "events": 25
+      },
+      "lastFrame": {
+        "at": 14904.19999999553,
+        "type": "frame",
+        "sourceLabel": "delivery",
+        "mediaTime": 0.75,
+        "progress": 0.18371847666518143,
+        "source": "presented-frame",
+        "presentedFrames": 3,
+        "expectedDisplayTime": 14894.6
+      },
+      "lastState": {
+        "at": 12916.09999999404,
+        "type": "state",
+        "sourceLabel": "delivery",
+        "mode": "active",
+        "reason": "frame-callback"
+      }
+    },
+    "after_dispose": {
+      "sourceLabel": "delivery",
+      "controller": {
+        "mode": "active",
+        "disposed": true,
+        "desiredProgress": 0.2,
+        "inFlight": false,
+        "reduced": false,
+        "failed": false,
+        "pendingFrame": false
+      },
+      "media": {
+        "connected": false,
+        "currentSrc": "http://127.0.0.1:54358/delivery.mp4",
+        "readyState": 0,
+        "seeking": false,
+        "paused": true,
+        "currentTime": 0,
+        "duration": null,
+        "videoWidth": 0,
+        "videoHeight": 0,
+        "displayedWidth": 0,
+        "displayedHeight": 0,
+        "hidden": true,
+        "errorCode": null
+      },
+      "fallback": {
+        "connected": true,
+        "hidden": false,
+        "complete": true,
+        "naturalWidth": 960,
+        "alt": "Exploded mechanical rotor assembly with concentric circular components"
+      },
+      "controls": {
+        "connected": true,
+        "value": "20",
+        "disabled": false,
+        "caption": "Rotor assembly: the same owned subject is available as a complete still illustration when motion is unavailable."
+      },
+      "counts": {
+        "frames": 12,
+        "states": 6,
+        "events": 26
+      },
+      "lastFrame": {
+        "at": 14904.19999999553,
+        "type": "frame",
+        "sourceLabel": "delivery",
+        "mediaTime": 0.75,
+        "progress": 0.18371847666518143,
+        "source": "presented-frame",
+        "presentedFrames": 3,
+        "expectedDisplayTime": 14894.6
+      },
+      "lastState": {
+        "at": 12916.09999999404,
+        "type": "state",
+        "sourceLabel": "delivery",
+        "mode": "active",
+        "reason": "frame-callback"
+      }
+    },
+    "sample_states_summary": [
+      {
+        "index": 7,
+        "phase": "loaded",
+        "sourceLabel": "rotor",
+        "media_currentTime": 0,
+        "media_seeking": false,
+        "controller": {
+          "mode": "active",
+          "disposed": false,
+          "desiredProgress": 0,
+          "inFlight": false,
+          "reduced": false,
+          "failed": false,
+          "pendingFrame": true
+        }
+      },
+      {
+        "index": 8,
+        "phase": "loaded",
+        "sourceLabel": "rotor",
+        "media_currentTime": 0,
+        "media_seeking": false,
+        "controller": {
+          "mode": "active",
+          "disposed": false,
+          "desiredProgress": 0,
+          "inFlight": false,
+          "reduced": false,
+          "failed": false,
+          "pendingFrame": true
+        }
+      },
+      {
+        "index": 9,
+        "phase": "loaded",
+        "sourceLabel": "rotor",
+        "media_currentTime": 0,
+        "media_seeking": false,
+        "controller": {
+          "mode": "active",
+          "disposed": false,
+          "desiredProgress": 0,
+          "inFlight": false,
+          "reduced": false,
+          "failed": false,
+          "pendingFrame": true
+        }
+      },
+      {
+        "index": 10,
+        "phase": "loaded",
+        "sourceLabel": "rotor",
+        "media_currentTime": 0,
+        "media_seeking": false,
+        "controller": {
+          "mode": "active",
+          "disposed": false,
+          "desiredProgress": 0,
+          "inFlight": false,
+          "reduced": false,
+          "failed": false,
+          "pendingFrame": true
+        }
+      },
+      {
+        "index": 11,
+        "phase": "loaded",
+        "sourceLabel": "rotor",
+        "media_currentTime": 0,
+        "media_seeking": false,
+        "controller": {
+          "mode": "active",
+          "disposed": false,
+          "desiredProgress": 0,
+          "inFlight": false,
+          "reduced": false,
+          "failed": false,
+          "pendingFrame": true
+        }
+      },
+      {
+        "index": 12,
+        "phase": "forward",
+        "sourceLabel": "rotor",
+        "media_currentTime": 0.612349,
+        "media_seeking": false,
+        "controller": {
+          "mode": "active",
+          "disposed": false,
+          "desiredProgress": 0.15,
+          "inFlight": false,
+          "reduced": false,
+          "failed": false,
+          "pendingFrame": true
+        }
+      },
+      {
+        "index": 13,
+        "phase": "forward",
+        "sourceLabel": "rotor",
+        "media_currentTime": 1.428816,
+        "media_seeking": false,
+        "controller": {
+          "mode": "active",
+          "disposed": false,
+          "desiredProgress": 0.35,
+          "inFlight": false,
+          "reduced": false,
+          "failed": false,
+          "pendingFrame": true
+        }
+      },
+      {
+        "index": 14,
+        "phase": "forward",
+        "sourceLabel": "rotor",
+        "media_currentTime": 2.653516,
+        "media_seeking": false,
+        "controller": {
+          "mode": "active",
+          "disposed": false,
+          "desiredProgress": 0.65,
+          "inFlight": false,
+          "reduced": false,
+          "failed": false,
+          "pendingFrame": true
+        }
+      },
+      {
+        "index": 15,
+        "phase": "forward",
+        "sourceLabel": "rotor",
+        "media_currentTime": 3.674099,
+        "media_seeking": false,
+        "controller": {
+          "mode": "active",
+          "disposed": false,
+          "desiredProgress": 0.9,
+          "inFlight": false,
+          "reduced": false,
+          "failed": false,
+          "pendingFrame": true
+        }
+      },
+      {
+        "index": 16,
+        "phase": "reverse-jumps",
+        "sourceLabel": "rotor",
+        "media_currentTime": 2.857633,
+        "media_seeking": false,
+        "controller": {
+          "mode": "active",
+          "disposed": false,
+          "desiredProgress": 0.7,
+          "inFlight": false,
+          "reduced": false,
+          "failed": false,
+          "pendingFrame": true
+        }
+      },
+      {
+        "index": 17,
+        "phase": "reverse-jumps",
+        "sourceLabel": "rotor",
+        "media_currentTime": 1.224699,
+        "media_seeking": false,
+        "controller": {
+          "mode": "active",
+          "disposed": false,
+          "desiredProgress": 0.3,
+          "inFlight": false,
+          "reduced": false,
+          "failed": false,
+          "pendingFrame": true
+        }
+      },
+      {
+        "index": 18,
+        "phase": "reverse-jumps",
+        "sourceLabel": "rotor",
+        "media_currentTime": 0.816466,
+        "media_seeking": false,
+        "controller": {
+          "mode": "active",
+          "disposed": false,
+          "desiredProgress": 0.2,
+          "inFlight": false,
+          "reduced": false,
+          "failed": false,
+          "pendingFrame": true
+        }
+      },
+      {
+        "index": 19,
+        "phase": "reverse-jumps",
+        "sourceLabel": "rotor",
+        "media_currentTime": 1.632933,
+        "media_seeking": false,
+        "controller": {
+          "mode": "active",
+          "disposed": false,
+          "desiredProgress": 0.4,
+          "inFlight": false,
+          "reduced": false,
+          "failed": false,
+          "pendingFrame": true
+        }
+      },
+      {
+        "index": 20,
+        "phase": "source-swap",
+        "sourceLabel": "delivery",
+        "media_currentTime": 2.041166,
+        "media_seeking": false,
+        "controller": {
+          "mode": "active",
+          "disposed": false,
+          "desiredProgress": 0.5,
+          "inFlight": false,
+          "reduced": false,
+          "failed": false,
+          "pendingFrame": true
+        }
+      },
+      {
+        "index": 21,
+        "phase": "source-swap",
+        "sourceLabel": "delivery",
+        "media_currentTime": 2.041166,
+        "media_seeking": false,
+        "controller": {
+          "mode": "active",
+          "disposed": false,
+          "desiredProgress": 0.5,
+          "inFlight": false,
+          "reduced": false,
+          "failed": false,
+          "pendingFrame": true
+        }
+      },
+      {
+        "index": 22,
+        "phase": "source-swap",
+        "sourceLabel": "delivery",
+        "media_currentTime": 0.816466,
+        "media_seeking": false,
+        "controller": {
+          "mode": "active",
+          "disposed": false,
+          "desiredProgress": 0.2,
+          "inFlight": false,
+          "reduced": false,
+          "failed": false,
+          "pendingFrame": true
+        }
+      },
+      {
+        "index": 23,
+        "phase": "source-swap",
+        "sourceLabel": "delivery",
+        "media_currentTime": 0.816466,
+        "media_seeking": false,
+        "controller": {
+          "mode": "active",
+          "disposed": false,
+          "desiredProgress": 0.2,
+          "inFlight": false,
+          "reduced": false,
+          "failed": false,
+          "pendingFrame": true
+        }
+      },
+      {
+        "index": 24,
+        "phase": "source-swap",
+        "sourceLabel": "delivery",
+        "media_currentTime": 0.816466,
+        "media_seeking": false,
+        "controller": {
+          "mode": "active",
+          "disposed": false,
+          "desiredProgress": 0.2,
+          "inFlight": false,
+          "reduced": false,
+          "failed": false,
+          "pendingFrame": true
+        }
+      }
+    ]
+  },
+  "workload_cadence_max_excluding_initialization_ms": 1448.9523000000045,
+  "evidence_hashes": [
+    {
+      "path": "attempt-2/actions.jsonl",
+      "sha256": "9e429ea954db0eb8461c1441faf25773dbb712f0f581a2f8c791fd7c42ef44b3",
+      "bytes": 20062
+    },
+    {
+      "path": "attempt-2/environment.json",
+      "sha256": "fb029ae3dc43bf29fbb57efd879a8837561b213fe77a21b09fbc79e20bb734b9",
+      "bytes": 1926
+    },
+    {
+      "path": "attempt-2/initial-owned-identities.json",
+      "sha256": "9bb623aef14913a603ee0a02ab5cb4009f17c7e4818586dac3f666186b445325",
+      "bytes": 515
+    },
+    {
+      "path": "attempt-2/media-evidence.json",
+      "sha256": "d6dd93b9d1d9183a723f01e218dbf02b213876ca835426b15f5534e86d4592fe",
+      "bytes": 12258
+    },
+    {
+      "path": "attempt-2/prospective.json",
+      "sha256": "9037af4d44d013a893c099475f6976a6b572527c7620cfec459d4fa06793918f",
+      "bytes": 11312
+    },
+    {
+      "path": "attempt-2/report.json",
+      "sha256": "ab576ca0176b7ed45b91f7728587340316abbbedbe65e87bc319f9ae749d04a9",
+      "bytes": 8807
+    },
+    {
+      "path": "attempt-2/root-observation.json",
+      "sha256": "eeb837ed42fa5b000ee066e29758cc538bd20c2eafeceee721edcd19223ea464",
+      "bytes": 354
+    },
+    {
+      "path": "attempt-2/samples.jsonl",
+      "sha256": "770a1e74d4fcca55ef2985c5cb1bdb5c97557f1c0569cc62f1941010de7e8dd4",
+      "bytes": 165711
+    },
+    {
+      "path": "attempt-2/source-after.json",
+      "sha256": "f53f648c90b900182f93a56b38a8e8a339120a5d7c7f5ad28a7e33f6e1dd4b29",
+      "bytes": 2067
+    },
+    {
+      "path": "attempt-2/source-before.json",
+      "sha256": "f53f648c90b900182f93a56b38a8e8a339120a5d7c7f5ad28a7e33f6e1dd4b29",
+      "bytes": 2067
+    },
+    {
+      "path": "preparation-v2.json",
+      "sha256": "9037af4d44d013a893c099475f6976a6b572527c7620cfec459d4fa06793918f",
+      "bytes": 11312
+    },
+    {
+      "path": "collector.ps1",
+      "sha256": "bb102f863c8f65a29d11a707189df25ec5c3b4a1c7a5098f0907b4323533e771",
+      "bytes": 6582
+    },
+    {
+      "path": "run-v2.mjs",
+      "sha256": "8b687e4261307d1e25d58b6e98f4ed9d64d1bf1a4704c9b3c02c3c6d96b4b6fd",
+      "bytes": 12665
+    },
+    {
+      "path": "report.mjs",
+      "sha256": "66b2dd24ba138edd2489179cbb91716aaecd7c1504791349cc3a26bcc0089283",
+      "bytes": 5715
+    },
+    {
+      "path": "budget.json",
+      "sha256": "b3b205dac651934610163f56721b3b9ca2a15092018d87d30eff68a324107b32",
+      "bytes": 1354
+    },
+    {
+      "path": "identity-v2-before-launch.json",
+      "sha256": "0dba1db6106c076be2e822aa085e00b9e837069a7fc063d322987f01039fe1c7",
+      "bytes": 14742
+    },
+    {
+      "path": "identity-v2-after-close.json",
+      "sha256": "d4091c8270d8f7a9d50d11ef3402635286b20bc934d21480b269ad988b43a84e",
+      "bytes": 14740
+    }
+  ],
+  "prior_review_hashes_before": [
+    {
+      "path": "coverage.json",
+      "sha256": "926235c5673013798d7efdc73d9dbe3f4da5cc2dcbc353ff036954fbc760ed88"
+    },
+    {
+      "path": "review.md",
+      "sha256": "15f85bd9c1d66c81c61f7c098d52cc3420a050d176e4b5516202582dcb4f7299"
+    },
+    {
+      "path": "receipt.json",
+      "sha256": "cd283a9eeff8a87812b4de71979f044b909fceb81db62958d90175c1a740c914"
+    },
+    {
+      "path": "progress.json",
+      "sha256": "826a84a129ebbcf7fc42598b4ae8a09c500062c04a9a8cfd9e97a01ca98cdb87"
+    },
+    {
+      "path": "memory-prospective-review.md",
+      "sha256": "9e88175aecd4b857b6ff4eec56e428c9f908ae0c3c0e2719136bfdd2961fc0cb"
+    },
+    {
+      "path": "memory-prospective-receipt.json",
+      "sha256": "f6a221061bf1f5398d555eafaefa95dae3a25e97aeebf9a4587ba1a63a7661df"
+    },
+    {
+      "path": "memory-prospective-v2-review.md",
+      "sha256": "2d46da2c44e610cdc493a9945ae3ce345189f3623af9aab0e2aef471989058dd"
+    },
+    {
+      "path": "memory-prospective-v2-receipt.json",
+      "sha256": "ba8bec65782e8fd5d3827b4e3653fde589e6691c6a9d3021447fe1e7f71a9764"
+    }
+  ],
+  "qualified_transient_interpretation": "Strong evidence of process disappearance between enumeration and .NET read, not observed inaccessible LIVE ownership; exact failing read stage/OS exit event/transient memory unavailable",
+  "oracle_defect": {
+    "source": "run-v2.mjs sample incompleteRows + cdpUnaccounted predicates",
+    "description": "Earlier enumeration membership is treated as still-live membership; terminal missing is collapsed into live-unaccounted",
+    "original_verdict_unchanged": "INCONCLUSIVE",
+    "prospective_minimum": "Retain stage/type/timestamps+CIM identity and evidence terminal lifecycle; exempt only evidenced terminal rows from both predicates; preserve denied/unreadable/live/unsupported missing blockers and budget."
+  },
+  "actual_memory_tested": true,
+  "budget_verified": false,
+  "full_aud36_recommended_status": "NOT_VERIFIED",
+  "review_document_sha256": "c944496685fd742a7e2dadf56f5272a57cf935def8b7ff8fe48740b4685f6cd6",
+  "prior_reviews_unchanged": true,
+  "original_report_unchanged": true,
+  "completed_at_utc": "2026-11-12T15:05:06.354469+00:00"
+}

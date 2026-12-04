@@ -1,0 +1,23 @@
+{
+  "kind": "SEPARATE_MEASURED_TRACKED_PROCESS_IDENTITY_CLEANUP_SCOPE",
+  "attempt": "attempt-3",
+  "overallMemoryVerdictUnchanged": "INCONCLUSIVE",
+  "rootPid": 23092,
+  "browserCloseReturnedAtUtc": "2026-11-12T15:33:42.991Z",
+  "trackedDotNetIdentityCount": 8,
+  "postCloseSamples": [
+    {"index":36,"atUtc":"2026-11-12T15:33:42.991Z","lastReadFinishedAtUtc":"2026-11-12T15:33:43.2041227Z","enumerationSucceeded":true,"allEightRowsMissing":true,"currentOwnedSetEmpty":true,"alivePrivateBytes":0},
+    {"index":37,"atUtc":"2026-11-12T15:33:44.001Z","lastReadFinishedAtUtc":"2026-11-12T15:33:44.2088714Z","enumerationSucceeded":true,"allEightRowsMissing":true,"currentOwnedSetEmpty":true,"alivePrivateBytes":0},
+    {"index":38,"atUtc":"2026-11-12T15:33:45.001Z","lastReadFinishedAtUtc":"2026-11-12T15:33:45.2033222Z","enumerationSucceeded":true,"allEightRowsMissing":true,"currentOwnedSetEmpty":true,"alivePrivateBytes":0}
+  ],
+  "rawIdentityRows": "attempt-3/samples.jsonl indices 36,37,38",
+  "runnerExitCode": 1,
+  "bridgeQuitAndServerCloseAwaitedByRunner": true,
+  "ownershipReturnedToRoot": true,
+  "fourthRunAuthorized": false,
+  "limits": [
+    "Tracked PID+StartTime identities only; the no-CIM candidate PID31200 has no measured start identity.",
+    "No continuous orphan/lifetime guarantee or reinterpretation of earlier cleanup receipts.",
+    "Bridge quit/server close are retained control-flow plus invocation-exit evidence; bridge is outside browser counters."
+  ]
+}

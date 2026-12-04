@@ -1,0 +1,6 @@
+# PORTABLE_PRIVACY_DERIVED_VIEW
+# Original: work/audit-remediation/fresh-clone-1/seven-probes.log
+# Original SHA-256: 590d67ea3381d8b876ba1e6b2bf50446418b3307ba20411ac2dfe1b9187c4342
+# Transform: current-proof-publication-paths-v1; host paths only, no historical facts rewritten.
+
+{"status":"PASS","probes":7,"failures":[],"out":"work/audit-remediation/fresh-clone-1/seven-probes.json"}

@@ -1,0 +1,26 @@
+{
+  "scope": "Focused correction of case-sensitive visible-fact oracle only; no product source changes or other task rerun",
+  "reason": "CSS text-transform uppercase changes Chromium innerText; Turkish case normalization retains the same requirement that6connections/1aperture be visibly stated",
+  "recorderSha256": "b61fff0610a4eea9987800dafd2ccf5147653942aa1bea7f7b446bb2c215b1a2",
+  "sourceManifestSha256": "d85733f93a84cfa47b04443ffff4d9fdeda8278f159b90388d2b39776ec0a164",
+  "cases": [
+    {
+      "id": "A-no-js",
+      "status": "PASS",
+      "visibleFacts": "R12 / ÇİZİM\n06 BAĞLANTI · 01 MERKEZ",
+      "disabledAction": true,
+      "usableStaticImage": true,
+      "explicitScriptRequirement": true
+    },
+    {
+      "id": "B-no-js",
+      "status": "PASS",
+      "visibleFacts": "R12 / ÇİZİM\n06 BAĞLANTI · 01 MERKEZ",
+      "disabledAction": true,
+      "usableStaticImage": true,
+      "explicitScriptRequirement": true
+    }
+  ],
+  "browser": "157.0.8103.50",
+  "sourceMutations": []
+}

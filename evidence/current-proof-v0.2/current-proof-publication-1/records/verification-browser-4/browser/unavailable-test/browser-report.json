@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "tool": "10k-websites/browser_check",
+  "status": "unavailable",
+  "cases": [],
+  "error": "ENOENT: no such file or directory, stat 'work/audit-remediation/verification-browser-4/browser/nonexistent-playwright-package'",
+  "created_at": "2026-11-11T15:28:48.603Z",
+  "_publication_view": {
+    "kind": "PORTABLE_PRIVACY_DERIVED_VIEW",
+    "original_project_path": "work/audit-remediation/verification-browser-4/browser/unavailable-test/browser-report.json",
+    "original_sha256": "2128583e3d591512d00da1d518439d4741f5528efb67f4fd615bc26672324f9a",
+    "original_bytes": 355,
+    "transformation": {
+      "id": "current-proof-publication-paths-v1",
+      "description": "Normalize host-absolute workspace paths to original-project-relative paths and host installation/cache paths to declared external-runtime placeholders; append explicit publication metadata to derived JSON views. Preserve all outcomes, numbers, dates, errors, unknowns, source hashes and user answers. UTF-8 JSON uses two spaces and LF; originals are never rewritten.",
+      "path_reference_basis": "Project-relative references resolve from the original authoring project root, not the staging directory. source-index.json maps included copies and aliases. External runtime placeholders declare omitted host installations, not bundled/replayed tools."
+    },
+    "historical_facts": "Original observation time and scope govern every status; derived path spellings confer no new authorization, current phase acceptance or release authority."
+  }
+}

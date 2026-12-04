@@ -1,0 +1,1653 @@
+{
+  "schema_version": 1,
+  "scope": "Deliberate omissions and original proof pointers; original sources are not deleted or rewritten.",
+  "excluded_categories": [
+    "No evaluation trials/results, private registration content, seed, assignment/order/map, routing oracle, native prompt/CLI traces, private authentication, account configuration or catalog are copied.",
+    "No runtime installations, cache directories, node_modules, Git metadata, install backups/active trees, install ZIP, executables or downloaded binaries are copied.",
+    "Authored MP4 assets in exact source snapshots are retained as task media, not executable/runtime binaries; screenshots remain exact original PNG bytes.",
+    "Redundant current source snapshots use verified exact-byte aliases; earlier manual snapshot19 remains physically included because three inputs differ."
+  ],
+  "omitted_files": [
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/dashboard/1024-normal.json",
+      "sha256": "c93afe5b92cf6fb86ff03818e3e9f03cfff0df4198a095256c79fc1001cd745a",
+      "bytes": 6955,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/dashboard/1024-normal.png",
+      "sha256": "c918cc75662a90f0e7e9b4604d35bfb8713cab547c9000e1e5668045f755b0bf",
+      "bytes": 70192,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/dashboard/1024-reduce.json",
+      "sha256": "87bac78ff5314e57eea6368c01dcc43bd4f9d470983405528d04523f5b745a09",
+      "bytes": 6953,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/dashboard/1024-reduce.png",
+      "sha256": "c918cc75662a90f0e7e9b4604d35bfb8713cab547c9000e1e5668045f755b0bf",
+      "bytes": 70192,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/dashboard/1440-normal.json",
+      "sha256": "4a6cd206698f47dcf421afba650209e7b59d63af4749df666fa2dea2ce0241ba",
+      "bytes": 6924,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/dashboard/1440-reduce.json",
+      "sha256": "486b50ae1c209bf96a2357c0d34e153f46e3ee0bce0694ccd7cb89696421e6f2",
+      "bytes": 6922,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/dashboard/1440-reduce.png",
+      "sha256": "a0bfb9076b7eaa6a8da26ef9b428160e9ad02f7304f1e835ce7cfa8f4768cdde",
+      "bytes": 90386,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/dashboard/1920-normal.json",
+      "sha256": "824ef0148c401ca69c071849d276ab22f0cac67354535ef803863d5b2b99f869",
+      "bytes": 6925,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/dashboard/1920-normal.png",
+      "sha256": "8a866776605f8e62cba67ab9e36beb2fb186764f86de317531a2f7974cbc7406",
+      "bytes": 106622,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/dashboard/1920-reduce.json",
+      "sha256": "952a98c9bd6f841600d602d5bf7a2bd4710e0c56a81abd1fd8c1497a20fdbead",
+      "bytes": 6923,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/dashboard/1920-reduce.png",
+      "sha256": "8a866776605f8e62cba67ab9e36beb2fb186764f86de317531a2f7974cbc7406",
+      "bytes": 106622,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/dashboard/320-normal.json",
+      "sha256": "78169769c1ca79d7cbba30d0cc596939cbdb6e4609069f933cad229bf0717d25",
+      "bytes": 6924,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/dashboard/320-normal.png",
+      "sha256": "c3a1c3812bf6b3de405127e1470574e3064b11871f520a5d5259eff441849dc8",
+      "bytes": 58455,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/dashboard/320-reduce.json",
+      "sha256": "34977d15a6fafb50911b451c008760f2d128ff68c4bffef3d2912001e80a0063",
+      "bytes": 6922,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/dashboard/320-reduce.png",
+      "sha256": "c3a1c3812bf6b3de405127e1470574e3064b11871f520a5d5259eff441849dc8",
+      "bytes": 58455,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/dashboard/390-normal.json",
+      "sha256": "501ae760f43582f12f61b15c974d0e7c13e052a81e317289fda989450b282fca",
+      "bytes": 6916,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/dashboard/390-reduce.json",
+      "sha256": "4fd3911db23d56d3afa4843132dd86b31bac7cb9ccbfa4fbe0662d8476c883eb",
+      "bytes": 6914,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/dashboard/390-reduce.png",
+      "sha256": "33df07c2b05c06e94cf44ee036b02b2ef25b94e58c90b62047649ee8320a3f95",
+      "bytes": 61783,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/dashboard/768-normal.json",
+      "sha256": "d25ac2cf29e9ec850cc218e359494b8924062c265029c803ffc8b7912d8f1b62",
+      "bytes": 6955,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/dashboard/768-normal.png",
+      "sha256": "57107d937248031f5afbfd955e593198d4e9c98f89d21db04474b57c3b73d7bb",
+      "bytes": 62866,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/dashboard/768-reduce.json",
+      "sha256": "8e56c3312c7d35fe4dca1909ea1d1fc132e0a900e39b4f7667ffc889fe82343b",
+      "bytes": 6953,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/dashboard/768-reduce.png",
+      "sha256": "57107d937248031f5afbfd955e593198d4e9c98f89d21db04474b57c3b73d7bb",
+      "bytes": 62866,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/footer-regression/1024-normal.json",
+      "sha256": "630363da35b66cf02cedcbfb8b71b7f5c7b1887dc2327bd47ccf1f50cc214b7f",
+      "bytes": 6928,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/footer-regression/1024-normal.png",
+      "sha256": "d7e5c5299b314bfad02195cc982bae7cb8a9861bb1fe735dc32095bdb12d691f",
+      "bytes": 80612,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/footer-regression/1024-reduce.json",
+      "sha256": "55541a5eb9928f10844a4faafed0bb6e0c83ae47aa01c8f3e18515fba8f96ab8",
+      "bytes": 6926,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/footer-regression/1024-reduce.png",
+      "sha256": "d7e5c5299b314bfad02195cc982bae7cb8a9861bb1fe735dc32095bdb12d691f",
+      "bytes": 80612,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/footer-regression/1440-normal.json",
+      "sha256": "b6306b51b8d83360bfa357b3e4da0af34d23927979bdef153f39f1863463c514",
+      "bytes": 6897,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/footer-regression/1440-normal.png",
+      "sha256": "ce732b36766dde1fb115e1c1286049e40a5fc45e102f47fdbcacc7e70858358a",
+      "bytes": 102538,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/footer-regression/1440-reduce.json",
+      "sha256": "a271d147b6cbcf3687fa15f6a691dcc0360e3cf246c7855fd363393809726742",
+      "bytes": 6895,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/footer-regression/1440-reduce.png",
+      "sha256": "ce732b36766dde1fb115e1c1286049e40a5fc45e102f47fdbcacc7e70858358a",
+      "bytes": 102538,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/footer-regression/1920-normal.json",
+      "sha256": "be81a7b6f61b24266756b879e7fdcc04d33868dceff07179429177be7d61f1a1",
+      "bytes": 6898,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/footer-regression/1920-normal.png",
+      "sha256": "55b4217f493a05b29ef8a6330a7877a1fba0a2599c56d9cacdbf6429ece14ffe",
+      "bytes": 117287,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/footer-regression/1920-reduce.json",
+      "sha256": "7b6d7be1dac4d881448204c2f4e2400f5a71fbc37018e0aacc5eaafe8b9754e3",
+      "bytes": 6896,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/footer-regression/1920-reduce.png",
+      "sha256": "55b4217f493a05b29ef8a6330a7877a1fba0a2599c56d9cacdbf6429ece14ffe",
+      "bytes": 117287,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/footer-regression/320-normal.json",
+      "sha256": "a44a59c3ea36f7e34956eb6651c6530baa2911c644f68093f5122e81daa8377d",
+      "bytes": 6891,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/footer-regression/320-normal.png",
+      "sha256": "11fc23310e72a0b3b80a475a5a554aea7fba77564444c0f83211559c53ae8b13",
+      "bytes": 57605,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/footer-regression/320-reduce.json",
+      "sha256": "c4b8b5680262782fe41765b6b6125d48ae10468daa30680d0fe0374aebaa07a1",
+      "bytes": 6889,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/footer-regression/320-reduce.png",
+      "sha256": "11fc23310e72a0b3b80a475a5a554aea7fba77564444c0f83211559c53ae8b13",
+      "bytes": 57605,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/footer-regression/390-normal.json",
+      "sha256": "7d0c234fa2fddfa006abeb1651817e661ed4630862dd01b3f983430f7b54335f",
+      "bytes": 6889,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/footer-regression/390-reduce.json",
+      "sha256": "59f28980b3b6972472f660075f2e5b41ac707fd0819e589231a6cd64d8bbbe73",
+      "bytes": 6887,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/footer-regression/390-reduce.png",
+      "sha256": "f809e270ddd3789c7f6c074b1103c0ff970488887db43928ff68cd0f2ed6506e",
+      "bytes": 61579,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/footer-regression/768-normal.json",
+      "sha256": "8e8fc1836ea7c24bf1fcbe1d564d31e6a36c61331ef14cbb7d113e40fde80276",
+      "bytes": 6938,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/footer-regression/768-normal.png",
+      "sha256": "836a6cfd9127d653a277fc6a08444ec46a5abb0de08731cd64b9bea17b67fb37",
+      "bytes": 68477,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/footer-regression/768-reduce.json",
+      "sha256": "bc72fe177e633ea0d5f16c1fcbe070517f9dc56200c14a213816fa3547e41b53",
+      "bytes": 6936,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/footer-regression/768-reduce.png",
+      "sha256": "836a6cfd9127d653a277fc6a08444ec46a5abb0de08731cd64b9bea17b67fb37",
+      "bytes": 68477,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/industrial/1024-normal.json",
+      "sha256": "dfd347b5978c543376fa1a1019e7c3a4b669c5641d8547f4cdd431096dd821e9",
+      "bytes": 6943,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/industrial/1024-normal.png",
+      "sha256": "3a52c94c84ec33f98558d2b35c9bfef4a88f7aab0fb2ed0ceefa549b131ee010",
+      "bytes": 76385,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/industrial/1024-reduce.json",
+      "sha256": "336ca68b458ca71361b356b7bee8a031c9c4fa79e7b9563ea02880fa12cf3adf",
+      "bytes": 6941,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/industrial/1024-reduce.png",
+      "sha256": "3a52c94c84ec33f98558d2b35c9bfef4a88f7aab0fb2ed0ceefa549b131ee010",
+      "bytes": 76385,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/industrial/1440-normal.json",
+      "sha256": "1849b4a19491986bb47fd80082b7ce94783b1faa8393be4d0ed6ed86f781f965",
+      "bytes": 6912,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/industrial/1440-normal.png",
+      "sha256": "4b3ac76244f47ba0eb21c75fdf101cc650bee060d6832eb5f3cf91afc05339cc",
+      "bytes": 100755,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/industrial/1440-reduce.json",
+      "sha256": "ea00835890cb8b044f80cfc931d7cab9d8417f421def633aac6aefd9512016ac",
+      "bytes": 6910,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/industrial/1440-reduce.png",
+      "sha256": "4b3ac76244f47ba0eb21c75fdf101cc650bee060d6832eb5f3cf91afc05339cc",
+      "bytes": 100755,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/industrial/1920-normal.json",
+      "sha256": "1d5c823b5950eae54e07ba1bea625abcbc1ea4069edc52c25638c701dcfbcf1d",
+      "bytes": 6913,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/industrial/1920-normal.png",
+      "sha256": "d36aeaa025bc099bd3cbe33133e63cc31b666e669d09d18f8b549e08e54dccad",
+      "bytes": 114820,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/industrial/1920-reduce.json",
+      "sha256": "784ea97c54597a7bfe144e0396a912b0b5d579b6c3f3faef9eb4404982c35b39",
+      "bytes": 6911,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/industrial/1920-reduce.png",
+      "sha256": "d36aeaa025bc099bd3cbe33133e63cc31b666e669d09d18f8b549e08e54dccad",
+      "bytes": 114820,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/industrial/320-normal.json",
+      "sha256": "d46204f4e80da41bda1288a674eaeb2f56dcd01bec89b2f00431ec1e025093a6",
+      "bytes": 6906,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/industrial/320-normal.png",
+      "sha256": "dcf1819f94dd110b8e7bfbfe3fba3f754ffe9ae3a66d559839cdde884d911a74",
+      "bytes": 57664,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/industrial/320-reduce.json",
+      "sha256": "3aa0315d2e0b69ce3e4c0f8717b05e2a69d5d5a6de4cf02ca81c75da6e6e03b4",
+      "bytes": 6904,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/industrial/320-reduce.png",
+      "sha256": "dcf1819f94dd110b8e7bfbfe3fba3f754ffe9ae3a66d559839cdde884d911a74",
+      "bytes": 57664,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/industrial/390-normal.json",
+      "sha256": "c1b2ac6b6b70ea796453c8507d69a48ad61c6f32b00cc6fb45b5b72ca1de2683",
+      "bytes": 6904,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/industrial/390-normal.png",
+      "sha256": "da19d4dc575296cec7c40b3b480fc80f7d48cafdd04eef743536eee4bafdf4de",
+      "bytes": 60741,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/industrial/390-reduce.json",
+      "sha256": "d5435b1d9fdc30921877e5e2b06012bf19bf635b4a2138370c08bce4c5b16591",
+      "bytes": 6902,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/industrial/390-reduce.png",
+      "sha256": "da19d4dc575296cec7c40b3b480fc80f7d48cafdd04eef743536eee4bafdf4de",
+      "bytes": 60741,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/industrial/768-normal.json",
+      "sha256": "36bd52b98015f0bad520c26f60fedcba40a05f5d9b43647ad0ffe1af72a8d9fb",
+      "bytes": 6953,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/industrial/768-normal.png",
+      "sha256": "0f620c361520f813bb034eb35aece737bd88310a941c7dcb7196693d5275fd17",
+      "bytes": 68049,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/industrial/768-reduce.json",
+      "sha256": "17e5aca730637dacaa0ae6a4e93cef84e8ef6405a9bcc837068005605692d4dc",
+      "bytes": 6951,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/industrial/768-reduce.png",
+      "sha256": "0f620c361520f813bb034eb35aece737bd88310a941c7dcb7196693d5275fd17",
+      "bytes": 68049,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/injected-failures/1024-normal.json",
+      "sha256": "a3158a1044dcea6ca450af6f5904e5e9cf6f4e4959b828a49e129c0036017097",
+      "bytes": 4183,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/injected-failures/1024-normal.png",
+      "sha256": "0b7bcac39b7a628977bb96e02d87a1d0d2ea265729cbef74ef8df19079d6d7da",
+      "bytes": 77952,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/injected-failures/1024-reduce.json",
+      "sha256": "074d7ed03aac1f81454169e5d1e4f9ce353a097a25e261bc36ff10e206fec845",
+      "bytes": 4181,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/injected-failures/1024-reduce.png",
+      "sha256": "0b7bcac39b7a628977bb96e02d87a1d0d2ea265729cbef74ef8df19079d6d7da",
+      "bytes": 77952,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/injected-failures/1440-normal.json",
+      "sha256": "285c3602e6c54102aa8b76f388dd46a096ebd7dec00de00cf6ee75cede703c0e",
+      "bytes": 4152,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/injected-failures/1440-normal.png",
+      "sha256": "b0b9d258441fbeb964b1e9aeae5176ef37238e35594dcb4c49a03613df91edab",
+      "bytes": 89345,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/injected-failures/1440-reduce.json",
+      "sha256": "d7e08df5f32100a3692efc75b36fd561a4d8bc9d04bf5e7754f2cc2df1e3e482",
+      "bytes": 4150,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/injected-failures/1440-reduce.png",
+      "sha256": "b0b9d258441fbeb964b1e9aeae5176ef37238e35594dcb4c49a03613df91edab",
+      "bytes": 89345,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/injected-failures/1920-normal.json",
+      "sha256": "595196c274a959eb3762435971e3e673c577de048131e74c0d6490601f641f26",
+      "bytes": 4153,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/injected-failures/1920-normal.png",
+      "sha256": "2878b323940670b66934fa89e2d21b3f319c97fe65d80fa3a04da0a5be9593a9",
+      "bytes": 89559,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/injected-failures/1920-reduce.json",
+      "sha256": "2f26d5b94309f81ff07b8451b394a5fc0cc7745e21bfda2ed2cc571bd07c674e",
+      "bytes": 4151,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/injected-failures/1920-reduce.png",
+      "sha256": "2878b323940670b66934fa89e2d21b3f319c97fe65d80fa3a04da0a5be9593a9",
+      "bytes": 89559,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/injected-failures/320-normal.json",
+      "sha256": "8c4813745003fac589e152e224cb50cb4c32f5b5c2bfeeb22689fde6a056e313",
+      "bytes": 4146,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/injected-failures/320-normal.png",
+      "sha256": "42e813709a28044813839474547e0c7d0d473c5b099d7899dd18ff63c24c1eaf",
+      "bytes": 73566,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/injected-failures/320-reduce.json",
+      "sha256": "8f1c5481c39da5c9ae5d9df2106f239fd821527af258e09fd1be927c3b850f72",
+      "bytes": 4144,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/injected-failures/320-reduce.png",
+      "sha256": "42e813709a28044813839474547e0c7d0d473c5b099d7899dd18ff63c24c1eaf",
+      "bytes": 73566,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/injected-failures/390-normal.json",
+      "sha256": "0f89e160ec71fa0909f0fc35e86040052a8e04f57775108977d2b258a69399fc",
+      "bytes": 4144,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/injected-failures/390-reduce.json",
+      "sha256": "6a05e577251891fe18a8bd9a8edfc407f9e0be055639b101848474b25c701e9b",
+      "bytes": 4142,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/injected-failures/390-reduce.png",
+      "sha256": "f236859b13978ed310db074c99cf82a126ac34e3dcbd5e739c397a31416eed8c",
+      "bytes": 71061,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/injected-failures/768-normal.json",
+      "sha256": "829717fe698b8038d21a0171630adf998c0c31d53de78dc20f212a8d251e6b2d",
+      "bytes": 4193,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/injected-failures/768-normal.png",
+      "sha256": "8fd5083a8c7a0e439546b819c56e7f1eaa2866f47ae95ff8c0bd5ff767ecb646",
+      "bytes": 72507,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/injected-failures/768-reduce.json",
+      "sha256": "f796c94dfce7ebe5764a0f66992bbc591eaca8ccb86f370444da71a5d7f203e3",
+      "bytes": 4191,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/injected-failures/768-reduce.png",
+      "sha256": "8fd5083a8c7a0e439546b819c56e7f1eaa2866f47ae95ff8c0bd5ff767ecb646",
+      "bytes": 72507,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/lazy-images/1024-normal.json",
+      "sha256": "316c839f4905b13b49d688607c9e801ac735c98949a9fcdd1b8da574185d21e3",
+      "bytes": 7207,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/lazy-images/1024-normal.png",
+      "sha256": "18e874a07caf8035dfb1d94b79e5921680edcbddb841ddfd9e73e8c78ee36271",
+      "bytes": 141553,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/lazy-images/1024-reduce.json",
+      "sha256": "d7fd09a9704edeceef798da8c563fceb833edcd8477e4230b76164657c0d56ec",
+      "bytes": 7205,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/lazy-images/1024-reduce.png",
+      "sha256": "18e874a07caf8035dfb1d94b79e5921680edcbddb841ddfd9e73e8c78ee36271",
+      "bytes": 141553,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/lazy-images/1440-normal.json",
+      "sha256": "87d66ce99946029b2830ac39c5a2b08d2112781bfdb5b0d739102d5a53d09d07",
+      "bytes": 7176,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/lazy-images/1440-normal.png",
+      "sha256": "9bd58e78a18117cfb52c0b0f0024b5d2de06ceec34f3fe4296d61bf455cb38c7",
+      "bytes": 186096,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/lazy-images/1440-reduce.json",
+      "sha256": "34a575f2a418c9f8bec19283570a28cc931fd5a6fcee27e17afff39b077a100b",
+      "bytes": 7174,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/lazy-images/1440-reduce.png",
+      "sha256": "9bd58e78a18117cfb52c0b0f0024b5d2de06ceec34f3fe4296d61bf455cb38c7",
+      "bytes": 186096,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/lazy-images/1920-normal.json",
+      "sha256": "39f5be02d4912da951a92e067bcc3123a82cb2268aaec6619eeee6d1e2f16190",
+      "bytes": 7177,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/lazy-images/1920-normal.png",
+      "sha256": "3ac5b2bcb33404039606a47ab7a836293c9c6c01703cb9c46c186bc51290411c",
+      "bytes": 220987,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/lazy-images/1920-reduce.json",
+      "sha256": "47cfce2a8fea7c056ab9eb1facd5fb2a6f9695d8455d278799fd9818973d1850",
+      "bytes": 7175,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/lazy-images/1920-reduce.png",
+      "sha256": "3ac5b2bcb33404039606a47ab7a836293c9c6c01703cb9c46c186bc51290411c",
+      "bytes": 220987,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/lazy-images/320-normal.json",
+      "sha256": "ccc9aa7f20a64b4aa55b88e042c3f6bdc86f7efc6b9b3705420cfabf3727d111",
+      "bytes": 7170,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/lazy-images/320-normal.png",
+      "sha256": "0ef30de0a855475c02d21e63d20bb993698c6091590bb7d6102268718391059d",
+      "bytes": 92743,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/lazy-images/320-reduce.json",
+      "sha256": "a5a49218ce0972c844171cc81bba4b5c7e1161efcf3933b0e309d38ac2bcc862",
+      "bytes": 7168,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/lazy-images/320-reduce.png",
+      "sha256": "0ef30de0a855475c02d21e63d20bb993698c6091590bb7d6102268718391059d",
+      "bytes": 92743,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/lazy-images/390-normal.json",
+      "sha256": "e9fb122b1868e86c491e5aa4f076078ccd62223fb9b89d212992c2094cc4325d",
+      "bytes": 7168,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/lazy-images/390-reduce.json",
+      "sha256": "508034f8987574e1b752a4fa13eed43ca3b4508528183fd100093c7e3cad0a63",
+      "bytes": 7166,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/lazy-images/390-reduce.png",
+      "sha256": "b8e6f9376f4cb7a4fd4bfe5bd8cc8922e2cd1ab11f96d1b4d96ca4e66601c2df",
+      "bytes": 101039,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/lazy-images/768-normal.json",
+      "sha256": "6d09fbdad3a139fa3735160ef83c655c554bead7dc7594bbded2d437dca05044",
+      "bytes": 7217,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/lazy-images/768-normal.png",
+      "sha256": "ce4ff9278e406f6d168df84dbc6dfb01bce28fdc566a8355eb399041fe3c589e",
+      "bytes": 123053,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/lazy-images/768-reduce.json",
+      "sha256": "9d8824fcdcf6a350da0f26b6443a4a98c5cadc7eb100fb7ad76c665eaf461fbf",
+      "bytes": 7215,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/lazy-images/768-reduce.png",
+      "sha256": "ce4ff9278e406f6d168df84dbc6dfb01bce28fdc566a8355eb399041fe3c589e",
+      "bytes": 123053,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/local-change/1024-normal.json",
+      "sha256": "ef0e229a04be7bae89ba665bc0d10f2bee2d2b884aa769bceb5e23fb6e15967c",
+      "bytes": 6945,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/local-change/1024-normal.png",
+      "sha256": "f9a44d9f9c52b3cf542203983808c08f0a76a15af5fc38626f7c4af890c473a9",
+      "bytes": 80793,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/local-change/1024-reduce.json",
+      "sha256": "292b3d60056bdbaaae4068ac5e91195d3758c4d83d07f2f2f47953f96eea0a3c",
+      "bytes": 6943,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/local-change/1024-reduce.png",
+      "sha256": "f9a44d9f9c52b3cf542203983808c08f0a76a15af5fc38626f7c4af890c473a9",
+      "bytes": 80793,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/local-change/1440-normal.json",
+      "sha256": "13bed143b3c52028c856b0d418181c9f5e9baed525da068bd4f47f7f5d30ee28",
+      "bytes": 6914,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/local-change/1440-normal.png",
+      "sha256": "09c807071ff70954910e2f4e06f862ae0cf641f8cad08fa5e4bfecba99090dd0",
+      "bytes": 102822,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/local-change/1440-reduce.json",
+      "sha256": "8fc45799db938860139546b57ff44bdba5ca1cba014a8e68fcb60b53e94a2740",
+      "bytes": 6912,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/local-change/1440-reduce.png",
+      "sha256": "09c807071ff70954910e2f4e06f862ae0cf641f8cad08fa5e4bfecba99090dd0",
+      "bytes": 102822,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/local-change/1920-normal.json",
+      "sha256": "40b6d285812c368d01d32ff3133e86b1efaad4c51ac1e0ee8fdeebffa0880afa",
+      "bytes": 6915,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/local-change/1920-normal.png",
+      "sha256": "5c9d06ae643db3c04bb43970654e4fbb7c223839878e5ed7a244d9858a982953",
+      "bytes": 117517,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/local-change/1920-reduce.json",
+      "sha256": "e7dcd2dc5cd2826d1061400bbe7cfa580ed2865f1693ca55ea72f559c157c6d2",
+      "bytes": 6913,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/local-change/1920-reduce.png",
+      "sha256": "5c9d06ae643db3c04bb43970654e4fbb7c223839878e5ed7a244d9858a982953",
+      "bytes": 117517,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/local-change/320-normal.json",
+      "sha256": "d4e12345e5ee816b5528c3b4bc7c41658b2c7490dff32ce8268029d3624a3db2",
+      "bytes": 6908,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/local-change/320-normal.png",
+      "sha256": "df253cd26cb8f85b2eb0cf18149bb931dafe914cee93c5527c12205caa2f3e75",
+      "bytes": 58123,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/local-change/320-reduce.json",
+      "sha256": "bd74c5ef57759c4d561e4ae38326c2150f7d81d650e64201a60517792877c355",
+      "bytes": 6906,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/local-change/320-reduce.png",
+      "sha256": "df253cd26cb8f85b2eb0cf18149bb931dafe914cee93c5527c12205caa2f3e75",
+      "bytes": 58123,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/local-change/390-normal.json",
+      "sha256": "85903a84fa8b001df564d59f0dac0c1ae04979b9d10a70f4d6dfc1c421fb9ae7",
+      "bytes": 6906,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/local-change/390-normal.png",
+      "sha256": "90edd4ece00fe740dbf131889067fadc6a3fdc1c4a71cc551978da83747754b5",
+      "bytes": 61958,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/local-change/390-reduce.json",
+      "sha256": "ef3253ee1566f486bb6a19a3f65b7fdd4e2633bd005963640fec41a40b1e3c69",
+      "bytes": 6904,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/local-change/390-reduce.png",
+      "sha256": "90edd4ece00fe740dbf131889067fadc6a3fdc1c4a71cc551978da83747754b5",
+      "bytes": 61958,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/local-change/768-normal.json",
+      "sha256": "5f8a286f7dc078c4bd159c3fbdba15ed7602b3cc4fac747f5fdb775a85fff10c",
+      "bytes": 6955,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/local-change/768-normal.png",
+      "sha256": "9dff5f4566640aa62453e39bb95c9bc3faae5eebe589bee340ace183fbabc126",
+      "bytes": 68560,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/local-change/768-reduce.json",
+      "sha256": "34768d9b0e4d24844a170a9461f2b148b7097a64b7edcfdc076fc79b85002b47",
+      "bytes": 6953,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/local-change/768-reduce.png",
+      "sha256": "9dff5f4566640aa62453e39bb95c9bc3faae5eebe589bee340ace183fbabc126",
+      "bytes": 68560,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/portfolio/1024-normal.json",
+      "sha256": "80adc12c8f0da8654a7504da7853cb16d336f2dad625e6ea30736ab74fd7a228",
+      "bytes": 6952,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/portfolio/1024-normal.png",
+      "sha256": "c84f1d8b8c4508f6942e38516d1be66a0129f9a0213788aa9e46aad78c5eeaa6",
+      "bytes": 86223,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/portfolio/1024-reduce.json",
+      "sha256": "40082eefc5a257dc4ef8a33da3dd701c363aa23087e09bbe9936e8d914e34a16",
+      "bytes": 6950,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/portfolio/1024-reduce.png",
+      "sha256": "c84f1d8b8c4508f6942e38516d1be66a0129f9a0213788aa9e46aad78c5eeaa6",
+      "bytes": 86223,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/portfolio/1440-normal.json",
+      "sha256": "fecacc0c2a33a4c4c53265ffb1d292fe49ea22695315a71b1d1c94766cf31280",
+      "bytes": 6921,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/portfolio/1440-normal.png",
+      "sha256": "f8cd600866cac0daa46b5517f7bbeacdc9a3aae408e9f7c8924cbe0fd7b45688",
+      "bytes": 109948,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/portfolio/1440-reduce.json",
+      "sha256": "1516dc8ba13095c3353c828a56f1fd813d55fbfeb059405f730c14eb4cd4b226",
+      "bytes": 6919,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/portfolio/1440-reduce.png",
+      "sha256": "f8cd600866cac0daa46b5517f7bbeacdc9a3aae408e9f7c8924cbe0fd7b45688",
+      "bytes": 109948,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/portfolio/1920-normal.json",
+      "sha256": "32e5123ded88bcb284226439fc934b9b6dff2da9b5db7c44df120b90aee446b7",
+      "bytes": 6922,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/portfolio/1920-normal.png",
+      "sha256": "1479221b012611ecb7634714498d8b3b05a603b734330a04d52fad180c34c6ef",
+      "bytes": 124795,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/portfolio/1920-reduce.json",
+      "sha256": "95abdc3c63098b82256365c2e3f63f8b333837b1f68f3805ddb794f2687bc780",
+      "bytes": 6920,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/portfolio/1920-reduce.png",
+      "sha256": "1479221b012611ecb7634714498d8b3b05a603b734330a04d52fad180c34c6ef",
+      "bytes": 124795,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/portfolio/320-normal.json",
+      "sha256": "821367e93fed77e30dcd725778ff5801235f25e9e1b197f91bd945830e1d2185",
+      "bytes": 6915,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/portfolio/320-normal.png",
+      "sha256": "51000043046441e8dcddf420db37a5ceaad49e813b90f20dd99c6d7136a24eba",
+      "bytes": 60013,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/portfolio/320-reduce.json",
+      "sha256": "cef50cd184a41d2a0f1b2deddb5ee98879069803b62f054a183344b5c3a00c50",
+      "bytes": 6913,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/portfolio/320-reduce.png",
+      "sha256": "51000043046441e8dcddf420db37a5ceaad49e813b90f20dd99c6d7136a24eba",
+      "bytes": 60013,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/portfolio/390-normal.json",
+      "sha256": "c90c244d640df5941e97916098b0f05d071e9b11bde369838e6148d13aef7452",
+      "bytes": 6913,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/portfolio/390-normal.png",
+      "sha256": "13c1339708af222d93d79e97b20919bc7cc200763c52f358bbc42a8bce301bd2",
+      "bytes": 63640,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/portfolio/390-reduce.json",
+      "sha256": "9f65ede889c2789a02321557ea736512173f7c4f9d00bf200a9cbc9b71fe21fe",
+      "bytes": 6911,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/portfolio/390-reduce.png",
+      "sha256": "13c1339708af222d93d79e97b20919bc7cc200763c52f358bbc42a8bce301bd2",
+      "bytes": 63640,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/portfolio/768-normal.json",
+      "sha256": "a65b8f58a8a7a1064ceb905327b7fbb41ff201539ab94fd2abb7bf77b53312df",
+      "bytes": 6962,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/portfolio/768-normal.png",
+      "sha256": "82e7b54f62664cf4dd3f2382c3e9869a22a449f54d90eed894e86c8625a4731b",
+      "bytes": 73482,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/portfolio/768-reduce.json",
+      "sha256": "4c57f2d4256b84c1eab7df23a601f9ce833dbfc94ee88544ccdfe9a9dbacb429",
+      "bytes": 6960,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/portfolio/768-reduce.png",
+      "sha256": "82e7b54f62664cf4dd3f2382c3e9869a22a449f54d90eed894e86c8625a4731b",
+      "bytes": 73482,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/product/1024-normal.json",
+      "sha256": "c7f69512c068afb205944700fe517c223b08e18704931206641084ce85499f55",
+      "bytes": 6943,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/product/1024-normal.png",
+      "sha256": "86b1f46c53f632dcfd3b0a6d926a0b2db493713fda90dc02497b3178dbebcbde",
+      "bytes": 83470,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/product/1024-reduce.json",
+      "sha256": "729119c65553a0da4e3a0d656d1e13785ec2523a20019f27f38f5f0dd637227c",
+      "bytes": 6941,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/product/1024-reduce.png",
+      "sha256": "86b1f46c53f632dcfd3b0a6d926a0b2db493713fda90dc02497b3178dbebcbde",
+      "bytes": 83470,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/product/1440-normal.json",
+      "sha256": "1adf27a2f8035273c2aff9b22e1419c6b2ff5e93f2a195ae329eeb5fd42046df",
+      "bytes": 6912,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/product/1440-reduce.json",
+      "sha256": "0aefa815bd92299dc0107c3735dbaab698a6506a3f67a39d24abc778371d83b2",
+      "bytes": 6910,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/product/1440-reduce.png",
+      "sha256": "f48e2c68731f95fbed9ba05b2722ab1a83238a8ac23f7d27a7628dc0967a51cc",
+      "bytes": 105692,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/product/1920-normal.json",
+      "sha256": "9eaa847dddb8f7088b7e52726b01eb866700d55a90c2377d177e0b4de94eecc5",
+      "bytes": 6913,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/product/1920-normal.png",
+      "sha256": "29ba9665b738df7f346128ce4d42236a9a077c28df711c1fbcf8bdfbd177a2db",
+      "bytes": 118380,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/product/1920-reduce.json",
+      "sha256": "f2e35c453cd5ae99d16c59983e04268ac08bab849ff760d112a56d87fd5766ee",
+      "bytes": 6911,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/product/1920-reduce.png",
+      "sha256": "29ba9665b738df7f346128ce4d42236a9a077c28df711c1fbcf8bdfbd177a2db",
+      "bytes": 118380,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/product/320-normal.json",
+      "sha256": "51e678c4cedab889da1c50ec12125d00ff5e674248174524ab4cd61a83ae8be4",
+      "bytes": 6906,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/product/320-normal.png",
+      "sha256": "6ccfbf2d9028b9aec13e1626deb4237991aa98f95c8ff1921cbf01cd54719f70",
+      "bytes": 59517,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/product/320-reduce.json",
+      "sha256": "3eeba92658ff6ad1fc2292c64cdea95a850cdd9de5be82a97f309029473bc029",
+      "bytes": 6904,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/product/320-reduce.png",
+      "sha256": "6ccfbf2d9028b9aec13e1626deb4237991aa98f95c8ff1921cbf01cd54719f70",
+      "bytes": 59517,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/product/390-normal.json",
+      "sha256": "1f0c202a8cae71799c93c2b07397903e6845b701624919595d9305d886cfbd1f",
+      "bytes": 6904,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/product/390-reduce.json",
+      "sha256": "8b0e8bc7e5e9529349f3309a4ed073433bed74656bc1e16943c14c75fa7bd063",
+      "bytes": 6902,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/product/390-reduce.png",
+      "sha256": "031ac081588ab25381ceb6aa53f2a5f50f3004f7f2afd941828301bdc97bb50f",
+      "bytes": 62529,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/product/768-normal.json",
+      "sha256": "e1a823db5d7b4437ca55d582b69a6b1449ea448f25e0f72753eb17842ac4d4a1",
+      "bytes": 6953,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/product/768-normal.png",
+      "sha256": "c0109d9136240adddcc539be47c3d4230d0f443e6a01bc76931a345b0a585afb",
+      "bytes": 71262,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/product/768-reduce.json",
+      "sha256": "9e7afd28493de40ebaca5e52e39b4c4343b44d1e253b3ba6be446fb431bfb38b",
+      "bytes": 6951,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/product/768-reduce.png",
+      "sha256": "c0109d9136240adddcc539be47c3d4230d0f443e6a01bc76931a345b0a585afb",
+      "bytes": 71262,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/typography-change/1024-normal.json",
+      "sha256": "6646353e8b75ab74abca1f6d7147788fb840642881b23873a705c9ca28e19db5",
+      "bytes": 6943,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/typography-change/1024-normal.png",
+      "sha256": "96b810c6741ce302868d8c5828039529e308c8c214b7fed8d8783a752c764890",
+      "bytes": 70810,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/typography-change/1024-reduce.json",
+      "sha256": "8c6767dca38e72234198c84d688442b0105e48be1e498e393d53393c18c70a8b",
+      "bytes": 6941,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/typography-change/1024-reduce.png",
+      "sha256": "96b810c6741ce302868d8c5828039529e308c8c214b7fed8d8783a752c764890",
+      "bytes": 70810,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/typography-change/1440-normal.json",
+      "sha256": "b75a61e270fd5da098e974c5b0e57549111d78ee9a2a3f5fbe8fe183bbd4aff7",
+      "bytes": 6910,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/typography-change/1440-normal.png",
+      "sha256": "f2f96cb7e0b9130d62aa80299a8913fcad174389e8477162fe867e21a24a85f0",
+      "bytes": 91519,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/typography-change/1440-reduce.json",
+      "sha256": "a5b61cdf183c988f6ae7f74ccf59dec94520cb0d71c820eaa22bbf53312780a8",
+      "bytes": 6908,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/typography-change/1440-reduce.png",
+      "sha256": "f2f96cb7e0b9130d62aa80299a8913fcad174389e8477162fe867e21a24a85f0",
+      "bytes": 91519,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/typography-change/1920-normal.json",
+      "sha256": "7cc3a509be100ee9654a3c8d455f4634fa382af955d212caa343f2e035edc007",
+      "bytes": 6911,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/typography-change/1920-normal.png",
+      "sha256": "f55aa2935d83f2d045c961475d6829296c338040b315d5d31e19a7981b6ac2a8",
+      "bytes": 107418,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/typography-change/1920-reduce.json",
+      "sha256": "009a8e9ce97271f727846a5f41a2f871c625a181e1ca867f348b7b7eccb052dd",
+      "bytes": 6909,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/typography-change/1920-reduce.png",
+      "sha256": "f55aa2935d83f2d045c961475d6829296c338040b315d5d31e19a7981b6ac2a8",
+      "bytes": 107418,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/typography-change/320-normal.json",
+      "sha256": "484662c0da6265c23bf051991380f95bd2567b77fb66f13af3bec01f0cb29c06",
+      "bytes": 6909,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/typography-change/320-normal.png",
+      "sha256": "1b1a6388d6ad5189ce21a06dd32ab79a4c9592874823f92bad485d81e7229f9b",
+      "bytes": 56621,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/typography-change/320-reduce.json",
+      "sha256": "7571d1bc20e0daa48322d15dbbec3e681e269b2eabd86f4892bb35bb8355a689",
+      "bytes": 6907,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/typography-change/320-reduce.png",
+      "sha256": "1b1a6388d6ad5189ce21a06dd32ab79a4c9592874823f92bad485d81e7229f9b",
+      "bytes": 56621,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/typography-change/390-normal.json",
+      "sha256": "faaeea3f9fa1d749fa0fdf5b8ec3ac012879a5e0407fa5c59809b59e06539362",
+      "bytes": 6904,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/typography-change/390-reduce.json",
+      "sha256": "92c51fb552e1b0cb30a9860ac4849d1a1cee3b2b75a0dd4aab4bc0710e7e1ff9",
+      "bytes": 6902,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/typography-change/390-reduce.png",
+      "sha256": "689dd544b86476420a4eb170653d1d7d0b167309ce80339fa4fc120418b6b49e",
+      "bytes": 59684,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/typography-change/768-normal.json",
+      "sha256": "6b886b4e118aa59a803afcaa013e27ae2b0cc7039dcef95300c1c7cb0a8fbb09",
+      "bytes": 6949,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/typography-change/768-normal.png",
+      "sha256": "99c18645a7b4c6531aba3ef7e77769742ed53f992006334568ee6a2cea4e8b75",
+      "bytes": 62766,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/typography-change/768-reduce.json",
+      "sha256": "c39de5a0486970e316c6be4a0f731e2f1687488027086eea62333ab362d0c832",
+      "bytes": 6947,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/verification-browser-4/browser/typography-change/768-reduce.png",
+      "sha256": "99c18645a7b4c6531aba3ef7e77769742ed53f992006334568ee6a2cea4e8b75",
+      "bytes": 62766,
+      "reason": "Unselected synthetic-fixture capture/detail; consolidated diagnostics and eight representative renders included, not a complete fixture-render gallery."
+    },
+    {
+      "original_project_path": "work/audit-remediation/fresh-clone-1/clone.log",
+      "sha256": "4d2031b8a6beb7b241c960cda410b766e0ab63cde06cae7434156462991c6c92",
+      "bytes": 2145,
+      "reason": "Local Git transport transcript omitted; included receipt, selected source identity, verification and transport outcome retain the bounded result."
+    },
+    {
+      "original_project_path": "work/audit-remediation/install-firstuse-2/10k-websites.zip",
+      "sha256": "c18dfcf29f352181b7071f84e54fdee68b050363c51638071b549e72c5648862",
+      "bytes": 203940,
+      "reason": "Install archive omitted; exact archive identity/outcomes retained in receipt. No package or installation payload is republished."
+    },
+    {
+      "original_project_path": "work/audit-remediation/independent-user-review-1/attempt2/report.json",
+      "sha256": "e961ea5263c670616552c341eb3fd2527f0bdb81b956a98cd91b913806b93f33",
+      "bytes": 4032,
+      "reason": "Earlier UQA-1 failure remains immutable at this source; current reacceptance quotes its scope. Hash pointer retained without presenting it as current acceptance."
+    },
+    {
+      "original_project_path": "work/audit-remediation/independent-user-review-1/attempt2/field-f5-initial-fetch-error-retains-visible-local-work-failure.png",
+      "sha256": "417f6b90447d52dc503eba359e6d686d2e2249f623cbb72f29d1918bbef7d788",
+      "bytes": 65209,
+      "reason": "Earlier failing render retained at original source; current affected-flow renders are separately included."
+    },
+    {
+      "original_project_path": "work/audit-remediation/manual-user-report-1.md",
+      "sha256": "3801468cf7cc17bb22d05683a32c57fc6eb9ca3aed3e1abd3f6d968d173636e4",
+      "bytes": 3837,
+      "reason": "Earlier user report retained at original source; raw second retest is included and explicitly USER_REPORTED."
+    },
+    {
+      "original_project_path": "work/audit-remediation/media-budget-lab/attempt-1/report.json",
+      "sha256": "a62415af26019daa538d037b011af8861eb4ecdc849b4a1a4ddfaa92be05e3b8",
+      "bytes": 2943,
+      "reason": "Earlier measured attempt retained; the parent review binds attempt-2 exactly."
+    },
+    {
+      "original_project_path": "work/audit-remediation/run_local_matrix.py",
+      "sha256": "3200e3f55945b8d2af58efdfd0ee7d329118d1ea12a443f20b7cc9d829e97b80",
+      "bytes": 3807,
+      "reason": "Command/probe source pointer only; source not duplicated. Execution is not part of evidence assembly."
+    },
+    {
+      "original_project_path": "work/audit-remediation/run_fresh_clone.py",
+      "sha256": "9d810e702c50e9248cfe0160524ae614dffa7ec9bb9a7e7086a1a9418a789ba7",
+      "bytes": 3111,
+      "reason": "Command/probe source pointer only; source not duplicated. Execution is not part of evidence assembly."
+    },
+    {
+      "original_project_path": "work/audit-remediation/run_install_integration.py",
+      "sha256": "216600f3b85827c46000dd51b52f4a742ace0436cd404ecdc7fd2974c0fc90d7",
+      "bytes": 3873,
+      "reason": "Command/probe source pointer only; source not duplicated. Execution is not part of evidence assembly."
+    },
+    {
+      "original_project_path": "work/audit-remediation/user-manual-after-2/recorder.mjs",
+      "sha256": "5d4d0b2ff3325f288fee7ff784514b6e999713fa80c7636f71956b3f208643ab",
+      "bytes": 13229,
+      "reason": "Command/probe source pointer only; source not duplicated. Execution is not part of evidence assembly."
+    },
+    {
+      "original_project_path": "work/audit-remediation/offline-session-after-1/recorder.mjs",
+      "sha256": "b53476b9a63833d2610145dcc15b5a6decd50d1b796e28001467aee7196542ff",
+      "bytes": 11203,
+      "reason": "Command/probe source pointer only; source not duplicated. Execution is not part of evidence assembly."
+    },
+    {
+      "original_project_path": "work/audit-remediation/independent-user-review-2/reaccept.mjs",
+      "sha256": "ebbca9f847f3dc80b1edb54b6841b60faebabefe8b5f7f1e4d4677b2d3a92237",
+      "bytes": 11528,
+      "reason": "Command/probe source pointer only; source not duplicated. Execution is not part of evidence assembly."
+    },
+    {
+      "original_project_path": "work/audit-remediation/installer-independent-review-postfix-2/probe.py",
+      "sha256": "1da95e621275b78bc262dce7c58dc0344a64f1320b4dbc5c1ad098f51da78c63",
+      "bytes": 6457,
+      "reason": "Command/probe source pointer only; source not duplicated. Execution is not part of evidence assembly."
+    },
+    {
+      "original_project_path": "work/github-push/10k-websites/examples/framework-react/browser-test.mjs",
+      "sha256": "cb78b408ab3b43873f4c7998bb7a5defcb8659fbb0c081b0d8677a7a40b1d088",
+      "bytes": 7037,
+      "reason": "Command/probe source pointer only; source not duplicated. Execution is not part of evidence assembly."
+    },
+    {
+      "original_project_path": "work/github-push/10k-websites/tests/journey/browser.mjs",
+      "sha256": "a9d67f77291602e2162467e162e94646e947037837e09f4f32f9b0476583b44b",
+      "bytes": 3901,
+      "reason": "Command/probe source pointer only; source not duplicated. Execution is not part of evidence assembly."
+    }
+  ],
+  "verified_exact_source_aliases": [
+    {
+      "original_project_path": "work/audit-remediation/offline-session-after-1/source-snapshot/assets/runtime/media-provider.mjs",
+      "sha256": "21c2fcfe77b3b4f47604f69ecbb8f63d7c62941c84cb0873b7ac460c85c28226",
+      "bytes": 14029,
+      "byte_identical_included_path": "records/showcases-9/source-snapshot/assets/runtime/media-provider.mjs"
+    },
+    {
+      "original_project_path": "work/audit-remediation/offline-session-after-1/source-snapshot/assets/runtime/scroll-video.mjs",
+      "sha256": "eaf407bc8eb6ed0639ac23d6acf1a72926fc8b5e94b19160432017d12da7ae7d",
+      "bytes": 10324,
+      "byte_identical_included_path": "records/showcases-9/source-snapshot/assets/runtime/scroll-video.mjs"
+    },
+    {
+      "original_project_path": "work/audit-remediation/offline-session-after-1/source-snapshot/examples/showcases/behavior-manifest.json",
+      "sha256": "4a9e89e1f7bb1b5e2913d07556075f955f6b6a0d1e8977431b21608aa92a43d0",
+      "bytes": 2137,
+      "byte_identical_included_path": "records/showcases-9/source-snapshot/examples/showcases/behavior-manifest.json"
+    },
+    {
+      "original_project_path": "work/audit-remediation/offline-session-after-1/source-snapshot/examples/showcases/BRIEF.md",
+      "sha256": "e63652f5c23cd5194696ef6a2b7c1c0808ea2525de9610ec30d982b3589e6d5e",
+      "bytes": 18866,
+      "byte_identical_included_path": "records/showcases-9/source-snapshot/examples/showcases/BRIEF.md"
+    },
+    {
+      "original_project_path": "work/audit-remediation/offline-session-after-1/source-snapshot/examples/showcases/cinematic/app.mjs",
+      "sha256": "dee098bd0622af98a385b4912a5ffb4cafebcd0d7c9afc19c44541c3d5ac902b",
+      "bytes": 6758,
+      "byte_identical_included_path": "records/showcases-9/source-snapshot/examples/showcases/cinematic/app.mjs"
+    },
+    {
+      "original_project_path": "work/audit-remediation/offline-session-after-1/source-snapshot/examples/showcases/cinematic/index.html",
+      "sha256": "0105d3111b487191f9647b0c81c55f2279b75ed5403dad522459106860874d6f",
+      "bytes": 6823,
+      "byte_identical_included_path": "records/showcases-9/source-snapshot/examples/showcases/cinematic/index.html"
+    },
+    {
+      "original_project_path": "work/audit-remediation/offline-session-after-1/source-snapshot/examples/showcases/cinematic/media-build.json",
+      "sha256": "2834ed14e32dcc42aa0b2208c3b885119ca811ac203c88f505a59243ed31003e",
+      "bytes": 746,
+      "byte_identical_included_path": "records/showcases-9/source-snapshot/examples/showcases/cinematic/media-build.json"
+    },
+    {
+      "original_project_path": "work/audit-remediation/offline-session-after-1/source-snapshot/examples/showcases/cinematic/rotor.mp4",
+      "sha256": "6f52513f7c78fe8c68967ccdbd8a96ed1cb18d0d0ebe501731323df3bf7d3f9c",
+      "bytes": 812712,
+      "byte_identical_included_path": "records/showcases-9/source-snapshot/examples/showcases/cinematic/rotor.mp4"
+    },
+    {
+      "original_project_path": "work/audit-remediation/offline-session-after-1/source-snapshot/examples/showcases/cinematic/rotor.svg",
+      "sha256": "52ce453683a92a28e06f62e4012642476e8b075331f9bdd3369c0edc1457efbe",
+      "bytes": 3007,
+      "byte_identical_included_path": "records/showcases-9/source-snapshot/examples/showcases/cinematic/rotor.svg"
+    },
+    {
+      "original_project_path": "work/audit-remediation/offline-session-after-1/source-snapshot/examples/showcases/cinematic/style.css",
+      "sha256": "e85dcaa5d6abfcca034f4542313be35022c6f93ff4cf7c0ed115322b5922ef32",
+      "bytes": 10071,
+      "byte_identical_included_path": "records/showcases-9/source-snapshot/examples/showcases/cinematic/style.css"
+    },
+    {
+      "original_project_path": "work/audit-remediation/offline-session-after-1/source-snapshot/examples/showcases/dashboard/app.mjs",
+      "sha256": "30068243788ebf2e2b7f1eb6af307b7914bc1efb1f69c1c04b2e34ad3a01b64a",
+      "bytes": 15068,
+      "byte_identical_included_path": "records/showcases-9/source-snapshot/examples/showcases/dashboard/app.mjs"
+    },
+    {
+      "original_project_path": "work/audit-remediation/offline-session-after-1/source-snapshot/examples/showcases/dashboard/index.html",
+      "sha256": "2f54c82c1ddf9ee55dfa2789acf3cd3f3fde0ef9d8fb2b4a843fe99de9cf4193",
+      "bytes": 6931,
+      "byte_identical_included_path": "records/showcases-9/source-snapshot/examples/showcases/dashboard/index.html"
+    },
+    {
+      "original_project_path": "work/audit-remediation/offline-session-after-1/source-snapshot/examples/showcases/dashboard/style.css",
+      "sha256": "68dbc59a8038492027843b5c2480f083ff5354655814d15f464ff72eba4612aa",
+      "bytes": 15333,
+      "byte_identical_included_path": "records/showcases-9/source-snapshot/examples/showcases/dashboard/style.css"
+    },
+    {
+      "original_project_path": "work/audit-remediation/offline-session-after-1/source-snapshot/examples/showcases/dashboard/tasks.json",
+      "sha256": "1fbac767dce9500cc320fec52929645e8bf94f2d436cfb0baca4c6ade47060f0",
+      "bytes": 1010,
+      "byte_identical_included_path": "records/showcases-9/source-snapshot/examples/showcases/dashboard/tasks.json"
+    },
+    {
+      "original_project_path": "work/audit-remediation/offline-session-after-1/source-snapshot/examples/showcases/editorial/app.mjs",
+      "sha256": "b95f5f24c9cdfd4ca7d94f7b59341ff9f9ea96b9e400ddda15043784c05b3289",
+      "bytes": 8407,
+      "byte_identical_included_path": "records/showcases-9/source-snapshot/examples/showcases/editorial/app.mjs"
+    },
+    {
+      "original_project_path": "work/audit-remediation/offline-session-after-1/source-snapshot/examples/showcases/editorial/articles.json",
+      "sha256": "e9de7a7ad341bd2c958f1723b129c1220df4a24386e76f464d3a6ad4815b4cfc",
+      "bytes": 3769,
+      "byte_identical_included_path": "records/showcases-9/source-snapshot/examples/showcases/editorial/articles.json"
+    },
+    {
+      "original_project_path": "work/audit-remediation/offline-session-after-1/source-snapshot/examples/showcases/editorial/index.html",
+      "sha256": "0cb91e2dda89c1f21c2ecfb2816666c45bfc26b3b25752ad5dab800f0679af25",
+      "bytes": 6794,
+      "byte_identical_included_path": "records/showcases-9/source-snapshot/examples/showcases/editorial/index.html"
+    },
+    {
+      "original_project_path": "work/audit-remediation/offline-session-after-1/source-snapshot/examples/showcases/editorial/style.css",
+      "sha256": "24117b3aa62c55bae32e6f118f759bc4f0239dc76744e9b71d51100ee304bc31",
+      "bytes": 10954,
+      "byte_identical_included_path": "records/showcases-9/source-snapshot/examples/showcases/editorial/style.css"
+    },
+    {
+      "original_project_path": "work/audit-remediation/offline-session-after-1/source-snapshot/examples/showcases/index.html",
+      "sha256": "d3952f9d4f1c2bef0af608a09bda26554725cd0ee5496d950033a00abb892cfc",
+      "bytes": 2139,
+      "byte_identical_included_path": "records/showcases-9/source-snapshot/examples/showcases/index.html"
+    },
+    {
+      "original_project_path": "work/audit-remediation/independent-user-review-2/source-snapshot/assets/runtime/media-provider.mjs",
+      "sha256": "21c2fcfe77b3b4f47604f69ecbb8f63d7c62941c84cb0873b7ac460c85c28226",
+      "bytes": 14029,
+      "byte_identical_included_path": "records/showcases-9/source-snapshot/assets/runtime/media-provider.mjs"
+    },
+    {
+      "original_project_path": "work/audit-remediation/independent-user-review-2/source-snapshot/assets/runtime/scroll-video.mjs",
+      "sha256": "eaf407bc8eb6ed0639ac23d6acf1a72926fc8b5e94b19160432017d12da7ae7d",
+      "bytes": 10324,
+      "byte_identical_included_path": "records/showcases-9/source-snapshot/assets/runtime/scroll-video.mjs"
+    },
+    {
+      "original_project_path": "work/audit-remediation/independent-user-review-2/source-snapshot/examples/showcases/behavior-manifest.json",
+      "sha256": "4a9e89e1f7bb1b5e2913d07556075f955f6b6a0d1e8977431b21608aa92a43d0",
+      "bytes": 2137,
+      "byte_identical_included_path": "records/showcases-9/source-snapshot/examples/showcases/behavior-manifest.json"
+    },
+    {
+      "original_project_path": "work/audit-remediation/independent-user-review-2/source-snapshot/examples/showcases/BRIEF.md",
+      "sha256": "e63652f5c23cd5194696ef6a2b7c1c0808ea2525de9610ec30d982b3589e6d5e",
+      "bytes": 18866,
+      "byte_identical_included_path": "records/showcases-9/source-snapshot/examples/showcases/BRIEF.md"
+    },
+    {
+      "original_project_path": "work/audit-remediation/independent-user-review-2/source-snapshot/examples/showcases/cinematic/app.mjs",
+      "sha256": "dee098bd0622af98a385b4912a5ffb4cafebcd0d7c9afc19c44541c3d5ac902b",
+      "bytes": 6758,
+      "byte_identical_included_path": "records/showcases-9/source-snapshot/examples/showcases/cinematic/app.mjs"
+    },
+    {
+      "original_project_path": "work/audit-remediation/independent-user-review-2/source-snapshot/examples/showcases/cinematic/index.html",
+      "sha256": "0105d3111b487191f9647b0c81c55f2279b75ed5403dad522459106860874d6f",
+      "bytes": 6823,
+      "byte_identical_included_path": "records/showcases-9/source-snapshot/examples/showcases/cinematic/index.html"
+    },
+    {
+      "original_project_path": "work/audit-remediation/independent-user-review-2/source-snapshot/examples/showcases/cinematic/media-build.json",
+      "sha256": "2834ed14e32dcc42aa0b2208c3b885119ca811ac203c88f505a59243ed31003e",
+      "bytes": 746,
+      "byte_identical_included_path": "records/showcases-9/source-snapshot/examples/showcases/cinematic/media-build.json"
+    },
+    {
+      "original_project_path": "work/audit-remediation/independent-user-review-2/source-snapshot/examples/showcases/cinematic/rotor.mp4",
+      "sha256": "6f52513f7c78fe8c68967ccdbd8a96ed1cb18d0d0ebe501731323df3bf7d3f9c",
+      "bytes": 812712,
+      "byte_identical_included_path": "records/showcases-9/source-snapshot/examples/showcases/cinematic/rotor.mp4"
+    },
+    {
+      "original_project_path": "work/audit-remediation/independent-user-review-2/source-snapshot/examples/showcases/cinematic/rotor.svg",
+      "sha256": "52ce453683a92a28e06f62e4012642476e8b075331f9bdd3369c0edc1457efbe",
+      "bytes": 3007,
+      "byte_identical_included_path": "records/showcases-9/source-snapshot/examples/showcases/cinematic/rotor.svg"
+    },
+    {
+      "original_project_path": "work/audit-remediation/independent-user-review-2/source-snapshot/examples/showcases/cinematic/style.css",
+      "sha256": "e85dcaa5d6abfcca034f4542313be35022c6f93ff4cf7c0ed115322b5922ef32",
+      "bytes": 10071,
+      "byte_identical_included_path": "records/showcases-9/source-snapshot/examples/showcases/cinematic/style.css"
+    },
+    {
+      "original_project_path": "work/audit-remediation/independent-user-review-2/source-snapshot/examples/showcases/dashboard/app.mjs",
+      "sha256": "30068243788ebf2e2b7f1eb6af307b7914bc1efb1f69c1c04b2e34ad3a01b64a",
+      "bytes": 15068,
+      "byte_identical_included_path": "records/showcases-9/source-snapshot/examples/showcases/dashboard/app.mjs"
+    },
+    {
+      "original_project_path": "work/audit-remediation/independent-user-review-2/source-snapshot/examples/showcases/dashboard/index.html",
+      "sha256": "2f54c82c1ddf9ee55dfa2789acf3cd3f3fde0ef9d8fb2b4a843fe99de9cf4193",
+      "bytes": 6931,
+      "byte_identical_included_path": "records/showcases-9/source-snapshot/examples/showcases/dashboard/index.html"
+    },
+    {
+      "original_project_path": "work/audit-remediation/independent-user-review-2/source-snapshot/examples/showcases/dashboard/style.css",
+      "sha256": "68dbc59a8038492027843b5c2480f083ff5354655814d15f464ff72eba4612aa",
+      "bytes": 15333,
+      "byte_identical_included_path": "records/showcases-9/source-snapshot/examples/showcases/dashboard/style.css"
+    },
+    {
+      "original_project_path": "work/audit-remediation/independent-user-review-2/source-snapshot/examples/showcases/dashboard/tasks.json",
+      "sha256": "1fbac767dce9500cc320fec52929645e8bf94f2d436cfb0baca4c6ade47060f0",
+      "bytes": 1010,
+      "byte_identical_included_path": "records/showcases-9/source-snapshot/examples/showcases/dashboard/tasks.json"
+    },
+    {
+      "original_project_path": "work/audit-remediation/independent-user-review-2/source-snapshot/examples/showcases/editorial/app.mjs",
+      "sha256": "b95f5f24c9cdfd4ca7d94f7b59341ff9f9ea96b9e400ddda15043784c05b3289",
+      "bytes": 8407,
+      "byte_identical_included_path": "records/showcases-9/source-snapshot/examples/showcases/editorial/app.mjs"
+    },
+    {
+      "original_project_path": "work/audit-remediation/independent-user-review-2/source-snapshot/examples/showcases/editorial/articles.json",
+      "sha256": "e9de7a7ad341bd2c958f1723b129c1220df4a24386e76f464d3a6ad4815b4cfc",
+      "bytes": 3769,
+      "byte_identical_included_path": "records/showcases-9/source-snapshot/examples/showcases/editorial/articles.json"
+    },
+    {
+      "original_project_path": "work/audit-remediation/independent-user-review-2/source-snapshot/examples/showcases/editorial/index.html",
+      "sha256": "0cb91e2dda89c1f21c2ecfb2816666c45bfc26b3b25752ad5dab800f0679af25",
+      "bytes": 6794,
+      "byte_identical_included_path": "records/showcases-9/source-snapshot/examples/showcases/editorial/index.html"
+    },
+    {
+      "original_project_path": "work/audit-remediation/independent-user-review-2/source-snapshot/examples/showcases/editorial/style.css",
+      "sha256": "24117b3aa62c55bae32e6f118f759bc4f0239dc76744e9b71d51100ee304bc31",
+      "bytes": 10954,
+      "byte_identical_included_path": "records/showcases-9/source-snapshot/examples/showcases/editorial/style.css"
+    },
+    {
+      "original_project_path": "work/audit-remediation/independent-user-review-2/source-snapshot/examples/showcases/index.html",
+      "sha256": "d3952f9d4f1c2bef0af608a09bda26554725cd0ee5496d950033a00abb892cfc",
+      "bytes": 2139,
+      "byte_identical_included_path": "records/showcases-9/source-snapshot/examples/showcases/index.html"
+    },
+    {
+      "original_project_path": "work/audit-remediation/independent-user-review-2/source-snapshot/tests/showcases/build-media.mjs",
+      "sha256": "af62630d3f915c95b7226323491037a9755d761c0c3f2672b0f170e3fe574508",
+      "bytes": 2271,
+      "byte_identical_included_path": "records/showcases-9/source-snapshot/tests/showcases/build-media.mjs"
+    },
+    {
+      "original_project_path": "work/audit-remediation/independent-user-review-2/source-snapshot/tests/showcases/focus-review.mjs",
+      "sha256": "e3dd801e23d07483d163e7b8b0597b5d5e6f6b811993d4c95d644a2e6d989391",
+      "bytes": 8563,
+      "byte_identical_included_path": "records/showcases-9/source-snapshot/tests/showcases/focus-review.mjs"
+    },
+    {
+      "original_project_path": "work/audit-remediation/independent-user-review-2/source-snapshot/tests/showcases/offline-session.mjs",
+      "sha256": "b53476b9a63833d2610145dcc15b5a6decd50d1b796e28001467aee7196542ff",
+      "bytes": 11203,
+      "byte_identical_included_path": "records/showcases-9/source-snapshot/tests/showcases/offline-session.mjs"
+    },
+    {
+      "original_project_path": "work/audit-remediation/independent-user-review-2/source-snapshot/tests/showcases/run.mjs",
+      "sha256": "1604ab4c32891543a55d3e37c7bbb05bea4ff96f717556ff0265555c9703333c",
+      "bytes": 31448,
+      "byte_identical_included_path": "records/showcases-9/source-snapshot/tests/showcases/run.mjs"
+    },
+    {
+      "original_project_path": "work/audit-remediation/independent-user-review-2/source-snapshot/tests/showcases/user-manual.mjs",
+      "sha256": "5d4d0b2ff3325f288fee7ff784514b6e999713fa80c7636f71956b3f208643ab",
+      "bytes": 13229,
+      "byte_identical_included_path": "records/showcases-9/source-snapshot/tests/showcases/user-manual.mjs"
+    },
+    {
+      "original_project_path": "work/audit-remediation/media-budget-lab/attempt-2/source-snapshot/assets/runtime/scroll-video.mjs",
+      "sha256": "eaf407bc8eb6ed0639ac23d6acf1a72926fc8b5e94b19160432017d12da7ae7d",
+      "bytes": 10324,
+      "byte_identical_included_path": "records/showcases-9/source-snapshot/assets/runtime/scroll-video.mjs"
+    },
+    {
+      "original_project_path": "work/audit-remediation/media-budget-lab/attempt-2/source-snapshot/examples/showcases/cinematic/app.mjs",
+      "sha256": "dee098bd0622af98a385b4912a5ffb4cafebcd0d7c9afc19c44541c3d5ac902b",
+      "bytes": 6758,
+      "byte_identical_included_path": "records/showcases-9/source-snapshot/examples/showcases/cinematic/app.mjs"
+    },
+    {
+      "original_project_path": "work/audit-remediation/media-budget-lab/attempt-2/source-snapshot/examples/showcases/cinematic/index.html",
+      "sha256": "0105d3111b487191f9647b0c81c55f2279b75ed5403dad522459106860874d6f",
+      "bytes": 6823,
+      "byte_identical_included_path": "records/showcases-9/source-snapshot/examples/showcases/cinematic/index.html"
+    },
+    {
+      "original_project_path": "work/audit-remediation/media-budget-lab/attempt-2/source-snapshot/examples/showcases/cinematic/rotor.mp4",
+      "sha256": "6f52513f7c78fe8c68967ccdbd8a96ed1cb18d0d0ebe501731323df3bf7d3f9c",
+      "bytes": 812712,
+      "byte_identical_included_path": "records/showcases-9/source-snapshot/examples/showcases/cinematic/rotor.mp4"
+    },
+    {
+      "original_project_path": "work/audit-remediation/media-budget-lab/attempt-2/source-snapshot/examples/showcases/cinematic/rotor.svg",
+      "sha256": "52ce453683a92a28e06f62e4012642476e8b075331f9bdd3369c0edc1457efbe",
+      "bytes": 3007,
+      "byte_identical_included_path": "records/showcases-9/source-snapshot/examples/showcases/cinematic/rotor.svg"
+    },
+    {
+      "original_project_path": "work/audit-remediation/media-budget-lab/attempt-2/source-snapshot/examples/showcases/cinematic/style.css",
+      "sha256": "e85dcaa5d6abfcca034f4542313be35022c6f93ff4cf7c0ed115322b5922ef32",
+      "bytes": 10071,
+      "byte_identical_included_path": "records/showcases-9/source-snapshot/examples/showcases/cinematic/style.css"
+    },
+    {
+      "original_project_path": "work/audit-remediation/media-budget-lab/attempt-2/source-snapshot/scripts/media_budget.mjs",
+      "sha256": "893349d2611b63fbba1e28c472d9bd7ebcd8e83b4cc4dc45d05373b3a0cd7c66",
+      "bytes": 13889,
+      "byte_identical_included_path": "source/selected-candidate/scripts/media_budget.mjs"
+    }
+  ],
+  "unknown_sensitive_source_policy": "Uninspected private categories are excluded wholesale, not traversed or sanitized. Only the explicitly listed proof pointers were read for identity. Receipt references/hashes to private inputs do not publish their contents."
+}

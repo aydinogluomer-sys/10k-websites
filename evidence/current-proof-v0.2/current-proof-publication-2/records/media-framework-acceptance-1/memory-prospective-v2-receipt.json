@@ -1,0 +1,911 @@
+{
+  "schema_version": 1,
+  "review": "Independent prospective v2 control/source review",
+  "state": "PREFLIGHT_V2_ACCEPTED_FOR_ONE_MEASUREMENT_NOT_MEMORY_ACCEPTED",
+  "risk": "High",
+  "scope": "AUD-36 declared Windows desktop process-memory subcriterion only",
+  "checked_at_utc": "2026-11-12T14:52:54.869844+00:00",
+  "prepared_bindings": [
+    {
+      "group": "source",
+      "name": "runtime",
+      "path": "work/github-push/10k-websites/assets/runtime/scroll-video.mjs",
+      "expected": "eaf407bc8eb6ed0639ac23d6acf1a72926fc8b5e94b19160432017d12da7ae7d",
+      "observed": "eaf407bc8eb6ed0639ac23d6acf1a72926fc8b5e94b19160432017d12da7ae7d",
+      "expectedBytes": 10324,
+      "observedBytes": 10324,
+      "match": true
+    },
+    {
+      "group": "source",
+      "name": "runtimeApi",
+      "path": "work/github-push/10k-websites/references/runtime-api.md",
+      "expected": "abb76c9b0a39b7d0707102bbe9e921a2eed85a2dc724a229f71ee4812104265d",
+      "observed": "abb76c9b0a39b7d0707102bbe9e921a2eed85a2dc724a229f71ee4812104265d",
+      "expectedBytes": 12327,
+      "observedBytes": 12327,
+      "match": true
+    },
+    {
+      "group": "source",
+      "name": "motion",
+      "path": "work/github-push/10k-websites/references/motion.md",
+      "expected": "850d4b9a2190bb36e1f17f26590eee29ed58a6abc9e8e4d1eab7d92b4352d9cd",
+      "observed": "850d4b9a2190bb36e1f17f26590eee29ed58a6abc9e8e4d1eab7d92b4352d9cd",
+      "expectedBytes": 3205,
+      "observedBytes": 3205,
+      "match": true
+    },
+    {
+      "group": "source",
+      "name": "rotor",
+      "path": "work/github-push/10k-websites/examples/showcases/cinematic/rotor.mp4",
+      "expected": "6f52513f7c78fe8c68967ccdbd8a96ed1cb18d0d0ebe501731323df3bf7d3f9c",
+      "observed": "6f52513f7c78fe8c68967ccdbd8a96ed1cb18d0d0ebe501731323df3bf7d3f9c",
+      "expectedBytes": 812712,
+      "observedBytes": 812712,
+      "match": true
+    },
+    {
+      "group": "source",
+      "name": "fallback",
+      "path": "work/github-push/10k-websites/examples/showcases/cinematic/rotor.svg",
+      "expected": "52ce453683a92a28e06f62e4012642476e8b075331f9bdd3369c0edc1457efbe",
+      "observed": "52ce453683a92a28e06f62e4012642476e8b075331f9bdd3369c0edc1457efbe",
+      "expectedBytes": 3007,
+      "observedBytes": 3007,
+      "match": true
+    },
+    {
+      "group": "source",
+      "name": "delivery",
+      "path": "work/audit-remediation/existing-media-1/delivery.mp4",
+      "expected": "d83e6098dec261fdd0e10aab4e435cc2c23231d54bfa1998c2f184c689a35671",
+      "observed": "d83e6098dec261fdd0e10aab4e435cc2c23231d54bfa1998c2f184c689a35671",
+      "expectedBytes": 150307,
+      "observedBytes": 150307,
+      "match": true
+    },
+    {
+      "group": "source",
+      "name": "operation",
+      "path": "work/audit-remediation/existing-media-1/operation.json",
+      "expected": "53ca24624f4fc3e3c29eeb6999cfc52527e05f36a78e84603d37e2095e0a4b0d",
+      "observed": "53ca24624f4fc3e3c29eeb6999cfc52527e05f36a78e84603d37e2095e0a4b0d",
+      "expectedBytes": 4630,
+      "observedBytes": 4630,
+      "match": true
+    },
+    {
+      "group": "source",
+      "name": "registry",
+      "path": "work/audit-remediation/existing-media-1/assets.json",
+      "expected": "d65f685872aece0233f741d70c2c0747e1db831cd7d05efe95c3311d429f005b",
+      "observed": "d65f685872aece0233f741d70c2c0747e1db831cd7d05efe95c3311d429f005b",
+      "expectedBytes": 1163,
+      "observedBytes": 1163,
+      "match": true
+    },
+    {
+      "group": "implementation",
+      "name": "budget.json",
+      "path": "work/audit-remediation/media-memory-lab-1/budget.json",
+      "expected": "b3b205dac651934610163f56721b3b9ca2a15092018d87d30eff68a324107b32",
+      "observed": "b3b205dac651934610163f56721b3b9ca2a15092018d87d30eff68a324107b32",
+      "expectedBytes": 1354,
+      "observedBytes": 1354,
+      "match": true
+    },
+    {
+      "group": "implementation",
+      "name": "METHOD.md",
+      "path": "work/audit-remediation/media-memory-lab-1/METHOD.md",
+      "expected": "dd34c5be8b21fa81841e65839c4e14de9adb53740a5767dfaed0230cd854d240",
+      "observed": "dd34c5be8b21fa81841e65839c4e14de9adb53740a5767dfaed0230cd854d240",
+      "expectedBytes": 5135,
+      "observedBytes": 5135,
+      "match": true
+    },
+    {
+      "group": "implementation",
+      "name": "collector.ps1",
+      "path": "work/audit-remediation/media-memory-lab-1/collector.ps1",
+      "expected": "bb102f863c8f65a29d11a707189df25ec5c3b4a1c7a5098f0907b4323533e771",
+      "observed": "bb102f863c8f65a29d11a707189df25ec5c3b4a1c7a5098f0907b4323533e771",
+      "expectedBytes": 6582,
+      "observedBytes": 6582,
+      "match": true
+    },
+    {
+      "group": "implementation",
+      "name": "fixture.html",
+      "path": "work/audit-remediation/media-memory-lab-1/fixture.html",
+      "expected": "c1bd0ae39da3cd3d64ed17ee868b44c124ede301414837ae086ea194a9959397",
+      "observed": "c1bd0ae39da3cd3d64ed17ee868b44c124ede301414837ae086ea194a9959397",
+      "expectedBytes": 1249,
+      "observedBytes": 1249,
+      "match": true
+    },
+    {
+      "group": "implementation",
+      "name": "fixture.mjs",
+      "path": "work/audit-remediation/media-memory-lab-1/fixture.mjs",
+      "expected": "87d308023b98788ea0c099341a53e1152255dcb528d097ab4b5cc33469e42959",
+      "observed": "87d308023b98788ea0c099341a53e1152255dcb528d097ab4b5cc33469e42959",
+      "expectedBytes": 2530,
+      "observedBytes": 2530,
+      "match": true
+    },
+    {
+      "group": "implementation",
+      "name": "common.mjs",
+      "path": "work/audit-remediation/media-memory-lab-1/common.mjs",
+      "expected": "b17346e71c9676ffdde723f29325589ac983b2c83d94dc061133bdc77f1857d2",
+      "observed": "b17346e71c9676ffdde723f29325589ac983b2c83d94dc061133bdc77f1857d2",
+      "expectedBytes": 4452,
+      "observedBytes": 4452,
+      "match": true
+    },
+    {
+      "group": "implementation",
+      "name": "prepare.mjs",
+      "path": "work/audit-remediation/media-memory-lab-1/prepare.mjs",
+      "expected": "8fd88eca5ff8c09f663022c80f773ed9113316c7fb91816efcec99b1e17b088e",
+      "observed": "8fd88eca5ff8c09f663022c80f773ed9113316c7fb91816efcec99b1e17b088e",
+      "expectedBytes": 2612,
+      "observedBytes": 2612,
+      "match": true
+    },
+    {
+      "group": "implementation",
+      "name": "run.mjs",
+      "path": "work/audit-remediation/media-memory-lab-1/run-v2.mjs",
+      "expected": "8b687e4261307d1e25d58b6e98f4ed9d64d1bf1a4704c9b3c02c3c6d96b4b6fd",
+      "observed": "8b687e4261307d1e25d58b6e98f4ed9d64d1bf1a4704c9b3c02c3c6d96b4b6fd",
+      "expectedBytes": 12665,
+      "observedBytes": 12665,
+      "match": true
+    },
+    {
+      "group": "implementation",
+      "name": "report.mjs",
+      "path": "work/audit-remediation/media-memory-lab-1/report.mjs",
+      "expected": "66b2dd24ba138edd2489179cbb91716aaecd7c1504791349cc3a26bcc0089283",
+      "observed": "66b2dd24ba138edd2489179cbb91716aaecd7c1504791349cc3a26bcc0089283",
+      "expectedBytes": 5715,
+      "observedBytes": 5715,
+      "match": true
+    },
+    {
+      "group": "implementation",
+      "name": "offline-check.mjs",
+      "path": "work/audit-remediation/media-memory-lab-1/offline-check.mjs",
+      "expected": "24958e09a2c305342280a968822cd93edbe34ddd8f0f01cc87adb44c442191c1",
+      "observed": "24958e09a2c305342280a968822cd93edbe34ddd8f0f01cc87adb44c442191c1",
+      "expectedBytes": 3135,
+      "observedBytes": 3135,
+      "match": true
+    },
+    {
+      "group": "controlArtifacts",
+      "name": "METHOD-v2-ADDENDUM.md",
+      "path": "work/audit-remediation/media-memory-lab-1/METHOD-v2-ADDENDUM.md",
+      "expected": "b281dbe321021fc8cd3e739ecf52fafc62bd1641a038fa89f7ba0bc4162a9f08",
+      "observed": "b281dbe321021fc8cd3e739ecf52fafc62bd1641a038fa89f7ba0bc4162a9f08",
+      "expectedBytes": 3556,
+      "observedBytes": 3556,
+      "match": true
+    },
+    {
+      "group": "controlArtifacts",
+      "name": "metadata-control-v2.mjs",
+      "path": "work/audit-remediation/media-memory-lab-1/metadata-control-v2.mjs",
+      "expected": "3861ac129354e1f9e4b64718a5b86c8dcdfa29be0f0a970413267ae8206bfb88",
+      "observed": "3861ac129354e1f9e4b64718a5b86c8dcdfa29be0f0a970413267ae8206bfb88",
+      "expectedBytes": 984,
+      "observedBytes": 984,
+      "match": true
+    },
+    {
+      "group": "controlArtifacts",
+      "name": "offline-control-v2.mjs",
+      "path": "work/audit-remediation/media-memory-lab-1/offline-control-v2.mjs",
+      "expected": "fa21c6f3ad51a0918120351984d4ea290cda5f4649768087fbff9902a069915c",
+      "observed": "fa21c6f3ad51a0918120351984d4ea290cda5f4649768087fbff9902a069915c",
+      "expectedBytes": 3391,
+      "observedBytes": 3391,
+      "match": true
+    },
+    {
+      "group": "controlArtifacts",
+      "name": "prepare-v2.mjs",
+      "path": "work/audit-remediation/media-memory-lab-1/prepare-v2.mjs",
+      "expected": "7dc798ab9de9d690d7ff01b221c74a97c0a3a3a064b2a18de375a77a0e8fdf95",
+      "observed": "7dc798ab9de9d690d7ff01b221c74a97c0a3a3a064b2a18de375a77a0e8fdf95",
+      "expectedBytes": 4031,
+      "observedBytes": 4031,
+      "match": true
+    },
+    {
+      "group": "controlArtifacts",
+      "name": "sidecar-identities-v2.mjs",
+      "path": "work/audit-remediation/media-memory-lab-1/sidecar-identities-v2.mjs",
+      "expected": "a8637d892f1631b775bd8c0d177001973bd9e70726b91b04a65f54a9a267c121",
+      "observed": "a8637d892f1631b775bd8c0d177001973bd9e70726b91b04a65f54a9a267c121",
+      "expectedBytes": 2520,
+      "observedBytes": 2520,
+      "match": true
+    }
+  ],
+  "environment_bindings": [
+    {
+      "name": "node22",
+      "path": "work/audit-remediation/runtimes/node22/node.exe",
+      "expected": "dccc52de28d8df2ee22d2062424f8c563070d95d8ad70c54c4bf01d590dec14f",
+      "observed": "dccc52de28d8df2ee22d2062424f8c563070d95d8ad70c54c4bf01d590dec14f",
+      "match": true
+    },
+    {
+      "name": "chrome",
+      "path": "<external-runtime:chrome>/chrome.exe",
+      "expected": "8dba1817c94e66b21f1d14152280a05497ee4f8d3a92b34f500da68c57d5aba0",
+      "observed": "8dba1817c94e66b21f1d14152280a05497ee4f8d3a92b34f500da68c57d5aba0",
+      "match": true
+    },
+    {
+      "name": "playwrightPackage",
+      "path": "<external-runtime:user-home>/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules/playwright/package.json",
+      "expected": "ca170ec143a88ed3043ac953eb3b2377b2b97304104f4e1e23316684ce2c35af",
+      "observed": "ca170ec143a88ed3043ac953eb3b2377b2b97304104f4e1e23316684ce2c35af",
+      "match": true
+    },
+    {
+      "name": "protocolTypes",
+      "path": "<external-runtime:user-home>/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules/playwright-core/types/protocol.d.ts",
+      "expected": "b836eed98b79fabb54f1df73252a0ce178b8df4a89794251ade2fa0c5e52b678",
+      "observed": "b836eed98b79fabb54f1df73252a0ce178b8df4a89794251ade2fa0c5e52b678",
+      "match": true
+    }
+  ],
+  "original_input_archive_bindings": [
+    {
+      "group": "source",
+      "name": "runtime",
+      "archivePath": "work/audit-remediation/media-memory-lab-1/provenance-attempt-1/source/scroll-video.mjs",
+      "expected": "eaf407bc8eb6ed0639ac23d6acf1a72926fc8b5e94b19160432017d12da7ae7d",
+      "observed": "eaf407bc8eb6ed0639ac23d6acf1a72926fc8b5e94b19160432017d12da7ae7d",
+      "matches_original_preparation": true
+    },
+    {
+      "group": "source",
+      "name": "runtimeApi",
+      "archivePath": "work/audit-remediation/media-memory-lab-1/provenance-attempt-1/source/runtime-api.md",
+      "expected": "abb76c9b0a39b7d0707102bbe9e921a2eed85a2dc724a229f71ee4812104265d",
+      "observed": "abb76c9b0a39b7d0707102bbe9e921a2eed85a2dc724a229f71ee4812104265d",
+      "matches_original_preparation": true
+    },
+    {
+      "group": "source",
+      "name": "motion",
+      "archivePath": "work/audit-remediation/media-memory-lab-1/provenance-attempt-1/source/motion.md",
+      "expected": "850d4b9a2190bb36e1f17f26590eee29ed58a6abc9e8e4d1eab7d92b4352d9cd",
+      "observed": "850d4b9a2190bb36e1f17f26590eee29ed58a6abc9e8e4d1eab7d92b4352d9cd",
+      "matches_original_preparation": true
+    },
+    {
+      "group": "source",
+      "name": "rotor",
+      "archivePath": "work/audit-remediation/media-memory-lab-1/provenance-attempt-1/source/rotor.mp4",
+      "expected": "6f52513f7c78fe8c68967ccdbd8a96ed1cb18d0d0ebe501731323df3bf7d3f9c",
+      "observed": "6f52513f7c78fe8c68967ccdbd8a96ed1cb18d0d0ebe501731323df3bf7d3f9c",
+      "matches_original_preparation": true
+    },
+    {
+      "group": "source",
+      "name": "fallback",
+      "archivePath": "work/audit-remediation/media-memory-lab-1/provenance-attempt-1/source/rotor.svg",
+      "expected": "52ce453683a92a28e06f62e4012642476e8b075331f9bdd3369c0edc1457efbe",
+      "observed": "52ce453683a92a28e06f62e4012642476e8b075331f9bdd3369c0edc1457efbe",
+      "matches_original_preparation": true
+    },
+    {
+      "group": "source",
+      "name": "delivery",
+      "archivePath": "work/audit-remediation/media-memory-lab-1/provenance-attempt-1/source/delivery.mp4",
+      "expected": "d83e6098dec261fdd0e10aab4e435cc2c23231d54bfa1998c2f184c689a35671",
+      "observed": "d83e6098dec261fdd0e10aab4e435cc2c23231d54bfa1998c2f184c689a35671",
+      "matches_original_preparation": true
+    },
+    {
+      "group": "source",
+      "name": "operation",
+      "archivePath": "work/audit-remediation/media-memory-lab-1/provenance-attempt-1/source/operation.json",
+      "expected": "53ca24624f4fc3e3c29eeb6999cfc52527e05f36a78e84603d37e2095e0a4b0d",
+      "observed": "53ca24624f4fc3e3c29eeb6999cfc52527e05f36a78e84603d37e2095e0a4b0d",
+      "matches_original_preparation": true
+    },
+    {
+      "group": "source",
+      "name": "registry",
+      "archivePath": "work/audit-remediation/media-memory-lab-1/provenance-attempt-1/source/assets.json",
+      "expected": "d65f685872aece0233f741d70c2c0747e1db831cd7d05efe95c3311d429f005b",
+      "observed": "d65f685872aece0233f741d70c2c0747e1db831cd7d05efe95c3311d429f005b",
+      "matches_original_preparation": true
+    },
+    {
+      "group": "implementation",
+      "name": "budget.json",
+      "archivePath": "work/audit-remediation/media-memory-lab-1/provenance-attempt-1/implementation/budget.json",
+      "expected": "b3b205dac651934610163f56721b3b9ca2a15092018d87d30eff68a324107b32",
+      "observed": "b3b205dac651934610163f56721b3b9ca2a15092018d87d30eff68a324107b32",
+      "matches_original_preparation": true
+    },
+    {
+      "group": "implementation",
+      "name": "METHOD.md",
+      "archivePath": "work/audit-remediation/media-memory-lab-1/provenance-attempt-1/implementation/METHOD.md",
+      "expected": "dd34c5be8b21fa81841e65839c4e14de9adb53740a5767dfaed0230cd854d240",
+      "observed": "dd34c5be8b21fa81841e65839c4e14de9adb53740a5767dfaed0230cd854d240",
+      "matches_original_preparation": true
+    },
+    {
+      "group": "implementation",
+      "name": "collector.ps1",
+      "archivePath": "work/audit-remediation/media-memory-lab-1/provenance-attempt-1/implementation/collector.ps1",
+      "expected": "bb102f863c8f65a29d11a707189df25ec5c3b4a1c7a5098f0907b4323533e771",
+      "observed": "bb102f863c8f65a29d11a707189df25ec5c3b4a1c7a5098f0907b4323533e771",
+      "matches_original_preparation": true
+    },
+    {
+      "group": "implementation",
+      "name": "fixture.html",
+      "archivePath": "work/audit-remediation/media-memory-lab-1/provenance-attempt-1/implementation/fixture.html",
+      "expected": "c1bd0ae39da3cd3d64ed17ee868b44c124ede301414837ae086ea194a9959397",
+      "observed": "c1bd0ae39da3cd3d64ed17ee868b44c124ede301414837ae086ea194a9959397",
+      "matches_original_preparation": true
+    },
+    {
+      "group": "implementation",
+      "name": "fixture.mjs",
+      "archivePath": "work/audit-remediation/media-memory-lab-1/provenance-attempt-1/implementation/fixture.mjs",
+      "expected": "87d308023b98788ea0c099341a53e1152255dcb528d097ab4b5cc33469e42959",
+      "observed": "87d308023b98788ea0c099341a53e1152255dcb528d097ab4b5cc33469e42959",
+      "matches_original_preparation": true
+    },
+    {
+      "group": "implementation",
+      "name": "common.mjs",
+      "archivePath": "work/audit-remediation/media-memory-lab-1/provenance-attempt-1/implementation/common.mjs",
+      "expected": "b17346e71c9676ffdde723f29325589ac983b2c83d94dc061133bdc77f1857d2",
+      "observed": "b17346e71c9676ffdde723f29325589ac983b2c83d94dc061133bdc77f1857d2",
+      "matches_original_preparation": true
+    },
+    {
+      "group": "implementation",
+      "name": "prepare.mjs",
+      "archivePath": "work/audit-remediation/media-memory-lab-1/provenance-attempt-1/implementation/prepare.mjs",
+      "expected": "8fd88eca5ff8c09f663022c80f773ed9113316c7fb91816efcec99b1e17b088e",
+      "observed": "8fd88eca5ff8c09f663022c80f773ed9113316c7fb91816efcec99b1e17b088e",
+      "matches_original_preparation": true
+    },
+    {
+      "group": "implementation",
+      "name": "run.mjs",
+      "archivePath": "work/audit-remediation/media-memory-lab-1/provenance-attempt-1/implementation/run.mjs",
+      "expected": "9926b490cd7ea694cc8b924bf8829829f131b1337fbf13f3c657b5c8de8fe45e",
+      "observed": "9926b490cd7ea694cc8b924bf8829829f131b1337fbf13f3c657b5c8de8fe45e",
+      "matches_original_preparation": true
+    },
+    {
+      "group": "implementation",
+      "name": "report.mjs",
+      "archivePath": "work/audit-remediation/media-memory-lab-1/provenance-attempt-1/implementation/report.mjs",
+      "expected": "66b2dd24ba138edd2489179cbb91716aaecd7c1504791349cc3a26bcc0089283",
+      "observed": "66b2dd24ba138edd2489179cbb91716aaecd7c1504791349cc3a26bcc0089283",
+      "matches_original_preparation": true
+    },
+    {
+      "group": "implementation",
+      "name": "offline-check.mjs",
+      "archivePath": "work/audit-remediation/media-memory-lab-1/provenance-attempt-1/implementation/offline-check.mjs",
+      "expected": "24958e09a2c305342280a968822cd93edbe34ddd8f0f01cc87adb44c442191c1",
+      "observed": "24958e09a2c305342280a968822cd93edbe34ddd8f0f01cc87adb44c442191c1",
+      "matches_original_preparation": true
+    }
+  ],
+  "old_new_prepared_changes": [
+    {
+      "group": "implementation",
+      "name": "run.mjs",
+      "old": {
+        "path": "work/audit-remediation/media-memory-lab-1/run.mjs",
+        "bytes": 11648,
+        "sha256": "9926b490cd7ea694cc8b924bf8829829f131b1337fbf13f3c657b5c8de8fe45e"
+      },
+      "new": {
+        "path": "work/audit-remediation/media-memory-lab-1/run-v2.mjs",
+        "bytes": 12665,
+        "sha256": "8b687e4261307d1e25d58b6e98f4ed9d64d1bf1a4704c9b3c02c3c6d96b4b6fd"
+      }
+    }
+  ],
+  "original_preparation_lineage_hash_match": true,
+  "archive_receipt_lineage_hash_match": true,
+  "budget_byte_hash_unchanged": true,
+  "budget_objects_unchanged": true,
+  "old_attempt": {
+    "status": "INCONCLUSIVE",
+    "samples": 0,
+    "environment": null,
+    "actual_presented_frames": {
+      "rotor": 0,
+      "delivery": 0
+    },
+    "metric_baseline": null,
+    "cleanup_status": "NOT_MEASURED",
+    "postclose_identity_samples": 0,
+    "source_before_after_match": true,
+    "not_retrospectively_closed": true
+  },
+  "old_sidecar_bindings": [
+    {
+      "path": "identity-before-launch.json",
+      "sha256": "28c361fd4400d1484598050e361b9705ea8941fd8ed0165c7f6716310ffe5f32",
+      "row_count": 22,
+      "all_recorded_expected_current_match": true,
+      "rows": [
+        {
+          "path": "work/github-push/10k-websites/assets/runtime/scroll-video.mjs",
+          "expected": "eaf407bc8eb6ed0639ac23d6acf1a72926fc8b5e94b19160432017d12da7ae7d",
+          "recordedObserved": "eaf407bc8eb6ed0639ac23d6acf1a72926fc8b5e94b19160432017d12da7ae7d",
+          "current": "eaf407bc8eb6ed0639ac23d6acf1a72926fc8b5e94b19160432017d12da7ae7d",
+          "match": true
+        },
+        {
+          "path": "work/github-push/10k-websites/references/runtime-api.md",
+          "expected": "abb76c9b0a39b7d0707102bbe9e921a2eed85a2dc724a229f71ee4812104265d",
+          "recordedObserved": "abb76c9b0a39b7d0707102bbe9e921a2eed85a2dc724a229f71ee4812104265d",
+          "current": "abb76c9b0a39b7d0707102bbe9e921a2eed85a2dc724a229f71ee4812104265d",
+          "match": true
+        },
+        {
+          "path": "work/github-push/10k-websites/references/motion.md",
+          "expected": "850d4b9a2190bb36e1f17f26590eee29ed58a6abc9e8e4d1eab7d92b4352d9cd",
+          "recordedObserved": "850d4b9a2190bb36e1f17f26590eee29ed58a6abc9e8e4d1eab7d92b4352d9cd",
+          "current": "850d4b9a2190bb36e1f17f26590eee29ed58a6abc9e8e4d1eab7d92b4352d9cd",
+          "match": true
+        },
+        {
+          "path": "work/github-push/10k-websites/examples/showcases/cinematic/rotor.mp4",
+          "expected": "6f52513f7c78fe8c68967ccdbd8a96ed1cb18d0d0ebe501731323df3bf7d3f9c",
+          "recordedObserved": "6f52513f7c78fe8c68967ccdbd8a96ed1cb18d0d0ebe501731323df3bf7d3f9c",
+          "current": "6f52513f7c78fe8c68967ccdbd8a96ed1cb18d0d0ebe501731323df3bf7d3f9c",
+          "match": true
+        },
+        {
+          "path": "work/github-push/10k-websites/examples/showcases/cinematic/rotor.svg",
+          "expected": "52ce453683a92a28e06f62e4012642476e8b075331f9bdd3369c0edc1457efbe",
+          "recordedObserved": "52ce453683a92a28e06f62e4012642476e8b075331f9bdd3369c0edc1457efbe",
+          "current": "52ce453683a92a28e06f62e4012642476e8b075331f9bdd3369c0edc1457efbe",
+          "match": true
+        },
+        {
+          "path": "work/audit-remediation/existing-media-1/delivery.mp4",
+          "expected": "d83e6098dec261fdd0e10aab4e435cc2c23231d54bfa1998c2f184c689a35671",
+          "recordedObserved": "d83e6098dec261fdd0e10aab4e435cc2c23231d54bfa1998c2f184c689a35671",
+          "current": "d83e6098dec261fdd0e10aab4e435cc2c23231d54bfa1998c2f184c689a35671",
+          "match": true
+        },
+        {
+          "path": "work/audit-remediation/existing-media-1/operation.json",
+          "expected": "53ca24624f4fc3e3c29eeb6999cfc52527e05f36a78e84603d37e2095e0a4b0d",
+          "recordedObserved": "53ca24624f4fc3e3c29eeb6999cfc52527e05f36a78e84603d37e2095e0a4b0d",
+          "current": "53ca24624f4fc3e3c29eeb6999cfc52527e05f36a78e84603d37e2095e0a4b0d",
+          "match": true
+        },
+        {
+          "path": "work/audit-remediation/existing-media-1/assets.json",
+          "expected": "d65f685872aece0233f741d70c2c0747e1db831cd7d05efe95c3311d429f005b",
+          "recordedObserved": "d65f685872aece0233f741d70c2c0747e1db831cd7d05efe95c3311d429f005b",
+          "current": "d65f685872aece0233f741d70c2c0747e1db831cd7d05efe95c3311d429f005b",
+          "match": true
+        },
+        {
+          "path": "work/audit-remediation/media-memory-lab-1/budget.json",
+          "expected": "b3b205dac651934610163f56721b3b9ca2a15092018d87d30eff68a324107b32",
+          "recordedObserved": "b3b205dac651934610163f56721b3b9ca2a15092018d87d30eff68a324107b32",
+          "current": "b3b205dac651934610163f56721b3b9ca2a15092018d87d30eff68a324107b32",
+          "match": true
+        },
+        {
+          "path": "work/audit-remediation/media-memory-lab-1/METHOD.md",
+          "expected": "dd34c5be8b21fa81841e65839c4e14de9adb53740a5767dfaed0230cd854d240",
+          "recordedObserved": "dd34c5be8b21fa81841e65839c4e14de9adb53740a5767dfaed0230cd854d240",
+          "current": "dd34c5be8b21fa81841e65839c4e14de9adb53740a5767dfaed0230cd854d240",
+          "match": true
+        },
+        {
+          "path": "work/audit-remediation/media-memory-lab-1/collector.ps1",
+          "expected": "bb102f863c8f65a29d11a707189df25ec5c3b4a1c7a5098f0907b4323533e771",
+          "recordedObserved": "bb102f863c8f65a29d11a707189df25ec5c3b4a1c7a5098f0907b4323533e771",
+          "current": "bb102f863c8f65a29d11a707189df25ec5c3b4a1c7a5098f0907b4323533e771",
+          "match": true
+        },
+        {
+          "path": "work/audit-remediation/media-memory-lab-1/fixture.html",
+          "expected": "c1bd0ae39da3cd3d64ed17ee868b44c124ede301414837ae086ea194a9959397",
+          "recordedObserved": "c1bd0ae39da3cd3d64ed17ee868b44c124ede301414837ae086ea194a9959397",
+          "current": "c1bd0ae39da3cd3d64ed17ee868b44c124ede301414837ae086ea194a9959397",
+          "match": true
+        },
+        {
+          "path": "work/audit-remediation/media-memory-lab-1/fixture.mjs",
+          "expected": "87d308023b98788ea0c099341a53e1152255dcb528d097ab4b5cc33469e42959",
+          "recordedObserved": "87d308023b98788ea0c099341a53e1152255dcb528d097ab4b5cc33469e42959",
+          "current": "87d308023b98788ea0c099341a53e1152255dcb528d097ab4b5cc33469e42959",
+          "match": true
+        },
+        {
+          "path": "work/audit-remediation/media-memory-lab-1/common.mjs",
+          "expected": "b17346e71c9676ffdde723f29325589ac983b2c83d94dc061133bdc77f1857d2",
+          "recordedObserved": "b17346e71c9676ffdde723f29325589ac983b2c83d94dc061133bdc77f1857d2",
+          "current": "b17346e71c9676ffdde723f29325589ac983b2c83d94dc061133bdc77f1857d2",
+          "match": true
+        },
+        {
+          "path": "work/audit-remediation/media-memory-lab-1/prepare.mjs",
+          "expected": "8fd88eca5ff8c09f663022c80f773ed9113316c7fb91816efcec99b1e17b088e",
+          "recordedObserved": "8fd88eca5ff8c09f663022c80f773ed9113316c7fb91816efcec99b1e17b088e",
+          "current": "8fd88eca5ff8c09f663022c80f773ed9113316c7fb91816efcec99b1e17b088e",
+          "match": true
+        },
+        {
+          "path": "work/audit-remediation/media-memory-lab-1/run.mjs",
+          "expected": "9926b490cd7ea694cc8b924bf8829829f131b1337fbf13f3c657b5c8de8fe45e",
+          "recordedObserved": "9926b490cd7ea694cc8b924bf8829829f131b1337fbf13f3c657b5c8de8fe45e",
+          "current": "9926b490cd7ea694cc8b924bf8829829f131b1337fbf13f3c657b5c8de8fe45e",
+          "match": true
+        },
+        {
+          "path": "work/audit-remediation/media-memory-lab-1/report.mjs",
+          "expected": "66b2dd24ba138edd2489179cbb91716aaecd7c1504791349cc3a26bcc0089283",
+          "recordedObserved": "66b2dd24ba138edd2489179cbb91716aaecd7c1504791349cc3a26bcc0089283",
+          "current": "66b2dd24ba138edd2489179cbb91716aaecd7c1504791349cc3a26bcc0089283",
+          "match": true
+        },
+        {
+          "path": "work/audit-remediation/media-memory-lab-1/offline-check.mjs",
+          "expected": "24958e09a2c305342280a968822cd93edbe34ddd8f0f01cc87adb44c442191c1",
+          "recordedObserved": "24958e09a2c305342280a968822cd93edbe34ddd8f0f01cc87adb44c442191c1",
+          "current": "24958e09a2c305342280a968822cd93edbe34ddd8f0f01cc87adb44c442191c1",
+          "match": true
+        },
+        {
+          "path": "work/audit-remediation/runtimes/node22/node.exe",
+          "expected": "dccc52de28d8df2ee22d2062424f8c563070d95d8ad70c54c4bf01d590dec14f",
+          "recordedObserved": "dccc52de28d8df2ee22d2062424f8c563070d95d8ad70c54c4bf01d590dec14f",
+          "current": "dccc52de28d8df2ee22d2062424f8c563070d95d8ad70c54c4bf01d590dec14f",
+          "match": true
+        },
+        {
+          "path": "<external-runtime:chrome>/chrome.exe",
+          "expected": "8dba1817c94e66b21f1d14152280a05497ee4f8d3a92b34f500da68c57d5aba0",
+          "recordedObserved": "8dba1817c94e66b21f1d14152280a05497ee4f8d3a92b34f500da68c57d5aba0",
+          "current": "8dba1817c94e66b21f1d14152280a05497ee4f8d3a92b34f500da68c57d5aba0",
+          "match": true
+        },
+        {
+          "path": "<external-runtime:user-home>/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules/playwright/package.json",
+          "expected": "ca170ec143a88ed3043ac953eb3b2377b2b97304104f4e1e23316684ce2c35af",
+          "recordedObserved": "ca170ec143a88ed3043ac953eb3b2377b2b97304104f4e1e23316684ce2c35af",
+          "current": "ca170ec143a88ed3043ac953eb3b2377b2b97304104f4e1e23316684ce2c35af",
+          "match": true
+        },
+        {
+          "path": "<external-runtime:user-home>/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules/playwright-core/types/protocol.d.ts",
+          "expected": "b836eed98b79fabb54f1df73252a0ce178b8df4a89794251ade2fa0c5e52b678",
+          "recordedObserved": "b836eed98b79fabb54f1df73252a0ce178b8df4a89794251ade2fa0c5e52b678",
+          "current": "b836eed98b79fabb54f1df73252a0ce178b8df4a89794251ade2fa0c5e52b678",
+          "match": true
+        }
+      ]
+    },
+    {
+      "path": "identity-after-close.json",
+      "sha256": "e4aba9363662ba74b5cdcff937ba6e7ec53095d2e93f86edb2f395d9d0a07c4f",
+      "row_count": 22,
+      "all_recorded_expected_current_match": true,
+      "rows": [
+        {
+          "path": "work/github-push/10k-websites/assets/runtime/scroll-video.mjs",
+          "expected": "eaf407bc8eb6ed0639ac23d6acf1a72926fc8b5e94b19160432017d12da7ae7d",
+          "recordedObserved": "eaf407bc8eb6ed0639ac23d6acf1a72926fc8b5e94b19160432017d12da7ae7d",
+          "current": "eaf407bc8eb6ed0639ac23d6acf1a72926fc8b5e94b19160432017d12da7ae7d",
+          "match": true
+        },
+        {
+          "path": "work/github-push/10k-websites/references/runtime-api.md",
+          "expected": "abb76c9b0a39b7d0707102bbe9e921a2eed85a2dc724a229f71ee4812104265d",
+          "recordedObserved": "abb76c9b0a39b7d0707102bbe9e921a2eed85a2dc724a229f71ee4812104265d",
+          "current": "abb76c9b0a39b7d0707102bbe9e921a2eed85a2dc724a229f71ee4812104265d",
+          "match": true
+        },
+        {
+          "path": "work/github-push/10k-websites/references/motion.md",
+          "expected": "850d4b9a2190bb36e1f17f26590eee29ed58a6abc9e8e4d1eab7d92b4352d9cd",
+          "recordedObserved": "850d4b9a2190bb36e1f17f26590eee29ed58a6abc9e8e4d1eab7d92b4352d9cd",
+          "current": "850d4b9a2190bb36e1f17f26590eee29ed58a6abc9e8e4d1eab7d92b4352d9cd",
+          "match": true
+        },
+        {
+          "path": "work/github-push/10k-websites/examples/showcases/cinematic/rotor.mp4",
+          "expected": "6f52513f7c78fe8c68967ccdbd8a96ed1cb18d0d0ebe501731323df3bf7d3f9c",
+          "recordedObserved": "6f52513f7c78fe8c68967ccdbd8a96ed1cb18d0d0ebe501731323df3bf7d3f9c",
+          "current": "6f52513f7c78fe8c68967ccdbd8a96ed1cb18d0d0ebe501731323df3bf7d3f9c",
+          "match": true
+        },
+        {
+          "path": "work/github-push/10k-websites/examples/showcases/cinematic/rotor.svg",
+          "expected": "52ce453683a92a28e06f62e4012642476e8b075331f9bdd3369c0edc1457efbe",
+          "recordedObserved": "52ce453683a92a28e06f62e4012642476e8b075331f9bdd3369c0edc1457efbe",
+          "current": "52ce453683a92a28e06f62e4012642476e8b075331f9bdd3369c0edc1457efbe",
+          "match": true
+        },
+        {
+          "path": "work/audit-remediation/existing-media-1/delivery.mp4",
+          "expected": "d83e6098dec261fdd0e10aab4e435cc2c23231d54bfa1998c2f184c689a35671",
+          "recordedObserved": "d83e6098dec261fdd0e10aab4e435cc2c23231d54bfa1998c2f184c689a35671",
+          "current": "d83e6098dec261fdd0e10aab4e435cc2c23231d54bfa1998c2f184c689a35671",
+          "match": true
+        },
+        {
+          "path": "work/audit-remediation/existing-media-1/operation.json",
+          "expected": "53ca24624f4fc3e3c29eeb6999cfc52527e05f36a78e84603d37e2095e0a4b0d",
+          "recordedObserved": "53ca24624f4fc3e3c29eeb6999cfc52527e05f36a78e84603d37e2095e0a4b0d",
+          "current": "53ca24624f4fc3e3c29eeb6999cfc52527e05f36a78e84603d37e2095e0a4b0d",
+          "match": true
+        },
+        {
+          "path": "work/audit-remediation/existing-media-1/assets.json",
+          "expected": "d65f685872aece0233f741d70c2c0747e1db831cd7d05efe95c3311d429f005b",
+          "recordedObserved": "d65f685872aece0233f741d70c2c0747e1db831cd7d05efe95c3311d429f005b",
+          "current": "d65f685872aece0233f741d70c2c0747e1db831cd7d05efe95c3311d429f005b",
+          "match": true
+        },
+        {
+          "path": "work/audit-remediation/media-memory-lab-1/budget.json",
+          "expected": "b3b205dac651934610163f56721b3b9ca2a15092018d87d30eff68a324107b32",
+          "recordedObserved": "b3b205dac651934610163f56721b3b9ca2a15092018d87d30eff68a324107b32",
+          "current": "b3b205dac651934610163f56721b3b9ca2a15092018d87d30eff68a324107b32",
+          "match": true
+        },
+        {
+          "path": "work/audit-remediation/media-memory-lab-1/METHOD.md",
+          "expected": "dd34c5be8b21fa81841e65839c4e14de9adb53740a5767dfaed0230cd854d240",
+          "recordedObserved": "dd34c5be8b21fa81841e65839c4e14de9adb53740a5767dfaed0230cd854d240",
+          "current": "dd34c5be8b21fa81841e65839c4e14de9adb53740a5767dfaed0230cd854d240",
+          "match": true
+        },
+        {
+          "path": "work/audit-remediation/media-memory-lab-1/collector.ps1",
+          "expected": "bb102f863c8f65a29d11a707189df25ec5c3b4a1c7a5098f0907b4323533e771",
+          "recordedObserved": "bb102f863c8f65a29d11a707189df25ec5c3b4a1c7a5098f0907b4323533e771",
+          "current": "bb102f863c8f65a29d11a707189df25ec5c3b4a1c7a5098f0907b4323533e771",
+          "match": true
+        },
+        {
+          "path": "work/audit-remediation/media-memory-lab-1/fixture.html",
+          "expected": "c1bd0ae39da3cd3d64ed17ee868b44c124ede301414837ae086ea194a9959397",
+          "recordedObserved": "c1bd0ae39da3cd3d64ed17ee868b44c124ede301414837ae086ea194a9959397",
+          "current": "c1bd0ae39da3cd3d64ed17ee868b44c124ede301414837ae086ea194a9959397",
+          "match": true
+        },
+        {
+          "path": "work/audit-remediation/media-memory-lab-1/fixture.mjs",
+          "expected": "87d308023b98788ea0c099341a53e1152255dcb528d097ab4b5cc33469e42959",
+          "recordedObserved": "87d308023b98788ea0c099341a53e1152255dcb528d097ab4b5cc33469e42959",
+          "current": "87d308023b98788ea0c099341a53e1152255dcb528d097ab4b5cc33469e42959",
+          "match": true
+        },
+        {
+          "path": "work/audit-remediation/media-memory-lab-1/common.mjs",
+          "expected": "b17346e71c9676ffdde723f29325589ac983b2c83d94dc061133bdc77f1857d2",
+          "recordedObserved": "b17346e71c9676ffdde723f29325589ac983b2c83d94dc061133bdc77f1857d2",
+          "current": "b17346e71c9676ffdde723f29325589ac983b2c83d94dc061133bdc77f1857d2",
+          "match": true
+        },
+        {
+          "path": "work/audit-remediation/media-memory-lab-1/prepare.mjs",
+          "expected": "8fd88eca5ff8c09f663022c80f773ed9113316c7fb91816efcec99b1e17b088e",
+          "recordedObserved": "8fd88eca5ff8c09f663022c80f773ed9113316c7fb91816efcec99b1e17b088e",
+          "current": "8fd88eca5ff8c09f663022c80f773ed9113316c7fb91816efcec99b1e17b088e",
+          "match": true
+        },
+        {
+          "path": "work/audit-remediation/media-memory-lab-1/run.mjs",
+          "expected": "9926b490cd7ea694cc8b924bf8829829f131b1337fbf13f3c657b5c8de8fe45e",
+          "recordedObserved": "9926b490cd7ea694cc8b924bf8829829f131b1337fbf13f3c657b5c8de8fe45e",
+          "current": "9926b490cd7ea694cc8b924bf8829829f131b1337fbf13f3c657b5c8de8fe45e",
+          "match": true
+        },
+        {
+          "path": "work/audit-remediation/media-memory-lab-1/report.mjs",
+          "expected": "66b2dd24ba138edd2489179cbb91716aaecd7c1504791349cc3a26bcc0089283",
+          "recordedObserved": "66b2dd24ba138edd2489179cbb91716aaecd7c1504791349cc3a26bcc0089283",
+          "current": "66b2dd24ba138edd2489179cbb91716aaecd7c1504791349cc3a26bcc0089283",
+          "match": true
+        },
+        {
+          "path": "work/audit-remediation/media-memory-lab-1/offline-check.mjs",
+          "expected": "24958e09a2c305342280a968822cd93edbe34ddd8f0f01cc87adb44c442191c1",
+          "recordedObserved": "24958e09a2c305342280a968822cd93edbe34ddd8f0f01cc87adb44c442191c1",
+          "current": "24958e09a2c305342280a968822cd93edbe34ddd8f0f01cc87adb44c442191c1",
+          "match": true
+        },
+        {
+          "path": "work/audit-remediation/runtimes/node22/node.exe",
+          "expected": "dccc52de28d8df2ee22d2062424f8c563070d95d8ad70c54c4bf01d590dec14f",
+          "recordedObserved": "dccc52de28d8df2ee22d2062424f8c563070d95d8ad70c54c4bf01d590dec14f",
+          "current": "dccc52de28d8df2ee22d2062424f8c563070d95d8ad70c54c4bf01d590dec14f",
+          "match": true
+        },
+        {
+          "path": "<external-runtime:chrome>/chrome.exe",
+          "expected": "8dba1817c94e66b21f1d14152280a05497ee4f8d3a92b34f500da68c57d5aba0",
+          "recordedObserved": "8dba1817c94e66b21f1d14152280a05497ee4f8d3a92b34f500da68c57d5aba0",
+          "current": "8dba1817c94e66b21f1d14152280a05497ee4f8d3a92b34f500da68c57d5aba0",
+          "match": true
+        },
+        {
+          "path": "<external-runtime:user-home>/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules/playwright/package.json",
+          "expected": "ca170ec143a88ed3043ac953eb3b2377b2b97304104f4e1e23316684ce2c35af",
+          "recordedObserved": "ca170ec143a88ed3043ac953eb3b2377b2b97304104f4e1e23316684ce2c35af",
+          "current": "ca170ec143a88ed3043ac953eb3b2377b2b97304104f4e1e23316684ce2c35af",
+          "match": true
+        },
+        {
+          "path": "<external-runtime:user-home>/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules/playwright-core/types/protocol.d.ts",
+          "expected": "b836eed98b79fabb54f1df73252a0ce178b8df4a89794251ade2fa0c5e52b678",
+          "recordedObserved": "b836eed98b79fabb54f1df73252a0ce178b8df4a89794251ade2fa0c5e52b678",
+          "current": "b836eed98b79fabb54f1df73252a0ce178b8df4a89794251ade2fa0c5e52b678",
+          "match": true
+        }
+      ]
+    }
+  ],
+  "mock_probe": {
+    "status": "PASS",
+    "kind": "MOCK_OPTIONAL_METADATA_AND_CLEANUP_CONTROL_FLOW_ONLY_NOT_BROWSER_OR_MEMORY",
+    "checks": [
+      "Optional metadata failure is recorded UNAVAILABLE after mandatory persistence and does not throw",
+      "Cleanup attempts all three post-close observations even if an individual sample throws",
+      "Required Browser.getVersion failure remains fatal rather than becoming an optional success"
+    ],
+    "mock_only": true,
+    "actual_browser_or_memory_result": null
+  },
+  "attempt2_exists_at_check": false,
+  "preserved_main_review_files_before": [
+    {
+      "path": "coverage.json",
+      "sha256": "926235c5673013798d7efdc73d9dbe3f4da5cc2dcbc353ff036954fbc760ed88"
+    },
+    {
+      "path": "review.md",
+      "sha256": "15f85bd9c1d66c81c61f7c098d52cc3420a050d176e4b5516202582dcb4f7299"
+    },
+    {
+      "path": "receipt.json",
+      "sha256": "cd283a9eeff8a87812b4de71979f044b909fceb81db62958d90175c1a740c914"
+    },
+    {
+      "path": "progress.json",
+      "sha256": "826a84a129ebbcf7fc42598b4ae8a09c500062c04a9a8cfd9e97a01ca98cdb87"
+    },
+    {
+      "path": "memory-prospective-review.md",
+      "sha256": "9e88175aecd4b857b6ff4eec56e428c9f908ae0c3c0e2719136bfdd2961fc0cb"
+    },
+    {
+      "path": "memory-prospective-receipt.json",
+      "sha256": "f6a221061bf1f5398d555eafaefa95dae3a25e97aeebf9a4587ba1a63a7661df"
+    }
+  ],
+  "evidence_hashes": [
+    {
+      "path": "preparation.json",
+      "sha256": "d2e79efd5eda4c7404f6cf7d1975ec51be1497c63af61c2733fb60e04cddac84",
+      "bytes": 8603
+    },
+    {
+      "path": "preparation-v2.json",
+      "sha256": "9037af4d44d013a893c099475f6976a6b572527c7620cfec459d4fa06793918f",
+      "bytes": 11312
+    },
+    {
+      "path": "budget.json",
+      "sha256": "b3b205dac651934610163f56721b3b9ca2a15092018d87d30eff68a324107b32",
+      "bytes": 1354
+    },
+    {
+      "path": "METHOD-v2-ADDENDUM.md",
+      "sha256": "b281dbe321021fc8cd3e739ecf52fafc62bd1641a038fa89f7ba0bc4162a9f08",
+      "bytes": 3556
+    },
+    {
+      "path": "metadata-control-v2.mjs",
+      "sha256": "3861ac129354e1f9e4b64718a5b86c8dcdfa29be0f0a970413267ae8206bfb88",
+      "bytes": 984
+    },
+    {
+      "path": "offline-control-v2.mjs",
+      "sha256": "fa21c6f3ad51a0918120351984d4ea290cda5f4649768087fbff9902a069915c",
+      "bytes": 3391
+    },
+    {
+      "path": "offline-control-v2.json",
+      "sha256": "f0feb78c3565db38731de158381cb0c52f39f94ddbc733f40613a863e5a6f68a",
+      "bytes": 1004
+    },
+    {
+      "path": "prepare-v2.mjs",
+      "sha256": "7dc798ab9de9d690d7ff01b221c74a97c0a3a3a064b2a18de375a77a0e8fdf95",
+      "bytes": 4031
+    },
+    {
+      "path": "sidecar-identities-v2.mjs",
+      "sha256": "a8637d892f1631b775bd8c0d177001973bd9e70726b91b04a65f54a9a267c121",
+      "bytes": 2520
+    },
+    {
+      "path": "run.mjs",
+      "sha256": "9926b490cd7ea694cc8b924bf8829829f131b1337fbf13f3c657b5c8de8fe45e",
+      "bytes": 11648
+    },
+    {
+      "path": "run-v2.mjs",
+      "sha256": "8b687e4261307d1e25d58b6e98f4ed9d64d1bf1a4704c9b3c02c3c6d96b4b6fd",
+      "bytes": 12665
+    },
+    {
+      "path": "report.mjs",
+      "sha256": "66b2dd24ba138edd2489179cbb91716aaecd7c1504791349cc3a26bcc0089283",
+      "bytes": 5715
+    },
+    {
+      "path": "attempt-1/report.json",
+      "sha256": "ca66c9252cdc9ff7cc5e79a052efaa977d0e7a2f419c5f3e5b1a974a272ce41e",
+      "bytes": 4445
+    },
+    {
+      "path": "attempt-1/actions.jsonl",
+      "sha256": "0cdec613eda802c4561e6e11c662fa995487593c24fc9782d551b5dca93a7d7e",
+      "bytes": 772
+    },
+    {
+      "path": "attempt-1/source-before.json",
+      "sha256": "f53f648c90b900182f93a56b38a8e8a339120a5d7c7f5ad28a7e33f6e1dd4b29",
+      "bytes": 2067
+    },
+    {
+      "path": "attempt-1/source-after.json",
+      "sha256": "f53f648c90b900182f93a56b38a8e8a339120a5d7c7f5ad28a7e33f6e1dd4b29",
+      "bytes": 2067
+    },
+    {
+      "path": "attempt-1-cleanup-status.json",
+      "sha256": "a66353e068c3f516490358b43b921ab5b69d4fd59688a87f01cf372f3d5ec817",
+      "bytes": 807
+    },
+    {
+      "path": "provenance-attempt-1/original-inputs.json",
+      "sha256": "5df4c68e8c7190e1e46e93542b771b77ae4775ce654ec4b6369a958ffb782ca5",
+      "bytes": 10745
+    }
+  ],
+  "new_browser_server_collector_or_mock_run_by_reviewer": false,
+  "independent_memory_key_available": false,
+  "review_document_sha256": "2d46da2c44e610cdc493a9945ae3ce345189f3623af9aab0e2aef471989058dd",
+  "preserved_main_review_files_unchanged": true,
+  "completed_at_utc": "2026-11-12T14:54:27.659814+00:00"
+}

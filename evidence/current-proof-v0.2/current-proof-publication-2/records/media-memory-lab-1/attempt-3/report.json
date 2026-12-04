@@ -1,0 +1,289 @@
+{
+  "schemaVersion": 1,
+  "status": "INCONCLUSIVE",
+  "scope": "One isolated Windows desktop Chrome process tree; unchanged createScrollVideo and owned rotor film plus existing owned delivery derivative",
+  "measuredAtUtc": "2026-11-12T15:33:00.613Z",
+  "finishedAtUtc": "2026-11-12T15:33:46.045Z",
+  "requirement": "Original audit 36 desktop browser-process memory subcriterion only; independent phase acceptance pending",
+  "preparationAtUtc": "2026-11-12T15:25:26.543Z",
+  "environment": {
+    "platform": "win32",
+    "arch": "x64",
+    "nodeVersion": "v22.23.4",
+    "nodeExecutable": "work/audit-remediation/runtimes/node22/node.exe",
+    "nodeSha256": "dccc52de28d8df2ee22d2062424f8c563070d95d8ad70c54c4bf01d590dec14f",
+    "chromeExecutable": "<external-runtime:chrome>/chrome.exe",
+    "chromeVersion": "157.0.8103.50",
+    "chromeSha256": "8dba1817c94e66b21f1d14152280a05497ee4f8d3a92b34f500da68c57d5aba0",
+    "playwrightVersion": "1.62.1",
+    "playwrightPackage": {
+      "path": "<external-runtime:user-home>/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules/playwright/package.json",
+      "sha256": "ca170ec143a88ed3043ac953eb3b2377b2b97304104f4e1e23316684ce2c35af"
+    },
+    "protocolTypes": {
+      "path": "<external-runtime:user-home>/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules/playwright-core/types/protocol.d.ts",
+      "sha256": "b836eed98b79fabb54f1df73252a0ce178b8df4a89794251ade2fa0c5e52b678"
+    },
+    "powershell": "C:/Windows/System32/WindowsPowerShell/v1.0/powershell.exe",
+    "rootPid": 23092,
+    "launchRequestedAtUtc": "2026-11-12T15:32:59.664Z",
+    "metadataCaptureStartedAtUtc": "2026-11-12T15:33:07.423Z",
+    "headless": true,
+    "viewport": {
+      "width": 1280,
+      "height": 960
+    },
+    "deviceScaleFactor": 1,
+    "actualBrowserVersion": {
+      "protocolVersion": "1.3",
+      "product": "Chrome/157.0.8103.50",
+      "revision": "@049750111b1e5c11565c792b2aeed5541f332bad",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36",
+      "jsVersion": "15.7.112.23"
+    },
+    "actualCommandLine": null,
+    "browserCommandLineDiagnostic": {
+      "status": "UNAVAILABLE",
+      "observedAtUtc": "2026-11-12T15:33:07.458Z",
+      "error": "Error: cdpSession.send: Protocol error (Browser.getBrowserCommandLine): Command line not returned because --enable-automation not set."
+    }
+  },
+  "counts": {
+    "baseline": 5,
+    "loaded": 5,
+    "forward": 4,
+    "reverse-jumps": 4,
+    "source-swap": 5,
+    "disposed": 5,
+    "context-closed": 5,
+    "browser-closed": 3
+  },
+  "totalSamples": 39,
+  "baselinePrivateMedianBytes": 82653184,
+  "observedPrivatePeakBytes": 302145536,
+  "observedPrivatePeakSampleIndex": 11,
+  "observedPrivateDeltaBytes": 219492352,
+  "lastContextClosedPrivateBytes": 176381952,
+  "postBrowserCloseSamples": 3,
+  "postBrowserCloseSurviving": [],
+  "identityCount": 8,
+  "sourceUnchanged": true,
+  "actualPresentedFrameCounts": {
+    "rotor": 9,
+    "delivery": 2
+  },
+  "observedFrameSources": [
+    "presented-frame"
+  ],
+  "actualIntrinsicGeometry": {
+    "rotor": {
+      "width": 960,
+      "height": 720
+    },
+    "delivery": {
+      "width": 640,
+      "height": 480
+    }
+  },
+  "cadence": {
+    "requestedMs": 1000,
+    "intervalCount": 38,
+    "minMs": 999.2326999999968,
+    "medianMs": 1010.7878500000006,
+    "maxMs": 6856.0103,
+    "gapsAboveWarning": [
+      {
+        "afterSample": 0,
+        "gapMs": 6856.0103
+      }
+    ]
+  },
+  "accountingVersion": "v3-evidenced-terminal-departure-only",
+  "terminalDepartures": [
+    {
+      "sampleIndex": 10,
+      "phase": "loaded",
+      "pid": 16816,
+      "cimIdentity": "16816@2026-11-12T15:33:16.5253490Z",
+      "status": "missing",
+      "lookupStage": "get-process-by-id",
+      "exceptionType": "System.ArgumentException",
+      "exceptionBaseType": "System.ArgumentException",
+      "readFinishedAtUtc": "2026-11-12T15:33:16.9886317Z",
+      "confirmation": {
+        "startedAtUtc": "2026-11-12T15:33:16.9977737Z",
+        "finishedAtUtc": "2026-11-12T15:33:17.0163857Z",
+        "lookupStage": "get-process-by-id",
+        "status": "missing-at-lookup",
+        "startUtc": null,
+        "exitObserved": false,
+        "exceptionType": "System.ArgumentException",
+        "exceptionBaseType": "System.ArgumentException",
+        "exceptionChain": [
+          "System.ArgumentException"
+        ]
+      },
+      "counterValue": "NOT_OBSERVED_NOT_ZERO",
+      "limitation": "A terminal lifecycle transition was observed; its transient allocation peak was not measured."
+    }
+  ],
+  "secondaryMetricNote": "Working set sums in raw samples may double-count shared resident pages and are not the primary budget metric.",
+  "fixedBudget": {
+    "schemaVersion": 1,
+    "declaredBeforeMeasurement": true,
+    "scope": "One isolated Windows desktop Chrome process tree; unchanged createScrollVideo and owned rotor film plus existing owned delivery derivative",
+    "requestedCadenceMs": 1000,
+    "minimumSamples": {
+      "baseline": 5,
+      "loaded": 5,
+      "forward": 4,
+      "reverse-jumps": 4,
+      "source-swap": 5,
+      "disposed": 5,
+      "context-closed": 5,
+      "browser-closed": 3
+    },
+    "primaryMetric": "sum of PrivateMemorySize64 across current accounted owned identities",
+    "observedPrivatePeakLimitBytes": 805306368,
+    "observedPrivateDeltaFromBaselineMedianLimitBytes": 268435456,
+    "lastContextClosedRetainedPrivateAboveBaselineLimitBytes": 134217728,
+    "browserClosedRequiresNoObservedOwnedIdentityAlive": true,
+    "inaccessibleOrUnaccountedCurrentOwnedProcess": "INCONCLUSIVE",
+    "samplingGapWarningAboveMs": 2500,
+    "limits": [
+      "Sampled observed maximum is not a continuous peak; processes born and exited between enumerations may be missed.",
+      "WorkingSet64 sums may double-count shared resident pages and are secondary only.",
+      "Private bytes are neither per-decoder attribution nor GPU VRAM. No GPU VRAM claim.",
+      "Memory-run frame observations are state evidence, not latency measurements.",
+      "One Windows desktop Chrome environment does not establish physical-device, Safari, field or full performance acceptance."
+    ]
+  },
+  "failures": [],
+  "issues": [
+    "1 samples have inaccessible/unknown current ownership or CDP/enumeration failure"
+  ],
+  "pageErrors": [],
+  "blockedRequests": [],
+  "phaseActions": [
+    {
+      "atUtc": "2026-11-12T15:33:07.470Z",
+      "monotonicMs": 9498.5903,
+      "name": "phase-start",
+      "phase": "baseline",
+      "requiredSamples": 5
+    },
+    {
+      "atUtc": "2026-11-12T15:33:12.824Z",
+      "monotonicMs": 14853.1654,
+      "name": "phase-complete",
+      "phase": "baseline",
+      "actualSamples": 5
+    },
+    {
+      "atUtc": "2026-11-12T15:33:13.672Z",
+      "monotonicMs": 15700.4447,
+      "name": "phase-start",
+      "phase": "loaded",
+      "requiredSamples": 5
+    },
+    {
+      "atUtc": "2026-11-12T15:33:18.892Z",
+      "monotonicMs": 20920.2785,
+      "name": "phase-complete",
+      "phase": "loaded",
+      "actualSamples": 5
+    },
+    {
+      "atUtc": "2026-11-12T15:33:18.892Z",
+      "monotonicMs": 20920.9205,
+      "name": "phase-start",
+      "phase": "forward",
+      "requiredSamples": 4
+    },
+    {
+      "atUtc": "2026-11-12T15:33:22.884Z",
+      "monotonicMs": 24912.9098,
+      "name": "phase-complete",
+      "phase": "forward",
+      "actualSamples": 4
+    },
+    {
+      "atUtc": "2026-11-12T15:33:22.885Z",
+      "monotonicMs": 24913.676,
+      "name": "phase-start",
+      "phase": "reverse-jumps",
+      "requiredSamples": 4
+    },
+    {
+      "atUtc": "2026-11-12T15:33:26.970Z",
+      "monotonicMs": 28998.9525,
+      "name": "phase-complete",
+      "phase": "reverse-jumps",
+      "actualSamples": 4
+    },
+    {
+      "atUtc": "2026-11-12T15:33:27.045Z",
+      "monotonicMs": 29073.4107,
+      "name": "phase-start",
+      "phase": "source-swap",
+      "requiredSamples": 5
+    },
+    {
+      "atUtc": "2026-11-12T15:33:31.967Z",
+      "monotonicMs": 33995.5204,
+      "name": "phase-complete",
+      "phase": "source-swap",
+      "actualSamples": 5
+    },
+    {
+      "atUtc": "2026-11-12T15:33:31.995Z",
+      "monotonicMs": 34023.8321,
+      "name": "phase-start",
+      "phase": "disposed",
+      "requiredSamples": 5
+    },
+    {
+      "atUtc": "2026-11-12T15:33:37.014Z",
+      "monotonicMs": 39042.9459,
+      "name": "phase-complete",
+      "phase": "disposed",
+      "actualSamples": 5
+    },
+    {
+      "atUtc": "2026-11-12T15:33:37.047Z",
+      "monotonicMs": 39076.0766,
+      "name": "phase-start",
+      "phase": "context-closed",
+      "requiredSamples": 5
+    },
+    {
+      "atUtc": "2026-11-12T15:33:42.068Z",
+      "monotonicMs": 44096.9365,
+      "name": "phase-complete",
+      "phase": "context-closed",
+      "actualSamples": 5
+    },
+    {
+      "atUtc": "2026-11-12T15:33:42.991Z",
+      "monotonicMs": 45020.0785,
+      "name": "phase-start",
+      "phase": "browser-closed",
+      "requiredSamples": 3
+    },
+    {
+      "atUtc": "2026-11-12T15:33:45.281Z",
+      "monotonicMs": 47310.1541,
+      "name": "phase-complete",
+      "phase": "browser-closed",
+      "actualSamples": 3
+    }
+  ],
+  "limitations": [
+    "Sampled observed maximum is not a continuous peak; processes born and exited between enumerations may be missed.",
+    "WorkingSet64 sums may double-count shared resident pages and are secondary only.",
+    "Private bytes are neither per-decoder attribution nor GPU VRAM. No GPU VRAM claim.",
+    "Memory-run frame observations are state evidence, not latency measurements.",
+    "One Windows desktop Chrome environment does not establish physical-device, Safari, field or full performance acceptance."
+  ],
+  "phaseClosure": "PENDING_INDEPENDENT_REVIEW_NOT_SELF_CLOSED"
+}

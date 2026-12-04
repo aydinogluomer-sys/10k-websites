@@ -1,0 +1,105 @@
+{
+  "evidence_class": "independent-adversarial-runtime-probes",
+  "created_at": "2026-11-11T16:16:28.527Z",
+  "node": "v22.23.4",
+  "input_sha256": {
+    "assets/runtime/scroll-video.mjs": "eaf407bc8eb6ed0639ac23d6acf1a72926fc8b5e94b19160432017d12da7ae7d",
+    "assets/runtime/media-provider.mjs": "21c2fcfe77b3b4f47604f69ecbb8f63d7c62941c84cb0873b7ac460c85c28226"
+  },
+  "status": "PASS",
+  "results": [
+    {
+      "id": "finite-timeline-opposing-extremes",
+      "status": "PASS",
+      "evidence": {
+        "rejected": false,
+        "value": 0
+      }
+    },
+    {
+      "id": "finite-timeline-extreme-time-range",
+      "status": "PASS",
+      "evidence": {
+        "rejected": false,
+        "value": 50
+      }
+    },
+    {
+      "id": "finite-timeline-same-direction-extremes",
+      "status": "PASS",
+      "evidence": [
+        {
+          "key": "positive-constant",
+          "samples": 10001,
+          "nonfinite": 0,
+          "maxRelativeError": 1.1102230246251568e-16
+        },
+        {
+          "key": "negative-constant",
+          "samples": 10001,
+          "nonfinite": 0,
+          "maxRelativeError": 1.1102230246251568e-16
+        },
+        {
+          "key": "same-positive",
+          "samples": 10001,
+          "nonfinite": 0,
+          "maxRelativeError": 0
+        },
+        {
+          "key": "same-negative",
+          "samples": 10001,
+          "nonfinite": 0,
+          "maxRelativeError": 0
+        }
+      ]
+    },
+    {
+      "id": "provider-does-not-validate-infinite-width",
+      "status": "PASS",
+      "evidence": {
+        "rejected": true
+      }
+    },
+    {
+      "id": "provider-rejects-manual-nonfinite-and-string-dimensions",
+      "status": "PASS",
+      "evidence": {
+        "observations": [
+          false,
+          false,
+          false,
+          false
+        ]
+      }
+    },
+    {
+      "id": "ledger-quote-overrun-stops-further-reservation",
+      "status": "PASS",
+      "evidence": {
+        "blocked": true,
+        "snapshot": {
+          "approved": 100,
+          "committed": 1,
+          "actual": 10,
+          "refunded": 5,
+          "remaining": 94,
+          "overBudget": false,
+          "reservationOverruns": [],
+          "scope": "offline independent test",
+          "unit": "credits"
+        }
+      }
+    },
+    {
+      "id": "provider-rejects-nonfinite-camera-metadata",
+      "status": "PASS",
+      "evidence": {
+        "rejected": true
+      }
+    }
+  ],
+  "limitations": [
+    "Optional local runtime only; no live provider generation, real costs, device decode, artistic quality or award readiness tested."
+  ]
+}

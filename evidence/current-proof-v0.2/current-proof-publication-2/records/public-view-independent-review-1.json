@@ -1,0 +1,83 @@
+{
+  "status": "VERIFIED_WITHIN_DERIVED_PUBLIC_VIEW_SCOPE",
+  "reviewer": "Parent, not transform writer",
+  "original_comparison_basis": "Exact staged before-view blobs, independently byte-bound before transformation",
+  "views": [
+    {
+      "path": "evidence/benchmark-v0.1.1/analysis/comparison.json",
+      "original_index_sha256": "970e441acd8bf1e61d3d722d7711d672c0b50f6ca705fd1c4f6087567cbef5ab",
+      "derived_sha256": "8488afdf7d828b7de70514fd243f5facbb92b42800d0613c495c9aa0a185e8bc",
+      "path_only_changes": 18,
+      "other_facts_identical": true,
+      "view_metadata_keys": [
+        "kind",
+        "original_project_path",
+        "original_sha256",
+        "original_bytes",
+        "transformation",
+        "path_reference_basis",
+        "historical_facts"
+      ]
+    },
+    {
+      "path": "evidence/release-v0.1.1/completion.json",
+      "original_index_sha256": "4b4843464c4e5de0defe6aee0a0911814c8218fb33c97c69d22477dd6eb8374e",
+      "derived_sha256": "cbf52f94fe887c607900f4f35e240261b5e46e91752c7fe4b3cec60cad8c0f53",
+      "path_only_changes": 6,
+      "other_facts_identical": true,
+      "view_metadata_keys": [
+        "kind",
+        "original_project_path",
+        "original_sha256",
+        "original_bytes",
+        "transformation",
+        "path_reference_basis",
+        "historical_facts"
+      ]
+    },
+    {
+      "path": "evidence/release-v0.1.1/post-copy-check.json",
+      "original_index_sha256": "09376ddca945dbc70dc5ebb9b483d0a77fd7a8c42336c59c40909aa8ddc24e67",
+      "derived_sha256": "9052254199f6b984b8195af5734744fa1753f4df074dd5363d647233d3dcd62a",
+      "path_only_changes": 6,
+      "other_facts_identical": true,
+      "view_metadata_keys": [
+        "kind",
+        "original_project_path",
+        "original_sha256",
+        "original_bytes",
+        "transformation",
+        "path_reference_basis",
+        "historical_facts"
+      ]
+    }
+  ],
+  "archive": {
+    "status": "PASS",
+    "scope": "ARCHIVE_BYTE_INTEGRITY",
+    "manifests": [
+      {
+        "manifest": "evidence/benchmark-v0.1.1/final-manifest.json",
+        "sha256": "92254e13d5c1a5aab0662abb68e01afc80fe74fc0b9e2e96caecb7da68e2cc2d",
+        "checked": 514
+      },
+      {
+        "manifest": "evidence/release-v0.1.1/final-manifest.json",
+        "sha256": "fdaaac926160b9880a2a2a3bb57479a21f888963e4aed930d164857e31ced87a",
+        "checked": 7
+      },
+      {
+        "manifest": "docs/evidence/current/inputs.json",
+        "sha256": "24504104ce95712c032d56c34128dabea858c41de9ece64114e3dfc1bd4a0af9",
+        "checked": 44,
+        "resolved_at_commit": "df9d31e9de72d42efa146c1e39cb5a1532696d25",
+        "current_source_freshness": "NOT_ASSERTED_HISTORICAL_SNAPSHOT"
+      }
+    ],
+    "errors": [],
+    "limitation": "Archive integrity does not mean current source ran those historical tests."
+  },
+  "raw_history_rewritten": false,
+  "publication": false,
+  "limits": "Not a liveexperiment or release verdict; rawprivate originals remain separate"
+}

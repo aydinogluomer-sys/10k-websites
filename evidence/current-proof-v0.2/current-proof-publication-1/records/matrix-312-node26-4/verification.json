@@ -1,0 +1,259 @@
+{
+  "schema_version": 1,
+  "created_at_utc": "2026-11-11T15:25:31.833557+00:00",
+  "status": "PASS",
+  "scope": "REQUESTED_LOCAL_CHECKS",
+  "source_unchanged": true,
+  "source_manifest_sha256": "a5a6fd38121d44e0ef3f385be1317d0e034b4a45712b696d93a574dbb3930272",
+  "core": {
+    "status": "PASS",
+    "commands": [
+      {
+        "name": "bundle",
+        "status": "PASS",
+        "exit_code": 0,
+        "seconds": 0.203,
+        "skipped": 0,
+        "node_reported_tests": null,
+        "node_reported_passed": null,
+        "todo": 0,
+        "command_view": [
+          "{python}",
+          "-B",
+          "{repo}\\scripts\\validate_bundle.py",
+          "{repo}"
+        ],
+        "log": "bundle.log",
+        "log_sha256": "1b124c157dd5f27c39b2230c9f238267aedb47f6a0d4871ec9215529b499e5db"
+      },
+      {
+        "name": "python-unit",
+        "status": "PASS",
+        "exit_code": 0,
+        "seconds": 7.141,
+        "skipped": 0,
+        "node_reported_tests": null,
+        "node_reported_passed": null,
+        "todo": 0,
+        "command_view": [
+          "{python}",
+          "-B",
+          "{repo}\\tests\\run_core.py"
+        ],
+        "log": "python-unit.log",
+        "log_sha256": "d2da1d62c8de21c5a1593e434f4d7f52a0e051c111c34c3bddda84276702565c"
+      },
+      {
+        "name": "node-unit",
+        "status": "PASS",
+        "exit_code": 0,
+        "seconds": 0.735,
+        "skipped": 0,
+        "node_reported_tests": 36,
+        "node_reported_passed": 36,
+        "todo": 0,
+        "command_view": [
+          "node.exe",
+          "--test",
+          "--test-concurrency=1",
+          "{repo}\\tests\\journey\\coverage.test.mjs",
+          "{repo}\\tests\\runtime\\initial-media-error.test.mjs",
+          "{repo}\\tests\\runtime\\media-provider-inputs.test.mjs",
+          "{repo}\\tests\\runtime\\media-provider.test.mjs",
+          "{repo}\\tests\\runtime\\scroll-video.test.mjs"
+        ],
+        "log": "node-unit.log",
+        "log_sha256": "d6955e5982efca381611cfd4feb2792bdd14c5078b4d9ed3f9451ac1634852bb"
+      },
+      {
+        "name": "portable-independent",
+        "status": "PASS",
+        "exit_code": 0,
+        "seconds": 0.25,
+        "skipped": 0,
+        "node_reported_tests": 8,
+        "node_reported_passed": 8,
+        "todo": 0,
+        "command_view": [
+          "node.exe",
+          "--test",
+          "{repo}\\tests\\portable\\independent.test.mjs"
+        ],
+        "log": "portable-independent.log",
+        "log_sha256": "81147ac8e910483c90ad53d82fa1b6c6eca507819c4ee54d4f36117a4ed8f69c"
+      }
+    ]
+  },
+  "media": {
+    "status": "PASS",
+    "commands": [
+      {
+        "name": "media-test_frame_review.py",
+        "status": "PASS",
+        "exit_code": 0,
+        "seconds": 1.063,
+        "skipped": 0,
+        "node_reported_tests": null,
+        "node_reported_passed": null,
+        "todo": 0,
+        "command_view": [
+          "{python}",
+          "-B",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "tests",
+          "-p",
+          "test_frame_review.py",
+          "-v"
+        ],
+        "log": "media-test_frame_review.py.log",
+        "log_sha256": "2909b6f78f8e07c4f5f93b761a56fd07e0c81c95d6ba640dd340208cead1ad4a"
+      },
+      {
+        "name": "media-test_image_diff.py",
+        "status": "PASS",
+        "exit_code": 0,
+        "seconds": 0.687,
+        "skipped": 0,
+        "node_reported_tests": null,
+        "node_reported_passed": null,
+        "todo": 0,
+        "command_view": [
+          "{python}",
+          "-B",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "tests",
+          "-p",
+          "test_image_diff.py",
+          "-v"
+        ],
+        "log": "media-test_image_diff.py.log",
+        "log_sha256": "eaf423f0b52b63a83dc21d56163c7d2dde912440918fe76cfa0747256fe4e10c"
+      },
+      {
+        "name": "media-test_media_existing.py",
+        "status": "PASS",
+        "exit_code": 0,
+        "seconds": 1.625,
+        "skipped": 0,
+        "node_reported_tests": null,
+        "node_reported_passed": null,
+        "todo": 0,
+        "command_view": [
+          "{python}",
+          "-B",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "tests",
+          "-p",
+          "test_media_existing.py",
+          "-v"
+        ],
+        "log": "media-test_media_existing.py.log",
+        "log_sha256": "bfbb40b6c014a5113235cd9ae876f28a90025174206638693c10bcbd4236481e"
+      }
+    ]
+  },
+  "browser": {
+    "status": "NOT_REQUESTED",
+    "capability": {
+      "available": false,
+      "status": "UNAVAILABLE",
+      "playwright": null,
+      "playwright_version": null,
+      "executable": null,
+      "reason": "Pass installed --playwright and --executable paths; discovery is not a rendering test"
+    }
+  },
+  "journey": {
+    "status": "NOT_REQUESTED"
+  },
+  "archive": {
+    "status": "PASS",
+    "scope": "ARCHIVE_BYTE_INTEGRITY",
+    "manifests": [
+      {
+        "manifest": "evidence/benchmark-v0.1.1/final-manifest.json",
+        "sha256": "0dfab44692e3b34544e9bf6b35900d4be074ef832603092c736ee1f011b36edc",
+        "checked": 514
+      },
+      {
+        "manifest": "evidence/release-v0.1.1/final-manifest.json",
+        "sha256": "220962cbdc6f6c0e12f5d57018d38608a33de09b20887adb178381eb34906bad",
+        "checked": 7
+      },
+      {
+        "manifest": "docs/evidence/current/inputs.json",
+        "sha256": "24504104ce95712c032d56c34128dabea858c41de9ece64114e3dfc1bd4a0af9",
+        "checked": 44,
+        "resolved_at_commit": "df9d31e9de72d42efa146c1e39cb5a1532696d25",
+        "current_source_freshness": "NOT_ASSERTED_HISTORICAL_SNAPSHOT"
+      }
+    ],
+    "errors": [],
+    "limitation": "Archive integrity does not mean current source ran those historical tests."
+  },
+  "capabilities": {
+    "schema_version": 1,
+    "discovery_only": true,
+    "automatic_installation": false,
+    "python": {
+      "available": true,
+      "version": "3.12.14",
+      "minimum": "3.12"
+    },
+    "node": {
+      "available": true,
+      "version": "v26.3.0",
+      "path": "<external-runtime:nodejs>/node.exe",
+      "minimum": "22"
+    },
+    "pillow": {
+      "available": true,
+      "optional_for": "PNG and media extraction"
+    },
+    "jsonschema": {
+      "available": true,
+      "optional_for": "maintainer schema parity tests"
+    },
+    "ffmpeg": {
+      "available": true,
+      "ffmpeg": "<external-runtime:user-home>/AppData/Local/Microsoft/WinGet/Packages/Gyan.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe/ffmpeg-8.1.1-full_build/bin/ffmpeg.EXE",
+      "ffprobe": "<external-runtime:user-home>/AppData/Local/Microsoft/WinGet/Packages/Gyan.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe/ffmpeg-8.1.1-full_build/bin/ffprobe.EXE",
+      "version": "ffmpeg version 8.1.1-full_build-www.gyan.dev Copyright (c) 2000-2026 the FFmpeg developers"
+    },
+    "browser": {
+      "available": false,
+      "status": "UNAVAILABLE",
+      "playwright": null,
+      "playwright_version": null,
+      "executable": null,
+      "reason": "Pass installed --playwright and --executable paths; discovery is not a rendering test"
+    }
+  },
+  "not_verified": [
+    "Unrequested optional scopes",
+    "Physical mobile/Safari, screen-reader tasks and field performance",
+    "Live provider output/charges, artistic quality and universal conformance"
+  ],
+  "historical_authority": "Archived user approvals and request IDs never authorize a new task.",
+  "_publication_view": {
+    "kind": "PORTABLE_PRIVACY_DERIVED_VIEW",
+    "original_project_path": "work/audit-remediation/matrix-312-node26-4/verification.json",
+    "original_sha256": "1bcc7ca61bac3f80e3357e1d7d358fab15b457d7866baf06e8e35b800afcc648",
+    "original_bytes": 7757,
+    "transformation": {
+      "id": "current-proof-publication-paths-v1",
+      "description": "Normalize host-absolute workspace paths to original-project-relative paths and host installation/cache paths to declared external-runtime placeholders; append explicit publication metadata to derived JSON views. Preserve all outcomes, numbers, dates, errors, unknowns, source hashes and user answers. UTF-8 JSON uses two spaces and LF; originals are never rewritten.",
+      "path_reference_basis": "Project-relative references resolve from the original authoring project root, not the staging directory. source-index.json maps included copies and aliases. External runtime placeholders declare omitted host installations, not bundled/replayed tools."
+    },
+    "historical_facts": "Original observation time and scope govern every status; derived path spellings confer no new authorization, current phase acceptance or release authority."
+  }
+}

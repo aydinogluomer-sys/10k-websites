@@ -1,0 +1,17 @@
+{
+  "kind": "SEPARATE_PROCESS_CLEANUP_EVIDENCE_STATUS_NOT_A_MEMORY_SAMPLE",
+  "attempt": "attempt-1",
+  "status": "NOT_MEASURED",
+  "browserCloseReturnedAtUtc": "2026-11-12T09:14:40.036Z",
+  "runnerInvocationExitCode": 1,
+  "bridgeCreated": false,
+  "fixtureContextCreated": false,
+  "serverCloseAwaitedByFinallyBeforeInvocationExit": true,
+  "retainedRootPid": null,
+  "retainedOwnedIdentities": [],
+  "postCloseIdentitySampleCount": 0,
+  "allOwnedProcessesObservedAbsent": null,
+  "reason": "Optional Browser.getBrowserCommandLine diagnostic threw before environment/root PID persistence and before the collector bridge was created. The browser close return is retained; measured PID+start termination cannot be inferred from it.",
+  "noRetryPerformed": true,
+  "preparedInputsAndBudgetUnchanged": true
+}

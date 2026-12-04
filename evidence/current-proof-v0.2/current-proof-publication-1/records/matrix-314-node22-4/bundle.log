@@ -1,0 +1,7 @@
+{
+  "status": "PASS",
+  "files": 82,
+  "errors": [],
+  "selection": "distribution.json",
+  "limitation": "Structural validation does not prove activation, aesthetics or runtime correctness."
+}

@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "review": "Distinct lifecycle-event capability adjudication; no execution",
+  "risk": "High",
+  "state": "TECHNICALLY_SOUND_SINGLE_OWN_CHILD_FEASIBILITY_PROBE_CONDITIONAL_ON_AUTHORITY_AND_ACTUAL_DELIVERY",
+  "original_aud36_status": "NOT_VERIFIED",
+  "existing_memory_unit": "STOP_WITH_RETAINED_INCONCLUSIVE_NO_FOURTH_MEASUREMENT",
+  "direct_local_primary_source": {
+    "path": "C:\\Windows\\System32\\wbem\\krnlprov.mof",
+    "sha256": "f46526832e50f95e4e14e664a22655fd81340805b5995ff8cf1df766819124c2",
+    "observed_fields": [
+      "ProcessID",
+      "ParentProcessID",
+      "ProcessName",
+      "SessionID",
+      "Sid",
+      "ExitStatus"
+    ],
+    "observed_class_type": "Win32_SystemTrace : __ExtrinsicEvent",
+    "observed_namespace": "Root/CIMV2",
+    "observed_provider": "WMI Kernel Trace Event Provider",
+    "kernel_event_semantics": "Local schema description says system trace events are fired by kernel logger via event tracing API",
+    "limits": "Installed schema text is not compiled-provider permission, actual registration or delivery proof"
+  },
+  "controller_supplied_primary_documentation": {
+    "start": "https://learn.microsoft.com/en-us/previous-versions/windows/desktop/krnlprov/win32-processstarttrace",
+    "stop": "https://learn.microsoft.com/en-us/previous-versions/windows/desktop/krnlprov/win32-processstoptrace",
+    "time_semantics": "TIME_CREATED is UTC FILETIME event-generation time, not exact .NET process StartTime",
+    "delivery_and_memory_limits": "No private-memory peak fields; event delay/loss/ordering and pair/reuse ambiguity remain acceptance concerns"
+  },
+  "no_subscription_or_process_probe_or_browser_run_by_reviewer": true,
+  "current_operational_capability": "NOT_VERIFIED",
+  "stronger_evidence_scope": "Paired owned lifecycle events can corroborate a short-lived process birth/departure missed by periodic CIM; cannot recover missing allocation counters or transient peaks",
+  "single_probe_recommendation": {
+    "controller": "Already-known dedicated own controller PID+creation identity, kept alive for the probe; one child only",
+    "subscriptions": "Two temporary local Root/CIMV2 ProcessStartTrace/ProcessStopTrace queries filtered before creation to controller ParentProcessID and controlled process name",
+    "workload": "One serial sub-second known child; record returned PID, a bounded source/workload identity and actual exit code; no browser or memory measurement",
+    "bounds": "Predeclare one creation and one fixed bounded event drain; no retry on denial/missing/ambiguous pair",
+    "persist_only": [
+      "query filters",
+      "subscription registration outcomes/timestamps",
+      "ProcessID",
+      "ParentProcessID",
+      "ProcessName",
+      "TIME_CREATED raw uint64 + declared conversion",
+      "receipt time on monotonic clock",
+      "ExitStatus on stop",
+      "own child returned PID/actual exit result",
+      "subscription cleanup outcome"
+    ],
+    "never_persist": [
+      "Sid",
+      "SECURITY_DESCRIPTOR",
+      "process arguments",
+      "unrelated process events"
+    ],
+    "success_gate": "Actual unique owned start+stop pair with PID/parent/name and event-generation ordering agreeing with the known child and exit, no duplicate/reuse/unknown gaps; successful temporary unsubscription/consumer cleanup",
+    "failure_gate": "Permission/registration failure => UNAVAILABLE; missing/out-of-order-ambiguous/lost/reused/unmatched pair => INCONCLUSIVE; preserve and stop",
+    "forbidden_changes": [
+      "No permanent __EventFilter/__EventConsumer/__FilterToConsumerBinding",
+      "No audit/WMI/UAC/global-policy changes",
+      "No service/driver/profiler installation",
+      "No host-wide event retention",
+      "No fourth browser-memory run"
+    ]
+  },
+  "future_applicability_gate": "A direct-child capability success does not prove Chrome subtree coverage. Any future separate design must establish pre-birth subscription/readiness, owned parent chain and unambiguous PID lifetime mapping for each candidate; unmatched live/denied/unknown/reused candidates still block. No old attempt can be retrospectively repaired.",
+  "reviewed_at_utc": "2026-11-12T15:45:48.409405+00:00",
+  "time_created_preservation": "Raw UInt64 FILETIME as exact decimal string plus declared conversion; never JS Number or .NET startUtc substitution",
+  "review_document_sha256": "27e52e5f224614c4d7fbcb72a5b95ea8585fde4e7bea5b26ecb922fd4b7eeecd",
+  "completed_at_utc": "2026-11-12T15:48:56.154450+00:00",
+  "measurement_unit_closed_not_verified": true
+}

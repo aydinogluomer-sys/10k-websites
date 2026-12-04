@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "status": "HISTORICAL_INDEX",
+  "entries": [
+    {
+      "path": "docs/evidence/current/inputs.json",
+      "version": "0.1.1",
+      "snapshot_commit": "df9d31e9de72d42efa146c1e39cb5a1532696d25",
+      "scope": "44 declared historical mechanism inputs",
+      "current_source_freshness": "NOT_ASSERTED",
+      "superseded_by": "docs/current-status.md",
+      "sha256": "24504104ce95712c032d56c34128dabea858c41de9ece64114e3dfc1bd4a0af9"
+    },
+    {
+      "path": "docs/evidence/current/verification.json",
+      "version": "0.1.1",
+      "scope": "Historical51Python/29Node command execution",
+      "superseded_by": "docs/current-status.md",
+      "sha256": "10abd614f1f1d0d9a83e995f41ff9e7e456b7b7e326b4df4467e1d6f13598b76"
+    },
+    {
+      "path": "evals/benchmark/execution-summary.json",
+      "version": "0.1.1",
+      "scope": "Authoring process checkpoint; any pendingreview field is historical",
+      "superseded_by": "evals/benchmark/comparison.json",
+      "sha256": "24faa14026be19bf30f2a702874b4087f62407f9dd144c6c993e4e20a8b0338a"
+    },
+    {
+      "path": "evals/benchmark/comparison.json",
+      "version": "0.1.1",
+      "scope": "Completed descriptive20cell/16artifactpilot",
+      "superseded_by": null,
+      "sha256": "970e441acd8bf1e61d3d722d7711d672c0b50f6ca705fd1c4f6087567cbef5ab"
+    },
+    {
+      "path": "evals/native/couse/couse-formal.json",
+      "version": "0.1.1",
+      "scope": "Builder checkpoint, not independent phase authority",
+      "superseded_by": "evals/native/couse/formal-independent-addendum.json",
+      "sha256": "ca8ff2cf62497ccde5837ddb5f92b908fc46b03e002608efd70c0e096a720a06"
+    },
+    {
+      "path": "docs/evidence/higgsfield/status.json",
+      "version": "0.1.1",
+      "scope": "Original one-task approval; acceptance/output/charge UNKNOWN",
+      "authority_for_new_task": false,
+      "superseded_by": null,
+      "sha256": "37d14994f611de436addf11734143f946882deabebfa567f44d53fed2eb5b4e0"
+    },
+    {
+      "path": "evidence/release-v0.1.1/github-push.json",
+      "version": "0.1.1",
+      "scope": "Actual laterpublicpush commitdf9d31e",
+      "superseded_by": null,
+      "sha256": "ca3a3afd71194dcd7f51d3622d7f26ebc62fb827b1da17b833d8e750528b6f53"
+    }
+  ],
+  "current_candidate": "docs/current-status.md",
+  "raw_history_rewritten": false,
+  "interpretation": "Snapshot, scope and observation time govern each record. Supersession does not rewrite original outcomes or carry user authorization forward."
+}

@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "kind": "MIXED_EXACT_HISTORICAL_BYTES_AND_PORTABLE_PRIVACY_DERIVED_VIEWS",
+  "files": {
+    "completion.json": {
+      "sha256": "cbf52f94fe887c607900f4f35e240261b5e46e91752c7fe4b3cec60cad8c0f53",
+      "original_project_path": "outputs/10k-websites-completion.json",
+      "kind": "PORTABLE_PRIVACY_DERIVED_VIEW",
+      "bytes": 8579,
+      "original_sha256": "4b4843464c4e5de0defe6aee0a0911814c8218fb33c97c69d22477dd6eb8374e",
+      "original_bytes": 7557,
+      "derived_sha256": "cbf52f94fe887c607900f4f35e240261b5e46e91752c7fe4b3cec60cad8c0f53",
+      "transformation": {
+        "id": "portable-publication-paths-v1",
+        "description": "Replace historical host-absolute paths with original-project-relative paths or declared external-runtime placeholders; append _publication_view metadata; serialize UTF-8 JSON with two-space indentation and original CRLF line endings. Historical source bytes are unchanged."
+      }
+    },
+    "completion.md": {
+      "sha256": "190244ce19e29e18fa23ff5093d8fd707dd0f6d60f3b85f193a86642148f1d8f",
+      "original_project_path": "outputs/10k-websites-completion.md",
+      "kind": "EXACT_HISTORICAL_BYTES"
+    },
+    "final-audit.json": {
+      "sha256": "50399f11ca8e47fdaeaf1e5b3e89341172e26a3673ae130921f8032e67ab8ff8",
+      "original_project_path": "outputs/10k-websites-evidence/release/final-audit.json",
+      "kind": "EXACT_HISTORICAL_BYTES"
+    },
+    "final-audit.md": {
+      "sha256": "633a0ac33ee4adfd03828df2978179448368efc93d170b1cb79fb7c9cd8c3dd5",
+      "original_project_path": "outputs/10k-websites-evidence/release/final-audit.md",
+      "kind": "EXACT_HISTORICAL_BYTES"
+    },
+    "post-copy-check.json": {
+      "sha256": "9052254199f6b984b8195af5734744fa1753f4df074dd5363d647233d3dcd62a",
+      "original_project_path": "outputs/10k-websites-evidence/release/post-copy-check.json",
+      "kind": "PORTABLE_PRIVACY_DERIVED_VIEW",
+      "bytes": 3137,
+      "original_sha256": "09376ddca945dbc70dc5ebb9b483d0a77fd7a8c42336c59c40909aa8ddc24e67",
+      "original_bytes": 2093,
+      "derived_sha256": "9052254199f6b984b8195af5734744fa1753f4df074dd5363d647233d3dcd62a",
+      "transformation": {
+        "id": "portable-publication-paths-v1",
+        "description": "Replace historical host-absolute paths with original-project-relative paths or declared external-runtime placeholders; append _publication_view metadata; serialize UTF-8 JSON with two-space indentation and original CRLF line endings. Historical source bytes are unchanged."
+      }
+    },
+    "github-push.json": {
+      "sha256": "ca3a3afd71194dcd7f51d3622d7f26ebc62fb827b1da17b833d8e750528b6f53",
+      "original_project_path": "outputs/10k-websites-github-push.json",
+      "kind": "EXACT_HISTORICAL_BYTES"
+    }
+  },
+  "chronology": "Local completion/audit precedes the later GitHub push. Statements about no publication refer to their observation time, not current repository visibility.",
+  "authority": "No historical approval, client UUID or account record authorizes a new action.",
+  "transformation": "Per-file kind distinguishes exact historical bytes from labeled portable/privacy-derived JSON views; original and derived hashes bind every transformed record. No raw history rewritten."
+}

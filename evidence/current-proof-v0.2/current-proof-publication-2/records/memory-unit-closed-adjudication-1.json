@@ -1,0 +1,27 @@
+{
+  "status": "CLOSED_INCONCLUSIVE_NO_FURTHER_MEMORY_OR_EVENT_RUN_AUTHORIZED",
+  "at_utc": "2026-11-12T16:04:55.434994+00:00",
+  "polling_attempts": {
+    "attempt-1": "INCONCLUSIVE,0samples,optionalmetadatafailure",
+    "attempt-2": "INCONCLUSIVE,38samples,twoCIMthenmissingcandidategaps",
+    "attempt-3": "INCONCLUSIVE,39samples,oneCDPonlycandidatewithoutCIMidentity"
+  },
+  "last_measured_cleanup": "Three postclose samples show all8trackedPID+startidentitiesmissing; browser/server/bridge returnedclosed",
+  "capability_report_sha256": "ed3b359c44ebd334857db55b366a3dedb7a8515e1bd55aa3205babdb9b26ecd0",
+  "capability_outcome": "Firsttemporaryeventregistrationfailedbefore readiness/child;0ownedsubscribers/queued events aftercleanup; exactCimExceptionproviderStatusCode/messageunavailable",
+  "no_broad_OS_incapability_claim": true,
+  "local_read_only_token_observation": {
+    "observed_at_utc": "2026-11-12T15:54:45.1727588Z",
+    "currentTokenAdministrator": false,
+    "scope": "Actual tooloutput from require_escalated command; sandbox escalation did not produce administrator token; noUAC/policy change"
+  },
+  "primary_reference": {
+    "url": "https://learn.microsoft.com/en-us/powershell/module/cimcmdlets/register-cimindicationevent?view=powershell-5.1",
+    "support": "Microsoft documents Administrator PowerShell for its Win32_ProcessStartTrace example",
+    "inference_limit": "Consistentwithpermissionboundary; doesnotrecoveractualproviderfailurecode orproveallinterfacesunavailable"
+  },
+  "budget_changes": false,
+  "old_verdicts_changed": false,
+  "AUD36": "NOT_VERIFIED under current retained evidence",
+  "decision": "Stop this local measurement/capability unit. Continue unrelated authorized verification and never-started same-model campaigns only after new current-runtime admission. Any new elevated probe or stronger measurement requires a separate concrete reviewed plan and current authority; no automatic fourth measurement or retry."
+}

@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "assets": [
+    {
+      "id": "master",
+      "path": "master.mp4",
+      "sha256": "6f52513f7c78fe8c68967ccdbd8a96ed1cb18d0d0ebe501731323df3bf7d3f9c",
+      "media_type": "video",
+      "width": 960,
+      "height": 720,
+      "parents": [],
+      "provenance": {
+        "source": "current-task authorized local video",
+        "rights": "Original artwork and film authored for this task; local derivative only"
+      },
+      "status": "proposed",
+      "continuity": {
+        "status": "UNREVIEWED_SEMANTIC_IDENTITY"
+      }
+    },
+    {
+      "id": "delivery",
+      "path": "delivery.mp4",
+      "sha256": "d83e6098dec261fdd0e10aab4e435cc2c23231d54bfa1998c2f184c689a35671",
+      "media_type": "video",
+      "width": 640,
+      "height": 480,
+      "parents": [
+        "master"
+      ],
+      "provenance": {
+        "source": "current-task authorized local video",
+        "rights": "Original artwork and film authored for this task; local derivative only"
+      },
+      "status": "proposed",
+      "continuity": {
+        "status": "UNREVIEWED_SEMANTIC_IDENTITY"
+      }
+    }
+  ]
+}

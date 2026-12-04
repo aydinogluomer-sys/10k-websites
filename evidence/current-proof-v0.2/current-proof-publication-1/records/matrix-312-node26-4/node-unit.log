@@ -1,0 +1,44 @@
+✔ missing task observations remain inconclusive despite passing health (3.4424ms)
+✔ all declared route/state/lock/asset observations are required (0.6635ms)
+✔ invalid or assertion-free recipes cannot claim coverage (2.963ms)
+✔ computed alpha layers are composed, with correct normal/large thresholds (1.0994ms)
+✔ gradient/image/filter/transparent canvas cannot become guessed contrast passes (0.3549ms)
+✔ actual text fill takes precedence over CSS color; unresolved painted text stays inconclusive (0.2822ms)
+✔ video already failed before controller setup selects failed static state without scheduling work (2.4956ms)
+✔ submit rejects original non-JSON input before field access or job mutation (3.2144ms)
+✔ generateImage rejects original non-JSON input before field access or job mutation (0.8886ms)
+✔ generateVideo rejects original non-JSON input before field access or job mutation (0.6627ms)
+✔ generation wrappers retain their explicit kind and accept null-prototype JSON data (0.9244ms)
+✔ ledger separates approval, reservations, real charge and confirmed refund (2.9773ms)
+✔ retries consume separate allowance; unexpected costs remain visible and block further reservations (0.6681ms)
+✔ ledger rejects fractional/negative units, duplicate references and releases after settlement (0.377ms)
+✔ quote overruns are exposed and stop submissions even inside the total allowance (0.3464ms)
+✔ mock capabilities are copied; unsupported operations never silently downgrade (1.3524ms)
+✔ mock jobs progress queued/running/succeeded and return honest metadata-only fixtures (1.4347ms)
+✔ idempotency deduplicates reordered equivalent requests and rejects conflicting retries (0.6711ms)
+✔ rate limit requires explicit retry; failed and cancelled jobs preserve actual mock charges (0.5056ms)
+✔ asset constraints reject malformed ratios, unadvertised resolution and unsupported duration (0.4872ms)
+✔ malformed fixture plans and overflow cannot leave partially mutated state (0.4918ms)
+✔ aspect ratios cannot create zero, infinite or out-of-bound mock dimensions (0.7593ms)
+✔ camera metadata must be finite JSON and cannot collide with null idempotency (1.7944ms)
+✔ array named properties cannot bypass JSON request idempotency (0.8081ms)
+✔ rapid and reverse progress coalesce; only one seek remains in flight (4.7493ms)
+✔ typography follows presented mediaTime, never pending scroll or seeked time (0.7156ms)
+✔ requestVideoFrameCallback fallback labels its weaker media-time evidence (0.4135ms)
+✔ reduced motion presents static fallback; changing preference restores latest target (0.5178ms)
+✔ timeout and media errors retain accessible static alternative and stop work (0.5377ms)
+✔ asset replacement invalidates obsolete callbacks; new metadata can restart (0.3696ms)
+✔ scroll, resize and orientation events recalculate progress without changing typography early (0.4045ms)
+✔ dispose is idempotent, cancels callbacks/timers and removes event listeners (0.3294ms)
+✔ progress is clamped and invalid input rejected (0.5632ms)
+✔ numeric timeline is deterministic under reverse and arbitrary time jumps (0.9737ms)
+✔ extreme finite channels and time spans remain finite and interpolate correctly (1.186ms)
+✔ failed construction validates callbacks and rolls back owned listeners/visibility (0.6739ms)
+ℹ tests 36
+ℹ suites 0
+ℹ pass 36
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 635.8012

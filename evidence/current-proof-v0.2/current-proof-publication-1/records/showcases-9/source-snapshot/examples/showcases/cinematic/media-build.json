@@ -1,0 +1,17 @@
+{
+  "kind": "authored-vector-film",
+  "source": "rotor.svg",
+  "frames": 49,
+  "fps": 12,
+  "seconds": 4.083333333333333,
+  "width": 960,
+  "height": 720,
+  "keyframeInterval": 1,
+  "transform": "pure deterministic rotation; all six bolt locations and central aperture unchanged",
+  "externalMedia": false,
+  "temporaryFrames": "Excluded from portable metadata; original frames were temporary build scratch",
+  "limits": "Original design illustration; not filmed hardware, AI production output or a physical-device performance test.",
+  "sourceSha256": "52ce453683a92a28e06f62e4012642476e8b075331f9bdd3369c0edc1457efbe",
+  "film": "rotor.mp4",
+  "filmSha256": "6f52513f7c78fe8c68967ccdbd8a96ed1cb18d0d0ebe501731323df3bf7d3f9c"
+}

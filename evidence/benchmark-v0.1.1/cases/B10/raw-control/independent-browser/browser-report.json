@@ -1,0 +1,861 @@
+{
+  "brief": "dashboard",
+  "provenance": "local lab; synthetic data; no field claims",
+  "transport": "http-loopback",
+  "widths": [
+    {
+      "width": 320,
+      "reduced": false,
+      "render_ms": 1940,
+      "overflow": false,
+      "title": "Tidewatch — Station overview",
+      "h1": "A clear view of the coast.",
+      "brokenImages": [],
+      "bodyText": 1338,
+      "navigation": [
+        {
+          "domContentLoadedMs": 447.40000000596046,
+          "loadMs": 450.7999999821186,
+          "transferSize": 18587
+        }
+      ],
+      "controls": [
+        {
+          "tag": "BUTTON",
+          "name": "Retry",
+          "testid": "retry"
+        },
+        {
+          "tag": "INPUT",
+          "name": "Search station name or ID",
+          "testid": "search"
+        },
+        {
+          "tag": "SELECT",
+          "name": "Filter by status",
+          "testid": "status-filter"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "North PierTW-01",
+          "testid": "station-tw01"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Salt MarshTW-02",
+          "testid": "station-tw02"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Outer BuoyTW-03",
+          "testid": "station-tw03"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "River MouthTW-04",
+          "testid": "station-tw04"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "BreakwaterTW-05",
+          "testid": "station-tw05"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Acknowledge maintenance",
+          "testid": "acknowledge"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Test data recovery ↗",
+          "testid": "simulate-error"
+        }
+      ]
+    },
+    {
+      "width": 320,
+      "reduced": true,
+      "render_ms": 2149,
+      "overflow": false,
+      "title": "Tidewatch — Station overview",
+      "h1": "A clear view of the coast.",
+      "brokenImages": [],
+      "bodyText": 1338,
+      "navigation": [
+        {
+          "domContentLoadedMs": 326.40000000596046,
+          "loadMs": 329.7999999821186,
+          "transferSize": 18587
+        }
+      ],
+      "controls": [
+        {
+          "tag": "BUTTON",
+          "name": "Retry",
+          "testid": "retry"
+        },
+        {
+          "tag": "INPUT",
+          "name": "Search station name or ID",
+          "testid": "search"
+        },
+        {
+          "tag": "SELECT",
+          "name": "Filter by status",
+          "testid": "status-filter"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "North PierTW-01",
+          "testid": "station-tw01"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Salt MarshTW-02",
+          "testid": "station-tw02"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Outer BuoyTW-03",
+          "testid": "station-tw03"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "River MouthTW-04",
+          "testid": "station-tw04"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "BreakwaterTW-05",
+          "testid": "station-tw05"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Acknowledge maintenance",
+          "testid": "acknowledge"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Test data recovery ↗",
+          "testid": "simulate-error"
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "reduced": false,
+      "render_ms": 1902,
+      "overflow": false,
+      "title": "Tidewatch — Station overview",
+      "h1": "A clear view of the coast.",
+      "brokenImages": [],
+      "bodyText": 1338,
+      "navigation": [
+        {
+          "domContentLoadedMs": 98.40000000596046,
+          "loadMs": 328.40000000596046,
+          "transferSize": 18587
+        }
+      ],
+      "controls": [
+        {
+          "tag": "BUTTON",
+          "name": "Retry",
+          "testid": "retry"
+        },
+        {
+          "tag": "INPUT",
+          "name": "Search station name or ID",
+          "testid": "search"
+        },
+        {
+          "tag": "SELECT",
+          "name": "Filter by status",
+          "testid": "status-filter"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "North PierTW-01",
+          "testid": "station-tw01"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Salt MarshTW-02",
+          "testid": "station-tw02"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Outer BuoyTW-03",
+          "testid": "station-tw03"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "River MouthTW-04",
+          "testid": "station-tw04"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "BreakwaterTW-05",
+          "testid": "station-tw05"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Acknowledge maintenance",
+          "testid": "acknowledge"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Test data recovery ↗",
+          "testid": "simulate-error"
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "reduced": true,
+      "render_ms": 1218,
+      "overflow": false,
+      "title": "Tidewatch — Station overview",
+      "h1": "A clear view of the coast.",
+      "brokenImages": [],
+      "bodyText": 1338,
+      "navigation": [
+        {
+          "domContentLoadedMs": 98.69999998807907,
+          "loadMs": 352.89999997615814,
+          "transferSize": 18587
+        }
+      ],
+      "controls": [
+        {
+          "tag": "BUTTON",
+          "name": "Retry",
+          "testid": "retry"
+        },
+        {
+          "tag": "INPUT",
+          "name": "Search station name or ID",
+          "testid": "search"
+        },
+        {
+          "tag": "SELECT",
+          "name": "Filter by status",
+          "testid": "status-filter"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "North PierTW-01",
+          "testid": "station-tw01"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Salt MarshTW-02",
+          "testid": "station-tw02"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Outer BuoyTW-03",
+          "testid": "station-tw03"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "River MouthTW-04",
+          "testid": "station-tw04"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "BreakwaterTW-05",
+          "testid": "station-tw05"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Acknowledge maintenance",
+          "testid": "acknowledge"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Test data recovery ↗",
+          "testid": "simulate-error"
+        }
+      ]
+    },
+    {
+      "width": 768,
+      "reduced": false,
+      "render_ms": 1199,
+      "overflow": false,
+      "title": "Tidewatch — Station overview",
+      "h1": "A clear view of the coast.",
+      "brokenImages": [],
+      "bodyText": 1451,
+      "navigation": [
+        {
+          "domContentLoadedMs": 59.29999998211861,
+          "loadMs": 392.69999998807907,
+          "transferSize": 18587
+        }
+      ],
+      "controls": [
+        {
+          "tag": "BUTTON",
+          "name": "Retry",
+          "testid": "retry"
+        },
+        {
+          "tag": "INPUT",
+          "name": "Search station name or ID",
+          "testid": "search"
+        },
+        {
+          "tag": "SELECT",
+          "name": "Filter by status",
+          "testid": "status-filter"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "North PierTW-01",
+          "testid": "station-tw01"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Salt MarshTW-02",
+          "testid": "station-tw02"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Outer BuoyTW-03",
+          "testid": "station-tw03"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "River MouthTW-04",
+          "testid": "station-tw04"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "BreakwaterTW-05",
+          "testid": "station-tw05"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Acknowledge maintenance",
+          "testid": "acknowledge"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Test data recovery ↗",
+          "testid": "simulate-error"
+        }
+      ]
+    },
+    {
+      "width": 768,
+      "reduced": true,
+      "render_ms": 1881,
+      "overflow": false,
+      "title": "Tidewatch — Station overview",
+      "h1": "A clear view of the coast.",
+      "brokenImages": [],
+      "bodyText": 1451,
+      "navigation": [
+        {
+          "domContentLoadedMs": 255.89999997615814,
+          "loadMs": 536.0999999940395,
+          "transferSize": 18587
+        }
+      ],
+      "controls": [
+        {
+          "tag": "BUTTON",
+          "name": "Retry",
+          "testid": "retry"
+        },
+        {
+          "tag": "INPUT",
+          "name": "Search station name or ID",
+          "testid": "search"
+        },
+        {
+          "tag": "SELECT",
+          "name": "Filter by status",
+          "testid": "status-filter"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "North PierTW-01",
+          "testid": "station-tw01"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Salt MarshTW-02",
+          "testid": "station-tw02"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Outer BuoyTW-03",
+          "testid": "station-tw03"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "River MouthTW-04",
+          "testid": "station-tw04"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "BreakwaterTW-05",
+          "testid": "station-tw05"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Acknowledge maintenance",
+          "testid": "acknowledge"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Test data recovery ↗",
+          "testid": "simulate-error"
+        }
+      ]
+    },
+    {
+      "width": 1024,
+      "reduced": false,
+      "render_ms": 1165,
+      "overflow": false,
+      "title": "Tidewatch — Station overview",
+      "h1": "A clear view of the coast.",
+      "brokenImages": [],
+      "bodyText": 1451,
+      "navigation": [
+        {
+          "domContentLoadedMs": 57.599999994039536,
+          "loadMs": 412,
+          "transferSize": 18587
+        }
+      ],
+      "controls": [
+        {
+          "tag": "BUTTON",
+          "name": "Retry",
+          "testid": "retry"
+        },
+        {
+          "tag": "INPUT",
+          "name": "Search station name or ID",
+          "testid": "search"
+        },
+        {
+          "tag": "SELECT",
+          "name": "Filter by status",
+          "testid": "status-filter"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "North PierTW-01",
+          "testid": "station-tw01"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Salt MarshTW-02",
+          "testid": "station-tw02"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Outer BuoyTW-03",
+          "testid": "station-tw03"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "River MouthTW-04",
+          "testid": "station-tw04"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "BreakwaterTW-05",
+          "testid": "station-tw05"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Acknowledge maintenance",
+          "testid": "acknowledge"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Test data recovery ↗",
+          "testid": "simulate-error"
+        }
+      ]
+    },
+    {
+      "width": 1024,
+      "reduced": true,
+      "render_ms": 1502,
+      "overflow": false,
+      "title": "Tidewatch — Station overview",
+      "h1": "A clear view of the coast.",
+      "brokenImages": [],
+      "bodyText": 1451,
+      "navigation": [
+        {
+          "domContentLoadedMs": 312.7000000178814,
+          "loadMs": 315.90000000596046,
+          "transferSize": 18587
+        }
+      ],
+      "controls": [
+        {
+          "tag": "BUTTON",
+          "name": "Retry",
+          "testid": "retry"
+        },
+        {
+          "tag": "INPUT",
+          "name": "Search station name or ID",
+          "testid": "search"
+        },
+        {
+          "tag": "SELECT",
+          "name": "Filter by status",
+          "testid": "status-filter"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "North PierTW-01",
+          "testid": "station-tw01"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Salt MarshTW-02",
+          "testid": "station-tw02"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Outer BuoyTW-03",
+          "testid": "station-tw03"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "River MouthTW-04",
+          "testid": "station-tw04"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "BreakwaterTW-05",
+          "testid": "station-tw05"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Acknowledge maintenance",
+          "testid": "acknowledge"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Test data recovery ↗",
+          "testid": "simulate-error"
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "reduced": false,
+      "render_ms": 1408,
+      "overflow": false,
+      "title": "Tidewatch — Station overview",
+      "h1": "A clear view of the coast.",
+      "brokenImages": [],
+      "bodyText": 1451,
+      "navigation": [
+        {
+          "domContentLoadedMs": 53.69999998807907,
+          "loadMs": 428.69999998807907,
+          "transferSize": 18587
+        }
+      ],
+      "controls": [
+        {
+          "tag": "BUTTON",
+          "name": "Retry",
+          "testid": "retry"
+        },
+        {
+          "tag": "INPUT",
+          "name": "Search station name or ID",
+          "testid": "search"
+        },
+        {
+          "tag": "SELECT",
+          "name": "Filter by status",
+          "testid": "status-filter"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "North PierTW-01",
+          "testid": "station-tw01"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Salt MarshTW-02",
+          "testid": "station-tw02"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Outer BuoyTW-03",
+          "testid": "station-tw03"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "River MouthTW-04",
+          "testid": "station-tw04"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "BreakwaterTW-05",
+          "testid": "station-tw05"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Acknowledge maintenance",
+          "testid": "acknowledge"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Test data recovery ↗",
+          "testid": "simulate-error"
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "reduced": true,
+      "render_ms": 1743,
+      "overflow": false,
+      "title": "Tidewatch — Station overview",
+      "h1": "A clear view of the coast.",
+      "brokenImages": [],
+      "bodyText": 1451,
+      "navigation": [
+        {
+          "domContentLoadedMs": 68.89999997615814,
+          "loadMs": 363.39999997615814,
+          "transferSize": 18587
+        }
+      ],
+      "controls": [
+        {
+          "tag": "BUTTON",
+          "name": "Retry",
+          "testid": "retry"
+        },
+        {
+          "tag": "INPUT",
+          "name": "Search station name or ID",
+          "testid": "search"
+        },
+        {
+          "tag": "SELECT",
+          "name": "Filter by status",
+          "testid": "status-filter"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "North PierTW-01",
+          "testid": "station-tw01"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Salt MarshTW-02",
+          "testid": "station-tw02"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Outer BuoyTW-03",
+          "testid": "station-tw03"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "River MouthTW-04",
+          "testid": "station-tw04"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "BreakwaterTW-05",
+          "testid": "station-tw05"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Acknowledge maintenance",
+          "testid": "acknowledge"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Test data recovery ↗",
+          "testid": "simulate-error"
+        }
+      ]
+    },
+    {
+      "width": 1920,
+      "reduced": false,
+      "render_ms": 1081,
+      "overflow": false,
+      "title": "Tidewatch — Station overview",
+      "h1": "A clear view of the coast.",
+      "brokenImages": [],
+      "bodyText": 1451,
+      "navigation": [
+        {
+          "domContentLoadedMs": 52.30000001192093,
+          "loadMs": 315.69999998807907,
+          "transferSize": 18587
+        }
+      ],
+      "controls": [
+        {
+          "tag": "BUTTON",
+          "name": "Retry",
+          "testid": "retry"
+        },
+        {
+          "tag": "INPUT",
+          "name": "Search station name or ID",
+          "testid": "search"
+        },
+        {
+          "tag": "SELECT",
+          "name": "Filter by status",
+          "testid": "status-filter"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "North PierTW-01",
+          "testid": "station-tw01"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Salt MarshTW-02",
+          "testid": "station-tw02"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Outer BuoyTW-03",
+          "testid": "station-tw03"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "River MouthTW-04",
+          "testid": "station-tw04"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "BreakwaterTW-05",
+          "testid": "station-tw05"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Acknowledge maintenance",
+          "testid": "acknowledge"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Test data recovery ↗",
+          "testid": "simulate-error"
+        }
+      ]
+    },
+    {
+      "width": 1920,
+      "reduced": true,
+      "render_ms": 1136,
+      "overflow": false,
+      "title": "Tidewatch — Station overview",
+      "h1": "A clear view of the coast.",
+      "brokenImages": [],
+      "bodyText": 1451,
+      "navigation": [
+        {
+          "domContentLoadedMs": 48.599999994039536,
+          "loadMs": 308.5,
+          "transferSize": 18587
+        }
+      ],
+      "controls": [
+        {
+          "tag": "BUTTON",
+          "name": "Retry",
+          "testid": "retry"
+        },
+        {
+          "tag": "INPUT",
+          "name": "Search station name or ID",
+          "testid": "search"
+        },
+        {
+          "tag": "SELECT",
+          "name": "Filter by status",
+          "testid": "status-filter"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "North PierTW-01",
+          "testid": "station-tw01"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Salt MarshTW-02",
+          "testid": "station-tw02"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Outer BuoyTW-03",
+          "testid": "station-tw03"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "River MouthTW-04",
+          "testid": "station-tw04"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "BreakwaterTW-05",
+          "testid": "station-tw05"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Acknowledge maintenance",
+          "testid": "acknowledge"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Test data recovery ↗",
+          "testid": "simulate-error"
+        }
+      ]
+    }
+  ],
+  "interactions": [
+    {
+      "name": "search empty state",
+      "pass": true
+    },
+    {
+      "name": "filter and station detail",
+      "pass": true
+    },
+    {
+      "name": "error and retry",
+      "pass": true
+    }
+  ],
+  "console_errors": [],
+  "external_requests": [],
+  "performance": [],
+  "source_sha256": "a659f2d0ce032d663e047743b60119cf795e0b0e6f375ab3e7feded9e1cf454b",
+  "browser": "156.0.8078.47",
+  "node": "v24.22.1",
+  "keyboard_first_focus": {
+    "tag": "INPUT",
+    "text": "",
+    "outline": "solid"
+  },
+  "status": "PASS"
+}

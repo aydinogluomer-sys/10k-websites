@@ -1,0 +1,23 @@
+test_admission_drift_is_retained_and_cannot_resume_after_silent_restore (test_harness.OfflineHarnessTests.test_admission_drift_is_retained_and_cannot_resume_after_silent_restore) ... ok
+test_approval_exact_freeze_and_campaign_required (test_harness.OfflineHarnessTests.test_approval_exact_freeze_and_campaign_required) ... ok
+test_authoring_balanced_complete_and_reproducible (test_harness.OfflineHarnessTests.test_authoring_balanced_complete_and_reproducible) ... ok
+test_config_drift_and_api_key_removal (test_harness.OfflineHarnessTests.test_config_drift_and_api_key_removal) ... ok
+test_copy_integrity_no_overwrite_and_path_escape (test_harness.OfflineHarnessTests.test_copy_integrity_no_overwrite_and_path_escape) ... ok
+test_frozen_snapshot_and_protected_inputs_reject_mutation (test_harness.OfflineHarnessTests.test_frozen_snapshot_and_protected_inputs_reject_mutation) ... ok
+test_live_entrypoint_rejects_missing_authority_before_any_subprocess (test_harness.OfflineHarnessTests.test_live_entrypoint_rejects_missing_authority_before_any_subprocess) ... ok
+test_normal_completion_drains_owned_descendant_before_return (test_harness.OfflineHarnessTests.test_normal_completion_drains_owned_descendant_before_return) ... ok
+test_offline_routing_analysis_keeps_missingness_and_asymmetric_reads_separate (test_harness.OfflineHarnessTests.test_offline_routing_analysis_keeps_missingness_and_asymmetric_reads_separate) ... ok
+test_preservation_lock_survives_json_and_detects_exact_changes (test_harness.OfflineHarnessTests.test_preservation_lock_survives_json_and_detects_exact_changes) ... ok
+test_provider_error_never_launches_second_mocked_campaign_label (test_harness.OfflineHarnessTests.test_provider_error_never_launches_second_mocked_campaign_label) ... ok
+test_provider_failed_turn_nonzero_or_malformed_trace_stops_admission (test_harness.OfflineHarnessTests.test_provider_failed_turn_nonzero_or_malformed_trace_stops_admission) ... ok
+test_raw_capture_uses_owned_python_process_not_codex (test_harness.OfflineHarnessTests.test_raw_capture_uses_owned_python_process_not_codex) ... ok
+test_real_command_output_not_catalog_or_echo_establishes_body_observation (test_harness.OfflineHarnessTests.test_real_command_output_not_catalog_or_echo_establishes_body_observation) ... ok
+test_registration_is_once_only_without_subprocess (test_harness.OfflineHarnessTests.test_registration_is_once_only_without_subprocess) ... ok
+test_routing_paired_counterbalanced_and_bilingual (test_harness.OfflineHarnessTests.test_routing_paired_counterbalanced_and_bilingual) ... ok
+test_timeout_retains_partial_raw_without_quality_retry (test_harness.OfflineHarnessTests.test_timeout_retains_partial_raw_without_quality_retry) ... ok
+test_trace_parsing_and_quota_not_confused_by_task_output (test_harness.OfflineHarnessTests.test_trace_parsing_and_quota_not_confused_by_task_output) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 9.100s
+
+OK

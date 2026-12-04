@@ -1,0 +1,35 @@
+{
+  "capturedAt": "2026-11-05T15:06:01.148Z",
+  "timing": "Before browser launch; served frozen input",
+  "origin": "work/audit-remediation/showcases-6/source-snapshot",
+  "files": [
+    {
+      "path": "examples/showcases/dashboard/app.mjs",
+      "sha256": "a40474fcca3013a52d875a6a522e7bf5970a79778b8877a47ba4c405baa9e94c"
+    },
+    {
+      "path": "examples/showcases/dashboard/index.html",
+      "sha256": "0f04889774cb9bf52db7cd5335b21f1b517525d478be84132954a5b19f430cdf"
+    },
+    {
+      "path": "examples/showcases/dashboard/style.css",
+      "sha256": "521bb0b2fd26c0747b84e0bd80f09435463295176ed09c6255d9287261a48413"
+    },
+    {
+      "path": "examples/showcases/dashboard/tasks.json",
+      "sha256": "1fbac767dce9500cc320fec52929645e8bf94f2d436cfb0baca4c6ade47060f0"
+    }
+  ],
+  "_publication_view": {
+    "kind": "PORTABLE_PRIVACY_DERIVED_VIEW",
+    "original_project_path": "work/audit-remediation/rd03-before-1/snapshot.json",
+    "original_sha256": "62c08f0000841c36c268ce7c36c7632ae6855a54cea23ecae5b6a5c3f1b8a092",
+    "original_bytes": 857,
+    "transformation": {
+      "id": "current-proof-publication-paths-v1",
+      "description": "Normalize host-absolute workspace paths to original-project-relative paths and host installation/cache paths to declared external-runtime placeholders; append explicit publication metadata to derived JSON views. Preserve all outcomes, numbers, dates, errors, unknowns, source hashes and user answers. UTF-8 JSON uses two spaces and LF; originals are never rewritten.",
+      "path_reference_basis": "Project-relative references resolve from the original authoring project root, not the staging directory. source-index.json maps included copies and aliases. External runtime placeholders declare omitted host installations, not bundled/replayed tools."
+    },
+    "historical_facts": "Original observation time and scope govern every status; derived path spellings confer no new authorization, current phase acceptance or release authority."
+  }
+}

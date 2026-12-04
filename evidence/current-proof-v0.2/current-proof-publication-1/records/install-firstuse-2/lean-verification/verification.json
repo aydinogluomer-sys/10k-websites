@@ -1,0 +1,173 @@
+{
+  "schema_version": 1,
+  "created_at_utc": "2026-11-11T15:26:32.250825+00:00",
+  "status": "PASS",
+  "scope": "REQUESTED_LOCAL_CHECKS",
+  "source_unchanged": true,
+  "source_manifest_sha256": "a5a6fd38121d44e0ef3f385be1317d0e034b4a45712b696d93a574dbb3930272",
+  "core": {
+    "status": "PASS",
+    "commands": [
+      {
+        "name": "bundle",
+        "status": "PASS",
+        "exit_code": 0,
+        "seconds": 0.333,
+        "skipped": 0,
+        "node_reported_tests": null,
+        "node_reported_passed": null,
+        "todo": 0,
+        "command_view": [
+          "{python}",
+          "-B",
+          "{repo}\\scripts\\validate_bundle.py",
+          "{repo}"
+        ],
+        "log": "bundle.log",
+        "log_sha256": "1b124c157dd5f27c39b2230c9f238267aedb47f6a0d4871ec9215529b499e5db"
+      },
+      {
+        "name": "python-unit",
+        "status": "PASS",
+        "exit_code": 0,
+        "seconds": 8.729,
+        "skipped": 0,
+        "node_reported_tests": null,
+        "node_reported_passed": null,
+        "todo": 0,
+        "command_view": [
+          "{python}",
+          "-B",
+          "{repo}\\tests\\run_core.py"
+        ],
+        "log": "python-unit.log",
+        "log_sha256": "3ec63d389955c87e483fe2dabe6511199723c7add19d37dc2d668a1341f1a765"
+      },
+      {
+        "name": "node-unit",
+        "status": "PASS",
+        "exit_code": 0,
+        "seconds": 0.938,
+        "skipped": 0,
+        "node_reported_tests": 36,
+        "node_reported_passed": 36,
+        "todo": 0,
+        "command_view": [
+          "node.exe",
+          "--test",
+          "--test-concurrency=1",
+          "{repo}\\tests\\journey\\coverage.test.mjs",
+          "{repo}\\tests\\runtime\\initial-media-error.test.mjs",
+          "{repo}\\tests\\runtime\\media-provider-inputs.test.mjs",
+          "{repo}\\tests\\runtime\\media-provider.test.mjs",
+          "{repo}\\tests\\runtime\\scroll-video.test.mjs"
+        ],
+        "log": "node-unit.log",
+        "log_sha256": "c51296b37e951fbf4fe9394b57ca88b4b97c65367794e1938ff06ea3d14e6ee6"
+      },
+      {
+        "name": "portable-independent",
+        "status": "PASS",
+        "exit_code": 0,
+        "seconds": 0.287,
+        "skipped": 0,
+        "node_reported_tests": 8,
+        "node_reported_passed": 8,
+        "todo": 0,
+        "command_view": [
+          "node.exe",
+          "--test",
+          "{repo}\\tests\\portable\\independent.test.mjs"
+        ],
+        "log": "portable-independent.log",
+        "log_sha256": "8b541418d3bf2bb6e1f628c4fccb36a6a37f93b9dd7ef9d29018a504492f7977"
+      }
+    ]
+  },
+  "media": {
+    "status": "NOT_REQUESTED",
+    "capability": {
+      "available": true,
+      "ffmpeg": "<external-runtime:user-home>/AppData/Local/Microsoft/WinGet/Packages/Gyan.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe/ffmpeg-8.1.1-full_build/bin/ffmpeg.EXE",
+      "ffprobe": "<external-runtime:user-home>/AppData/Local/Microsoft/WinGet/Packages/Gyan.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe/ffmpeg-8.1.1-full_build/bin/ffprobe.EXE",
+      "version": "ffmpeg version 8.1.1-full_build-www.gyan.dev Copyright (c) 2000-2026 the FFmpeg developers"
+    }
+  },
+  "browser": {
+    "status": "NOT_REQUESTED",
+    "capability": {
+      "available": false,
+      "status": "UNAVAILABLE",
+      "playwright": null,
+      "playwright_version": null,
+      "executable": null,
+      "reason": "Pass installed --playwright and --executable paths; discovery is not a rendering test"
+    }
+  },
+  "journey": {
+    "status": "NOT_REQUESTED"
+  },
+  "archive": {
+    "status": "NOT_INCLUDED",
+    "scope": "ARCHIVE_BYTE_INTEGRITY",
+    "manifests": [],
+    "errors": [],
+    "limitation": "Archive integrity does not mean current source ran those historical tests."
+  },
+  "capabilities": {
+    "schema_version": 1,
+    "discovery_only": true,
+    "automatic_installation": false,
+    "python": {
+      "available": true,
+      "version": "3.14.6",
+      "minimum": "3.12"
+    },
+    "node": {
+      "available": true,
+      "version": "v22.23.4",
+      "path": "work/audit-remediation/runtimes/node22/node.exe",
+      "minimum": "22"
+    },
+    "pillow": {
+      "available": true,
+      "optional_for": "PNG and media extraction"
+    },
+    "jsonschema": {
+      "available": true,
+      "optional_for": "maintainer schema parity tests"
+    },
+    "ffmpeg": {
+      "available": true,
+      "ffmpeg": "<external-runtime:user-home>/AppData/Local/Microsoft/WinGet/Packages/Gyan.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe/ffmpeg-8.1.1-full_build/bin/ffmpeg.EXE",
+      "ffprobe": "<external-runtime:user-home>/AppData/Local/Microsoft/WinGet/Packages/Gyan.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe/ffmpeg-8.1.1-full_build/bin/ffprobe.EXE",
+      "version": "ffmpeg version 8.1.1-full_build-www.gyan.dev Copyright (c) 2000-2026 the FFmpeg developers"
+    },
+    "browser": {
+      "available": false,
+      "status": "UNAVAILABLE",
+      "playwright": null,
+      "playwright_version": null,
+      "executable": null,
+      "reason": "Pass installed --playwright and --executable paths; discovery is not a rendering test"
+    }
+  },
+  "not_verified": [
+    "Unrequested optional scopes",
+    "Physical mobile/Safari, screen-reader tasks and field performance",
+    "Live provider output/charges, artistic quality and universal conformance"
+  ],
+  "historical_authority": "Archived user approvals and request IDs never authorize a new task.",
+  "_publication_view": {
+    "kind": "PORTABLE_PRIVACY_DERIVED_VIEW",
+    "original_project_path": "work/audit-remediation/install-firstuse-2/lean-verification/verification.json",
+    "original_sha256": "1cd1e2f6a85856e65d15a0e14661f6f46c2ad44c2af04d3266a1d6dd1e8cd844",
+    "original_bytes": 5666,
+    "transformation": {
+      "id": "current-proof-publication-paths-v1",
+      "description": "Normalize host-absolute workspace paths to original-project-relative paths and host installation/cache paths to declared external-runtime placeholders; append explicit publication metadata to derived JSON views. Preserve all outcomes, numbers, dates, errors, unknowns, source hashes and user answers. UTF-8 JSON uses two spaces and LF; originals are never rewritten.",
+      "path_reference_basis": "Project-relative references resolve from the original authoring project root, not the staging directory. source-index.json maps included copies and aliases. External runtime placeholders declare omitted host installations, not bundled/replayed tools."
+    },
+    "historical_facts": "Original observation time and scope govern every status; derived path spellings confer no new authorization, current phase acceptance or release authority."
+  }
+}

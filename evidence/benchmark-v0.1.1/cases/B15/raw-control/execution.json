@@ -1,0 +1,24 @@
+{
+  "label": "B15",
+  "brief": "editorial",
+  "started_utc": "2026-10-29T10:52:07.531716+00:00",
+  "elapsed_seconds": 181.652,
+  "exit_code": 1,
+  "timed_out": true,
+  "rate_limited": false,
+  "html_exists": true,
+  "output_produced": true,
+  "html_sha256": "683eeb18a5b434edcc6ed69c0b1873db8db37944edb5f5865daa5e5c3d9c4b16",
+  "initial_html_sha256": null,
+  "notes_exists": false,
+  "tokens": null,
+  "runtime_errors": [],
+  "event_types": {
+    "item.completed": 6,
+    "turn.started": 1,
+    "thread.started": 1,
+    "item.started": 4
+  },
+  "media_spend": 0,
+  "status": "TIMEOUT_OUTPUT"
+}

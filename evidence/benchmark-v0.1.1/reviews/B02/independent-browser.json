@@ -1,0 +1,174 @@
+{
+  "id": "B02",
+  "inputHashes": {
+    "brief.md": "24f8cb8b78afb53012298e29202cce70d935e75fd8c71b5c25221f2ce8f5ccd9",
+    "index.html": "d5ca3f2b8487ee4f06641abe31b2ac9f5c549f54edff8555aa37a636b6c4dc2b",
+    "renders/1024-reduced.png": "ca07417879547332901f65f4dea166879ee3faefea867a247a50e2aab1e0fce1",
+    "renders/1024.png": "ca07417879547332901f65f4dea166879ee3faefea867a247a50e2aab1e0fce1",
+    "renders/1440-reduced.png": "614f688ba09cf96310f8d38fcf51535a9957a75000c8dde43a22f0b2afbe3808",
+    "renders/1440.png": "614f688ba09cf96310f8d38fcf51535a9957a75000c8dde43a22f0b2afbe3808",
+    "renders/1920-reduced.png": "a5048839dba4f0bc59c8fd501c9ff2e2e115c22aae1bad096884e9b94b583a45",
+    "renders/1920.png": "a5048839dba4f0bc59c8fd501c9ff2e2e115c22aae1bad096884e9b94b583a45",
+    "renders/320-reduced.png": "ef6dd8dfad1720a112a0100575ba8ac90f559f7343e381fe527426d65f4db0ba",
+    "renders/320.png": "ef6dd8dfad1720a112a0100575ba8ac90f559f7343e381fe527426d65f4db0ba",
+    "renders/390-reduced.png": "ce0c79988d7e8308b3b81244f3c0ee9b6ef648254777994ed26f409d9c1a1153",
+    "renders/390.png": "ce0c79988d7e8308b3b81244f3c0ee9b6ef648254777994ed26f409d9c1a1153",
+    "renders/768-reduced.png": "8194983a05ca4195896e435017581d18d6a35bf071de1a0b5fbb035f6dd95905",
+    "renders/768.png": "8194983a05ca4195896e435017581d18d6a35bf071de1a0b5fbb035f6dd95905",
+    "renders/browser-report.json": "db7e55a023467c6840c3e086da1e9fe06c37d5a02456333a25b30fcdf4d7b39e",
+    "renders/interaction-final.png": "15222f5254c67065c51ce6bafbabe44b9c2880cf13060840b80eaab70483e50d"
+  },
+  "viewports": [
+    {
+      "width": 320,
+      "scrollWidth": 320,
+      "overflow": false,
+      "bodyHeight": 3870,
+      "title": "Kestrel Microfab — From drawing to doing."
+    },
+    {
+      "width": 390,
+      "scrollWidth": 390,
+      "overflow": false,
+      "bodyHeight": 3533,
+      "title": "Kestrel Microfab — From drawing to doing."
+    },
+    {
+      "width": 768,
+      "scrollWidth": 768,
+      "overflow": false,
+      "bodyHeight": 2418,
+      "title": "Kestrel Microfab — From drawing to doing."
+    },
+    {
+      "width": 1024,
+      "scrollWidth": 1024,
+      "overflow": false,
+      "bodyHeight": 2310,
+      "title": "Kestrel Microfab — From drawing to doing."
+    },
+    {
+      "width": 1440,
+      "scrollWidth": 1440,
+      "overflow": false,
+      "bodyHeight": 2324,
+      "title": "Kestrel Microfab — From drawing to doing."
+    },
+    {
+      "width": 1920,
+      "scrollWidth": 1920,
+      "overflow": false,
+      "bodyHeight": 2416,
+      "title": "Kestrel Microfab — From drawing to doing."
+    }
+  ],
+  "checks": [
+    {
+      "name": "keyboard first focus",
+      "observed": {
+        "tag": "A",
+        "text": "Skip to content",
+        "outline": "rgb(201, 74, 36) solid 3px",
+        "offset": "5px"
+      }
+    },
+    {
+      "name": "primary CTA form target",
+      "observed": {
+        "hash": "#quote",
+        "target": {
+          "x": 765,
+          "y": 337.78125,
+          "width": 627,
+          "height": 408.390625
+        }
+      }
+    },
+    {
+      "name": "material aluminum",
+      "observed": {
+        "detail": "Lightweight. Ready to house an idea.\n\nAluminum 6061 is a useful starting point for light enclosures. Bring your mounting points, wall sections and finish requirements to review.",
+        "pressed": "true"
+      }
+    },
+    {
+      "name": "material steel",
+      "observed": {
+        "detail": "Built for corrosion-resistant fixtures.\n\nStainless 304 suits corrosion-resistant fixtures. Share the operating environment, assembly interfaces and any surface requirements for drawing review.",
+        "pressed": "true"
+      }
+    },
+    {
+      "name": "material pom",
+      "observed": {
+        "detail": "Low friction. Smooth movement.\n\nPOM is a useful choice for low-friction moving parts. Tell us about sliding surfaces, mating components and expected loads so we can review the design.",
+        "pressed": "true"
+      }
+    },
+    {
+      "name": "invalid quote",
+      "observed": {
+        "status": "Enter a valid email address, such as you@studio.com. Add a project summary describing the part you need.",
+        "focus": "email",
+        "emailInvalid": "true",
+        "summaryInvalid": "true"
+      }
+    },
+    {
+      "name": "missing summary",
+      "observed": {
+        "status": "Add a project summary describing the part you need.",
+        "focus": "summary"
+      }
+    },
+    {
+      "name": "valid quote",
+      "observed": {
+        "status": "Your review request is prepared locally. This demonstration has not sent or stored your details. You can edit your summary and prepare it again."
+      }
+    },
+    {
+      "name": "phone keyboard quote",
+      "observed": {
+        "status": "Your review request is prepared locally. This demonstration has not sent or stored your details. You can edit your summary and prepare it again.",
+        "material": "Built for corrosion-resistant fixtures.\n\nStainless 304 suits corrosion-resistant fixtures. Share the operating environment, assembly interfaces and any surface requirements for drawing review."
+      }
+    },
+    {
+      "name": "reduced motion computed",
+      "observed": {
+        "matches": true,
+        "scroll": "auto",
+        "animations": 0
+      }
+    }
+  ],
+  "consoleErrors": [],
+  "externalRequests": [],
+  "screenshots": [
+    {
+      "file": "work/blind-review/B02/independent-390.png",
+      "sha256": "3c16c44ff12de990c31009a32bacdc07bde2fc2577f03d0e8f83edbbb588eab4"
+    },
+    {
+      "file": "work/blind-review/B02/independent-1440.png",
+      "sha256": "461413dd0b2a3e4f5a71d4fd0030de4352fae0626eebf63fce1b85a72c6e02d2"
+    },
+    {
+      "file": "work/blind-review/B02/independent-errors.png",
+      "sha256": "a225a91ea7668641af2c06ce2ede94626344718c8528b1a261b5da064581867e"
+    },
+    {
+      "file": "work/blind-review/B02/independent-success.png",
+      "sha256": "b3e3d3ff6b0e729fcf0972fdfe8aff5a344459e11a7a633431f66d322a2ce6ed"
+    },
+    {
+      "file": "work/blind-review/B02/independent-phone-success.png",
+      "sha256": "3b6b8d47e64582c867211e68f2e5f6bd04b0fb26cd9598a662ebe77cf15d3d33"
+    },
+    {
+      "file": "work/blind-review/B02/phone-form-viewport.png",
+      "sha256": "7824a8dcf9e8775420af547d6491875131add2b7e542f788746dfb298ee3346e"
+    }
+  ]
+}

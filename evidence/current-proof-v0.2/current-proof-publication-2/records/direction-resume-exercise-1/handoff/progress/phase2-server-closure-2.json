@@ -1,0 +1,11 @@
+{
+  "at_utc": "2026-11-12T15:14:17.373Z",
+  "url": "http://127.0.0.1:51083",
+  "measurement": "Permission-enabled connection to own prior loopback port after server.close; no server/browser launch",
+  "prior_managed_attempt": {
+    "result": "EACCES",
+    "status": "INCONCLUSIVE_ENVIRONMENT_RESTRICTION"
+  },
+  "pass": true,
+  "result": "ECONNREFUSED"
+}

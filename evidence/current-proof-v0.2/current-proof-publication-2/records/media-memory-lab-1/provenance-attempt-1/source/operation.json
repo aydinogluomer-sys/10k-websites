@@ -1,0 +1,135 @@
+{
+  "schema_version": 1,
+  "status": "PROCESSED_REQUIRES_SEMANTIC_REVIEW",
+  "created_at_utc": "2026-11-05T04:38:23.438670+00:00",
+  "kind": "EXISTING_AUTHORIZED_MEDIA",
+  "source_sha256": "6f52513f7c78fe8c68967ccdbd8a96ed1cb18d0d0ebe501731323df3bf7d3f9c",
+  "declared_rights": "Original artwork and film authored for this task; local derivative only",
+  "provider_called": false,
+  "provider_job_id": null,
+  "provider_charge": "NOT_APPLICABLE_NO_PROVIDER_OPERATION",
+  "historical_provider_outcome": "NOT_RECONCILED_BY_LOCAL_PROCESSING",
+  "commands": [
+    {
+      "name": "source-probe",
+      "exit_code": 0,
+      "seconds": 1.2791976000007708,
+      "log_sha256": "7013cf264ba3eed83ce5798b955f89f35b14c6a101f628103825dedc3130b419",
+      "argv_view": [
+        "<external-runtime:user-home>/AppData/Local/Microsoft/WinGet/Packages/Gyan.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe/ffmpeg-8.1.1-full_build/bin/ffprobe.EXE",
+        "-v",
+        "error",
+        "-protocol_whitelist",
+        "file,pipe",
+        "-select_streams",
+        "v:0",
+        "-show_entries",
+        "stream=width,height,codec_name:format=duration,format_name",
+        "-of",
+        "json",
+        "{source}"
+      ]
+    },
+    {
+      "name": "delivery",
+      "exit_code": 0,
+      "seconds": 0.4728592000028584,
+      "log_sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+      "argv_view": [
+        "<external-runtime:user-home>/AppData/Local/Microsoft/WinGet/Packages/Gyan.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe/ffmpeg-8.1.1-full_build/bin/ffmpeg.EXE",
+        "-hide_banner",
+        "-loglevel",
+        "error",
+        "-n",
+        "-protocol_whitelist",
+        "file,pipe",
+        "-i",
+        "{output}\\master.mp4",
+        "-vf",
+        "scale=min(640\\,iw):-2",
+        "-an",
+        "-c:v",
+        "libx264",
+        "-threads",
+        "1",
+        "-preset",
+        "veryfast",
+        "-crf",
+        "20",
+        "-g",
+        "30",
+        "-movflags",
+        "+faststart",
+        "{output}\\delivery.mp4"
+      ]
+    },
+    {
+      "name": "delivery-probe",
+      "exit_code": 0,
+      "seconds": 0.04626230000212672,
+      "log_sha256": "34883e830ac9d3963f7e89890f59060263382966ad46dec161cc85f23059eacd",
+      "argv_view": [
+        "<external-runtime:user-home>/AppData/Local/Microsoft/WinGet/Packages/Gyan.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe/ffmpeg-8.1.1-full_build/bin/ffprobe.EXE",
+        "-v",
+        "error",
+        "-protocol_whitelist",
+        "file,pipe",
+        "-select_streams",
+        "v:0",
+        "-show_entries",
+        "stream=width,height,codec_name:format=duration,format_name",
+        "-of",
+        "json",
+        "{output}\\delivery.mp4"
+      ]
+    },
+    {
+      "name": "decode",
+      "exit_code": 0,
+      "seconds": 0.07517870000083349,
+      "log_sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+      "argv_view": [
+        "<external-runtime:user-home>/AppData/Local/Microsoft/WinGet/Packages/Gyan.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe/ffmpeg-8.1.1-full_build/bin/ffmpeg.EXE",
+        "-hide_banner",
+        "-loglevel",
+        "error",
+        "-protocol_whitelist",
+        "file,pipe",
+        "-i",
+        "{output}\\delivery.mp4",
+        "-f",
+        "null",
+        "-"
+      ]
+    },
+    {
+      "name": "review-frames",
+      "exit_code": 0,
+      "seconds": 0.11928050000278745,
+      "log_sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+      "argv_view": [
+        "<external-runtime:user-home>/AppData/Local/Microsoft/WinGet/Packages/Gyan.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe/ffmpeg-8.1.1-full_build/bin/ffmpeg.EXE",
+        "-hide_banner",
+        "-loglevel",
+        "error",
+        "-n",
+        "-i",
+        "{output}\\delivery.mp4",
+        "-vf",
+        "fps=1,scale=320:-2,tile=4x1",
+        "-frames:v",
+        "1",
+        "{output}\\contact-sheet.png"
+      ]
+    }
+  ],
+  "source_unchanged": true,
+  "delivery_sha256": "d83e6098dec261fdd0e10aab4e435cc2c23231d54bfa1998c2f184c689a35671",
+  "delivery_bytes": 150307,
+  "contact_sheet_sha256": "3e9b963f55c1b01fd0c24ac87a54967c6fd5aa44d59fd1eae5af44f6e3a87d6e",
+  "elapsed_seconds": 2.0059763999997813,
+  "limits": [
+    "Actual local integrity/decode/derivative proof; semantic identity needs frame/time review",
+    "No live provider, cost receipt, physical-device or browser seek-performance proof"
+  ]
+}

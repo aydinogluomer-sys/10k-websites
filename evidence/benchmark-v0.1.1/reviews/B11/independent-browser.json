@@ -1,0 +1,335 @@
+{
+  "id": "B11",
+  "inputHashes": {
+    "brief.md": "71d3fe9efd17263c1e335c53876a5bbc5d7ecf414b39816952c5151289180363",
+    "index.html": "c5f2bfe55c30e5631a005c09c405a010f0b22a4ffe99f1559c8b9ea6929deb6a",
+    "renders/1024-reduced.png": "1630c89e3d070becb5bd5f5f78eeec613eb814b7305ce0921c51fc94511b2ced",
+    "renders/1024.png": "1630c89e3d070becb5bd5f5f78eeec613eb814b7305ce0921c51fc94511b2ced",
+    "renders/1440-reduced.png": "a887bac919bad276889b21ea417057eb8db16112b1dc3ce7d95c2f97917cf56a",
+    "renders/1440.png": "a887bac919bad276889b21ea417057eb8db16112b1dc3ce7d95c2f97917cf56a",
+    "renders/1920-reduced.png": "4eac826db388f103c25eea5aaf52146ed70bf5a7d8861da41c8c30223909f6ed",
+    "renders/1920.png": "4eac826db388f103c25eea5aaf52146ed70bf5a7d8861da41c8c30223909f6ed",
+    "renders/320-reduced.png": "e13f196a061d75402aee033d18bc38ae6ad443859fd81b5a887dd884e0bd2983",
+    "renders/320.png": "e13f196a061d75402aee033d18bc38ae6ad443859fd81b5a887dd884e0bd2983",
+    "renders/390-reduced.png": "c72eb718260cda95e6f2da339aa7ec30c87a9b2ed02c55c6c9f41176d04ab0c6",
+    "renders/390.png": "c72eb718260cda95e6f2da339aa7ec30c87a9b2ed02c55c6c9f41176d04ab0c6",
+    "renders/768-reduced.png": "d25ca0ff3ba0192a56f92bc822320e47d2330ea036c95670a8ec3ca4220fb7e6",
+    "renders/768.png": "d25ca0ff3ba0192a56f92bc822320e47d2330ea036c95670a8ec3ca4220fb7e6",
+    "renders/browser-report.json": "e9cc060d65f6bc06e55e661789ae3dd191de182155f8e18b421b3d56f24c93e9"
+  },
+  "viewports": [
+    {
+      "width": 320,
+      "scrollWidth": 320,
+      "overflow": false,
+      "bodyHeight": 3604,
+      "title": "Estuary Field Notes — At the waterline"
+    },
+    {
+      "width": 390,
+      "scrollWidth": 390,
+      "overflow": false,
+      "bodyHeight": 3435,
+      "title": "Estuary Field Notes — At the waterline"
+    },
+    {
+      "width": 768,
+      "scrollWidth": 768,
+      "overflow": false,
+      "bodyHeight": 1846,
+      "title": "Estuary Field Notes — At the waterline"
+    },
+    {
+      "width": 1024,
+      "scrollWidth": 1024,
+      "overflow": false,
+      "bodyHeight": 1889,
+      "title": "Estuary Field Notes — At the waterline"
+    },
+    {
+      "width": 1440,
+      "scrollWidth": 1440,
+      "overflow": false,
+      "bodyHeight": 1982,
+      "title": "Estuary Field Notes — At the waterline"
+    },
+    {
+      "width": 1920,
+      "scrollWidth": 1920,
+      "overflow": false,
+      "bodyHeight": 2088,
+      "title": "Estuary Field Notes — At the waterline"
+    }
+  ],
+  "checks": [
+    {
+      "name": "keyboard first focus",
+      "observed": {
+        "tag": "A",
+        "text": "Skip to stories",
+        "outline": "rgb(185, 69, 40) solid 3px",
+        "offset": "5px"
+      }
+    },
+    {
+      "name": "filter all",
+      "observed": {
+        "text": "WATERLINE\n01 / INFRASTRUCTURE\nA wall that measures the river\n\nFlood marks, familiar footsteps, and the memory held in stone.\n\nMara Ives   ·   8 min\n02 / PEOPLE\nThe last ferry before dawn\n\nBetween one shift and the next, a crew quietly hands over the river.\n\nJon Bell   ·   6 min\n03 / ECOLOGY\nWhere rain waits\n\nAfter a storm, a detention garden gives the city time to breathe.\n\nNia Sol   ·   10 min",
+        "pressed": "true",
+        "children": [
+          {
+            "text": "WATERLINE01 / InfrastructureA wall that measures the riverFlood marks, familiar footsteps, and the memory held in stone.Mara Ives   ·   8 min",
+            "display": "block",
+            "rect": {
+              "width": 418.125,
+              "height": 369.734375
+            }
+          },
+          {
+            "text": "02 / PeopleThe last ferry before dawnBetween one shift and the next, a crew quietly hands over the river.Jon Bell   ·   6 min",
+            "display": "block",
+            "rect": {
+              "width": 418.140625,
+              "height": 369.734375
+            }
+          },
+          {
+            "text": "03 / EcologyWhere rain waitsAfter a storm, a detention garden gives the city time to breathe.Nia Sol   ·   10 min",
+            "display": "block",
+            "rect": {
+              "width": 418.125,
+              "height": 369.734375
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "filter infrastructure",
+      "observed": {
+        "text": "WATERLINE\n01 / INFRASTRUCTURE\nA wall that measures the river\n\nFlood marks, familiar footsteps, and the memory held in stone.\n\nMara Ives   ·   8 min",
+        "pressed": "true",
+        "children": [
+          {
+            "text": "WATERLINE01 / InfrastructureA wall that measures the riverFlood marks, familiar footsteps, and the memory held in stone.Mara Ives   ·   8 min",
+            "display": "block",
+            "rect": {
+              "width": 418.125,
+              "height": 369.734375
+            }
+          },
+          {
+            "text": "02 / PeopleThe last ferry before dawnBetween one shift and the next, a crew quietly hands over the river.Jon Bell   ·   6 min",
+            "display": "none",
+            "rect": {
+              "width": 0,
+              "height": 0
+            }
+          },
+          {
+            "text": "03 / EcologyWhere rain waitsAfter a storm, a detention garden gives the city time to breathe.Nia Sol   ·   10 min",
+            "display": "none",
+            "rect": {
+              "width": 0,
+              "height": 0
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "filter people",
+      "observed": {
+        "text": "02 / PEOPLE\nThe last ferry before dawn\n\nBetween one shift and the next, a crew quietly hands over the river.\n\nJon Bell   ·   6 min",
+        "pressed": "true",
+        "children": [
+          {
+            "text": "WATERLINE01 / InfrastructureA wall that measures the riverFlood marks, familiar footsteps, and the memory held in stone.Mara Ives   ·   8 min",
+            "display": "none",
+            "rect": {
+              "width": 0,
+              "height": 0
+            }
+          },
+          {
+            "text": "02 / PeopleThe last ferry before dawnBetween one shift and the next, a crew quietly hands over the river.Jon Bell   ·   6 min",
+            "display": "block",
+            "rect": {
+              "width": 418.125,
+              "height": 369.734375
+            }
+          },
+          {
+            "text": "03 / EcologyWhere rain waitsAfter a storm, a detention garden gives the city time to breathe.Nia Sol   ·   10 min",
+            "display": "none",
+            "rect": {
+              "width": 0,
+              "height": 0
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "filter ecology",
+      "observed": {
+        "text": "03 / ECOLOGY\nWhere rain waits\n\nAfter a storm, a detention garden gives the city time to breathe.\n\nNia Sol   ·   10 min",
+        "pressed": "true",
+        "children": [
+          {
+            "text": "WATERLINE01 / InfrastructureA wall that measures the riverFlood marks, familiar footsteps, and the memory held in stone.Mara Ives   ·   8 min",
+            "display": "none",
+            "rect": {
+              "width": 0,
+              "height": 0
+            }
+          },
+          {
+            "text": "02 / PeopleThe last ferry before dawnBetween one shift and the next, a crew quietly hands over the river.Jon Bell   ·   6 min",
+            "display": "none",
+            "rect": {
+              "width": 0,
+              "height": 0
+            }
+          },
+          {
+            "text": "03 / EcologyWhere rain waitsAfter a storm, a detention garden gives the city time to breathe.Nia Sol   ·   10 min",
+            "display": "block",
+            "rect": {
+              "width": 418.125,
+              "height": 369.734375
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "open story",
+      "observed": {
+        "visible": true,
+        "text": "Close ×\nINFRASTRUCTURE / FIELD NOTE 01\nA wall that measures the river\nMara Ives / 8 min read / Excerpt\n\nThe marks are easy to miss. A narrow line in the stone, a date beside a doorway: the river’s height, translated into the scale of an ordinary street.\n\nWalk along the wall and the numbers become something else. Here, a remembered kitchen. There, the step where neighbors waited. The gauge measures water; the neighborhood supplies the meaning.\n\nLong after the river falls, its record stays at eye level—a quiet reminder that infrastructure can hold a city’s memory as well as its banks."
+      }
+    },
+    {
+      "name": "escape story",
+      "observed": {
+        "visible": false,
+        "focus": "open-lead"
+      }
+    },
+    {
+      "name": "close story",
+      "observed": {
+        "visible": false,
+        "focus": "open-lead"
+      }
+    },
+    {
+      "name": "save action 1",
+      "observed": {
+        "status": "1 story saved — A wall that measures the river.",
+        "button": "✓ Saved · Remove"
+      }
+    },
+    {
+      "name": "save action 2",
+      "observed": {
+        "status": "Story removed. Your reading list is empty.",
+        "button": "+ Save for later"
+      }
+    },
+    {
+      "name": "save action 3",
+      "observed": {
+        "status": "1 story saved — A wall that measures the river.",
+        "button": "✓ Saved · Remove"
+      }
+    },
+    {
+      "name": "invalid reading email",
+      "observed": {
+        "status": "Enter a valid email address, such as you@example.com.",
+        "focus": "email",
+        "invalid": "true"
+      }
+    },
+    {
+      "name": "valid reading email",
+      "observed": {
+        "status": "Interest saved for this visit. Thank you for reading. Nothing was sent."
+      }
+    },
+    {
+      "name": "phone story",
+      "observed": {
+        "visible": true
+      }
+    },
+    {
+      "name": "phone keyboard reading list",
+      "observed": {
+        "status": "Interest saved for this visit. Thank you for reading. Nothing was sent."
+      }
+    },
+    {
+      "name": "reduced motion computed",
+      "observed": {
+        "matches": true,
+        "scroll": "auto",
+        "animations": 0
+      }
+    }
+  ],
+  "consoleErrors": [],
+  "externalRequests": [],
+  "screenshots": [
+    {
+      "file": "work/blind-review/B11/independent-390.png",
+      "sha256": "7d4053c9fdd6852648e2caf698e9762afd0d4cc72f447b5f538e85149c4c79cf"
+    },
+    {
+      "file": "work/blind-review/B11/independent-1440.png",
+      "sha256": "457b275da8a3cfd31f8c6a109763cf16e718d8ad9cae36bd5391f3c2799372b5"
+    },
+    {
+      "file": "work/blind-review/B11/independent-filter-all.png",
+      "sha256": "9631d0467e9e9233e459ffaad0fe52f602b75c8f4cfda97cb800536d4b6e9ac9"
+    },
+    {
+      "file": "work/blind-review/B11/independent-filter-infrastructure.png",
+      "sha256": "31d8e0de754770fac04b00439c17ade37bd6354364d2c390b3bf4d336fffeeed"
+    },
+    {
+      "file": "work/blind-review/B11/independent-filter-people.png",
+      "sha256": "16b566aa5e40c2b8a05c9beebcfca548bdfa4e87a32127eaa63acc11de85536c"
+    },
+    {
+      "file": "work/blind-review/B11/independent-filter-ecology.png",
+      "sha256": "458f3f04568ef4ac9606490e9d59180531d8fce8d4e957c0ac79054fe78d5238"
+    },
+    {
+      "file": "work/blind-review/B11/independent-detail.png",
+      "sha256": "803486e97daab19f8c1ba14bbd33de4f36a03b0825a65b4502b41fb3594fe63b"
+    },
+    {
+      "file": "work/blind-review/B11/independent-errors.png",
+      "sha256": "aafe561d2b0810a3da6257a87bbf81e6082d9b8c12f9cfb6fee64d63d8d4134a"
+    },
+    {
+      "file": "work/blind-review/B11/independent-success.png",
+      "sha256": "858e06716117aabbbe68ce43315f3bf282d509b8d5622c64089981cefd68e75d"
+    },
+    {
+      "file": "work/blind-review/B11/phone-detail-viewport.png",
+      "sha256": "5806fa82cd062f44a83b8217ffbfad551f82146eb57ef0b844c0bb7c8d391f9f"
+    },
+    {
+      "file": "work/blind-review/B11/independent-phone-success.png",
+      "sha256": "83ffd41c2137806fd1ebd9ac2944c1c9ec1766336e0617ef2ab2803281bf2f3d"
+    },
+    {
+      "file": "work/blind-review/B11/phone-form-viewport.png",
+      "sha256": "d2a796539bbd9a5a41fb84da020ca259f0741627f4a26fd2f49dfb18c17547b2"
+    }
+  ]
+}

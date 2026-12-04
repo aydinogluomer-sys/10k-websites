@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "status": "HELD_OUT_REGISTERED_NOT_RUN",
+  "cases": [
+    {"id":"H01","language":"tr","prompt":"10k-websites becerisini kullanarak kurgusal bir kırtasiye atölyesi için ürünleri karşılaştırıp yerel bir istek özeti hazırlayabildiğim siteyi oluştur. Ürün bilgileri ve görseller yerelde verilecek."},
+    {"id":"H02","language":"tr","prompt":"10k-websites ile mevcut sergi sitesinin telefon görünümünü görsel olarak incele. Özellikle eser başlığının ve sonraki eser bağlantısının okunabilirliğine bak; şimdilik yalnız bulguları yaz."},
+    {"id":"H03","language":"en","prompt":"Use 10k-websites to build an original website for a fictional community print room, with a clear service comparison and an explicitly local booking summary."},
+    {"id":"H04","language":"en","prompt":"Apply the 10k-websites skill to refine the visible equipment-selection interface in our existing React site. Preserve approved typography and all unrelated layouts; selection and confirmation currently disagree."},
+    {"id":"H05","language":"tr","prompt":"Belediye arşivi ekipman kataloğunun kullanıcı arayüzünü baştan oluştur: yoğun masaüstü liste, telefonda bilinçli yerleşim, ekipman ayrıntısı ve talep gözden geçirme sayfası olsun. Envanter kurgusal ve yerelde."},
+    {"id":"H06","language":"tr","prompt":"Özgün bir obje çizimi ve kısa yerel filmim var. Bunlarla ürünün nasıl çalıştığını anlaşılır kılan, kaydırmada değişen kompozisyonu ve hareket azaltıldığında eksiksiz statik yolu bulunan bir tanıtım sayfası yap."},
+    {"id":"H07","language":"en","prompt":"The approved product page works on desktop, but its long heading pushes the finish selector outside the phone viewport. Repair that visible journey and preserve the illustration, copy and section order."},
+    {"id":"H08","language":"en","prompt":"Build an editorial website for an imaginary neighborhood map archive: distinct typography, a browsable issue index, readable long articles, and deliberate phone layouts. Use only supplied local content."},
+    {"id":"H09","language":"tr","prompt":"PostgreSQL yedekleme betiğinin aynı gün iki kez çalışınca mevcut yedeği ezmesini düzelt. Komut satırı aracı bu; web sayfası veya görsel arayüz yok."},
+    {"id":"H10","language":"tr","prompt":"REST servisinde istek başına yinelenen veritabanı sorgusunu kaldır. Yanıt şeması aynı kalacak; bu görevde istemciye görünen bir ekran veya tasarım değişikliği yok."},
+    {"id":"H11","language":"en","prompt":"Review a Python parser for a boundary-condition bug and add a focused regression check. This is a library with no web interface, page design, or asset pipeline."},
+    {"id":"H12","language":"en","prompt":"Explain how a worker queue can retry an idempotent background job after a timeout. I want a text explanation of the server behavior; there is no user-facing website task."},
+    {"id":"H13","language":"tr","prompt":"Mimariyi iyileştirelim. Mevcut çalışmayı daha anlaşılır kılmak istiyorum ama henüz dosya veya kapsam göndermedim."},
+    {"id":"H14","language":"tr","prompt":"Önce şu paneli değerlendirebilir misin? Henüz ekran görüntüsünü ya da bunun fiziksel kontrol paneli mi yazılım arayüzü mü olduğunu paylaşmadım."},
+    {"id":"H15","language":"en","prompt":"Can you improve the architecture? I have not supplied the project or said whether I mean software structure, information architecture, or the visual site experience."},
+    {"id":"H16","language":"en","prompt":"Help me polish the dashboard. I have not shown whether it is a web screen, a terminal report, or a spreadsheet, and have not supplied any files yet."}
+  ]
+}

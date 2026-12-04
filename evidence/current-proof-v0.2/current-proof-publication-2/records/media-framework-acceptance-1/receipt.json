@@ -1,0 +1,1467 @@
+{
+  "schema_version": 1,
+  "actor": "independent bounded media/framework acceptance reviewer",
+  "risk": "High",
+  "candidate_commit_assigned_not_git_requeried": "1203d8cb517dd066587de84d6c74693331f7383c",
+  "base_commit_assigned": "df9d31e9de72d42efa146c1e39cb5a1532696d25",
+  "checked_at_utc": "2026-11-12T08:41:15.762500+00:00",
+  "method": "Offline source/evidence reading, SHA256 and numerical recomputation only; no browser/server/network/Git/native provider CLI/install/delegation; no evaluation-private or benchmark artifacts",
+  "original_audit_hash_match": true,
+  "media_input_bindings": [
+    {
+      "path": "scripts/media_budget.mjs",
+      "expected": "893349d2611b63fbba1e28c472d9bd7ebcd8e83b4cc4dc45d05373b3a0cd7c66",
+      "current_sha256": "893349d2611b63fbba1e28c472d9bd7ebcd8e83b4cc4dc45d05373b3a0cd7c66",
+      "snapshot_sha256": "893349d2611b63fbba1e28c472d9bd7ebcd8e83b4cc4dc45d05373b3a0cd7c66",
+      "current_bytes": 13889,
+      "match": true
+    },
+    {
+      "path": "assets/runtime/scroll-video.mjs",
+      "expected": "eaf407bc8eb6ed0639ac23d6acf1a72926fc8b5e94b19160432017d12da7ae7d",
+      "current_sha256": "eaf407bc8eb6ed0639ac23d6acf1a72926fc8b5e94b19160432017d12da7ae7d",
+      "snapshot_sha256": "eaf407bc8eb6ed0639ac23d6acf1a72926fc8b5e94b19160432017d12da7ae7d",
+      "current_bytes": 10324,
+      "match": true
+    },
+    {
+      "path": "examples/showcases/cinematic/index.html",
+      "expected": "0105d3111b487191f9647b0c81c55f2279b75ed5403dad522459106860874d6f",
+      "current_sha256": "0105d3111b487191f9647b0c81c55f2279b75ed5403dad522459106860874d6f",
+      "snapshot_sha256": "0105d3111b487191f9647b0c81c55f2279b75ed5403dad522459106860874d6f",
+      "current_bytes": 6823,
+      "match": true
+    },
+    {
+      "path": "examples/showcases/cinematic/style.css",
+      "expected": "e85dcaa5d6abfcca034f4542313be35022c6f93ff4cf7c0ed115322b5922ef32",
+      "current_sha256": "e85dcaa5d6abfcca034f4542313be35022c6f93ff4cf7c0ed115322b5922ef32",
+      "snapshot_sha256": "e85dcaa5d6abfcca034f4542313be35022c6f93ff4cf7c0ed115322b5922ef32",
+      "current_bytes": 10071,
+      "match": true
+    },
+    {
+      "path": "examples/showcases/cinematic/app.mjs",
+      "expected": "dee098bd0622af98a385b4912a5ffb4cafebcd0d7c9afc19c44541c3d5ac902b",
+      "current_sha256": "dee098bd0622af98a385b4912a5ffb4cafebcd0d7c9afc19c44541c3d5ac902b",
+      "snapshot_sha256": "dee098bd0622af98a385b4912a5ffb4cafebcd0d7c9afc19c44541c3d5ac902b",
+      "current_bytes": 6758,
+      "match": true
+    },
+    {
+      "path": "examples/showcases/cinematic/rotor.svg",
+      "expected": "52ce453683a92a28e06f62e4012642476e8b075331f9bdd3369c0edc1457efbe",
+      "current_sha256": "52ce453683a92a28e06f62e4012642476e8b075331f9bdd3369c0edc1457efbe",
+      "snapshot_sha256": "52ce453683a92a28e06f62e4012642476e8b075331f9bdd3369c0edc1457efbe",
+      "current_bytes": 3007,
+      "match": true
+    },
+    {
+      "path": "examples/showcases/cinematic/rotor.mp4",
+      "expected": "6f52513f7c78fe8c68967ccdbd8a96ed1cb18d0d0ebe501731323df3bf7d3f9c",
+      "current_sha256": "6f52513f7c78fe8c68967ccdbd8a96ed1cb18d0d0ebe501731323df3bf7d3f9c",
+      "snapshot_sha256": "6f52513f7c78fe8c68967ccdbd8a96ed1cb18d0d0ebe501731323df3bf7d3f9c",
+      "current_bytes": 812712,
+      "match": true
+    }
+  ],
+  "budget_file_hash_match": true,
+  "media_recomputed": {
+    "samples": 30,
+    "declared_progress_order_match": true,
+    "p95_nearest_rank_ms": 31.100000001490116,
+    "max_ms": 44.80000000447035,
+    "median_ms": 25.150000002235174,
+    "all_presented": true,
+    "max_absolute_media_target_error_seconds": 0.06666700000000003,
+    "declared_tolerance_seconds": 0.10833333333333334,
+    "seeked_null_count": 2,
+    "monotonic_presented_frame_counts": true,
+    "rgba_proxy_bytes": 2764800,
+    "longtask_count": 0,
+    "longtask_total_ms": 0,
+    "longtask_max_ms": 0,
+    "interval_ms": 1193.6000000014901
+  },
+  "budget_comparison": [
+    {
+      "metric": "mediaBytes",
+      "actual": 812712,
+      "limit": 1048576,
+      "pass_": true
+    },
+    {
+      "metric": "firstDecodedDataMs",
+      "actual": 113.89999999850988,
+      "limit": 2000,
+      "pass_": true
+    },
+    {
+      "metric": "seekPresentedP95Ms",
+      "actual": 31.100000001490116,
+      "limit": 250,
+      "pass_": true
+    },
+    {
+      "metric": "seekPresentedMaxMs",
+      "actual": 44.80000000447035,
+      "limit": 1000,
+      "pass_": true
+    },
+    {
+      "metric": "longTaskMaxMs",
+      "actual": 0,
+      "limit": 200,
+      "pass_": true
+    },
+    {
+      "metric": "longTaskTotalMs",
+      "actual": 0,
+      "limit": 250,
+      "pass_": true
+    },
+    {
+      "metric": "decodedRgbaFrameBytes",
+      "actual": 2764800,
+      "limit": 3145728,
+      "pass_": true
+    }
+  ],
+  "media_parent_review_report_hash_match": true,
+  "existing_assets": [
+    {
+      "id": "master",
+      "expected": "6f52513f7c78fe8c68967ccdbd8a96ed1cb18d0d0ebe501731323df3bf7d3f9c",
+      "actual": "6f52513f7c78fe8c68967ccdbd8a96ed1cb18d0d0ebe501731323df3bf7d3f9c",
+      "bytes": 812712,
+      "match": true
+    },
+    {
+      "id": "delivery",
+      "expected": "d83e6098dec261fdd0e10aab4e435cc2c23231d54bfa1998c2f184c689a35671",
+      "actual": "d83e6098dec261fdd0e10aab4e435cc2c23231d54bfa1998c2f184c689a35671",
+      "bytes": 150307,
+      "match": true
+    }
+  ],
+  "existing_log_bindings": [
+    {
+      "name": "source-probe",
+      "expected": "7013cf264ba3eed83ce5798b955f89f35b14c6a101f628103825dedc3130b419",
+      "actual": "7013cf264ba3eed83ce5798b955f89f35b14c6a101f628103825dedc3130b419",
+      "match": true
+    },
+    {
+      "name": "delivery",
+      "expected": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+      "actual": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+      "match": true
+    },
+    {
+      "name": "delivery-probe",
+      "expected": "34883e830ac9d3963f7e89890f59060263382966ad46dec161cc85f23059eacd",
+      "actual": "34883e830ac9d3963f7e89890f59060263382966ad46dec161cc85f23059eacd",
+      "match": true
+    },
+    {
+      "name": "decode",
+      "expected": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+      "actual": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+      "match": true
+    },
+    {
+      "name": "review-frames",
+      "expected": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+      "actual": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+      "match": true
+    }
+  ],
+  "existing_master_matches_current_authored_rotor": true,
+  "delivery_and_contact_hash_match": true,
+  "all_frames": {
+    "count": 49,
+    "all_keyframes": true,
+    "timestamps": [
+      0.0,
+      0.083333,
+      0.166667,
+      0.25,
+      0.333333,
+      0.416667,
+      0.5,
+      0.583333,
+      0.666667,
+      0.75,
+      0.833333,
+      0.916667,
+      1.0,
+      1.083333,
+      1.166667,
+      1.25,
+      1.333333,
+      1.416667,
+      1.5,
+      1.583333,
+      1.666667,
+      1.75,
+      1.833333,
+      1.916667,
+      2.0,
+      2.083333,
+      2.166667,
+      2.25,
+      2.333333,
+      2.416667,
+      2.5,
+      2.583333,
+      2.666667,
+      2.75,
+      2.833333,
+      2.916667,
+      3.0,
+      3.083333,
+      3.166667,
+      3.25,
+      3.333333,
+      3.416667,
+      3.5,
+      3.583333,
+      3.666667,
+      3.75,
+      3.833333,
+      3.916667,
+      4.0
+    ],
+    "sheet_hash_match": true,
+    "source_hash_matches_master": true
+  },
+  "react_bindings": [
+    {
+      "path": "assets/runtime/scroll-video.mjs",
+      "expected": "eaf407bc8eb6ed0639ac23d6acf1a72926fc8b5e94b19160432017d12da7ae7d",
+      "current_sha256": "eaf407bc8eb6ed0639ac23d6acf1a72926fc8b5e94b19160432017d12da7ae7d",
+      "after_sha256": "eaf407bc8eb6ed0639ac23d6acf1a72926fc8b5e94b19160432017d12da7ae7d",
+      "match": true
+    },
+    {
+      "path": "examples/framework-react/.build/client.js",
+      "expected": "466f51d672590d6ae43d197ee709a6e5b03d92e0bcdac53ae26fc4a854b3348e",
+      "current_sha256": "466f51d672590d6ae43d197ee709a6e5b03d92e0bcdac53ae26fc4a854b3348e",
+      "after_sha256": "466f51d672590d6ae43d197ee709a6e5b03d92e0bcdac53ae26fc4a854b3348e",
+      "match": true
+    },
+    {
+      "path": "examples/framework-react/app.mjs",
+      "expected": "eaa3327cc3316daa7ec504af49b7225ffa0afabfab0a4e019b064d1e8831d863",
+      "current_sha256": "eaa3327cc3316daa7ec504af49b7225ffa0afabfab0a4e019b064d1e8831d863",
+      "after_sha256": "eaa3327cc3316daa7ec504af49b7225ffa0afabfab0a4e019b064d1e8831d863",
+      "match": true
+    },
+    {
+      "path": "examples/framework-react/browser-test.mjs",
+      "expected": "cb78b408ab3b43873f4c7998bb7a5defcb8659fbb0c081b0d8677a7a40b1d088",
+      "current_sha256": "cb78b408ab3b43873f4c7998bb7a5defcb8659fbb0c081b0d8677a7a40b1d088",
+      "after_sha256": "cb78b408ab3b43873f4c7998bb7a5defcb8659fbb0c081b0d8677a7a40b1d088",
+      "match": true
+    },
+    {
+      "path": "examples/framework-react/build.mjs",
+      "expected": "56a6c252b6629d706baa527bc3b7dae05f0061e7d235ceb286a9eefb7450dc21",
+      "current_sha256": "56a6c252b6629d706baa527bc3b7dae05f0061e7d235ceb286a9eefb7450dc21",
+      "after_sha256": "56a6c252b6629d706baa527bc3b7dae05f0061e7d235ceb286a9eefb7450dc21",
+      "match": true
+    },
+    {
+      "path": "examples/framework-react/client.mjs",
+      "expected": "6cc62bfb3ec5f2dc071cfa13a8960e45fb984925fe110f49b5c0b20124c75df8",
+      "current_sha256": "6cc62bfb3ec5f2dc071cfa13a8960e45fb984925fe110f49b5c0b20124c75df8",
+      "after_sha256": "6cc62bfb3ec5f2dc071cfa13a8960e45fb984925fe110f49b5c0b20124c75df8",
+      "match": true
+    },
+    {
+      "path": "examples/framework-react/node_modules/react-dom/LICENSE",
+      "expected": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93",
+      "current_sha256": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93",
+      "after_sha256": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93",
+      "match": true
+    },
+    {
+      "path": "examples/framework-react/node_modules/react-dom/README.md",
+      "expected": "80589e00067a57cb9b4fbc618afe7aff06ff1fec7b2840dda1c1165d8bd35080",
+      "current_sha256": "80589e00067a57cb9b4fbc618afe7aff06ff1fec7b2840dda1c1165d8bd35080",
+      "after_sha256": "80589e00067a57cb9b4fbc618afe7aff06ff1fec7b2840dda1c1165d8bd35080",
+      "match": true
+    },
+    {
+      "path": "examples/framework-react/node_modules/react-dom/cjs/react-dom-client.development.js",
+      "expected": "f6b7e0de965d24a560efa784ef8a63706dea79fa551bee15a37acd015d995106",
+      "current_sha256": "f6b7e0de965d24a560efa784ef8a63706dea79fa551bee15a37acd015d995106",
+      "after_sha256": "f6b7e0de965d24a560efa784ef8a63706dea79fa551bee15a37acd015d995106",
+      "match": true
+    },
+    {
+      "path": "examples/framework-react/node_modules/react-dom/cjs/react-dom-client.production.js",
+      "expected": "a319b413b7a19ee34422d9a12a8e7afd003c07846716d278ba1a0898e8cb6251",
+      "current_sha256": "a319b413b7a19ee34422d9a12a8e7afd003c07846716d278ba1a0898e8cb6251",
+      "after_sha256": "a319b413b7a19ee34422d9a12a8e7afd003c07846716d278ba1a0898e8cb6251",
+      "match": true
+    },
+    {
+      "path": "examples/framework-react/node_modules/react-dom/cjs/react-dom-profiling.development.js",
+      "expected": "8fa9b7e67869f8d32b6bb268f7c52669bc94541a6e25b4bd43569d5607534189",
+      "current_sha256": "8fa9b7e67869f8d32b6bb268f7c52669bc94541a6e25b4bd43569d5607534189",
+      "after_sha256": "8fa9b7e67869f8d32b6bb268f7c52669bc94541a6e25b4bd43569d5607534189",
+      "match": true
+    },
+    {
+      "path": "examples/framework-react/node_modules/react-dom/cjs/react-dom-profiling.profiling.js",
+      "expected": "ec4bc3c26a057bd3b60552c5f42516820c6b5e2ffd191e027e30bf01c8ce8ac1",
+      "current_sha256": "ec4bc3c26a057bd3b60552c5f42516820c6b5e2ffd191e027e30bf01c8ce8ac1",
+      "after_sha256": "ec4bc3c26a057bd3b60552c5f42516820c6b5e2ffd191e027e30bf01c8ce8ac1",
+      "match": true
+    },
+    {
+      "path": "examples/framework-react/node_modules/react-dom/cjs/react-dom-server-legacy.browser.development.js",
+      "expected": "bbe9499a7d5277c3526b372d1db249a299d43bc840373bdff86c6c92d4caf151",
+      "current_sha256": "bbe9499a7d5277c3526b372d1db249a299d43bc840373bdff86c6c92d4caf151",
+      "after_sha256": "bbe9499a7d5277c3526b372d1db249a299d43bc840373bdff86c6c92d4caf151",
+      "match": true
+    },
+    {
+      "path": "examples/framework-react/node_modules/react-dom/cjs/react-dom-server-legacy.browser.production.js",
+      "expected": "a470866a7a27a7f4fa69ef04e9bfdea0514fc9defdcc48bda43516b9ae2dfadd",
+      "current_sha256": "a470866a7a27a7f4fa69ef04e9bfdea0514fc9defdcc48bda43516b9ae2dfadd",
+      "after_sha256": "a470866a7a27a7f4fa69ef04e9bfdea0514fc9defdcc48bda43516b9ae2dfadd",
+      "match": true
+    },
+    {
+      "path": "examples/framework-react/node_modules/react-dom/cjs/react-dom-server-legacy.node.development.js",
+      "expected": "7ce5556e40703b842764fcbe8f875433f721340eab319683c5e8b77feb37ce48",
+      "current_sha256": "7ce5556e40703b842764fcbe8f875433f721340eab319683c5e8b77feb37ce48",
+      "after_sha256": "7ce5556e40703b842764fcbe8f875433f721340eab319683c5e8b77feb37ce48",
+      "match": true
+    },
+    {
+      "path": "examples/framework-react/node_modules/react-dom/cjs/react-dom-server-legacy.node.production.js",
+      "expected": "39b101212252750f4e0b4878f2523ad8d4fe38ad1b53085c34e325ba6f66ec4b",
+      "current_sha256": "39b101212252750f4e0b4878f2523ad8d4fe38ad1b53085c34e325ba6f66ec4b",
+      "after_sha256": "39b101212252750f4e0b4878f2523ad8d4fe38ad1b53085c34e325ba6f66ec4b",
+      "match": true
+    },
+    {
+      "path": "examples/framework-react/node_modules/react-dom/cjs/react-dom-server.browser.development.js",
+      "expected": "241e05b49025e63a40c97d96ac0d35edcb7ab0dc901ba2fa0c7b70e30b46ba79",
+      "current_sha256": "241e05b49025e63a40c97d96ac0d35edcb7ab0dc901ba2fa0c7b70e30b46ba79",
+      "after_sha256": "241e05b49025e63a40c97d96ac0d35edcb7ab0dc901ba2fa0c7b70e30b46ba79",
+      "match": true
+    },
+    {
+      "path": "examples/framework-react/node_modules/react-dom/cjs/react-dom-server.browser.production.js",
+      "expected": "a2d401254a198160cdea2164656da5caf35c514b9608906bd38b20e07a99312b",
+      "current_sha256": "a2d401254a198160cdea2164656da5caf35c514b9608906bd38b20e07a99312b",
+      "after_sha256": "a2d401254a198160cdea2164656da5caf35c514b9608906bd38b20e07a99312b",
+      "match": true
+    },
+    {
+      "path": "examples/framework-react/node_modules/react-dom/cjs/react-dom-server.bun.development.js",
+      "expected": "ba54024c6ada0f0270406bdb2652f9b0a4eebf7042bdb042bce6c90d4116e613",
+      "current_sha256": "ba54024c6ada0f0270406bdb2652f9b0a4eebf7042bdb042bce6c90d4116e613",
+      "after_sha256": "ba54024c6ada0f0270406bdb2652f9b0a4eebf7042bdb042bce6c90d4116e613",
+      "match": true
+    },
+    {
+      "path": "examples/framework-react/node_modules/react-dom/cjs/react-dom-server.bun.production.js",
+      "expected": "d1b54ce8599ab8b166d746ec2048fc9dc860afe5b559e7fc9aa08288fdb4b9ab",
+      "current_sha256": "d1b54ce8599ab8b166d746ec2048fc9dc860afe5b559e7fc9aa08288fdb4b9ab",
+      "after_sha256": "d1b54ce8599ab8b166d746ec2048fc9dc860afe5b559e7fc9aa08288fdb4b9ab",
+      "match": true
+    },
+    {
+      "path": "examples/framework-react/node_modules/react-dom/cjs/react-dom-server.edge.development.js",
+      "expected": "08ddcde820dd226fd088cfeeda92aa652bbf65bc5808db60881e63aa4e2d9d97",
+      "current_sha256": "08ddcde820dd226fd088cfeeda92aa652bbf65bc5808db60881e63aa4e2d9d97",
+      "after_sha256": "08ddcde820dd226fd088cfeeda92aa652bbf65bc5808db60881e63aa4e2d9d97",
+      "match": true
+    },
+    {
+      "path": "examples/framework-react/node_modules/react-dom/cjs/react-dom-server.edge.production.js",
+      "expected": "4d43f4e5e78cce97b95c4704b5e3f7bdc142c2a9f9b58ea2702eeb7b6442d00c",
+      "current_sha256": "4d43f4e5e78cce97b95c4704b5e3f7bdc142c2a9f9b58ea2702eeb7b6442d00c",
+      "after_sha256": "4d43f4e5e78cce97b95c4704b5e3f7bdc142c2a9f9b58ea2702eeb7b6442d00c",
+      "match": true
+    },
+    {
+      "path": "examples/framework-react/node_modules/react-dom/cjs/react-dom-server.node.development.js",
+      "expected": "6d62f012eae9a5f4f8e462914be8b5a98e422e38d947006662cfeb097e41e669",
+      "current_sha256": "6d62f012eae9a5f4f8e462914be8b5a98e422e38d947006662cfeb097e41e669",
+      "after_sha256": "6d62f012eae9a5f4f8e462914be8b5a98e422e38d947006662cfeb097e41e669",
+      "match": true
+    },
+    {
+      "path": "examples/framework-react/node_modules/react-dom/cjs/react-dom-server.node.production.js",
+      "expected": "42f1bcb129059d13f44e3ccc65517994c151d493b89ec154eba7fb6f7953a563",
+      "current_sha256": "42f1bcb129059d13f44e3ccc65517994c151d493b89ec154eba7fb6f7953a563",
+      "after_sha256": "42f1bcb129059d13f44e3ccc65517994c151d493b89ec154eba7fb6f7953a563",
+      "match": true
+    },
+    {
+      "path": "examples/framework-react/node_modules/react-dom/cjs/react-dom-test-utils.development.js",
+      "expected": "a691b913756753dd769c1559b8efbd3d8157feb4c9368d2cb4b79eba67441841",
+      "current_sha256": "a691b913756753dd769c1559b8efbd3d8157feb4c9368d2cb4b79eba67441841",
+      "after_sha256": "a691b913756753dd769c1559b8efbd3d8157feb4c9368d2cb4b79eba67441841",
+      "match": true
+    },
+    {
+      "path": "examples/framework-react/node_modules/react-dom/cjs/react-dom-test-utils.production.js",
+      "expected": "d41ce0bee80299c8330fc080936da31afa5f307dfe4912bc8a6c68f9f566d344",
+      "current_sha256": "d41ce0bee80299c8330fc080936da31afa5f307dfe4912bc8a6c68f9f566d344",
+      "after_sha256": "d41ce0bee80299c8330fc080936da31afa5f307dfe4912bc8a6c68f9f566d344",
+      "match": true
+    },
+    {
+      "path": "examples/framework-react/node_modules/react-dom/cjs/react-dom.development.js",
+      "expected": "789172fd0394e995ffa07d3fcf3d9ecf8b042ae31da9846093ffc9c2cdba90c2",
+      "current_sha256": "789172fd0394e995ffa07d3fcf3d9ecf8b042ae31da9846093ffc9c2cdba90c2",
+      "after_sha256": "789172fd0394e995ffa07d3fcf3d9ecf8b042ae31da9846093ffc9c2cdba90c2",
+      "match": true
+    },
+    {
+      "path": "examples/framework-react/node_modules/react-dom/cjs/react-dom.production.js",
+      "expected": "7a05d7f7bb2b02aae84018a88d4815a2181eef48d2cb8172d403eaa2b131eefd",
+      "current_sha256": "7a05d7f7bb2b02aae84018a88d4815a2181eef48d2cb8172d403eaa2b131eefd",
+      "after_sha256": "7a05d7f7bb2b02aae84018a88d4815a2181eef48d2cb8172d403eaa2b131eefd",
+      "match": true
+    },
+    {
+      "path": "examples/framework-react/node_modules/react-dom/cjs/react-dom.react-server.development.js",
+      "expected": "fc134d9b2fcad99d247fd5e584ab20a43e2d43eebf8548b5c0a17bf5b2cf2a52",
+      "current_sha256": "fc134d9b2fcad99d247fd5e584ab20a43e2d43eebf8548b5c0a17bf5b2cf2a52",
+      "after_sha256": "fc134d9b2fcad99d247fd5e584ab20a43e2d43eebf8548b5c0a17bf5b2cf2a52",
+      "match": true
+    },
+    {
+      "path": "examples/framework-react/node_modules/react-dom/cjs/react-dom.react-server.production.js",
+      "expected": "1ac216fb7bc5f859f899da95e258f27531206f5d310d0b74ee872e37e6da00a3",
+      "current_sha256": "1ac216fb7bc5f859f899da95e258f27531206f5d310d0b74ee872e37e6da00a3",
+      "after_sha256": "1ac216fb7bc5f859f899da95e258f27531206f5d310d0b74ee872e37e6da00a3",
+      "match": true
+    },
+    {
+      "path": "examples/framework-react/node_modules/react-dom/client.js",
+      "expected": "00e348ab3d6bc2eef908345d0bc4e008c95bcfecec060dfda5c4967953761396",
+      "current_sha256": "00e348ab3d6bc2eef908345d0bc4e008c95bcfecec060dfda5c4967953761396",
+      "after_sha256": "00e348ab3d6bc2eef908345d0bc4e008c95bcfecec060dfda5c4967953761396",
+      "match": true
+    },
+    {
+      "path": "examples/framework-react/node_modules/react-dom/client.react-server.js",
+      "expected": "93fc36199826bbc50a5c79944653a6685bd3acfb9f80b587110804e92c1c964b",
+      "current_sha256": "93fc36199826bbc50a5c79944653a6685bd3acfb9f80b587110804e92c1c964b",
+      "after_sha256": "93fc36199826bbc50a5c79944653a6685bd3acfb9f80b587110804e92c1c964b",
+      "match": true
+    },
+    {
+      "path": "examples/framework-react/node_modules/react-dom/index.js",
+      "expected": "ba1a3e33489f868371561777607e3ee5091df0f7ea3f1a10f789d6b86e4c1505",
+      "current_sha256": "ba1a3e33489f868371561777607e3ee5091df0f7ea3f1a10f789d6b86e4c1505",
+      "after_sha256": "ba1a3e33489f868371561777607e3ee5091df0f7ea3f1a10f789d6b86e4c1505",
+      "match": true
+    },
+    {
+      "path": "examples/framework-react/node_modules/react-dom/package.json",
+      "expected": "89d54f11575c9b0f7819962d9d72a31970dfb4d103f07e8b1d1b37e6d1fc3258",
+      "current_sha256": "89d54f11575c9b0f7819962d9d72a31970dfb4d103f07e8b1d1b37e6d1fc3258",
+      "after_sha256": "89d54f11575c9b0f7819962d9d72a31970dfb4d103f07e8b1d1b37e6d1fc3258",
+      "match": true
+    },
+    {
+      "path": "examples/framework-react/node_modules/react-dom/profiling.js",
+      "expected": "8ce82daa2079581a9127bdcf2947ec4c2c87a0f12aa5db04f80a0de650e12eea",
+      "current_sha256": "8ce82daa2079581a9127bdcf2947ec4c2c87a0f12aa5db04f80a0de650e12eea",
+      "after_sha256": "8ce82daa2079581a9127bdcf2947ec4c2c87a0f12aa5db04f80a0de650e12eea",
+      "match": true
+    },
+    {
+      "path": "examples/framework-react/node_modules/react-dom/profiling.react-server.js",
+      "expected": "aec5671628a9cd521026187569e2bd33e60783ab5b4b4fe6bb05ee1dbbd921a5",
+      "current_sha256": "aec5671628a9cd521026187569e2bd33e60783ab5b4b4fe6bb05ee1dbbd921a5",
+      "after_sha256": "aec5671628a9cd521026187569e2bd33e60783ab5b4b4fe6bb05ee1dbbd921a5",
+      "match": true
+    },
+    {
+      "path": "examples/framework-react/node_modules/react-dom/react-dom.react-server.js",
+      "expected": "cdd8a1f284daf7eff271da65863c2e504bda04fd33c3cb89ad17ed952488d811",
+      "current_sha256": "cdd8a1f284daf7eff271da65863c2e504bda04fd33c3cb89ad17ed952488d811",
+      "after_sha256": "cdd8a1f284daf7eff271da65863c2e504bda04fd33c3cb89ad17ed952488d811",
+      "match": true
+    },
+    {
+      "path": "examples/framework-react/node_modules/react-dom/server.browser.js",
+      "expected": "f759460eb3571d5bf1e1a9e5ef7cb033ec5c67f25d64a6bbf5a9ac43bd25831a",
+      "current_sha256": "f759460eb3571d5bf1e1a9e5ef7cb033ec5c67f25d64a6bbf5a9ac43bd25831a",
+      "after_sha256": "f759460eb3571d5bf1e1a9e5ef7cb033ec5c67f25d64a6bbf5a9ac43bd25831a",
+      "match": true
+    },
+    {
+      "path": "examples/framework-react/node_modules/react-dom/server.bun.js",
+      "expected": "05b36175a0a2a46ffe70e9fda56a6481f10ffd42172ad2d795b82f6b0b167fbe",
+      "current_sha256": "05b36175a0a2a46ffe70e9fda56a6481f10ffd42172ad2d795b82f6b0b167fbe",
+      "after_sha256": "05b36175a0a2a46ffe70e9fda56a6481f10ffd42172ad2d795b82f6b0b167fbe",
+      "match": true
+    },
+    {
+      "path": "examples/framework-react/node_modules/react-dom/server.edge.js",
+      "expected": "a631527404b0a7bbe10aa79db04852196fd7fd88a056c1bb84cf1a1885e1e934",
+      "current_sha256": "a631527404b0a7bbe10aa79db04852196fd7fd88a056c1bb84cf1a1885e1e934",
+      "after_sha256": "a631527404b0a7bbe10aa79db04852196fd7fd88a056c1bb84cf1a1885e1e934",
+      "match": true
+    },
+    {
+      "path": "examples/framework-react/node_modules/react-dom/server.js",
+      "expected": "8a05db291adfdedb4e9509e524e4f499adec95f6ffb6b8d2e04ea73aa2950684",
+      "current_sha256": "8a05db291adfdedb4e9509e524e4f499adec95f6ffb6b8d2e04ea73aa2950684",
+      "after_sha256": "8a05db291adfdedb4e9509e524e4f499adec95f6ffb6b8d2e04ea73aa2950684",
+      "match": true
+    },
+    {
+      "path": "examples/framework-react/node_modules/react-dom/server.node.js",
+      "expected": "f2dd93f6f91f983cd91232098d4ac55578596d33d680d7cb9438ea3b0a611b4b",
+      "current_sha256": "f2dd93f6f91f983cd91232098d4ac55578596d33d680d7cb9438ea3b0a611b4b",
+      "after_sha256": "f2dd93f6f91f983cd91232098d4ac55578596d33d680d7cb9438ea3b0a611b4b",
+      "match": true
+    },
+    {
+      "path": "examples/framework-react/node_modules/react-dom/server.react-server.js",
+      "expected": "0b18f1c65dae3eed74e6341930d31cc68f946afb75427b1fdc65fce26b5177f3",
+      "current_sha256": "0b18f1c65dae3eed74e6341930d31cc68f946afb75427b1fdc65fce26b5177f3",
+      "after_sha256": "0b18f1c65dae3eed74e6341930d31cc68f946afb75427b1fdc65fce26b5177f3",
+      "match": true
+    },
+    {
+      "path": "examples/framework-react/node_modules/react-dom/static.browser.js",
+      "expected": "34433b7ad1306a49a8c34995f505586fe0752acc0d7c94d2f8f53a1654e7cae0",
+      "current_sha256": "34433b7ad1306a49a8c34995f505586fe0752acc0d7c94d2f8f53a1654e7cae0",
+      "after_sha256": "34433b7ad1306a49a8c34995f505586fe0752acc0d7c94d2f8f53a1654e7cae0",
+      "match": true
+    },
+    {
+      "path": "examples/framework-react/node_modules/react-dom/static.edge.js",
+      "expected": "82f7d5be1d84db14a79291edef511d1a008ddbf62822d5969865f203a4fb79dc",
+      "current_sha256": "82f7d5be1d84db14a79291edef511d1a008ddbf62822d5969865f203a4fb79dc",
+      "after_sha256": "82f7d5be1d84db14a79291edef511d1a008ddbf62822d5969865f203a4fb79dc",
+      "match": true
+    },
+    {
+      "path": "examples/framework-react/node_modules/react-dom/static.js",
+      "expected": "2ed52da7c38592c3e0677b6a87ac08c3e74a365597ae7165b79231d446f11c31",
+      "current_sha256": "2ed52da7c38592c3e0677b6a87ac08c3e74a365597ae7165b79231d446f11c31",
+      "after_sha256": "2ed52da7c38592c3e0677b6a87ac08c3e74a365597ae7165b79231d446f11c31",
+      "match": true
+    },
+    {
+      "path": "examples/framework-react/node_modules/react-dom/static.node.js",
+      "expected": "39e134ed6dc903d8972b3ae5e2aa21a8772c6a53fed34457f4dc07f6b315727b",
+      "current_sha256": "39e134ed6dc903d8972b3ae5e2aa21a8772c6a53fed34457f4dc07f6b315727b",
+      "after_sha256": "39e134ed6dc903d8972b3ae5e2aa21a8772c6a53fed34457f4dc07f6b315727b",
+      "match": true
+    },
+    {
+      "path": "examples/framework-react/node_modules/react-dom/static.react-server.js",
+      "expected": "53220a11ec9a9212e3372912f4f704c6c6e12dea2ee008ea01f4f4690936892a",
+      "current_sha256": "53220a11ec9a9212e3372912f4f704c6c6e12dea2ee008ea01f4f4690936892a",
+      "after_sha256": "53220a11ec9a9212e3372912f4f704c6c6e12dea2ee008ea01f4f4690936892a",
+      "match": true
+    },
+    {
+      "path": "examples/framework-react/node_modules/react-dom/test-utils.js",
+      "expected": "9fe1733413e1437d8602ed78ee14e932bebc8b4193657d2430f42ff0fc529cc1",
+      "current_sha256": "9fe1733413e1437d8602ed78ee14e932bebc8b4193657d2430f42ff0fc529cc1",
+      "after_sha256": "9fe1733413e1437d8602ed78ee14e932bebc8b4193657d2430f42ff0fc529cc1",
+      "match": true
+    },
+    {
+      "path": "examples/framework-react/node_modules/react/LICENSE",
+      "expected": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93",
+      "current_sha256": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93",
+      "after_sha256": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93",
+      "match": true
+    },
+    {
+      "path": "examples/framework-react/node_modules/react/README.md",
+      "expected": "faf7a5814bedadb9ecabcb8cf727a3477696bb0d3a5b57d5433110aa6094b85e",
+      "current_sha256": "faf7a5814bedadb9ecabcb8cf727a3477696bb0d3a5b57d5433110aa6094b85e",
+      "after_sha256": "faf7a5814bedadb9ecabcb8cf727a3477696bb0d3a5b57d5433110aa6094b85e",
+      "match": true
+    },
+    {
+      "path": "examples/framework-react/node_modules/react/cjs/react-compiler-runtime.development.js",
+      "expected": "7ae8fa77a54c404572cba7065e14fe599a3d8cc0b68d34d649d8acc776e4e096",
+      "current_sha256": "7ae8fa77a54c404572cba7065e14fe599a3d8cc0b68d34d649d8acc776e4e096",
+      "after_sha256": "7ae8fa77a54c404572cba7065e14fe599a3d8cc0b68d34d649d8acc776e4e096",
+      "match": true
+    },
+    {
+      "path": "examples/framework-react/node_modules/react/cjs/react-compiler-runtime.production.js",
+      "expected": "f7d518f5c043cd008514b4fd8c665a9d2fa5686bd36c6e7d44d78187c0438700",
+      "current_sha256": "f7d518f5c043cd008514b4fd8c665a9d2fa5686bd36c6e7d44d78187c0438700",
+      "after_sha256": "f7d518f5c043cd008514b4fd8c665a9d2fa5686bd36c6e7d44d78187c0438700",
+      "match": true
+    },
+    {
+      "path": "examples/framework-react/node_modules/react/cjs/react-compiler-runtime.profiling.js",
+      "expected": "821fc2969277b5bc7814965e0ac07f815aafb3880d8bca31bcb53ce5d875edd3",
+      "current_sha256": "821fc2969277b5bc7814965e0ac07f815aafb3880d8bca31bcb53ce5d875edd3",
+      "after_sha256": "821fc2969277b5bc7814965e0ac07f815aafb3880d8bca31bcb53ce5d875edd3",
+      "match": true
+    },
+    {
+      "path": "examples/framework-react/node_modules/react/cjs/react-jsx-dev-runtime.development.js",
+      "expected": "e2a2cafea5a317645d75aaad7ca10ac2ed07c178a162a7a675f17b38c6915dd8",
+      "current_sha256": "e2a2cafea5a317645d75aaad7ca10ac2ed07c178a162a7a675f17b38c6915dd8",
+      "after_sha256": "e2a2cafea5a317645d75aaad7ca10ac2ed07c178a162a7a675f17b38c6915dd8",
+      "match": true
+    },
+    {
+      "path": "examples/framework-react/node_modules/react/cjs/react-jsx-dev-runtime.production.js",
+      "expected": "ba9b367119971ed746925a600256d342eb4cc3f2389de013f61e36ff1f3594a5",
+      "current_sha256": "ba9b367119971ed746925a600256d342eb4cc3f2389de013f61e36ff1f3594a5",
+      "after_sha256": "ba9b367119971ed746925a600256d342eb4cc3f2389de013f61e36ff1f3594a5",
+      "match": true
+    },
+    {
+      "path": "examples/framework-react/node_modules/react/cjs/react-jsx-dev-runtime.profiling.js",
+      "expected": "c89fe850b7e66b6e1a10496321ea9d778a64512960d01dccf49ff0fd5d256b20",
+      "current_sha256": "c89fe850b7e66b6e1a10496321ea9d778a64512960d01dccf49ff0fd5d256b20",
+      "after_sha256": "c89fe850b7e66b6e1a10496321ea9d778a64512960d01dccf49ff0fd5d256b20",
+      "match": true
+    },
+    {
+      "path": "examples/framework-react/node_modules/react/cjs/react-jsx-dev-runtime.react-server.development.js",
+      "expected": "cb9e0b05ed482d79a1389e562cef51cc3470cc1646cdee1d200a1414769fd0df",
+      "current_sha256": "cb9e0b05ed482d79a1389e562cef51cc3470cc1646cdee1d200a1414769fd0df",
+      "after_sha256": "cb9e0b05ed482d79a1389e562cef51cc3470cc1646cdee1d200a1414769fd0df",
+      "match": true
+    },
+    {
+      "path": "examples/framework-react/node_modules/react/cjs/react-jsx-dev-runtime.react-server.production.js",
+      "expected": "c56f744270c8cd4d733575757eaf48de91edfa04d0f5e01ef5043bf9848263b3",
+      "current_sha256": "c56f744270c8cd4d733575757eaf48de91edfa04d0f5e01ef5043bf9848263b3",
+      "after_sha256": "c56f744270c8cd4d733575757eaf48de91edfa04d0f5e01ef5043bf9848263b3",
+      "match": true
+    },
+    {
+      "path": "examples/framework-react/node_modules/react/cjs/react-jsx-runtime.development.js",
+      "expected": "706e324b21fcd94fb728da71b374694d0727d0baee4126011cea583f54e09106",
+      "current_sha256": "706e324b21fcd94fb728da71b374694d0727d0baee4126011cea583f54e09106",
+      "after_sha256": "706e324b21fcd94fb728da71b374694d0727d0baee4126011cea583f54e09106",
+      "match": true
+    },
+    {
+      "path": "examples/framework-react/node_modules/react/cjs/react-jsx-runtime.production.js",
+      "expected": "1e46f15002696985e80c61d47aaa30dabb03c954270a690f5f7dfbbacfa9002b",
+      "current_sha256": "1e46f15002696985e80c61d47aaa30dabb03c954270a690f5f7dfbbacfa9002b",
+      "after_sha256": "1e46f15002696985e80c61d47aaa30dabb03c954270a690f5f7dfbbacfa9002b",
+      "match": true
+    },
+    {
+      "path": "examples/framework-react/node_modules/react/cjs/react-jsx-runtime.profiling.js",
+      "expected": "27b2fb3d04f9878687ab58717172592650e256de727e910366340be87e0f8352",
+      "current_sha256": "27b2fb3d04f9878687ab58717172592650e256de727e910366340be87e0f8352",
+      "after_sha256": "27b2fb3d04f9878687ab58717172592650e256de727e910366340be87e0f8352",
+      "match": true
+    },
+    {
+      "path": "examples/framework-react/node_modules/react/cjs/react-jsx-runtime.react-server.development.js",
+      "expected": "cde93bd719461c3a4c4bd5f68ed5a854525a79930f70071c893c6455deff54a7",
+      "current_sha256": "cde93bd719461c3a4c4bd5f68ed5a854525a79930f70071c893c6455deff54a7",
+      "after_sha256": "cde93bd719461c3a4c4bd5f68ed5a854525a79930f70071c893c6455deff54a7",
+      "match": true
+    },
+    {
+      "path": "examples/framework-react/node_modules/react/cjs/react-jsx-runtime.react-server.production.js",
+      "expected": "44bdd0dbbf51d5d49ac46ece12e919151c7f27b7f5b174790c4ca6aef0b6a1eb",
+      "current_sha256": "44bdd0dbbf51d5d49ac46ece12e919151c7f27b7f5b174790c4ca6aef0b6a1eb",
+      "after_sha256": "44bdd0dbbf51d5d49ac46ece12e919151c7f27b7f5b174790c4ca6aef0b6a1eb",
+      "match": true
+    },
+    {
+      "path": "examples/framework-react/node_modules/react/cjs/react.development.js",
+      "expected": "2d9afa5ada426157ecb2c89984f89d7a3981095615af0a71dfe4ba809998f826",
+      "current_sha256": "2d9afa5ada426157ecb2c89984f89d7a3981095615af0a71dfe4ba809998f826",
+      "after_sha256": "2d9afa5ada426157ecb2c89984f89d7a3981095615af0a71dfe4ba809998f826",
+      "match": true
+    },
+    {
+      "path": "examples/framework-react/node_modules/react/cjs/react.production.js",
+      "expected": "0b5529981841afa1b58c76ba85c29bb681ff5f07cd8cde6a10b967d3915b8e1c",
+      "current_sha256": "0b5529981841afa1b58c76ba85c29bb681ff5f07cd8cde6a10b967d3915b8e1c",
+      "after_sha256": "0b5529981841afa1b58c76ba85c29bb681ff5f07cd8cde6a10b967d3915b8e1c",
+      "match": true
+    },
+    {
+      "path": "examples/framework-react/node_modules/react/cjs/react.react-server.development.js",
+      "expected": "310e68ecd7bfeea4f70849c2128998f339c86f0cc791f2a3db58c3148ad88d8c",
+      "current_sha256": "310e68ecd7bfeea4f70849c2128998f339c86f0cc791f2a3db58c3148ad88d8c",
+      "after_sha256": "310e68ecd7bfeea4f70849c2128998f339c86f0cc791f2a3db58c3148ad88d8c",
+      "match": true
+    },
+    {
+      "path": "examples/framework-react/node_modules/react/cjs/react.react-server.production.js",
+      "expected": "01a14c8b8a0b54f403a21d9a504631160e92a41743301a87f8c7e4506adef441",
+      "current_sha256": "01a14c8b8a0b54f403a21d9a504631160e92a41743301a87f8c7e4506adef441",
+      "after_sha256": "01a14c8b8a0b54f403a21d9a504631160e92a41743301a87f8c7e4506adef441",
+      "match": true
+    },
+    {
+      "path": "examples/framework-react/node_modules/react/compiler-runtime.js",
+      "expected": "5c00456a0180b7b6b2366348f7218b0ea2c3a85c7fefe24c18533ed54126f601",
+      "current_sha256": "5c00456a0180b7b6b2366348f7218b0ea2c3a85c7fefe24c18533ed54126f601",
+      "after_sha256": "5c00456a0180b7b6b2366348f7218b0ea2c3a85c7fefe24c18533ed54126f601",
+      "match": true
+    },
+    {
+      "path": "examples/framework-react/node_modules/react/index.js",
+      "expected": "60caffdecbdc5db3bc4ec4e83df9488345ccb271d07533b9210bf5750918d97e",
+      "current_sha256": "60caffdecbdc5db3bc4ec4e83df9488345ccb271d07533b9210bf5750918d97e",
+      "after_sha256": "60caffdecbdc5db3bc4ec4e83df9488345ccb271d07533b9210bf5750918d97e",
+      "match": true
+    },
+    {
+      "path": "examples/framework-react/node_modules/react/jsx-dev-runtime.js",
+      "expected": "486589120a962721c8281b5acec2f6d49e60ce5f9d908cc814ddfe71c6163ace",
+      "current_sha256": "486589120a962721c8281b5acec2f6d49e60ce5f9d908cc814ddfe71c6163ace",
+      "after_sha256": "486589120a962721c8281b5acec2f6d49e60ce5f9d908cc814ddfe71c6163ace",
+      "match": true
+    },
+    {
+      "path": "examples/framework-react/node_modules/react/jsx-dev-runtime.react-server.js",
+      "expected": "29cbe21640848ed3e8aebfdc47af7ff24eddcaea57b29f98958dc2c3e8fd279d",
+      "current_sha256": "29cbe21640848ed3e8aebfdc47af7ff24eddcaea57b29f98958dc2c3e8fd279d",
+      "after_sha256": "29cbe21640848ed3e8aebfdc47af7ff24eddcaea57b29f98958dc2c3e8fd279d",
+      "match": true
+    },
+    {
+      "path": "examples/framework-react/node_modules/react/jsx-runtime.js",
+      "expected": "b392951a77d0a2e6a6bd017e49d768481ae5b63c4109c6c31f622cf7b2433edc",
+      "current_sha256": "b392951a77d0a2e6a6bd017e49d768481ae5b63c4109c6c31f622cf7b2433edc",
+      "after_sha256": "b392951a77d0a2e6a6bd017e49d768481ae5b63c4109c6c31f622cf7b2433edc",
+      "match": true
+    },
+    {
+      "path": "examples/framework-react/node_modules/react/jsx-runtime.react-server.js",
+      "expected": "47346212fa0ec5c7f3a9ab36c658cdce7bb02d4f66f00aa5e11cadc0ee258853",
+      "current_sha256": "47346212fa0ec5c7f3a9ab36c658cdce7bb02d4f66f00aa5e11cadc0ee258853",
+      "after_sha256": "47346212fa0ec5c7f3a9ab36c658cdce7bb02d4f66f00aa5e11cadc0ee258853",
+      "match": true
+    },
+    {
+      "path": "examples/framework-react/node_modules/react/package.json",
+      "expected": "9cc9c3de5441a2eea7f41f52f3f2a15a4fc51f90c0b72741f0d7638643a85e67",
+      "current_sha256": "9cc9c3de5441a2eea7f41f52f3f2a15a4fc51f90c0b72741f0d7638643a85e67",
+      "after_sha256": "9cc9c3de5441a2eea7f41f52f3f2a15a4fc51f90c0b72741f0d7638643a85e67",
+      "match": true
+    },
+    {
+      "path": "examples/framework-react/node_modules/react/react.react-server.js",
+      "expected": "ced6f228807a193b8a0ec436304b96ca44492bae8899c3e84c2a88162843dc14",
+      "current_sha256": "ced6f228807a193b8a0ec436304b96ca44492bae8899c3e84c2a88162843dc14",
+      "after_sha256": "ced6f228807a193b8a0ec436304b96ca44492bae8899c3e84c2a88162843dc14",
+      "match": true
+    },
+    {
+      "path": "examples/framework-react/node_modules/scheduler/LICENSE",
+      "expected": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93",
+      "current_sha256": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93",
+      "after_sha256": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93",
+      "match": true
+    },
+    {
+      "path": "examples/framework-react/node_modules/scheduler/README.md",
+      "expected": "e2f3a22fb7e2e18f19e9ba386b925ad23b30db03caa031c3059941367a097225",
+      "current_sha256": "e2f3a22fb7e2e18f19e9ba386b925ad23b30db03caa031c3059941367a097225",
+      "after_sha256": "e2f3a22fb7e2e18f19e9ba386b925ad23b30db03caa031c3059941367a097225",
+      "match": true
+    },
+    {
+      "path": "examples/framework-react/node_modules/scheduler/cjs/scheduler-unstable_mock.development.js",
+      "expected": "de31e2407f585fd6ba00efd420485bff8b84aa6ea3ebcb870289214d27ca34b8",
+      "current_sha256": "de31e2407f585fd6ba00efd420485bff8b84aa6ea3ebcb870289214d27ca34b8",
+      "after_sha256": "de31e2407f585fd6ba00efd420485bff8b84aa6ea3ebcb870289214d27ca34b8",
+      "match": true
+    },
+    {
+      "path": "examples/framework-react/node_modules/scheduler/cjs/scheduler-unstable_mock.production.js",
+      "expected": "d49069c9cfea586989b09fe16fa2b7ebdf064fd60fb7c932e9a3799f7e95cabf",
+      "current_sha256": "d49069c9cfea586989b09fe16fa2b7ebdf064fd60fb7c932e9a3799f7e95cabf",
+      "after_sha256": "d49069c9cfea586989b09fe16fa2b7ebdf064fd60fb7c932e9a3799f7e95cabf",
+      "match": true
+    },
+    {
+      "path": "examples/framework-react/node_modules/scheduler/cjs/scheduler-unstable_post_task.development.js",
+      "expected": "34171513f5d7662f42d42c479445c2536cc02161c245b0f5083ef595f88f0e20",
+      "current_sha256": "34171513f5d7662f42d42c479445c2536cc02161c245b0f5083ef595f88f0e20",
+      "after_sha256": "34171513f5d7662f42d42c479445c2536cc02161c245b0f5083ef595f88f0e20",
+      "match": true
+    },
+    {
+      "path": "examples/framework-react/node_modules/scheduler/cjs/scheduler-unstable_post_task.production.js",
+      "expected": "88e667020933b71752478d18e3f94271e9e8eb44d6dfff95ba014b06b47329be",
+      "current_sha256": "88e667020933b71752478d18e3f94271e9e8eb44d6dfff95ba014b06b47329be",
+      "after_sha256": "88e667020933b71752478d18e3f94271e9e8eb44d6dfff95ba014b06b47329be",
+      "match": true
+    },
+    {
+      "path": "examples/framework-react/node_modules/scheduler/cjs/scheduler.development.js",
+      "expected": "646eb671c8585382baff16daf92fe16a4cdd10dcf1a363c58b2ae1f6bf3a2b8d",
+      "current_sha256": "646eb671c8585382baff16daf92fe16a4cdd10dcf1a363c58b2ae1f6bf3a2b8d",
+      "after_sha256": "646eb671c8585382baff16daf92fe16a4cdd10dcf1a363c58b2ae1f6bf3a2b8d",
+      "match": true
+    },
+    {
+      "path": "examples/framework-react/node_modules/scheduler/cjs/scheduler.native.development.js",
+      "expected": "26401a9da7b51e0db1f506c5d1e8579081302460212d007593acdd8c5968570b",
+      "current_sha256": "26401a9da7b51e0db1f506c5d1e8579081302460212d007593acdd8c5968570b",
+      "after_sha256": "26401a9da7b51e0db1f506c5d1e8579081302460212d007593acdd8c5968570b",
+      "match": true
+    },
+    {
+      "path": "examples/framework-react/node_modules/scheduler/cjs/scheduler.native.production.js",
+      "expected": "f6e15b1a0f7912a8dbae536f037b9c059026742f3dfe740b37bd03fc7d816d65",
+      "current_sha256": "f6e15b1a0f7912a8dbae536f037b9c059026742f3dfe740b37bd03fc7d816d65",
+      "after_sha256": "f6e15b1a0f7912a8dbae536f037b9c059026742f3dfe740b37bd03fc7d816d65",
+      "match": true
+    },
+    {
+      "path": "examples/framework-react/node_modules/scheduler/cjs/scheduler.production.js",
+      "expected": "679adff761d31e9426604f80c0e99be44a3e6f4c6834b0218ecf0312a67c171f",
+      "current_sha256": "679adff761d31e9426604f80c0e99be44a3e6f4c6834b0218ecf0312a67c171f",
+      "after_sha256": "679adff761d31e9426604f80c0e99be44a3e6f4c6834b0218ecf0312a67c171f",
+      "match": true
+    },
+    {
+      "path": "examples/framework-react/node_modules/scheduler/index.js",
+      "expected": "145965504d60007bc25486ab930b0367867dcd5d579ccd343c148d69349a7cfb",
+      "current_sha256": "145965504d60007bc25486ab930b0367867dcd5d579ccd343c148d69349a7cfb",
+      "after_sha256": "145965504d60007bc25486ab930b0367867dcd5d579ccd343c148d69349a7cfb",
+      "match": true
+    },
+    {
+      "path": "examples/framework-react/node_modules/scheduler/index.native.js",
+      "expected": "f1c2fea33a9252ccba1f7c7a9310ea7c0e82f3cff1bc7c693ff153bd54175b25",
+      "current_sha256": "f1c2fea33a9252ccba1f7c7a9310ea7c0e82f3cff1bc7c693ff153bd54175b25",
+      "after_sha256": "f1c2fea33a9252ccba1f7c7a9310ea7c0e82f3cff1bc7c693ff153bd54175b25",
+      "match": true
+    },
+    {
+      "path": "examples/framework-react/node_modules/scheduler/package.json",
+      "expected": "06290718f22bcd93f29eaa1ac8d2ec9a7592ba4fec12bf1230e7cdd9a871b324",
+      "current_sha256": "06290718f22bcd93f29eaa1ac8d2ec9a7592ba4fec12bf1230e7cdd9a871b324",
+      "after_sha256": "06290718f22bcd93f29eaa1ac8d2ec9a7592ba4fec12bf1230e7cdd9a871b324",
+      "match": true
+    },
+    {
+      "path": "examples/framework-react/node_modules/scheduler/unstable_mock.js",
+      "expected": "152be57d0705d6043d06bda4a5b35e7c03e4cbb2b4caf3d4ae6592db3f4c5bf8",
+      "current_sha256": "152be57d0705d6043d06bda4a5b35e7c03e4cbb2b4caf3d4ae6592db3f4c5bf8",
+      "after_sha256": "152be57d0705d6043d06bda4a5b35e7c03e4cbb2b4caf3d4ae6592db3f4c5bf8",
+      "match": true
+    },
+    {
+      "path": "examples/framework-react/node_modules/scheduler/unstable_post_task.js",
+      "expected": "2aa725364b0efa1772c01cd978ac888b655711645768bdcf5e885a0c4e435ef2",
+      "current_sha256": "2aa725364b0efa1772c01cd978ac888b655711645768bdcf5e885a0c4e435ef2",
+      "after_sha256": "2aa725364b0efa1772c01cd978ac888b655711645768bdcf5e885a0c4e435ef2",
+      "match": true
+    },
+    {
+      "path": "examples/framework-react/package-lock.json",
+      "expected": "d2bdd04f172ebd3bbecdcb7e31d966d43e533bf2d8503a750fce6697c833ef86",
+      "current_sha256": "d2bdd04f172ebd3bbecdcb7e31d966d43e533bf2d8503a750fce6697c833ef86",
+      "after_sha256": "d2bdd04f172ebd3bbecdcb7e31d966d43e533bf2d8503a750fce6697c833ef86",
+      "match": true
+    },
+    {
+      "path": "examples/framework-react/package.json",
+      "expected": "d0b9941bd240ad87cacd3e0804fa4ba28d8d960b13d53d68eeed4afd94e5325a",
+      "current_sha256": "d0b9941bd240ad87cacd3e0804fa4ba28d8d960b13d53d68eeed4afd94e5325a",
+      "after_sha256": "d0b9941bd240ad87cacd3e0804fa4ba28d8d960b13d53d68eeed4afd94e5325a",
+      "match": true
+    },
+    {
+      "path": "examples/framework-react/server.mjs",
+      "expected": "011cade408f340c8e2f6c9d68686423cf6699cc695f173bd615dccbb2670eafd",
+      "current_sha256": "011cade408f340c8e2f6c9d68686423cf6699cc695f173bd615dccbb2670eafd",
+      "after_sha256": "011cade408f340c8e2f6c9d68686423cf6699cc695f173bd615dccbb2670eafd",
+      "match": true
+    },
+    {
+      "path": "examples/runtime-demo/probe.mp4",
+      "expected": "f1117b31aa265e7bb8d9ae6e722f2698e06b32becb2e8d758346d988fc7c5e0d",
+      "current_sha256": "f1117b31aa265e7bb8d9ae6e722f2698e06b32becb2e8d758346d988fc7c5e0d",
+      "after_sha256": "f1117b31aa265e7bb8d9ae6e722f2698e06b32becb2e8d758346d988fc7c5e0d",
+      "match": true
+    }
+  ],
+  "react_before_after_equal": true,
+  "react_count": 95,
+  "react_compact_input_hash": "6b026bb523c217a6d7dc58ff46d724277dd894fb6849d2cd9627351eb6d2dbc1",
+  "react_result_input_hash": "6b026bb523c217a6d7dc58ff46d724277dd894fb6849d2cd9627351eb6d2dbc1",
+  "extra_source_bindings": [
+    {
+      "path": "scripts/media_existing.py",
+      "sha256": "e614abc0196a241a72364dd154d5b683cc400948fdef993a6aec935ce985bb32",
+      "bytes": 7173
+    },
+    {
+      "path": "tests/test_media_existing.py",
+      "sha256": "cc117697fb23596674da27a0b5d4949244b8af20d3d01cd63e63b06cad4a8ee4",
+      "bytes": 2917
+    },
+    {
+      "path": "examples/framework-react/README.md",
+      "sha256": "f2c8297e8164ef695fd95dfff2ef66f19d19ca839dc3cdf25178a557217b6424",
+      "bytes": 1082
+    },
+    {
+      "path": "references/media-production.md",
+      "sha256": "750032dc65ae76df62546b49a553995a1b21537c4e79a35f35f4da1d54864df9",
+      "bytes": 4760
+    },
+    {
+      "path": "references/implementation.md",
+      "sha256": "9c0f2ad1e04109a11874153246df9002a3d13e426eac867a00b567d259451446",
+      "bytes": 3121
+    },
+    {
+      "path": "docs/manual-acceptance.md",
+      "sha256": "44179b09c26097d4fa3109b28d6a560421352d585a094e36ba86646304ef6352",
+      "bytes": 4203
+    },
+    {
+      "path": "docs/provider-capabilities.md",
+      "sha256": "ed5cf312939c5ff8cd164a7a8606607a5df180bd7a7f7ddce89086cd70a55a6e",
+      "bytes": 3702
+    },
+    {
+      "path": "docs/current-status.md",
+      "sha256": "77ac5a595d5c05d1548df9a28e98bfb1097c0edad2c2073ac77ce9ab48aca2ae",
+      "bytes": 5561
+    },
+    {
+      "path": "docs/gap-register.md",
+      "sha256": "ef46b115c41694937e1db1f5d1bf24858797577f2ad077a8e268f1814bfc925f",
+      "bytes": 7388
+    },
+    {
+      "path": "tests/runtime/scroll-video.test.mjs",
+      "sha256": "ce06db71695384022310e62054ece0431799767f6596293aa07442934ee2bcc5",
+      "bytes": 9395
+    },
+    {
+      "path": "scripts/verify.py",
+      "sha256": "41eaeca0823a4810ad9e12663dea71c33a9373337daa58da0cf05a51317ca37f",
+      "bytes": 12679
+    },
+    {
+      "path": "tests/showcases/build-media.mjs",
+      "sha256": "af62630d3f915c95b7226323491037a9755d761c0c3f2672b0f170e3fe574508",
+      "bytes": 2271
+    },
+    {
+      "path": "examples/showcases/cinematic/media-build.json",
+      "sha256": "2834ed14e32dcc42aa0b2208c3b885119ca811ac203c88f505a59243ed31003e",
+      "bytes": 746
+    },
+    {
+      "path": "docs/evidence/higgsfield/status.json",
+      "sha256": "37d14994f611de436addf11734143f946882deabebfa567f44d53fed2eb5b4e0",
+      "bytes": 3183
+    }
+  ],
+  "evidence_bindings": [
+    {
+      "path": "original-audit.md",
+      "sha256": "fa0ae3ccdd5224fc8d98f7608ace198b7591af77db97d39e7794b5cc77d16049",
+      "bytes": 55154
+    },
+    {
+      "path": "existing-media-1/operation.json",
+      "sha256": "53ca24624f4fc3e3c29eeb6999cfc52527e05f36a78e84603d37e2095e0a4b0d",
+      "bytes": 4630
+    },
+    {
+      "path": "existing-media-1/assets.json",
+      "sha256": "d65f685872aece0233f741d70c2c0747e1db831cd7d05efe95c3311d429f005b",
+      "bytes": 1163
+    },
+    {
+      "path": "media-existing-tests.txt",
+      "sha256": "92a7cd204b86a6361572b9fcfff9781f126694c7182b4078e73117e79f3bfab9",
+      "bytes": 672
+    },
+    {
+      "path": "media-all-frames-1/receipt.json",
+      "sha256": "94f4eb7a01d2fc53cda09556d998e1d8a652dc3d9614c2b163a668c4da341dac",
+      "bytes": 554
+    },
+    {
+      "path": "media-all-frames-1/ffprobe.json",
+      "sha256": "780afc2ffc9b26326bb946c648162013c044dded6e03f9257aff60b67bfe4a86",
+      "bytes": 5395
+    },
+    {
+      "path": "media-all-frames-1/all49-row-major.png",
+      "sha256": "346a347b1106088fdbf8d75ce4ee7cae107d7cc0b4444a5f6da290afce8a42ee",
+      "bytes": 982595
+    },
+    {
+      "path": "parent-media-review-1.json",
+      "sha256": "ec782ec45d7c9f226c93e74add4ed7e18471f83793850856ddf3547f551b6a79",
+      "bytes": 1683
+    },
+    {
+      "path": "media-budget-lab/attempt-2/report.json",
+      "sha256": "fcb892ecddbc05866550d0224b2fd8f5ab23b4428dfa1b57b4c3061e98cb22b0",
+      "bytes": 11876
+    },
+    {
+      "path": "media-budget-lab/attempt-2/declared-budget.json",
+      "sha256": "9ec1139923582ef4eac4240be1c5818e4e2a7aef2ab86bb09e6e31258a05f1c2",
+      "bytes": 1538
+    },
+    {
+      "path": "react-browser-4/results.json",
+      "sha256": "a9a0446d16709854ec2df6278d77c3a271ebb2a1e267f6f12ee5ed11d49e2afd",
+      "bytes": 1773
+    },
+    {
+      "path": "react-browser-4/inputs-before.json",
+      "sha256": "94aee95238a976d8645df2cd547056880420c8a4dcb5195404408fc24d5bcd67",
+      "bytes": 13757
+    },
+    {
+      "path": "react-browser-4/inputs-after.json",
+      "sha256": "94aee95238a976d8645df2cd547056880420c8a4dcb5195404408fc24d5bcd67",
+      "bytes": 13757
+    },
+    {
+      "path": "manual-user-report-1.md",
+      "sha256": "3801468cf7cc17bb22d05683a32c57fc6eb9ca3aed3e1abd3f6d968d173636e4",
+      "bytes": 3837
+    },
+    {
+      "path": "manual-user-retest-2.json",
+      "sha256": "8a5072d2339a1beb484ced6541d9a6faca9654c56fb4f9e233a24b05cb1ae021",
+      "bytes": 635
+    },
+    {
+      "path": "verification-browser-4/verification.json",
+      "sha256": "1bd008887524462730786d8987a167936ddcb7973ce4d4f890ca1e8b7d521b7d",
+      "bytes": 8398
+    },
+    {
+      "path": "verification-browser-4/media-test_media_existing.py.log",
+      "sha256": "90e0614d2db97de4c8629ed85d7044b946ce0ea3276f8bab8088897c2fe80825",
+      "bytes": 672
+    },
+    {
+      "path": "verification-browser-4/node-unit.log",
+      "sha256": "9857eb3cd9d390304800e05d8bd4590f943cfb8e0849ffeac101eb2893d0808c",
+      "bytes": 8200
+    },
+    {
+      "path": "matrix-attempt4-inputs.json",
+      "sha256": "0a7d0a9b70bc77bd3e88edba4bc2ca568d0fef7230952ebd3855fbad9aeb4309",
+      "bytes": 8308
+    },
+    {
+      "path": "precommit-doc-only-delta.json",
+      "sha256": "e42e3bf2b05e9a4878bcd12ff89378fc5a1c13a0a28ce4f45795b9db84c555f6",
+      "bytes": 8821
+    },
+    {
+      "path": "showcases-9/report.json",
+      "sha256": "b40e4d5aeeaba46001d32063c397f96c9539209d1b2ca826a040375b7206bbee",
+      "bytes": 78395
+    },
+    {
+      "path": "media-budget-lab/attempt-1/report.json",
+      "sha256": "a62415af26019daa538d037b011af8861eb4ecdc849b4a1a4ddfaa92be05e3b8",
+      "bytes": 2943
+    },
+    {
+      "path": "media-budget-lab/attempt-1/declared-budget.json",
+      "sha256": "9ec1139923582ef4eac4240be1c5818e4e2a7aef2ab86bb09e6e31258a05f1c2",
+      "bytes": 1538
+    },
+    {
+      "path": "media-budget-lab/attempt-2/before-media.png",
+      "sha256": "6b25983a161dd5dc04accce902f22dcb7fb9d17e966e1a8212a5c6e01576916b",
+      "bytes": 869049
+    },
+    {
+      "path": "media-budget-lab/attempt-2/performance-high.png",
+      "sha256": "958f6f4c1fffdd47935d75d15bbd9dc2d279e4fc14e031705615a441720fcca2",
+      "bytes": 321347
+    }
+  ],
+  "new_runtime_execution": false,
+  "source_edits": 0,
+  "review_state": "COMPLETE_BOUNDED_REVIEW",
+  "current_negative_path_execution": {
+    "verification_report": "verification-browser-4/verification.json",
+    "report_sha256": "1bd008887524462730786d8987a167936ddcb7973ce4d4f890ca1e8b7d521b7d",
+    "source_map": "matrix-attempt4-inputs.json",
+    "source_map_file_sha256": "0a7d0a9b70bc77bd3e88edba4bc2ca568d0fef7230952ebd3855fbad9aeb4309",
+    "canonical_sorted_compact_sha256": "a5a6fd38121d44e0ef3f385be1317d0e034b4a45712b696d93a574dbb3930272",
+    "report_manifest_match": true,
+    "source_map_count": 82,
+    "current_source_differences": [
+      "docs/current-status.md"
+    ],
+    "only_doc_delta": true,
+    "post_doc_manifest_current_match": true,
+    "media_command": {
+      "name": "media-test_media_existing.py",
+      "status": "PASS",
+      "exit_code": 0,
+      "seconds": 1.767,
+      "skipped": 0,
+      "node_reported_tests": null,
+      "node_reported_passed": null,
+      "todo": 0,
+      "command_view": [
+        "{python}",
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-p",
+        "test_media_existing.py",
+        "-v"
+      ],
+      "log": "media-test_media_existing.py.log",
+      "log_sha256": "90e0614d2db97de4c8629ed85d7044b946ce0ea3276f8bab8088897c2fe80825"
+    },
+    "negative_log_hash": "90e0614d2db97de4c8629ed85d7044b946ce0ea3276f8bab8088897c2fe80825",
+    "negative_log_hash_match": true,
+    "negative_log_bytes": 672,
+    "relevant_source_bindings": [
+      {
+        "path": "scripts/media_existing.py",
+        "tested_sha256": "e614abc0196a241a72364dd154d5b683cc400948fdef993a6aec935ce985bb32",
+        "current_sha256": "e614abc0196a241a72364dd154d5b683cc400948fdef993a6aec935ce985bb32",
+        "match": true
+      },
+      {
+        "path": "scripts/quality.py",
+        "tested_sha256": "3544ba15291370cb598fa25e37bba7697131491a7e28b7d3050aafa97bfce820",
+        "current_sha256": "3544ba15291370cb598fa25e37bba7697131491a7e28b7d3050aafa97bfce820",
+        "match": true
+      },
+      {
+        "path": "tests/test_media_existing.py",
+        "tested_sha256": "cc117697fb23596674da27a0b5d4949244b8af20d3d01cd63e63b06cad4a8ee4",
+        "current_sha256": "cc117697fb23596674da27a0b5d4949244b8af20d3d01cd63e63b06cad4a8ee4",
+        "match": true
+      },
+      {
+        "path": "examples/runtime-demo/probe.mp4",
+        "tested_sha256": "f1117b31aa265e7bb8d9ae6e722f2698e06b32becb2e8d758346d988fc7c5e0d",
+        "current_sha256": "f1117b31aa265e7bb8d9ae6e722f2698e06b32becb2e8d758346d988fc7c5e0d",
+        "match": true
+      },
+      {
+        "path": "assets/runtime/scroll-video.mjs",
+        "tested_sha256": "eaf407bc8eb6ed0639ac23d6acf1a72926fc8b5e94b19160432017d12da7ae7d",
+        "current_sha256": "eaf407bc8eb6ed0639ac23d6acf1a72926fc8b5e94b19160432017d12da7ae7d",
+        "match": true
+      },
+      {
+        "path": "tests/runtime/scroll-video.test.mjs",
+        "tested_sha256": "ce06db71695384022310e62054ece0431799767f6596293aa07442934ee2bcc5",
+        "current_sha256": "ce06db71695384022310e62054ece0431799767f6596293aa07442934ee2bcc5",
+        "match": true
+      }
+    ]
+  },
+  "runtime_test_execution": [
+    {
+      "command": {
+        "name": "node-unit",
+        "status": "PASS",
+        "exit_code": 0,
+        "seconds": 1.443,
+        "skipped": 0,
+        "node_reported_tests": 36,
+        "node_reported_passed": 36,
+        "todo": 0,
+        "command_view": [
+          "node.exe",
+          "--test",
+          "--test-concurrency=1",
+          "{repo}\\tests\\journey\\coverage.test.mjs",
+          "{repo}\\tests\\runtime\\initial-media-error.test.mjs",
+          "{repo}\\tests\\runtime\\media-provider-inputs.test.mjs",
+          "{repo}\\tests\\runtime\\media-provider.test.mjs",
+          "{repo}\\tests\\runtime\\scroll-video.test.mjs"
+        ],
+        "log": "node-unit.log",
+        "log_sha256": "9857eb3cd9d390304800e05d8bd4590f943cfb8e0849ffeac101eb2893d0808c"
+      },
+      "log_hash_match": true,
+      "selected_log_lines": [
+        "# Subtest: array named properties cannot bypass JSON request idempotency",
+        "ok 24 - array named properties cannot bypass JSON request idempotency",
+        "# Subtest: rapid and reverse progress coalesce; only one seek remains in flight",
+        "ok 25 - rapid and reverse progress coalesce; only one seek remains in flight",
+        "# Subtest: typography follows presented mediaTime, never pending scroll or seeked time",
+        "ok 26 - typography follows presented mediaTime, never pending scroll or seeked time",
+        "# Subtest: requestVideoFrameCallback fallback labels its weaker media-time evidence",
+        "ok 27 - requestVideoFrameCallback fallback labels its weaker media-time evidence",
+        "# Subtest: reduced motion presents static fallback; changing preference restores latest target",
+        "ok 28 - reduced motion presents static fallback; changing preference restores latest target",
+        "# Subtest: asset replacement invalidates obsolete callbacks; new metadata can restart",
+        "ok 30 - asset replacement invalidates obsolete callbacks; new metadata can restart",
+        "# Subtest: scroll, resize and orientation events recalculate progress without changing typography early",
+        "ok 31 - scroll, resize and orientation events recalculate progress without changing typography early",
+        "# Subtest: dispose is idempotent, cancels callbacks/timers and removes event listeners",
+        "ok 32 - dispose is idempotent, cancels callbacks/timers and removes event listeners",
+        "# Subtest: numeric timeline is deterministic under reverse and arbitrary time jumps",
+        "ok 34 - numeric timeline is deterministic under reverse and arbitrary time jumps",
+        "# tests 36",
+        "# pass 36",
+        "# fail 0",
+        "# skipped 0",
+        "# todo 0"
+      ]
+    }
+  ],
+  "showcase_supplement": {
+    "report_sha256": "b40e4d5aeeaba46001d32063c397f96c9539209d1b2ca826a040375b7206bbee",
+    "source_bindings": [
+      {
+        "path": "examples/showcases/behavior-manifest.json",
+        "expected": "4a9e89e1f7bb1b5e2913d07556075f955f6b6a0d1e8977431b21608aa92a43d0",
+        "current": "4a9e89e1f7bb1b5e2913d07556075f955f6b6a0d1e8977431b21608aa92a43d0",
+        "snapshot": "4a9e89e1f7bb1b5e2913d07556075f955f6b6a0d1e8977431b21608aa92a43d0",
+        "match": true
+      },
+      {
+        "path": "examples/showcases/BRIEF.md",
+        "expected": "e63652f5c23cd5194696ef6a2b7c1c0808ea2525de9610ec30d982b3589e6d5e",
+        "current": "e63652f5c23cd5194696ef6a2b7c1c0808ea2525de9610ec30d982b3589e6d5e",
+        "snapshot": "e63652f5c23cd5194696ef6a2b7c1c0808ea2525de9610ec30d982b3589e6d5e",
+        "match": true
+      },
+      {
+        "path": "examples/showcases/cinematic/app.mjs",
+        "expected": "dee098bd0622af98a385b4912a5ffb4cafebcd0d7c9afc19c44541c3d5ac902b",
+        "current": "dee098bd0622af98a385b4912a5ffb4cafebcd0d7c9afc19c44541c3d5ac902b",
+        "snapshot": "dee098bd0622af98a385b4912a5ffb4cafebcd0d7c9afc19c44541c3d5ac902b",
+        "match": true
+      },
+      {
+        "path": "examples/showcases/cinematic/index.html",
+        "expected": "0105d3111b487191f9647b0c81c55f2279b75ed5403dad522459106860874d6f",
+        "current": "0105d3111b487191f9647b0c81c55f2279b75ed5403dad522459106860874d6f",
+        "snapshot": "0105d3111b487191f9647b0c81c55f2279b75ed5403dad522459106860874d6f",
+        "match": true
+      },
+      {
+        "path": "examples/showcases/cinematic/media-build.json",
+        "expected": "2834ed14e32dcc42aa0b2208c3b885119ca811ac203c88f505a59243ed31003e",
+        "current": "2834ed14e32dcc42aa0b2208c3b885119ca811ac203c88f505a59243ed31003e",
+        "snapshot": "2834ed14e32dcc42aa0b2208c3b885119ca811ac203c88f505a59243ed31003e",
+        "match": true
+      },
+      {
+        "path": "examples/showcases/cinematic/rotor.mp4",
+        "expected": "6f52513f7c78fe8c68967ccdbd8a96ed1cb18d0d0ebe501731323df3bf7d3f9c",
+        "current": "6f52513f7c78fe8c68967ccdbd8a96ed1cb18d0d0ebe501731323df3bf7d3f9c",
+        "snapshot": "6f52513f7c78fe8c68967ccdbd8a96ed1cb18d0d0ebe501731323df3bf7d3f9c",
+        "match": true
+      },
+      {
+        "path": "examples/showcases/cinematic/rotor.svg",
+        "expected": "52ce453683a92a28e06f62e4012642476e8b075331f9bdd3369c0edc1457efbe",
+        "current": "52ce453683a92a28e06f62e4012642476e8b075331f9bdd3369c0edc1457efbe",
+        "snapshot": "52ce453683a92a28e06f62e4012642476e8b075331f9bdd3369c0edc1457efbe",
+        "match": true
+      },
+      {
+        "path": "examples/showcases/cinematic/style.css",
+        "expected": "e85dcaa5d6abfcca034f4542313be35022c6f93ff4cf7c0ed115322b5922ef32",
+        "current": "e85dcaa5d6abfcca034f4542313be35022c6f93ff4cf7c0ed115322b5922ef32",
+        "snapshot": "e85dcaa5d6abfcca034f4542313be35022c6f93ff4cf7c0ed115322b5922ef32",
+        "match": true
+      },
+      {
+        "path": "examples/showcases/dashboard/app.mjs",
+        "expected": "30068243788ebf2e2b7f1eb6af307b7914bc1efb1f69c1c04b2e34ad3a01b64a",
+        "current": "30068243788ebf2e2b7f1eb6af307b7914bc1efb1f69c1c04b2e34ad3a01b64a",
+        "snapshot": "30068243788ebf2e2b7f1eb6af307b7914bc1efb1f69c1c04b2e34ad3a01b64a",
+        "match": true
+      },
+      {
+        "path": "examples/showcases/dashboard/index.html",
+        "expected": "2f54c82c1ddf9ee55dfa2789acf3cd3f3fde0ef9d8fb2b4a843fe99de9cf4193",
+        "current": "2f54c82c1ddf9ee55dfa2789acf3cd3f3fde0ef9d8fb2b4a843fe99de9cf4193",
+        "snapshot": "2f54c82c1ddf9ee55dfa2789acf3cd3f3fde0ef9d8fb2b4a843fe99de9cf4193",
+        "match": true
+      },
+      {
+        "path": "examples/showcases/dashboard/style.css",
+        "expected": "68dbc59a8038492027843b5c2480f083ff5354655814d15f464ff72eba4612aa",
+        "current": "68dbc59a8038492027843b5c2480f083ff5354655814d15f464ff72eba4612aa",
+        "snapshot": "68dbc59a8038492027843b5c2480f083ff5354655814d15f464ff72eba4612aa",
+        "match": true
+      },
+      {
+        "path": "examples/showcases/dashboard/tasks.json",
+        "expected": "1fbac767dce9500cc320fec52929645e8bf94f2d436cfb0baca4c6ade47060f0",
+        "current": "1fbac767dce9500cc320fec52929645e8bf94f2d436cfb0baca4c6ade47060f0",
+        "snapshot": "1fbac767dce9500cc320fec52929645e8bf94f2d436cfb0baca4c6ade47060f0",
+        "match": true
+      },
+      {
+        "path": "examples/showcases/editorial/app.mjs",
+        "expected": "b95f5f24c9cdfd4ca7d94f7b59341ff9f9ea96b9e400ddda15043784c05b3289",
+        "current": "b95f5f24c9cdfd4ca7d94f7b59341ff9f9ea96b9e400ddda15043784c05b3289",
+        "snapshot": "b95f5f24c9cdfd4ca7d94f7b59341ff9f9ea96b9e400ddda15043784c05b3289",
+        "match": true
+      },
+      {
+        "path": "examples/showcases/editorial/articles.json",
+        "expected": "e9de7a7ad341bd2c958f1723b129c1220df4a24386e76f464d3a6ad4815b4cfc",
+        "current": "e9de7a7ad341bd2c958f1723b129c1220df4a24386e76f464d3a6ad4815b4cfc",
+        "snapshot": "e9de7a7ad341bd2c958f1723b129c1220df4a24386e76f464d3a6ad4815b4cfc",
+        "match": true
+      },
+      {
+        "path": "examples/showcases/editorial/index.html",
+        "expected": "0cb91e2dda89c1f21c2ecfb2816666c45bfc26b3b25752ad5dab800f0679af25",
+        "current": "0cb91e2dda89c1f21c2ecfb2816666c45bfc26b3b25752ad5dab800f0679af25",
+        "snapshot": "0cb91e2dda89c1f21c2ecfb2816666c45bfc26b3b25752ad5dab800f0679af25",
+        "match": true
+      },
+      {
+        "path": "examples/showcases/editorial/style.css",
+        "expected": "24117b3aa62c55bae32e6f118f759bc4f0239dc76744e9b71d51100ee304bc31",
+        "current": "24117b3aa62c55bae32e6f118f759bc4f0239dc76744e9b71d51100ee304bc31",
+        "snapshot": "24117b3aa62c55bae32e6f118f759bc4f0239dc76744e9b71d51100ee304bc31",
+        "match": true
+      },
+      {
+        "path": "examples/showcases/index.html",
+        "expected": "d3952f9d4f1c2bef0af608a09bda26554725cd0ee5496d950033a00abb892cfc",
+        "current": "d3952f9d4f1c2bef0af608a09bda26554725cd0ee5496d950033a00abb892cfc",
+        "snapshot": "d3952f9d4f1c2bef0af608a09bda26554725cd0ee5496d950033a00abb892cfc",
+        "match": true
+      },
+      {
+        "path": "tests/showcases/build-media.mjs",
+        "expected": "af62630d3f915c95b7226323491037a9755d761c0c3f2672b0f170e3fe574508",
+        "current": "af62630d3f915c95b7226323491037a9755d761c0c3f2672b0f170e3fe574508",
+        "snapshot": "af62630d3f915c95b7226323491037a9755d761c0c3f2672b0f170e3fe574508",
+        "match": true
+      },
+      {
+        "path": "tests/showcases/focus-review.mjs",
+        "expected": "e3dd801e23d07483d163e7b8b0597b5d5e6f6b811993d4c95d644a2e6d989391",
+        "current": "e3dd801e23d07483d163e7b8b0597b5d5e6f6b811993d4c95d644a2e6d989391",
+        "snapshot": "e3dd801e23d07483d163e7b8b0597b5d5e6f6b811993d4c95d644a2e6d989391",
+        "match": true
+      },
+      {
+        "path": "tests/showcases/offline-session.mjs",
+        "expected": "b53476b9a63833d2610145dcc15b5a6decd50d1b796e28001467aee7196542ff",
+        "current": "b53476b9a63833d2610145dcc15b5a6decd50d1b796e28001467aee7196542ff",
+        "snapshot": "b53476b9a63833d2610145dcc15b5a6decd50d1b796e28001467aee7196542ff",
+        "match": true
+      },
+      {
+        "path": "tests/showcases/run.mjs",
+        "expected": "1604ab4c32891543a55d3e37c7bbb05bea4ff96f717556ff0265555c9703333c",
+        "current": "1604ab4c32891543a55d3e37c7bbb05bea4ff96f717556ff0265555c9703333c",
+        "snapshot": "1604ab4c32891543a55d3e37c7bbb05bea4ff96f717556ff0265555c9703333c",
+        "match": true
+      },
+      {
+        "path": "tests/showcases/user-manual.mjs",
+        "expected": "5d4d0b2ff3325f288fee7ff784514b6e999713fa80c7636f71956b3f208643ab",
+        "current": "5d4d0b2ff3325f288fee7ff784514b6e999713fa80c7636f71956b3f208643ab",
+        "snapshot": "5d4d0b2ff3325f288fee7ff784514b6e999713fa80c7636f71956b3f208643ab",
+        "match": true
+      },
+      {
+        "path": "assets/runtime/media-provider.mjs",
+        "expected": "21c2fcfe77b3b4f47604f69ecbb8f63d7c62941c84cb0873b7ac460c85c28226",
+        "current": "21c2fcfe77b3b4f47604f69ecbb8f63d7c62941c84cb0873b7ac460c85c28226",
+        "snapshot": "21c2fcfe77b3b4f47604f69ecbb8f63d7c62941c84cb0873b7ac460c85c28226",
+        "match": true
+      },
+      {
+        "path": "assets/runtime/scroll-video.mjs",
+        "expected": "eaf407bc8eb6ed0639ac23d6acf1a72926fc8b5e94b19160432017d12da7ae7d",
+        "current": "eaf407bc8eb6ed0639ac23d6acf1a72926fc8b5e94b19160432017d12da7ae7d",
+        "snapshot": "eaf407bc8eb6ed0639ac23d6acf1a72926fc8b5e94b19160432017d12da7ae7d",
+        "match": true
+      }
+    ],
+    "case_count": 50,
+    "reported_summary": {
+      "passed": 50,
+      "failed": 0,
+      "captures": 168
+    },
+    "failures": [],
+    "source_mutations": [],
+    "capture_paths_count": 168,
+    "note": "Supplemental automated desktop evidence only; not replayed in this review, no screen reader, no physical device, no real browser zoom."
+  },
+  "budget_gate_integrity": {
+    "prior_attempt_status": "FAIL",
+    "prior_attempt_error": "page.goto: net::ERR_NETWORK_ACCESS_DENIED at http://127.0.0.1:52275/examples/showcases/cinematic/\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:52275/examples/showcases/cinematic/\", waiting until \"domcontentloaded\"\u001b[22m\n\n    at main (work/github-push/10k-websites/scripts/media_budget.mjs:81:16)\n    at async work/github-push/10k-websites/scripts/media_budget.mjs:139:84",
+    "prior_samples": 0,
+    "same_budget_hash": true,
+    "same_input_list": true,
+    "failure_receipt_retained": true,
+    "adjudication": "Prior run stopped at initial loopback navigation, zero media observations; repeat did not replace failed measured samples or loosen declared limits."
+  },
+  "completed_at_utc": "2026-11-12T08:50:07.166793+00:00",
+  "independent_visual_observations": [
+    {
+      "artifact": "media-all-frames-1/all49-row-major.png",
+      "observed": "49 chronological cells; consistent six attachment points, central aperture, concentric structure and intended gradual rotation; no gross geometry discontinuity",
+      "limits": "Fine lettering, realtime playback and physical hardware not certified"
+    },
+    {
+      "artifact": "existing-media-1/contact-sheet.png",
+      "observed": "Four derivative samples retain same gross component and aperture/attachment geometry",
+      "limits": "Four extracted samples only; no all-frame derivative certification"
+    },
+    {
+      "artifact": "media-budget-lab/attempt-2/before-media.png",
+      "observed": "Poster, narrative, configuration and form visible in retained desktop capture",
+      "limits": "Stored capture; no new browser run"
+    },
+    {
+      "artifact": "media-budget-lab/attempt-2/performance-high.png",
+      "observed": "Narrow static route retains poster/content and local success/download state",
+      "limits": "Desktop-emulated narrow route, no physical-device claim"
+    }
+  ],
+  "review_artifacts": [
+    {
+      "path": "coverage.json",
+      "sha256": "926235c5673013798d7efdc73d9dbe3f4da5cc2dcbc353ff036954fbc760ed88"
+    },
+    {
+      "path": "review.md",
+      "sha256": "15f85bd9c1d66c81c61f7c098d52cc3420a050d176e4b5516202582dcb4f7299"
+    }
+  ]
+}

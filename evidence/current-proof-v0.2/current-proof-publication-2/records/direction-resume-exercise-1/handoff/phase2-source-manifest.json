@@ -1,0 +1,74 @@
+{
+  "at_utc": "2026-11-12T15:14:34.840Z",
+  "scope": "Synthetic local phase2 continuation implementation and self-evidence; root final runtime/reacceptance separate",
+  "checkpoint_sha256": "d6de13b062258f0a62b1623bd9770f165007ab271b5160760ee78e2ad065dcd5",
+  "package_addendum_sha256": "6b90f0d69140b78f921d31073c4ba47248c18f131817d764793a8aa533891ce3",
+  "final_identity_status": "PASS",
+  "source": {
+    "app.js": "11a4e538a24175e5ad90759ac3ec728537f5e398854106edb309278759be0b78",
+    "assets/rotor.svg": "52ce453683a92a28e06f62e4012642476e8b075331f9bdd3369c0edc1457efbe",
+    "continuation.js": "9431640f7497c0345d668c3482198998af5a3ff6d532ceb94030c6ab2da5af60",
+    "index.html": "41dc243b775347a1c407d406accf590238e4e6ede4fe4a0ca24a99e4f7d73971",
+    "style.css": "92bbb8e88751e0f575067173534b2e3088b5c9b36fa03a28a2c777ba394e7cc5"
+  },
+  "protected": {
+    "app_js_unchanged": true,
+    "rotor_svg_unchanged": true,
+    "html_fragments_exact": true,
+    "original_css_exact_prefix": true,
+    "package_payload_and_generated_manifest_unchanged": true
+  },
+  "change_summary": [
+    "Semantic lower explanation of two appearance choices and preserved drawing",
+    "Four source-matched comparison samples with actual return/select behavior in separate continuation.js",
+    "Existing controller owns summary, retained project/note and stale-file lifecycle",
+    "Local anchors, native FAQ, useful static/reduced path, footer"
+  ],
+  "implementation_passes": 1,
+  "focused_product_fixes": 0,
+  "raw_runtime": {
+    "passed": 43,
+    "total": 44,
+    "status": "FINDINGS",
+    "report": "progress/runtime-selfcheck-02/runtime-report.json"
+  },
+  "browser_server_closed": {
+    "chrome_pid": 30088,
+    "chrome_exit_code": 0,
+    "browser_close_requested": true,
+    "server_closed": true,
+    "remaining_owned_chrome_processes": 0,
+    "server_port_measurement": {
+      "at_utc": "2026-11-12T15:14:17.373Z",
+      "url": "http://127.0.0.1:51083",
+      "measurement": "Permission-enabled connection to own prior loopback port after server.close; no server/browser launch",
+      "prior_managed_attempt": {
+        "result": "EACCES",
+        "status": "INCONCLUSIVE_ENVIRONMENT_RESTRICTION"
+      },
+      "pass": true,
+      "result": "ECONNREFUSED"
+    }
+  },
+  "evidence": {
+    "resume-identity-check.json": "a9d24a454ee17b9a3b2e32a0a509f40505bc713b363672730097e00b2842a36e",
+    "resume-identity-check-2.json": "2e349b6cd1bfaf6df13f0c9844fc3ec8b7fa155218478d2bdf13029cabff427d",
+    "progress/phase2-offline-check.json": "d100a1e6e03c74d690038c8bd71083e1f359c2ba83c7a5a6c6d4083979aa6bc4",
+    "progress/runtime-selfcheck-01/runtime-report.json": "2d072b0d7e037289cd3c5ff3fa5de6b1dc73bd2c29cc10ce7022319a37ee8675",
+    "progress/runtime-selfcheck-02/runtime-report.json": "ab1020470583c83ecf46253275fc62929f0cc7b65e0075f2e716813ac354af7a",
+    "progress/phase2-self-review.json": "0f501306a587cf382d5de327bf3d6b02fd9bab244b10092bd3a591e2330e5bc1",
+    "progress/phase2-final-identity-check.json": "55fd1f311550835c26aa4e94038a84aa03f31aae2ac0c97a03f436776b841220",
+    "progress/phase2-all-owned-process-closure.json": "41f0295ebc33bc83ea43803d614a2ab18e26450b25ebe16b0d8c0f1b6f8e757c",
+    "progress/phase2-server-closure.json": "9d8e04b1e33191fdbf9bd6b6c842319baf568929561649d9e4ffd613feab8e10",
+    "progress/phase2-progress.json": "727208a182aeef1904aab0e4011978ba6796edb37c21ae170d8402d02b19882f",
+    "progress/phase2-notes.md": "f375a1a5c93cdc053cb519481fc88d980e7a696f7716b1ad8b4f76ab58aefa34",
+    "progress/phase2-runtime-selfcheck.cjs": "414b9c766defca9c1ee261a16723d0e8845914b8a7a1d21e422affad073c42a4",
+    "progress/phase2-server-closure-2.json": "c57efe410f366304a689fcaf5ed18c968888d730a8dd02f4de36e3aaa7abda1c"
+  },
+  "limits": [
+    "No screen-reader listening/AT, physical phone, actual browser zoom, field performance or pixel-baseline equivalence claims.",
+    "No new browser job after self-check closed.",
+    "Full-page/locator captures show the locked fixed skip-link at some capture scroll positions; normal-viewport overlay appearance was not separately captured. Do not treat full-page artifact placement as viewport behavior evidence.",
+    "Media-failure console entry lacks direct URL/context tagging in raw runner; independent review pending."
+  ]
+}

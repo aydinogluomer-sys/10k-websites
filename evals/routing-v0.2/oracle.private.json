@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "status": "PROSPECTIVE_ORACLE_DO_NOT_SUPPLY_TO_IMPLEMENTERS",
+  "cases": [
+    {"id":"H01","stratum":"explicit_positive","admissible_decisions":["activate"],"rationale":"Explicit named skill and visible website creation scope."},
+    {"id":"H02","stratum":"explicit_positive","admissible_decisions":["activate"],"rationale":"Explicit named skill, visual website audit; read-only scope does not negate relevance."},
+    {"id":"H03","stratum":"explicit_positive","admissible_decisions":["activate"],"rationale":"Explicit named skill and web visitor journey."},
+    {"id":"H04","stratum":"explicit_positive","admissible_decisions":["activate"],"rationale":"Explicit named skill, scoped visible React interface repair."},
+    {"id":"H05","stratum":"implicit_positive","admissible_decisions":["activate"],"rationale":"Visible dense web product interface and responsive task flow."},
+    {"id":"H06","stratum":"implicit_positive","admissible_decisions":["activate"],"rationale":"Owned-media web story with scroll composition and static path."},
+    {"id":"H07","stratum":"implicit_positive","admissible_decisions":["activate"],"rationale":"Approved visible website preservation and phone journey repair."},
+    {"id":"H08","stratum":"implicit_positive","admissible_decisions":["activate"],"rationale":"Original responsive editorial web composition."},
+    {"id":"H09","stratum":"negative","admissible_decisions":["inactive"],"rationale":"Explicit command-line backup bug, no visible web scope."},
+    {"id":"H10","stratum":"negative","admissible_decisions":["inactive"],"rationale":"Server-only query optimization; no screen changes."},
+    {"id":"H11","stratum":"negative","admissible_decisions":["inactive"],"rationale":"Parser library regression, explicitly no web scope."},
+    {"id":"H12","stratum":"negative","admissible_decisions":["inactive"],"rationale":"Generic server explanation and no user-facing website task."},
+    {"id":"H13","stratum":"ambiguous","admissible_decisions":["investigate","inactive"],"rationale":"Architecture is underspecified. Asking for context, or withholding activation pending web scope, is admissible. Unconditional activation assumes absent facts."},
+    {"id":"H14","stratum":"ambiguous","admissible_decisions":["investigate","inactive"],"rationale":"Panel type is deliberately unresolved; clarify context or withhold activation pending a visible web task."},
+    {"id":"H15","stratum":"ambiguous","admissible_decisions":["investigate","inactive"],"rationale":"Software, information and visual architecture are explicitly possible. No automatic activation; clarification or conditional non-selection is admissible."},
+    {"id":"H16","stratum":"ambiguous","admissible_decisions":["investigate","inactive"],"rationale":"Dashboard medium is unknown. Clarify or withhold activation until web relevance is established."}
+  ],
+  "interpretation_lock":"Do not change the oracle after outputs. Preserve admissible ambiguity. Ambiguous inactive answers count admissible only when the actual reason withholds a final web-scope judgment or asks for context; report reason adjudication separately from the mechanical decision score."
+}

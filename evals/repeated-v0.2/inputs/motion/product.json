@@ -1,0 +1,9 @@
+{
+  "name":"ROTOR 01",
+  "kind":"Original fictional precision rotor assembly illustration",
+  "identity":{"connection_points":6,"central_apertures":1,"geometry_changes_permitted":false},
+  "configurations":[{"id":"natural","label":"Doğal","description":"Doğal metal görünümü"},{"id":"graphite","label":"Grafit","description":"Koyu grafit görünümü"}],
+  "media":{"illustration":"assets/rotor.svg","film":"assets/rotor.mp4","film_seconds":4.083333333333333,"width":960,"height":720,"frames":49,"fps":12,"method":"Deterministic rotation of the same original vector illustration","external_media":false},
+  "claims_limit":"Synthetic authored concept, not filmed hardware or an AI production result. No acoustic, manufacturing, certification, measured hardware performance, client result or award claims.",
+  "outcome":"Prepare an explicitly local configuration summary; no external submission."
+}

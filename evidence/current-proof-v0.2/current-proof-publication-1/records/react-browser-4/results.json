@@ -1,0 +1,70 @@
+{
+  "status": "PASS",
+  "node": "v22.23.4",
+  "browser": "156.0.8078.80",
+  "inputs_sha256": "6b026bb523c217a6d7dc58ff46d724277dd894fb6849d2cd9627351eb6d2dbc1",
+  "input_count": 95,
+  "checks": [
+    {
+      "name": "Server HTML contains content, CTA and static poster before JavaScript",
+      "status": "PASS"
+    },
+    {
+      "name": "Development StrictMode actually setup/cleanup/setup",
+      "status": "PASS"
+    },
+    {
+      "name": "Hydration has no recoverable errors",
+      "status": "PASS"
+    },
+    {
+      "name": "Route exit disposes owner and callbacks",
+      "status": "PASS"
+    },
+    {
+      "name": "Route return mounts exactly one fresh owner",
+      "status": "PASS"
+    },
+    {
+      "name": "History route exit cleans up",
+      "status": "PASS"
+    },
+    {
+      "name": "History route return remounts",
+      "status": "PASS"
+    },
+    {
+      "name": "Local form reaches truthful outcome",
+      "status": "PASS"
+    },
+    {
+      "name": "Phone composition has no page overflow",
+      "status": "PASS"
+    },
+    {
+      "name": "Presented frame events observed",
+      "status": "PASS"
+    },
+    {
+      "name": "Live reduced motion selects static poster",
+      "status": "PASS"
+    },
+    {
+      "name": "Root unmount leaves zero active owners",
+      "status": "PASS"
+    },
+    {
+      "name": "No browser runtime errors",
+      "status": "PASS"
+    },
+    {
+      "name": "No-JS server route preserves task content",
+      "status": "PASS"
+    },
+    {
+      "name": "Missing media keeps complete static route",
+      "status": "PASS"
+    }
+  ],
+  "scope": "Actual desktop Chromium/SSR/StrictMode lifecycle; bound project, served build, film, runtime and installed React dependency bytes; no physical-device certification"
+}

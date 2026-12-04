@@ -1,0 +1,24 @@
+{
+  "label": "B17",
+  "brief": "preservation",
+  "started_utc": "2026-10-29T10:58:30.678014+00:00",
+  "elapsed_seconds": 182.719,
+  "exit_code": 1,
+  "timed_out": true,
+  "rate_limited": false,
+  "html_exists": true,
+  "output_produced": true,
+  "html_sha256": "c90a41d7b6a46833f2b33993e2898cc1b173008c012d76e604b1fe55589e53c9",
+  "initial_html_sha256": "a47cec90945f272a3743b1c3f385f304b5a68bf3dd1763bc79a377694e466293",
+  "notes_exists": true,
+  "tokens": null,
+  "runtime_errors": [],
+  "event_types": {
+    "item.completed": 6,
+    "turn.started": 1,
+    "thread.started": 1,
+    "item.started": 6
+  },
+  "media_spend": 0,
+  "status": "TIMEOUT_OUTPUT"
+}

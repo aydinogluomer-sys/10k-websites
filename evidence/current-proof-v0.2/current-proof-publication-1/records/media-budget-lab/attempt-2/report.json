@@ -1,0 +1,452 @@
+{
+  "schema_version": 1,
+  "status": "PASS",
+  "startedAt": "2026-11-05T09:59:54.553Z",
+  "budget_sha256": "9ec1139923582ef4eac4240be1c5818e4e2a7aef2ab86bb09e6e31258a05f1c2",
+  "inputs": [
+    {
+      "path": "scripts/media_budget.mjs",
+      "sha256": "893349d2611b63fbba1e28c472d9bd7ebcd8e83b4cc4dc45d05373b3a0cd7c66",
+      "bytes": 13889
+    },
+    {
+      "path": "assets/runtime/scroll-video.mjs",
+      "sha256": "eaf407bc8eb6ed0639ac23d6acf1a72926fc8b5e94b19160432017d12da7ae7d",
+      "bytes": 10324
+    },
+    {
+      "path": "examples/showcases/cinematic/index.html",
+      "sha256": "0105d3111b487191f9647b0c81c55f2279b75ed5403dad522459106860874d6f",
+      "bytes": 6823
+    },
+    {
+      "path": "examples/showcases/cinematic/style.css",
+      "sha256": "e85dcaa5d6abfcca034f4542313be35022c6f93ff4cf7c0ed115322b5922ef32",
+      "bytes": 10071
+    },
+    {
+      "path": "examples/showcases/cinematic/app.mjs",
+      "sha256": "dee098bd0622af98a385b4912a5ffb4cafebcd0d7c9afc19c44541c3d5ac902b",
+      "bytes": 6758
+    },
+    {
+      "path": "examples/showcases/cinematic/rotor.svg",
+      "sha256": "52ce453683a92a28e06f62e4012642476e8b075331f9bdd3369c0edc1457efbe",
+      "bytes": 3007
+    },
+    {
+      "path": "examples/showcases/cinematic/rotor.mp4",
+      "sha256": "6f52513f7c78fe8c68967ccdbd8a96ed1cb18d0d0ebe501731323df3bf7d3f9c",
+      "bytes": 812712
+    }
+  ],
+  "timing": "Inputs and declared budget copied before browser launch",
+  "environment": {
+    "node": "v26.3.0",
+    "platform": "win32",
+    "osRelease": "10.0.26200",
+    "cpu": "Intel(R) Core(TM) i5-8265U CPU @ 1.60GHz",
+    "logicalCpus": 8,
+    "totalMemoryBytes": 8434077696,
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "deviceScaleFactor": 1,
+    "physicalDevice": false,
+    "browser": "156.0.8078.80"
+  },
+  "samples": [
+    {
+      "progress": 0.1,
+      "target": 0.4,
+      "status": "PRESENTED",
+      "requestToPresentedMs": 25.200000002980232,
+      "seekedMs": 23.799999997019768,
+      "mediaTime": 0.333333,
+      "presentedFrames": 2,
+      "callbackNow": 2542.066
+    },
+    {
+      "progress": 0.25,
+      "target": 1,
+      "status": "PRESENTED",
+      "requestToPresentedMs": 15.799999997019768,
+      "seekedMs": 5.600000001490116,
+      "mediaTime": 1,
+      "presentedFrames": 3,
+      "callbackNow": 2575.2
+    },
+    {
+      "progress": 0.5,
+      "target": 2,
+      "status": "PRESENTED",
+      "requestToPresentedMs": 23.099999994039536,
+      "seekedMs": 15.299999997019768,
+      "mediaTime": 2,
+      "presentedFrames": 4,
+      "callbackNow": 2608.6
+    },
+    {
+      "progress": 0.75,
+      "target": 3,
+      "status": "PRESENTED",
+      "requestToPresentedMs": 22.80000000447035,
+      "seekedMs": 14.400000005960464,
+      "mediaTime": 3,
+      "presentedFrames": 5,
+      "callbackNow": 2641.9
+    },
+    {
+      "progress": 0.95,
+      "target": 3.8,
+      "status": "PRESENTED",
+      "requestToPresentedMs": 23.799999997019768,
+      "seekedMs": 14.299999997019768,
+      "mediaTime": 3.75,
+      "presentedFrames": 6,
+      "callbackNow": 2675.3
+    },
+    {
+      "progress": 0.75,
+      "target": 3,
+      "status": "PRESENTED",
+      "requestToPresentedMs": 25.299999997019768,
+      "seekedMs": 16.599999994039536,
+      "mediaTime": 3,
+      "presentedFrames": 7,
+      "callbackNow": 2708.6
+    },
+    {
+      "progress": 0.5,
+      "target": 2,
+      "status": "PRESENTED",
+      "requestToPresentedMs": 21.700000002980232,
+      "seekedMs": 11,
+      "mediaTime": 2,
+      "presentedFrames": 8,
+      "callbackNow": 2741.9
+    },
+    {
+      "progress": 0.25,
+      "target": 1,
+      "status": "PRESENTED",
+      "requestToPresentedMs": 24.200000002980232,
+      "seekedMs": 13.399999998509884,
+      "mediaTime": 1,
+      "presentedFrames": 9,
+      "callbackNow": 2775.2
+    },
+    {
+      "progress": 0.1,
+      "target": 0.4,
+      "status": "PRESENTED",
+      "requestToPresentedMs": 25.100000001490116,
+      "seekedMs": 12.900000005960464,
+      "mediaTime": 0.333333,
+      "presentedFrames": 10,
+      "callbackNow": 2808.6
+    },
+    {
+      "progress": 0.9,
+      "target": 3.6,
+      "status": "PRESENTED",
+      "requestToPresentedMs": 28.200000002980232,
+      "seekedMs": 17.399999998509884,
+      "mediaTime": 3.583333,
+      "presentedFrames": 11,
+      "callbackNow": 2841.9
+    },
+    {
+      "progress": 0.2,
+      "target": 0.8,
+      "status": "PRESENTED",
+      "requestToPresentedMs": 24.700000002980232,
+      "seekedMs": 12.5,
+      "mediaTime": 0.75,
+      "presentedFrames": 12,
+      "callbackNow": 2875.4
+    },
+    {
+      "progress": 0.8,
+      "target": 3.2,
+      "status": "PRESENTED",
+      "requestToPresentedMs": 25,
+      "seekedMs": 13.399999998509884,
+      "mediaTime": 3.166667,
+      "presentedFrames": 13,
+      "callbackNow": 2908.7
+    },
+    {
+      "progress": 0.1,
+      "target": 0.4,
+      "status": "PRESENTED",
+      "requestToPresentedMs": 25.5,
+      "seekedMs": 14.399999998509884,
+      "mediaTime": 0.333333,
+      "presentedFrames": 14,
+      "callbackNow": 2941.9
+    },
+    {
+      "progress": 0.5,
+      "target": 2,
+      "status": "PRESENTED",
+      "requestToPresentedMs": 21.899999998509884,
+      "seekedMs": 10.600000001490116,
+      "mediaTime": 2,
+      "presentedFrames": 15,
+      "callbackNow": 2975.2
+    },
+    {
+      "progress": 0.9,
+      "target": 3.6,
+      "status": "PRESENTED",
+      "requestToPresentedMs": 25.600000001490116,
+      "seekedMs": 12.900000005960464,
+      "mediaTime": 3.583333,
+      "presentedFrames": 16,
+      "callbackNow": 3008.8
+    },
+    {
+      "progress": 0.1,
+      "target": 0.4,
+      "status": "PRESENTED",
+      "requestToPresentedMs": 22.100000001490116,
+      "seekedMs": 10.700000002980232,
+      "mediaTime": 0.333333,
+      "presentedFrames": 17,
+      "callbackNow": 3041.8
+    },
+    {
+      "progress": 0.25,
+      "target": 1,
+      "status": "PRESENTED",
+      "requestToPresentedMs": 25.30000000447035,
+      "seekedMs": null,
+      "mediaTime": 1,
+      "presentedFrames": 18,
+      "callbackNow": 3075.6
+    },
+    {
+      "progress": 0.5,
+      "target": 2,
+      "status": "PRESENTED",
+      "requestToPresentedMs": 28.099999994039536,
+      "seekedMs": 17,
+      "mediaTime": 2,
+      "presentedFrames": 19,
+      "callbackNow": 3125.5
+    },
+    {
+      "progress": 0.75,
+      "target": 3,
+      "status": "PRESENTED",
+      "requestToPresentedMs": 23.5,
+      "seekedMs": 11.799999997019768,
+      "mediaTime": 3,
+      "presentedFrames": 20,
+      "callbackNow": 3158.6
+    },
+    {
+      "progress": 0.95,
+      "target": 3.8,
+      "status": "PRESENTED",
+      "requestToPresentedMs": 20.5,
+      "seekedMs": 9.600000001490116,
+      "mediaTime": 3.75,
+      "presentedFrames": 21,
+      "callbackNow": 3192
+    },
+    {
+      "progress": 0.75,
+      "target": 3,
+      "status": "PRESENTED",
+      "requestToPresentedMs": 44.80000000447035,
+      "seekedMs": null,
+      "mediaTime": 3,
+      "presentedFrames": 22,
+      "callbackNow": 3258.8
+    },
+    {
+      "progress": 0.5,
+      "target": 2,
+      "status": "PRESENTED",
+      "requestToPresentedMs": 31.100000001490116,
+      "seekedMs": 17.400000005960464,
+      "mediaTime": 2,
+      "presentedFrames": 23,
+      "callbackNow": 3308.9
+    },
+    {
+      "progress": 0.25,
+      "target": 1,
+      "status": "PRESENTED",
+      "requestToPresentedMs": 27.200000002980232,
+      "seekedMs": 15.200000002980232,
+      "mediaTime": 1,
+      "presentedFrames": 24,
+      "callbackNow": 3341.9
+    },
+    {
+      "progress": 0.1,
+      "target": 0.4,
+      "status": "PRESENTED",
+      "requestToPresentedMs": 29.19999999552965,
+      "seekedMs": 16.19999999552965,
+      "mediaTime": 0.333333,
+      "presentedFrames": 25,
+      "callbackNow": 3375.2
+    },
+    {
+      "progress": 0.9,
+      "target": 3.6,
+      "status": "PRESENTED",
+      "requestToPresentedMs": 25.80000000447035,
+      "seekedMs": 12.899999998509884,
+      "mediaTime": 3.583333,
+      "presentedFrames": 26,
+      "callbackNow": 3408.6
+    },
+    {
+      "progress": 0.2,
+      "target": 0.8,
+      "status": "PRESENTED",
+      "requestToPresentedMs": 26.30000000447035,
+      "seekedMs": 14.100000001490116,
+      "mediaTime": 0.75,
+      "presentedFrames": 27,
+      "callbackNow": 3441.9
+    },
+    {
+      "progress": 0.8,
+      "target": 3.2,
+      "status": "PRESENTED",
+      "requestToPresentedMs": 28.600000001490116,
+      "seekedMs": 16.600000001490116,
+      "mediaTime": 3.166667,
+      "presentedFrames": 28,
+      "callbackNow": 3475.1
+    },
+    {
+      "progress": 0.1,
+      "target": 0.4,
+      "status": "PRESENTED",
+      "requestToPresentedMs": 27.399999998509884,
+      "seekedMs": 14.699999995529652,
+      "mediaTime": 0.333333,
+      "presentedFrames": 29,
+      "callbackNow": 3508.5
+    },
+    {
+      "progress": 0.5,
+      "target": 2,
+      "status": "PRESENTED",
+      "requestToPresentedMs": 18.5,
+      "seekedMs": 6.799999997019768,
+      "mediaTime": 2,
+      "presentedFrames": 30,
+      "callbackNow": 3541.9
+    },
+    {
+      "progress": 0.9,
+      "target": 3.6,
+      "status": "PRESENTED",
+      "requestToPresentedMs": 21,
+      "seekedMs": 9.399999998509884,
+      "mediaTime": 3.583333,
+      "presentedFrames": 31,
+      "callbackNow": 3575.2
+    }
+  ],
+  "checks": [
+    {
+      "name": "Poster and complete task content work before media response",
+      "status": "PASS"
+    },
+    {
+      "name": "All declared forward/reverse/jump samples presented",
+      "status": "PASS"
+    },
+    {
+      "name": "No browser runtime errors",
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "name": "Controller teardown disposes owner",
+      "status": "PASS"
+    },
+    {
+      "name": "performance-high static task completes",
+      "status": "PASS",
+      "mediaRequests": 0
+    },
+    {
+      "name": "performance-high avoids video fetch",
+      "status": "PASS"
+    },
+    {
+      "name": "missing-media static task completes",
+      "status": "PASS",
+      "mediaRequests": 1
+    },
+    {
+      "name": "reduced-motion static task completes",
+      "status": "PASS",
+      "mediaRequests": 0
+    },
+    {
+      "name": "reduced-motion avoids video fetch",
+      "status": "PASS"
+    }
+  ],
+  "limitations": [
+    "Desktop headless Chromium laboratory on this host; not Safari, Android, field performance or physical-device proof",
+    "Request-to-presented includes scheduling, seeking, decoding and compositor callback; not isolated decoder or photon timing",
+    "Long-task entries cover the measured page interval, not a causal video-only attribution",
+    "No decoder/GPU/process memory measurement; decoded RGBA frame bytes are an arithmetic size proxy only"
+  ],
+  "initialData": {
+    "status": "READY",
+    "milliseconds": 113.89999999850988,
+    "width": 960,
+    "height": 720,
+    "duration": 4.083333
+  },
+  "pageTelemetry": {
+    "longTaskSupported": true,
+    "longTasks": [],
+    "measurementMilliseconds": 1193.6000000014901,
+    "playback": {
+      "totalVideoFrames": 124,
+      "droppedVideoFrames": 0,
+      "corruptedVideoFrames": 0
+    },
+    "controller": {
+      "mode": "active",
+      "disposed": false,
+      "desiredProgress": 0.9,
+      "inFlight": false,
+      "reduced": false,
+      "failed": false,
+      "pendingFrame": true
+    }
+  },
+  "metrics": {
+    "mediaBytes": 812712,
+    "firstDecodedDataMs": 113.89999999850988,
+    "seekPresentedP95Ms": 31.100000001490116,
+    "seekPresentedMaxMs": 44.80000000447035,
+    "longTaskMaxMs": 0,
+    "longTaskTotalMs": 0,
+    "decodedRgbaFrameBytes": 2764800
+  },
+  "budgetAssessment": {
+    "status": "PASS",
+    "failures": [],
+    "unavailable": []
+  },
+  "rendererDecision": "Keep existing video for this measured desktop lab scope",
+  "sourceMutations": [],
+  "finishedAt": "2026-11-05T10:00:31.600Z"
+}

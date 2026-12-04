@@ -1,0 +1,35 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:10k-websites:creative:1",
+  "title": "Creative direction package v1",
+  "description": "Structured creative intent, not a quality score or approval. For tiny changes retain equivalent notes without unnecessary files. Runtime validator additionally requires unique section IDs.",
+  "$comment": "Full acceptance requires quality.py creative in addition to this structural schema: unique section IDs, finite/depth-bounded JSON, and Python int representation for integer fields. JSON Schema treats 1 and 1.0 as the same integral value. Mode IDs remain backward compatible, including premium-business; see the explicit mode/category mapping in SKILL.md.",
+  "type": "object", "additionalProperties": false,
+  "required": ["schema_version", "brand_premise", "target_visitor", "desired_action", "mode", "dials", "sections", "design", "acceptance"],
+  "properties": {
+    "schema_version": {"const": 1},
+    "brand_premise": {"$ref": "#/$defs/text"},
+    "target_visitor": {"$ref": "#/$defs/text"},
+    "desired_action": {"$ref": "#/$defs/text"},
+    "mode": {"enum": ["cinematic", "premium-business", "product", "dashboard", "editorial", "enhancement", "audit"]},
+    "dials": {
+      "type": "object", "additionalProperties": false, "required": ["experimentation", "motion", "density", "performance"],
+      "properties": {"experimentation": {"$ref": "#/$defs/dial"}, "motion": {"$ref": "#/$defs/dial"}, "density": {"$ref": "#/$defs/dial"}, "performance": {"$ref": "#/$defs/dial"}}
+    },
+    "sections": {
+      "type": "array", "minItems": 1,
+      "items": {
+        "type": "object", "additionalProperties": false,
+        "required": ["id", "purpose", "visitor_question", "evidence", "hierarchy", "asset", "action"],
+        "properties": {"id": {"$ref": "#/$defs/text"}, "purpose": {"$ref": "#/$defs/text"}, "visitor_question": {"$ref": "#/$defs/text"}, "evidence": {"$ref": "#/$defs/text"}, "hierarchy": {"$ref": "#/$defs/text"}, "asset": {"$ref": "#/$defs/text"}, "action": {"$ref": "#/$defs/text"}}
+      }
+    },
+    "design": {
+      "type": "object", "additionalProperties": false, "required": ["typography", "palette", "grid_spacing", "responsive", "motion", "accessibility", "assets"],
+      "properties": {"typography": {"$ref": "#/$defs/text"}, "palette": {"$ref": "#/$defs/text"}, "grid_spacing": {"$ref": "#/$defs/text"}, "responsive": {"$ref": "#/$defs/text"}, "motion": {"$ref": "#/$defs/text"}, "accessibility": {"$ref": "#/$defs/text"}, "assets": {"$ref": "#/$defs/text"}}
+    },
+    "acceptance": {"type": "array", "minItems": 1, "uniqueItems": true, "items": {"$ref": "#/$defs/text"}},
+    "product_truth": {}, "differentiator": {}, "signature_interaction": {}, "constraints": {}
+  },
+  "$defs": {"text": {"type": "string", "pattern": "\\S"}, "dial": {"type": "integer", "minimum": 1, "maximum": 10}}
+}

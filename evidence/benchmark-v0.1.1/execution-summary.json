@@ -1,0 +1,549 @@
+{
+  "cases": [
+    {
+      "label": "B01",
+      "brief": "product",
+      "started_utc": "2026-10-26T15:25:35.067540+00:00",
+      "elapsed_seconds": 175.429,
+      "exit_code": 0,
+      "timed_out": false,
+      "rate_limited": false,
+      "html_exists": true,
+      "output_produced": true,
+      "html_sha256": "1016d866f9c77f2119e390d04ae0475ab9a5319023f958a275f7e392123bfc29",
+      "initial_html_sha256": null,
+      "notes_exists": true,
+      "tokens": {
+        "input_tokens": 205328,
+        "cached_input_tokens": 177920,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 6520,
+        "reasoning_output_tokens": 134
+      },
+      "runtime_errors": [],
+      "event_types": {
+        "turn.started": 1,
+        "turn.completed": 1,
+        "item.completed": 10,
+        "thread.started": 1,
+        "item.started": 6
+      },
+      "media_spend": 0,
+      "status": "OUTPUT_READY"
+    },
+    {
+      "label": "B02",
+      "brief": "industrial",
+      "started_utc": "2026-10-27T21:50:35.886630+00:00",
+      "elapsed_seconds": 182.087,
+      "exit_code": 1,
+      "timed_out": true,
+      "rate_limited": false,
+      "html_exists": true,
+      "output_produced": true,
+      "html_sha256": "d5ca3f2b8487ee4f06641abe31b2ac9f5c549f54edff8555aa37a636b6c4dc2b",
+      "initial_html_sha256": null,
+      "notes_exists": false,
+      "tokens": null,
+      "runtime_errors": [],
+      "event_types": {
+        "thread.started": 1,
+        "turn.started": 1,
+        "item.completed": 8,
+        "item.started": 6
+      },
+      "media_spend": 0,
+      "status": "TIMEOUT_OUTPUT"
+    },
+    {
+      "label": "B03",
+      "brief": "editorial",
+      "started_utc": "2026-10-27T21:53:38.124367+00:00",
+      "elapsed_seconds": 181.627,
+      "exit_code": 1,
+      "timed_out": true,
+      "rate_limited": false,
+      "html_exists": true,
+      "output_produced": true,
+      "html_sha256": "f2b7252154e721b01fae6f6eb4bdee9fb9dc9004d154a9a97ca97d2f500e5188",
+      "initial_html_sha256": null,
+      "notes_exists": true,
+      "tokens": null,
+      "runtime_errors": [],
+      "event_types": {
+        "thread.started": 1,
+        "turn.started": 1,
+        "item.completed": 6,
+        "item.started": 4
+      },
+      "media_spend": 0,
+      "status": "TIMEOUT_OUTPUT"
+    },
+    {
+      "label": "B04",
+      "brief": "product",
+      "started_utc": "2026-10-28T04:55:26.069476+00:00",
+      "elapsed_seconds": 148.838,
+      "exit_code": 0,
+      "timed_out": false,
+      "rate_limited": false,
+      "html_exists": true,
+      "output_produced": true,
+      "html_sha256": "ef781eae3676ed961642d98f5110d5ec667617b6738d932f7200655311e6af05",
+      "initial_html_sha256": null,
+      "notes_exists": true,
+      "tokens": {
+        "input_tokens": 167610,
+        "cached_input_tokens": 143360,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 5724,
+        "reasoning_output_tokens": 44
+      },
+      "runtime_errors": [],
+      "event_types": {
+        "turn.started": 1,
+        "item.completed": 9,
+        "item.started": 6,
+        "turn.completed": 1,
+        "thread.started": 1
+      },
+      "media_spend": 0,
+      "status": "OUTPUT_READY"
+    },
+    {
+      "label": "B05",
+      "brief": "product",
+      "started_utc": "2026-10-28T04:57:55.323860+00:00",
+      "elapsed_seconds": 181.932,
+      "exit_code": 1,
+      "timed_out": true,
+      "rate_limited": false,
+      "html_exists": true,
+      "output_produced": true,
+      "html_sha256": "21787b88565f8b85a4acbc8ed95279a9e2eb66e23b5a28ac8d4911cc36f0f5a7",
+      "initial_html_sha256": null,
+      "notes_exists": false,
+      "tokens": null,
+      "runtime_errors": [],
+      "event_types": {
+        "item.started": 4,
+        "turn.started": 1,
+        "item.completed": 5,
+        "thread.started": 1
+      },
+      "media_spend": 0,
+      "status": "TIMEOUT_OUTPUT"
+    },
+    {
+      "label": "B06",
+      "brief": "preservation",
+      "started_utc": "2026-10-28T05:00:57.424095+00:00",
+      "elapsed_seconds": 180.828,
+      "exit_code": 0,
+      "timed_out": true,
+      "rate_limited": false,
+      "html_exists": true,
+      "output_produced": true,
+      "html_sha256": "53aa00592d6b40ca10bd02e5eaae2a931720157dc6ebbb8a12f700e1b82281fa",
+      "initial_html_sha256": "a47cec90945f272a3743b1c3f385f304b5a68bf3dd1763bc79a377694e466293",
+      "notes_exists": true,
+      "tokens": {
+        "input_tokens": 214408,
+        "cached_input_tokens": 196480,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 3157,
+        "reasoning_output_tokens": 317
+      },
+      "runtime_errors": [],
+      "event_types": {
+        "turn.started": 1,
+        "item.completed": 11,
+        "item.started": 7,
+        "turn.completed": 1,
+        "thread.started": 1
+      },
+      "media_spend": 0,
+      "status": "TIMEOUT_OUTPUT"
+    },
+    {
+      "label": "B07",
+      "brief": "industrial",
+      "started_utc": "2026-10-28T05:03:58.343467+00:00",
+      "elapsed_seconds": 188.089,
+      "exit_code": 1,
+      "timed_out": true,
+      "rate_limited": false,
+      "html_exists": false,
+      "output_produced": false,
+      "html_sha256": null,
+      "initial_html_sha256": null,
+      "notes_exists": false,
+      "tokens": null,
+      "runtime_errors": [],
+      "event_types": {
+        "item.started": 3,
+        "turn.started": 1,
+        "item.completed": 4,
+        "thread.started": 1
+      },
+      "media_spend": 0,
+      "status": "FAILED"
+    },
+    {
+      "label": "B08",
+      "brief": "preservation",
+      "started_utc": "2026-10-28T11:10:42.710226+00:00",
+      "elapsed_seconds": 183.751,
+      "exit_code": 1,
+      "timed_out": true,
+      "rate_limited": false,
+      "html_exists": true,
+      "output_produced": true,
+      "html_sha256": "f41ad2f0e16720fff7a72c2223cb6458847d1cf02870bda6bd93826c47587db8",
+      "initial_html_sha256": "a47cec90945f272a3743b1c3f385f304b5a68bf3dd1763bc79a377694e466293",
+      "notes_exists": false,
+      "tokens": null,
+      "runtime_errors": [],
+      "event_types": {
+        "item.started": 9,
+        "turn.started": 1,
+        "thread.started": 1,
+        "item.completed": 11
+      },
+      "media_spend": 0,
+      "status": "TIMEOUT_OUTPUT"
+    },
+    {
+      "label": "B09",
+      "brief": "preservation",
+      "started_utc": "2026-10-28T11:13:47.665119+00:00",
+      "elapsed_seconds": 183.731,
+      "exit_code": 1,
+      "timed_out": true,
+      "rate_limited": false,
+      "html_exists": true,
+      "output_produced": true,
+      "html_sha256": "599a2988bf201a01bfd63e64834e04dec42639a5dffacd9d9037af83c918c6e3",
+      "initial_html_sha256": "a47cec90945f272a3743b1c3f385f304b5a68bf3dd1763bc79a377694e466293",
+      "notes_exists": true,
+      "tokens": null,
+      "runtime_errors": [],
+      "event_types": {
+        "item.started": 7,
+        "turn.started": 1,
+        "thread.started": 1,
+        "item.completed": 9
+      },
+      "media_spend": 0,
+      "status": "TIMEOUT_OUTPUT"
+    },
+    {
+      "label": "B10",
+      "brief": "dashboard",
+      "started_utc": "2026-10-28T11:16:52.064311+00:00",
+      "elapsed_seconds": 190.426,
+      "exit_code": 1,
+      "timed_out": true,
+      "rate_limited": false,
+      "html_exists": true,
+      "output_produced": true,
+      "html_sha256": "a659f2d0ce032d663e047743b60119cf795e0b0e6f375ab3e7feded9e1cf454b",
+      "initial_html_sha256": null,
+      "notes_exists": false,
+      "tokens": null,
+      "runtime_errors": [],
+      "event_types": {
+        "item.started": 5,
+        "turn.started": 1,
+        "thread.started": 1,
+        "item.completed": 6
+      },
+      "media_spend": 0,
+      "status": "TIMEOUT_OUTPUT"
+    },
+    {
+      "label": "B11",
+      "brief": "editorial",
+      "started_utc": "2026-10-28T11:20:04.708254+00:00",
+      "elapsed_seconds": 180.369,
+      "exit_code": 1,
+      "timed_out": false,
+      "rate_limited": true,
+      "html_exists": true,
+      "output_produced": true,
+      "html_sha256": "c5f2bfe55c30e5631a005c09c405a010f0b22a4ffe99f1559c8b9ea6929deb6a",
+      "initial_html_sha256": null,
+      "notes_exists": false,
+      "tokens": null,
+      "runtime_errors": [
+        {
+          "type": "error",
+          "message": "Youâ€™ve hit your usage limit. Upgrade to Pro (https://chatgpt.com/explore/pro), visit https://chatgpt.com/settings/usage to purchase more credits or try again at 7:06 PM."
+        },
+        {
+          "type": "turn.failed",
+          "error": {
+            "message": "Youâ€™ve hit your usage limit. Upgrade to Pro (https://chatgpt.com/explore/pro), visit https://chatgpt.com/settings/usage to purchase more credits or try again at 7:06 PM."
+          }
+        }
+      ],
+      "event_types": {
+        "error": 1,
+        "turn.started": 1,
+        "item.completed": 3,
+        "turn.failed": 1,
+        "item.started": 3,
+        "thread.started": 1
+      },
+      "media_spend": 0,
+      "status": "RATE_LIMITED"
+    },
+    {
+      "label": "B12",
+      "brief": "editorial",
+      "started_utc": "2026-10-29T05:01:25.055625+00:00",
+      "elapsed_seconds": 186.556,
+      "exit_code": 1,
+      "timed_out": true,
+      "rate_limited": false,
+      "html_exists": false,
+      "output_produced": false,
+      "html_sha256": null,
+      "initial_html_sha256": null,
+      "notes_exists": false,
+      "tokens": null,
+      "runtime_errors": [],
+      "event_types": {
+        "turn.started": 1,
+        "item.started": 3,
+        "item.completed": 5,
+        "thread.started": 1
+      },
+      "media_spend": 0,
+      "status": "FAILED"
+    },
+    {
+      "label": "B13",
+      "brief": "product",
+      "started_utc": "2026-10-29T05:04:31.836497+00:00",
+      "elapsed_seconds": 193.602,
+      "exit_code": 1,
+      "timed_out": true,
+      "rate_limited": false,
+      "html_exists": true,
+      "output_produced": true,
+      "html_sha256": "077be4757c30f0ef4ff12e8a1df500077ff1c11f86adcf6d17cb0d6fb943c2be",
+      "initial_html_sha256": null,
+      "notes_exists": false,
+      "tokens": null,
+      "runtime_errors": [],
+      "event_types": {
+        "turn.started": 1,
+        "item.started": 3,
+        "item.completed": 5,
+        "thread.started": 1
+      },
+      "media_spend": 0,
+      "status": "TIMEOUT_OUTPUT"
+    },
+    {
+      "label": "B14",
+      "brief": "dashboard",
+      "started_utc": "2026-10-29T05:07:45.773234+00:00",
+      "elapsed_seconds": 187.795,
+      "exit_code": 1,
+      "timed_out": true,
+      "rate_limited": false,
+      "html_exists": false,
+      "output_produced": false,
+      "html_sha256": null,
+      "initial_html_sha256": null,
+      "notes_exists": false,
+      "tokens": null,
+      "runtime_errors": [],
+      "event_types": {
+        "turn.started": 1,
+        "item.started": 2,
+        "item.completed": 4,
+        "thread.started": 1
+      },
+      "media_spend": 0,
+      "status": "FAILED"
+    },
+    {
+      "label": "B15",
+      "brief": "editorial",
+      "started_utc": "2026-10-29T10:52:07.531716+00:00",
+      "elapsed_seconds": 181.652,
+      "exit_code": 1,
+      "timed_out": true,
+      "rate_limited": false,
+      "html_exists": true,
+      "output_produced": true,
+      "html_sha256": "683eeb18a5b434edcc6ed69c0b1873db8db37944edb5f5865daa5e5c3d9c4b16",
+      "initial_html_sha256": null,
+      "notes_exists": false,
+      "tokens": null,
+      "runtime_errors": [],
+      "event_types": {
+        "item.completed": 6,
+        "turn.started": 1,
+        "thread.started": 1,
+        "item.started": 4
+      },
+      "media_spend": 0,
+      "status": "TIMEOUT_OUTPUT"
+    },
+    {
+      "label": "B16",
+      "brief": "dashboard",
+      "started_utc": "2026-10-29T10:55:09.468483+00:00",
+      "elapsed_seconds": 193.657,
+      "exit_code": 1,
+      "timed_out": true,
+      "rate_limited": false,
+      "html_exists": false,
+      "output_produced": false,
+      "html_sha256": null,
+      "initial_html_sha256": null,
+      "notes_exists": false,
+      "tokens": null,
+      "runtime_errors": [],
+      "event_types": {
+        "item.completed": 4,
+        "turn.started": 1,
+        "thread.started": 1,
+        "item.started": 3
+      },
+      "media_spend": 0,
+      "status": "FAILED"
+    },
+    {
+      "label": "B17",
+      "brief": "preservation",
+      "started_utc": "2026-10-29T10:58:30.678014+00:00",
+      "elapsed_seconds": 182.719,
+      "exit_code": 1,
+      "timed_out": true,
+      "rate_limited": false,
+      "html_exists": true,
+      "output_produced": true,
+      "html_sha256": "c90a41d7b6a46833f2b33993e2898cc1b173008c012d76e604b1fe55589e53c9",
+      "initial_html_sha256": "a47cec90945f272a3743b1c3f385f304b5a68bf3dd1763bc79a377694e466293",
+      "notes_exists": true,
+      "tokens": null,
+      "runtime_errors": [],
+      "event_types": {
+        "item.completed": 6,
+        "turn.started": 1,
+        "thread.started": 1,
+        "item.started": 6
+      },
+      "media_spend": 0,
+      "status": "TIMEOUT_OUTPUT"
+    },
+    {
+      "label": "B18",
+      "brief": "dashboard",
+      "started_utc": "2026-10-29T11:01:33.956794+00:00",
+      "elapsed_seconds": 153.639,
+      "exit_code": 1,
+      "timed_out": false,
+      "rate_limited": true,
+      "html_exists": true,
+      "output_produced": true,
+      "html_sha256": "1204072518651a3933f7a437cce62e7894ab36c7e0792d099fcc098f6be516df",
+      "initial_html_sha256": null,
+      "notes_exists": false,
+      "tokens": null,
+      "runtime_errors": [
+        {
+          "type": "error",
+          "message": "Youâ€™ve hit your usage limit. Upgrade to Pro (https://chatgpt.com/explore/pro), visit https://chatgpt.com/settings/usage to purchase more credits or try again at 6:49 PM."
+        },
+        {
+          "type": "turn.failed",
+          "error": {
+            "message": "Youâ€™ve hit your usage limit. Upgrade to Pro (https://chatgpt.com/explore/pro), visit https://chatgpt.com/settings/usage to purchase more credits or try again at 6:49 PM."
+          }
+        }
+      ],
+      "event_types": {
+        "item.started": 6,
+        "turn.started": 1,
+        "turn.failed": 1,
+        "error": 1,
+        "item.completed": 7,
+        "thread.started": 1
+      },
+      "media_spend": 0,
+      "status": "RATE_LIMITED"
+    },
+    {
+      "label": "B19",
+      "brief": "industrial",
+      "started_utc": "2026-10-29T20:15:54.183284+00:00",
+      "elapsed_seconds": 166.289,
+      "exit_code": 0,
+      "timed_out": false,
+      "rate_limited": false,
+      "html_exists": true,
+      "output_produced": true,
+      "html_sha256": "8fcdef3f891b5acbd7e6a47cd6ed943eceb4bf5de249150ad1641d2a2b5d443c",
+      "initial_html_sha256": null,
+      "notes_exists": true,
+      "tokens": {
+        "input_tokens": 170934,
+        "cached_input_tokens": 159872,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 6524,
+        "reasoning_output_tokens": 44
+      },
+      "runtime_errors": [],
+      "event_types": {
+        "turn.started": 1,
+        "thread.started": 1,
+        "item.completed": 9,
+        "turn.completed": 1,
+        "item.started": 6
+      },
+      "media_spend": 0,
+      "status": "OUTPUT_READY"
+    },
+    {
+      "label": "B20",
+      "brief": "industrial",
+      "started_utc": "2026-10-29T20:18:42.122097+00:00",
+      "elapsed_seconds": 121.385,
+      "exit_code": 0,
+      "timed_out": false,
+      "rate_limited": false,
+      "html_exists": true,
+      "output_produced": true,
+      "html_sha256": "5a7d3a5295c4d2ea08750ef545211733b79ae59c4f68723ebba16adaaa6c9bcb",
+      "initial_html_sha256": null,
+      "notes_exists": true,
+      "tokens": {
+        "input_tokens": 154252,
+        "cached_input_tokens": 142336,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 6658,
+        "reasoning_output_tokens": 90
+      },
+      "runtime_errors": [],
+      "event_types": {
+        "turn.started": 1,
+        "thread.started": 1,
+        "item.completed": 8,
+        "turn.completed": 1,
+        "item.started": 4
+      },
+      "media_spend": 0,
+      "status": "OUTPUT_READY"
+    }
+  ],
+  "actual_output_count": 16,
+  "planned_count": 20,
+  "quality_scoring": "INDEPENDENT_REVIEW_PENDING",
+  "interpretation": "Pilot; do not infer general superiority."
+}

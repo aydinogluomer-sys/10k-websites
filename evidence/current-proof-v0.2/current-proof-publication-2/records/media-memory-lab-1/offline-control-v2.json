@@ -1,0 +1,25 @@
+{
+  "status": "PASS",
+  "kind": "MOCK_OPTIONAL_METADATA_AND_CLEANUP_CONTROL_FLOW_ONLY_NOT_BROWSER_OR_MEMORY",
+  "atUtc": "2026-11-12T14:48:09.282Z",
+  "checks": [
+    "Optional metadata failure is recorded UNAVAILABLE after mandatory persistence and does not throw",
+    "Cleanup attempts all three post-close observations even if an individual sample throws",
+    "Required Browser.getVersion failure remains fatal rather than becoming an optional success"
+  ],
+  "events": [
+    "root-identity-persisted-in-mock-control-flow",
+    "early-owned-identity-sample-in-mock-control-flow",
+    "Browser.getVersion",
+    "mandatory-environment-persisted",
+    "Browser.getBrowserCommandLine",
+    "optional-unavailable-persisted",
+    "workload-would-continue",
+    "browser-close-returned-in-mock-control-flow",
+    "post-close-observation-1",
+    "Error: MOCK first post-close read error",
+    "post-close-observation-2",
+    "post-close-observation-3"
+  ],
+  "noBrowserServerOrProcessProbeExecuted": true
+}

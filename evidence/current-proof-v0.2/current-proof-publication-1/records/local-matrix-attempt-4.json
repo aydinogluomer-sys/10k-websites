@@ -1,0 +1,85 @@
+{
+  "status": "PASS",
+  "scope": "ACTUAL_LOCAL_WINDOWS_RUNTIME_MATRIX",
+  "checked_at_utc": "2026-11-11T15:26:18.834103+00:00",
+  "cells": [
+    {
+      "python": "3.12.14",
+      "node": "v22.23.4",
+      "exit_code": 0,
+      "status": "PASS",
+      "report": "work/audit-remediation/matrix-312-node22-4/verification.json",
+      "report_sha256": "28c924682ffcc93c08179c504c95a73432bc5ff89f5c3e9d7cbc102771c3cf0c",
+      "source_manifest_sha256": "a5a6fd38121d44e0ef3f385be1317d0e034b4a45712b696d93a574dbb3930272",
+      "reused_exact_existing_execution": false
+    },
+    {
+      "python": "3.12.14",
+      "node": "v24.22.1",
+      "exit_code": 0,
+      "status": "PASS",
+      "report": "work/audit-remediation/matrix-312-node24-4/verification.json",
+      "report_sha256": "9c401f94467272995ac1a8f14d65ed04357b9836f35f3f03870fea1f04a15b8e",
+      "source_manifest_sha256": "a5a6fd38121d44e0ef3f385be1317d0e034b4a45712b696d93a574dbb3930272",
+      "reused_exact_existing_execution": false
+    },
+    {
+      "python": "3.12.14",
+      "node": "v26.3.0",
+      "exit_code": 0,
+      "status": "PASS",
+      "report": "work/audit-remediation/matrix-312-node26-4/verification.json",
+      "report_sha256": "1bcc7ca61bac3f80e3357e1d7d358fab15b457d7866baf06e8e35b800afcc648",
+      "source_manifest_sha256": "a5a6fd38121d44e0ef3f385be1317d0e034b4a45712b696d93a574dbb3930272",
+      "reused_exact_existing_execution": false
+    },
+    {
+      "python": "3.14.6",
+      "node": "v22.23.4",
+      "exit_code": 0,
+      "status": "PASS",
+      "report": "work/audit-remediation/matrix-314-node22-4/verification.json",
+      "report_sha256": "17e879d62cfedf2fc6303861d55529f5b116e1f6f8534e4f384e0d521d4af03f",
+      "source_manifest_sha256": "a5a6fd38121d44e0ef3f385be1317d0e034b4a45712b696d93a574dbb3930272",
+      "reused_exact_existing_execution": false
+    },
+    {
+      "python": "3.14.6",
+      "node": "v24.22.1",
+      "exit_code": 0,
+      "status": "PASS",
+      "report": "work/audit-remediation/matrix-314-node24-4/verification.json",
+      "report_sha256": "54a261f8f9f131acc38b53970256d4e3efbb1c36be56a300ed56ac705fb114c5",
+      "source_manifest_sha256": "a5a6fd38121d44e0ef3f385be1317d0e034b4a45712b696d93a574dbb3930272",
+      "reused_exact_existing_execution": false
+    },
+    {
+      "python": "3.14.6",
+      "node": "v26.3.0",
+      "exit_code": 0,
+      "status": "PASS",
+      "report": "work/audit-remediation/matrix-314-node26-4/verification.json",
+      "report_sha256": "a5c86f9d4e9834611de50a4e589772384ee4b1898e68f5a1f6cec58c03a17401",
+      "source_manifest_sha256": "a5a6fd38121d44e0ef3f385be1317d0e034b4a45712b696d93a574dbb3930272",
+      "reused_exact_existing_execution": false
+    }
+  ],
+  "source_manifest_sha256": "a5a6fd38121d44e0ef3f385be1317d0e034b4a45712b696d93a574dbb3930272",
+  "source_unchanged": true,
+  "limits": [
+    "Windows only; hosted Linux CI still not run",
+    "No physical mobile, manual screen-reader or field-performance certification"
+  ],
+  "_publication_view": {
+    "kind": "PORTABLE_PRIVACY_DERIVED_VIEW",
+    "original_project_path": "work/audit-remediation/local-matrix-attempt-4.json",
+    "original_sha256": "2a2257c1ad52eaf0b2a6d1c4573429b0b3128fa6804253ca241f82ea1898c48b",
+    "original_bytes": 3442,
+    "transformation": {
+      "id": "current-proof-publication-paths-v1",
+      "description": "Normalize host-absolute workspace paths to original-project-relative paths and host installation/cache paths to declared external-runtime placeholders; append explicit publication metadata to derived JSON views. Preserve all outcomes, numbers, dates, errors, unknowns, source hashes and user answers. UTF-8 JSON uses two spaces and LF; originals are never rewritten.",
+      "path_reference_basis": "Project-relative references resolve from the original authoring project root, not the staging directory. source-index.json maps included copies and aliases. External runtime placeholders declare omitted host installations, not bundled/replayed tools."
+    },
+    "historical_facts": "Original observation time and scope govern every status; derived path spellings confer no new authorization, current phase acceptance or release authority."
+  }
+}

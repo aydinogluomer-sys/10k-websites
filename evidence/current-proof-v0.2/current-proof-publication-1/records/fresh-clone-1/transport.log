@@ -1,0 +1,16 @@
+TAP version 13
+# Subtest: identical local transport supports React direct routes and exact media ranges
+ok 1 - identical local transport supports React direct routes and exact media ranges
+  ---
+  duration_ms: 139.2219
+  type: 'test'
+  ...
+1..1
+# tests 1
+# suites 0
+# pass 1
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 516.9988

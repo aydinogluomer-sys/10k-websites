@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "reviewer_id": "",
+  "perspective": "design/composition OR UX/task behavior",
+  "input_manifest_sha256": "",
+  "prior_exposure_or_identity_leakage": [],
+  "cases": [
+    {
+      "label": "",
+      "states_actually_observed": [],
+      "creative_quality": {"ordinal_1_to_5_or_null": null,"evidence":[]},
+      "ux_quality": {"ordinal_1_to_5_or_null": null,"evidence":[]},
+      "technical_quality": {"ordinal_1_to_5_or_null": null,"evidence":[]},
+      "verification_confidence": {"ordinal_1_to_5_or_null": null,"evidence":[]},
+      "blocking_task_defects": [],
+      "preservation_lock_or_identity_changes": [],
+      "uncertainties_or_missing_states": [],
+      "notes": "No total score may hide a blocking task defect. Judge the actual delivered state, including partial and absent output."
+    }
+  ],
+  "seal_before_unblinding": {"judgments_sha256":"","sealed_at_utc":""}
+}

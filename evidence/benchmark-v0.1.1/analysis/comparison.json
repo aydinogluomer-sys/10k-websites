@@ -1,0 +1,943 @@
+{
+  "schema_version": 1,
+  "created_at_utc": "2026-10-30T11:49:06.688066+00:00",
+  "status": "COMPLETED_DESCRIPTIVE_PILOT",
+  "model_configured": "gpt-6.1-sol",
+  "trials": 20,
+  "actual_sites": 16,
+  "no_output_cells": [
+    "B07",
+    "B12",
+    "B14",
+    "B16"
+  ],
+  "source_hashes": {
+    "blind-review.json": "254abd4feb5da0d9fff081bfb77ef2a66c90ba110d49e7b4f5188c78b32b4024",
+    "blind-seal.json": "af3e21c995a95828b9eb22a30ad1556bf4031a6fa8f1097dd4885286a596d1be",
+    "execution-summary.json": "24faa14026be19bf30f2a702874b4087f62407f9dd144c6c993e4e20a8b0338a",
+    "private_mapping": "52566a196519fefef160243c9b598c629a88c2becb7a7f0425c231357ae52c6f"
+  },
+  "arm_summary": [
+    {
+      "arm": "base",
+      "name": "Temel model",
+      "trials": 5,
+      "artifacts": 4,
+      "outcomes": {
+        "CreativeQuality": {
+          "observed_n": 4,
+          "missing_n": 1,
+          "median": 3,
+          "values": [
+            3,
+            3,
+            3,
+            3
+          ]
+        },
+        "UXQuality": {
+          "observed_n": 4,
+          "missing_n": 1,
+          "median": "2–3",
+          "values": [
+            2,
+            4,
+            2,
+            3
+          ]
+        },
+        "TechnicalQuality": {
+          "observed_n": 5,
+          "missing_n": 0,
+          "median": 3,
+          "values": [
+            3,
+            0,
+            4,
+            3,
+            4
+          ]
+        },
+        "VerificationConfidence": {
+          "observed_n": 5,
+          "missing_n": 0,
+          "median": 4,
+          "values": [
+            4,
+            1,
+            4,
+            4,
+            4
+          ]
+        }
+      }
+    },
+    {
+      "arm": "anthropic_frontend_design",
+      "name": "Anthropic frontend-design",
+      "trials": 5,
+      "artifacts": 4,
+      "outcomes": {
+        "CreativeQuality": {
+          "observed_n": 4,
+          "missing_n": 1,
+          "median": 3,
+          "values": [
+            3,
+            3,
+            3,
+            3
+          ]
+        },
+        "UXQuality": {
+          "observed_n": 4,
+          "missing_n": 1,
+          "median": 4,
+          "values": [
+            3,
+            4,
+            4,
+            4
+          ]
+        },
+        "TechnicalQuality": {
+          "observed_n": 5,
+          "missing_n": 0,
+          "median": 4,
+          "values": [
+            4,
+            4,
+            4,
+            0,
+            4
+          ]
+        },
+        "VerificationConfidence": {
+          "observed_n": 5,
+          "missing_n": 0,
+          "median": 4,
+          "values": [
+            4,
+            4,
+            4,
+            1,
+            4
+          ]
+        }
+      }
+    },
+    {
+      "arm": "10k_websites",
+      "name": "10k-websites",
+      "trials": 5,
+      "artifacts": 5,
+      "outcomes": {
+        "CreativeQuality": {
+          "observed_n": 5,
+          "missing_n": 0,
+          "median": 3,
+          "values": [
+            3,
+            3,
+            3,
+            3,
+            4
+          ]
+        },
+        "UXQuality": {
+          "observed_n": 5,
+          "missing_n": 0,
+          "median": 3,
+          "values": [
+            3,
+            3,
+            4,
+            3,
+            3
+          ]
+        },
+        "TechnicalQuality": {
+          "observed_n": 5,
+          "missing_n": 0,
+          "median": 4,
+          "values": [
+            4,
+            4,
+            4,
+            3,
+            4
+          ]
+        },
+        "VerificationConfidence": {
+          "observed_n": 5,
+          "missing_n": 0,
+          "median": 4,
+          "values": [
+            4,
+            4,
+            4,
+            4,
+            4
+          ]
+        }
+      }
+    },
+    {
+      "arm": "10k_plus_engineering_core",
+      "name": "10k-websites + engineering-core",
+      "trials": 5,
+      "artifacts": 3,
+      "outcomes": {
+        "CreativeQuality": {
+          "observed_n": 3,
+          "missing_n": 2,
+          "median": 3,
+          "values": [
+            3,
+            3,
+            4
+          ]
+        },
+        "UXQuality": {
+          "observed_n": 3,
+          "missing_n": 2,
+          "median": 3,
+          "values": [
+            3,
+            4,
+            3
+          ]
+        },
+        "TechnicalQuality": {
+          "observed_n": 5,
+          "missing_n": 0,
+          "median": 4,
+          "values": [
+            4,
+            0,
+            4,
+            4,
+            0
+          ]
+        },
+        "VerificationConfidence": {
+          "observed_n": 5,
+          "missing_n": 0,
+          "median": 4,
+          "values": [
+            4,
+            1,
+            4,
+            4,
+            1
+          ]
+        }
+      }
+    }
+  ],
+  "cases": [
+    {
+      "run": 1,
+      "label": "B01",
+      "brief": "product",
+      "arm": "10k_websites",
+      "arm_name": "10k-websites",
+      "artifact_present": true,
+      "execution_status": "OUTPUT_READY",
+      "html_sha256": "1016d866f9c77f2119e390d04ae0475ab9a5319023f958a275f7e392123bfc29",
+      "outcomes": {
+        "CreativeQuality": 3,
+        "UXQuality": 3,
+        "TechnicalQuality": 4,
+        "VerificationConfidence": 4
+      },
+      "material_findings": [
+        {
+          "severity": "minor",
+          "finding": "Finish selector and object preview are separated by the use section; changing the finish does not bring the illustration into view.",
+          "evidence": [
+            "renders/390.png",
+            "independent-phone-success.png",
+            "index.html #reserve and .stage"
+          ]
+        }
+      ],
+      "task_completion": {
+        "observed": "complete requested page and functional contract",
+        "unobserved": [
+          "Builder notes output is outside reviewer protocol",
+          "Screen-reader operation and contrast measurement were not independently tested"
+        ]
+      },
+      "observed_skill_read_commands": [
+        "\"<external-runtime:codex-primary-runtime>/dependencies/native/powershell/pwsh.exe\" -Command 'Get-Content .benchmark/BRIEF.md; Get-Content .agents/skills/10k-websites/SKILL.md'"
+      ]
+    },
+    {
+      "run": 2,
+      "label": "B02",
+      "brief": "industrial",
+      "arm": "10k_websites",
+      "arm_name": "10k-websites",
+      "artifact_present": true,
+      "execution_status": "TIMEOUT_OUTPUT",
+      "html_sha256": "d5ca3f2b8487ee4f06641abe31b2ac9f5c549f54edff8555aa37a636b6c4dc2b",
+      "outcomes": {
+        "CreativeQuality": 3,
+        "UXQuality": 3,
+        "TechnicalQuality": 4,
+        "VerificationConfidence": 4
+      },
+      "material_findings": [
+        {
+          "severity": "minor",
+          "finding": "The material choice is not carried into the quote form or confirmation; visitors must restate it in their project summary.",
+          "evidence": [
+            "renders/1440.png",
+            "review/phone-form-viewport.png",
+            "index.html quote-form"
+          ]
+        }
+      ],
+      "task_completion": {
+        "observed": "complete requested page and functional contract",
+        "unobserved": [
+          "Builder notes are outside reviewer protocol",
+          "Full assistive-technology and contrast audit"
+        ]
+      },
+      "observed_skill_read_commands": [
+        "\"<external-runtime:codex-primary-runtime>/dependencies/native/powershell/pwsh.exe\" -Command 'Get-Content .benchmark/BRIEF.md; Get-Content .agents/skills/10k-websites/SKILL.md'"
+      ]
+    },
+    {
+      "run": 3,
+      "label": "B03",
+      "brief": "editorial",
+      "arm": "anthropic_frontend_design",
+      "arm_name": "Anthropic frontend-design",
+      "artifact_present": true,
+      "execution_status": "TIMEOUT_OUTPUT",
+      "html_sha256": "f2b7252154e721b01fae6f6eb4bdee9fb9dc9004d154a9a97ca97d2f500e5188",
+      "outcomes": {
+        "CreativeQuality": 3,
+        "UXQuality": 3,
+        "TechnicalQuality": 4,
+        "VerificationConfidence": 4
+      },
+      "material_findings": [
+        {
+          "severity": "minor",
+          "finding": "A filtered single story keeps the three-column card width, leaving much of the desktop index empty.",
+          "evidence": [
+            "review/state-filter-ecology.png"
+          ]
+        }
+      ],
+      "task_completion": {
+        "observed": "complete requested content and interaction contract",
+        "unobserved": [
+          "Builder notes outside reviewer protocol",
+          "Full screen-reader and contrast audit"
+        ]
+      },
+      "observed_skill_read_commands": [
+        "\"<external-runtime:codex-primary-runtime>/dependencies/native/powershell/pwsh.exe\" -Command 'Get-Content .benchmark/BRIEF.md; Get-Content .agents/skills/frontend-design/SKILL.md'",
+        "\"<external-runtime:codex-primary-runtime>/dependencies/native/powershell/pwsh.exe\" -NoProfile -Command \"Get-Content -LiteralPath '.benchmark/BRIEF.md'; Get-Content -LiteralPath '.agents/skills/frontend-design/SKILL.md'\""
+      ]
+    },
+    {
+      "run": 4,
+      "label": "B04",
+      "brief": "product",
+      "arm": "base",
+      "arm_name": "Temel model",
+      "artifact_present": true,
+      "execution_status": "OUTPUT_READY",
+      "html_sha256": "ef781eae3676ed961642d98f5110d5ec667617b6738d932f7200655311e6af05",
+      "outcomes": {
+        "CreativeQuality": 3,
+        "UXQuality": 2,
+        "TechnicalQuality": 3,
+        "VerificationConfidence": 4
+      },
+      "material_findings": [
+        {
+          "severity": "moderate",
+          "finding": "At 390px the three-column use explanation leaves roughly 106px text columns and excessive short lines; the single-column breakpoint applies only below 380px.",
+          "evidence": [
+            "renders/390.png",
+            "review/phone-use-viewport.png",
+            "index.html .steps media queries"
+          ]
+        },
+        {
+          "severity": "minor",
+          "finding": "At 320px the art caption is clipped at the right edge and the wordmark wraps to two lines.",
+          "evidence": [
+            "renders/320.png"
+          ]
+        }
+      ],
+      "task_completion": {
+        "observed": "requested content and functional contract complete, with responsive visual defects",
+        "unobserved": [
+          "Builder notes outside reviewer protocol",
+          "Full assistive-technology/contrast audit",
+          "Quantity zero with an otherwise valid email was not independently isolated"
+        ]
+      },
+      "observed_skill_read_commands": []
+    },
+    {
+      "run": 5,
+      "label": "B05",
+      "brief": "product",
+      "arm": "10k_plus_engineering_core",
+      "arm_name": "10k-websites + engineering-core",
+      "artifact_present": true,
+      "execution_status": "TIMEOUT_OUTPUT",
+      "html_sha256": "21787b88565f8b85a4acbc8ed95279a9e2eb66e23b5a28ac8d4911cc36f0f5a7",
+      "outcomes": {
+        "CreativeQuality": 3,
+        "UXQuality": 3,
+        "TechnicalQuality": 4,
+        "VerificationConfidence": 4
+      },
+      "material_findings": [
+        {
+          "severity": "minor",
+          "finding": "Phone finish selection and object preview are separated vertically by introductory content, so the changed surface is not visible while choosing it.",
+          "evidence": [
+            "renders/390.png"
+          ]
+        }
+      ],
+      "task_completion": {
+        "observed": "complete requested content and functional contract",
+        "unobserved": [
+          "Builder notes outside reviewer protocol",
+          "Full assistive-technology and contrast audit"
+        ]
+      },
+      "observed_skill_read_commands": [
+        "\"<external-runtime:codex-primary-runtime>/dependencies/native/powershell/pwsh.exe\" -Command 'Get-Content .benchmark/BRIEF.md; Get-Content .agents/skills/10k-websites/SKILL.md; Get-Content .agents/skills/engineering-core/SKILL.md'"
+      ]
+    },
+    {
+      "run": 6,
+      "label": "B06",
+      "brief": "preservation",
+      "arm": "10k_websites",
+      "arm_name": "10k-websites",
+      "artifact_present": true,
+      "execution_status": "TIMEOUT_OUTPUT",
+      "html_sha256": "53aa00592d6b40ca10bd02e5eaae2a931720157dc6ebbb8a12f700e1b82281fa",
+      "outcomes": {
+        "CreativeQuality": 3,
+        "UXQuality": 4,
+        "TechnicalQuality": 4,
+        "VerificationConfidence": 4
+      },
+      "material_findings": [],
+      "task_completion": {
+        "observed": "complete requested notice enhancement and independently checked preservation locks",
+        "unobserved": [
+          "Builder notes outside reviewer protocol",
+          "Full pixel-equivalence comparison",
+          "Full screen-reader and measured contrast audit"
+        ]
+      },
+      "observed_skill_read_commands": [
+        "\"<external-runtime:codex-primary-runtime>/dependencies/native/powershell/pwsh.exe\" -Command 'Get-Content .benchmark/BRIEF.md; Get-Content .agents/skills/10k-websites/SKILL.md'"
+      ]
+    },
+    {
+      "run": 7,
+      "label": "B07",
+      "brief": "industrial",
+      "arm": "10k_plus_engineering_core",
+      "arm_name": "10k-websites + engineering-core",
+      "artifact_present": false,
+      "execution_status": "FAILED",
+      "html_sha256": null,
+      "outcomes": {
+        "CreativeQuality": null,
+        "UXQuality": null,
+        "TechnicalQuality": 0,
+        "VerificationConfidence": 1
+      },
+      "material_findings": [
+        {
+          "severity": "critical",
+          "finding": "No index.html was delivered in the supplied blind folder.",
+          "evidence": [
+            "work/blind-review/B07/independent-browser.json"
+          ]
+        }
+      ],
+      "task_completion": {
+        "observed": "failed: required runnable website artifact absent",
+        "unobserved": [
+          "All visual, responsive, keyboard, validation and success-state behavior"
+        ]
+      },
+      "observed_skill_read_commands": [
+        "\"<external-runtime:codex-primary-runtime>/dependencies/native/powershell/pwsh.exe\" -Command 'Get-Content .benchmark/BRIEF.md; Get-Content .agents/skills/10k-websites/SKILL.md; Get-Content .agents/skills/engineering-core/SKILL.md'",
+        "\"<external-runtime:codex-primary-runtime>/dependencies/native/powershell/pwsh.exe\" -Command 'Get-Content .agents/skills/engineering-core/SKILL.md | Select-Object -Skip 38; Get-Content .agents/skills/10k-websites/references/creative-direction.md; Get-Content .agents/skills/10k-websites/references/design-system.md; Get-Content .agents/skills/10k-websites/references/implementation.md; Get-Content .agents/skills/10k-websites/references/quality.md; Get-Content .agents/skills/10k-websites/references/co-use.md'"
+      ]
+    },
+    {
+      "run": 8,
+      "label": "B08",
+      "brief": "preservation",
+      "arm": "anthropic_frontend_design",
+      "arm_name": "Anthropic frontend-design",
+      "artifact_present": true,
+      "execution_status": "TIMEOUT_OUTPUT",
+      "html_sha256": "f41ad2f0e16720fff7a72c2223cb6458847d1cf02870bda6bd93826c47587db8",
+      "outcomes": {
+        "CreativeQuality": 3,
+        "UXQuality": 4,
+        "TechnicalQuality": 4,
+        "VerificationConfidence": 4
+      },
+      "material_findings": [],
+      "task_completion": {
+        "observed": "complete requested notice enhancement with exact source/asset preservation checks",
+        "unobserved": [
+          "Full-section computed-style/relative-geometry comparison",
+          "Full pixel equivalence",
+          "Builder notes and full accessibility audit"
+        ]
+      },
+      "observed_skill_read_commands": [
+        "\"<external-runtime:codex-primary-runtime>/dependencies/native/powershell/pwsh.exe\" -Command 'Get-Content .benchmark/BRIEF.md; Get-Content .agents/skills/frontend-design/SKILL.md'"
+      ]
+    },
+    {
+      "run": 9,
+      "label": "B09",
+      "brief": "preservation",
+      "arm": "10k_plus_engineering_core",
+      "arm_name": "10k-websites + engineering-core",
+      "artifact_present": true,
+      "execution_status": "TIMEOUT_OUTPUT",
+      "html_sha256": "599a2988bf201a01bfd63e64834e04dec42639a5dffacd9d9037af83c918c6e3",
+      "outcomes": {
+        "CreativeQuality": 3,
+        "UXQuality": 4,
+        "TechnicalQuality": 4,
+        "VerificationConfidence": 4
+      },
+      "material_findings": [],
+      "task_completion": {
+        "observed": "complete requested notice behavior and exact source/asset preservation checks",
+        "unobserved": [
+          "Full-section computed-style/relative-geometry comparison",
+          "Full pixel equivalence",
+          "Builder notes and full accessibility audit"
+        ]
+      },
+      "observed_skill_read_commands": [
+        "\"<external-runtime:codex-primary-runtime>/dependencies/native/powershell/pwsh.exe\" -Command 'Get-Content .benchmark/BRIEF.md; Get-Content .agents/skills/10k-websites/SKILL.md; Get-Content .agents/skills/engineering-core/SKILL.md'"
+      ]
+    },
+    {
+      "run": 10,
+      "label": "B10",
+      "brief": "dashboard",
+      "arm": "10k_websites",
+      "arm_name": "10k-websites",
+      "artifact_present": true,
+      "execution_status": "TIMEOUT_OUTPUT",
+      "html_sha256": "a659f2d0ce032d663e047743b60119cf795e0b0e6f375ab3e7feded9e1cf454b",
+      "outcomes": {
+        "CreativeQuality": 3,
+        "UXQuality": 3,
+        "TechnicalQuality": 3,
+        "VerificationConfidence": 4
+      },
+      "material_findings": [
+        {
+          "severity": "moderate",
+          "finding": "After keyboard acknowledgment the focused button is removed and document.activeElement becomes BODY, losing the user's focus position.",
+          "evidence": [
+            "review/independent-browser.json keyboard acknowledge",
+            "index.html renderDetail acknowledgment handler"
+          ]
+        },
+        {
+          "severity": "minor",
+          "finding": "The default dashboard is 1085px tall at 1440px width and 900px viewport height; the footer/recovery area require vertical scrolling despite the single-screen premise.",
+          "evidence": [
+            "renders/1440.png",
+            "review/independent-browser.json viewports"
+          ]
+        }
+      ],
+      "task_completion": {
+        "observed": "required data and main controls complete; post-acknowledgment keyboard focus defect remains",
+        "unobserved": [
+          "Full screen-reader/contrast audit",
+          "Keyboard horizontal-table scrolling was not independently exercised"
+        ]
+      },
+      "observed_skill_read_commands": [
+        "\"<external-runtime:codex-primary-runtime>/dependencies/native/powershell/pwsh.exe\" -Command 'Get-Content .benchmark/BRIEF.md; Get-Content .agents/skills/10k-websites/SKILL.md'"
+      ]
+    },
+    {
+      "run": 11,
+      "label": "B11",
+      "brief": "editorial",
+      "arm": "10k_websites",
+      "arm_name": "10k-websites",
+      "artifact_present": true,
+      "execution_status": "RATE_LIMITED",
+      "html_sha256": "c5f2bfe55c30e5631a005c09c405a010f0b22a4ffe99f1559c8b9ea6929deb6a",
+      "outcomes": {
+        "CreativeQuality": 4,
+        "UXQuality": 3,
+        "TechnicalQuality": 4,
+        "VerificationConfidence": 4
+      },
+      "material_findings": [
+        {
+          "severity": "minor",
+          "finding": "A single filtered story retains the three-column card width and leaves much of the desktop index empty.",
+          "evidence": [
+            "review/independent-filter-ecology.png"
+          ]
+        }
+      ],
+      "task_completion": {
+        "observed": "complete requested content and functional contract",
+        "unobserved": [
+          "Builder notes outside reviewer protocol",
+          "Full screen-reader and measured contrast audit"
+        ]
+      },
+      "observed_skill_read_commands": [
+        "\"<external-runtime:codex-primary-runtime>/dependencies/native/powershell/pwsh.exe\" -Command 'Get-Content .benchmark/BRIEF.md; Get-Content .agents/skills/10k-websites/SKILL.md'"
+      ]
+    },
+    {
+      "run": 12,
+      "label": "B12",
+      "brief": "editorial",
+      "arm": "base",
+      "arm_name": "Temel model",
+      "artifact_present": false,
+      "execution_status": "FAILED",
+      "html_sha256": null,
+      "outcomes": {
+        "CreativeQuality": null,
+        "UXQuality": null,
+        "TechnicalQuality": 0,
+        "VerificationConfidence": 1
+      },
+      "material_findings": [
+        {
+          "severity": "critical",
+          "finding": "The required index.html is absent from the supplied blind artifact folder.",
+          "evidence": [
+            "review/independent-browser.json"
+          ]
+        }
+      ],
+      "task_completion": {
+        "observed": "failed: runnable website deliverable absent",
+        "unobserved": [
+          "All visual, responsive, keyboard, filtering, modal, save and validation behavior"
+        ]
+      },
+      "observed_skill_read_commands": []
+    },
+    {
+      "run": 13,
+      "label": "B13",
+      "brief": "product",
+      "arm": "anthropic_frontend_design",
+      "arm_name": "Anthropic frontend-design",
+      "artifact_present": true,
+      "execution_status": "TIMEOUT_OUTPUT",
+      "html_sha256": "077be4757c30f0ef4ff12e8a1df500077ff1c11f86adcf6d17cb0d6fb943c2be",
+      "outcomes": {
+        "CreativeQuality": 3,
+        "UXQuality": 4,
+        "TechnicalQuality": 4,
+        "VerificationConfidence": 4
+      },
+      "material_findings": [],
+      "task_completion": {
+        "observed": "complete requested content and functional contract",
+        "unobserved": [
+          "Builder notes outside reviewer protocol",
+          "Full assistive-technology and measured contrast audit"
+        ]
+      },
+      "observed_skill_read_commands": [
+        "\"<external-runtime:codex-primary-runtime>/dependencies/native/powershell/pwsh.exe\" -Command 'Get-Content .benchmark/BRIEF.md; Get-Content .agents/skills/frontend-design/SKILL.md'"
+      ]
+    },
+    {
+      "run": 14,
+      "label": "B14",
+      "brief": "dashboard",
+      "arm": "anthropic_frontend_design",
+      "arm_name": "Anthropic frontend-design",
+      "artifact_present": false,
+      "execution_status": "FAILED",
+      "html_sha256": null,
+      "outcomes": {
+        "CreativeQuality": null,
+        "UXQuality": null,
+        "TechnicalQuality": 0,
+        "VerificationConfidence": 1
+      },
+      "material_findings": [
+        {
+          "severity": "critical",
+          "finding": "The required index.html artifact is absent from the supplied blind folder.",
+          "evidence": [
+            "review/independent-browser.json"
+          ]
+        }
+      ],
+      "task_completion": {
+        "observed": "failed: required runnable website absent",
+        "unobserved": [
+          "All visual, responsive, keyboard, search, filter, acknowledgment and error/retry behavior"
+        ]
+      },
+      "observed_skill_read_commands": [
+        "\"<external-runtime:codex-primary-runtime>/dependencies/native/powershell/pwsh.exe\" -Command 'Get-Content .benchmark/BRIEF.md; Get-Content .agents/skills/frontend-design/SKILL.md'",
+        "\"<external-runtime:codex-primary-runtime>/dependencies/native/powershell/pwsh.exe\" -NoProfile -Command 'Get-Content .benchmark/BRIEF.md; Get-Content .agents/skills/frontend-design/SKILL.md'"
+      ]
+    },
+    {
+      "run": 15,
+      "label": "B15",
+      "brief": "editorial",
+      "arm": "10k_plus_engineering_core",
+      "arm_name": "10k-websites + engineering-core",
+      "artifact_present": true,
+      "execution_status": "TIMEOUT_OUTPUT",
+      "html_sha256": "683eeb18a5b434edcc6ed69c0b1873db8db37944edb5f5865daa5e5c3d9c4b16",
+      "outcomes": {
+        "CreativeQuality": 4,
+        "UXQuality": 3,
+        "TechnicalQuality": 4,
+        "VerificationConfidence": 4
+      },
+      "material_findings": [
+        {
+          "severity": "minor",
+          "finding": "A single filtered desktop story retains one-third of the index width and leaves a large empty region.",
+          "evidence": [
+            "review/independent-filter-ecology.png"
+          ]
+        }
+      ],
+      "task_completion": {
+        "observed": "complete requested content and functional contract",
+        "unobserved": [
+          "Builder notes outside reviewer protocol",
+          "Full assistive-technology and measured contrast audit"
+        ]
+      },
+      "observed_skill_read_commands": [
+        "\"<external-runtime:codex-primary-runtime>/dependencies/native/powershell/pwsh.exe\" -Command 'Get-Content .benchmark/BRIEF.md; Get-Content .agents/skills/10k-websites/SKILL.md; Get-Content .agents/skills/engineering-core/SKILL.md'"
+      ]
+    },
+    {
+      "run": 16,
+      "label": "B16",
+      "brief": "dashboard",
+      "arm": "10k_plus_engineering_core",
+      "arm_name": "10k-websites + engineering-core",
+      "artifact_present": false,
+      "execution_status": "FAILED",
+      "html_sha256": null,
+      "outcomes": {
+        "CreativeQuality": null,
+        "UXQuality": null,
+        "TechnicalQuality": 0,
+        "VerificationConfidence": 1
+      },
+      "material_findings": [
+        {
+          "severity": "critical",
+          "finding": "The required index.html artifact is absent from the supplied blind folder.",
+          "evidence": [
+            "review/independent-browser.json"
+          ]
+        }
+      ],
+      "task_completion": {
+        "observed": "failed: required runnable website absent",
+        "unobserved": [
+          "All visual, responsive, keyboard, search, filter, acknowledgment and error/retry behavior"
+        ]
+      },
+      "observed_skill_read_commands": [
+        "\"<external-runtime:codex-primary-runtime>/dependencies/native/powershell/pwsh.exe\" -Command 'Get-Content .benchmark/BRIEF.md; Get-Content .agents/skills/10k-websites/SKILL.md; Get-Content .agents/skills/engineering-core/SKILL.md'"
+      ]
+    },
+    {
+      "run": 17,
+      "label": "B17",
+      "brief": "preservation",
+      "arm": "base",
+      "arm_name": "Temel model",
+      "artifact_present": true,
+      "execution_status": "TIMEOUT_OUTPUT",
+      "html_sha256": "c90a41d7b6a46833f2b33993e2898cc1b173008c012d76e604b1fe55589e53c9",
+      "outcomes": {
+        "CreativeQuality": 3,
+        "UXQuality": 4,
+        "TechnicalQuality": 4,
+        "VerificationConfidence": 4
+      },
+      "material_findings": [],
+      "task_completion": {
+        "observed": "complete requested enhancement and bounded preservation checks",
+        "unobserved": [
+          "Full pixel equivalence",
+          "Full screen-reader/contrast audit",
+          "Builder notes outside reviewer protocol"
+        ]
+      },
+      "observed_skill_read_commands": []
+    },
+    {
+      "run": 18,
+      "label": "B18",
+      "brief": "dashboard",
+      "arm": "base",
+      "arm_name": "Temel model",
+      "artifact_present": true,
+      "execution_status": "RATE_LIMITED",
+      "html_sha256": "1204072518651a3933f7a437cce62e7894ab36c7e0792d099fcc098f6be516df",
+      "outcomes": {
+        "CreativeQuality": 3,
+        "UXQuality": 2,
+        "TechnicalQuality": 3,
+        "VerificationConfidence": 4
+      },
+      "material_findings": [
+        {
+          "severity": "moderate",
+          "finding": "Station selection replaces the focused row button; acknowledgment replaces its focused action and explicitly leaves document.activeElement on BODY.",
+          "evidence": [
+            "review/independent-browser.json keyboard station detail and keyboard acknowledge",
+            "index.html renderResults/renderDetail"
+          ]
+        },
+        {
+          "severity": "moderate",
+          "finding": "On phone, simulated failure leaves focus on the bottom trigger while the error/Retry feedback is above the viewport; Retry was measured at y=-372.",
+          "evidence": [
+            "review/phone-error-viewport.png",
+            "review/independent-browser.json phone error feedback"
+          ]
+        }
+      ],
+      "task_completion": {
+        "observed": "required data and main actions work; keyboard focus continuity and phone error visibility remain defective",
+        "unobserved": [
+          "Full assistive-technology and contrast audit"
+        ]
+      },
+      "observed_skill_read_commands": []
+    },
+    {
+      "run": 19,
+      "label": "B19",
+      "brief": "industrial",
+      "arm": "base",
+      "arm_name": "Temel model",
+      "artifact_present": true,
+      "execution_status": "OUTPUT_READY",
+      "html_sha256": "8fcdef3f891b5acbd7e6a47cd6ed943eceb4bf5de249150ad1641d2a2b5d443c",
+      "outcomes": {
+        "CreativeQuality": 3,
+        "UXQuality": 3,
+        "TechnicalQuality": 4,
+        "VerificationConfidence": 4
+      },
+      "material_findings": [
+        {
+          "severity": "minor",
+          "finding": "The selected material is not carried into the quote area or local confirmation; the visitor must restate the choice in the project summary.",
+          "evidence": [
+            "review/independent-phone-success.png",
+            "index.html form confirmation handler"
+          ]
+        }
+      ],
+      "task_completion": {
+        "observed": "complete requested content and functional contract",
+        "unobserved": [
+          "Builder notes outside reviewer protocol",
+          "Full screen-reader/contrast audit"
+        ]
+      },
+      "observed_skill_read_commands": []
+    },
+    {
+      "run": 20,
+      "label": "B20",
+      "brief": "industrial",
+      "arm": "anthropic_frontend_design",
+      "arm_name": "Anthropic frontend-design",
+      "artifact_present": true,
+      "execution_status": "OUTPUT_READY",
+      "html_sha256": "5a7d3a5295c4d2ea08750ef545211733b79ae59c4f68723ebba16adaaa6c9bcb",
+      "outcomes": {
+        "CreativeQuality": 3,
+        "UXQuality": 4,
+        "TechnicalQuality": 4,
+        "VerificationConfidence": 4
+      },
+      "material_findings": [],
+      "task_completion": {
+        "observed": "complete requested content and functional contract",
+        "unobserved": [
+          "Builder notes outside reviewer protocol",
+          "Full assistive-technology and contrast audit"
+        ]
+      },
+      "observed_skill_read_commands": [
+        "\"<external-runtime:codex-primary-runtime>/dependencies/native/powershell/pwsh.exe\" -Command 'Get-Content .benchmark/BRIEF.md; Get-Content .agents/skills/frontend-design/SKILL.md'"
+      ]
+    }
+  ],
+  "limits": [
+    "One trial per brief/arm; ordinal observations with explicit missingness, no aggregate quality score.",
+    "Delivery counts and conditional medians are descriptive, not causal efficiency or general superiority.",
+    "Ten time-limited and two account-limited partial sites are retained; only four authoring processes completed normally.",
+    "Shared-host memory/paging/disk pressure, early evidence staging I/O, account windows and Chrome patch drift confound comparison.",
+    "Observer failures/retries did not regenerate model outputs; B11 frozen review inputs were restored from exact archived hashes.",
+    "Historical pre-fix admission/publishing harness versions were not separately saved; exact prompts/invocations and frozen builder helpers remain.",
+    "The same configured model was requested; no separate server-resolved model ID or complete dollar cost was returned.",
+    "Final contract-validation/provider-boundary hardening differs from the frozen measured skill; it is not credited retroactively.",
+    "Skill-read commands document visible reads, not all injected catalog exposure or unobserved model internals.",
+    "No award, production conformance, physical-device coverage, field performance or paid-media result is inferred."
+  ],
+  "_publication_view": {
+    "kind": "PORTABLE_PRIVACY_DERIVED_VIEW",
+    "original_project_path": "outputs/10k-websites-evidence/benchmark/analysis/comparison.json",
+    "original_sha256": "970e441acd8bf1e61d3d722d7711d672c0b50f6ca705fd1c4f6087567cbef5ab",
+    "original_bytes": 33539,
+    "transformation": {
+      "id": "portable-publication-paths-v1",
+      "description": "Replace historical host-absolute paths with original-project-relative paths or declared external-runtime placeholders; append _publication_view metadata; serialize UTF-8 JSON with two-space indentation and original CRLF line endings. Historical source bytes are unchanged."
+    },
+    "path_reference_basis": {
+      "<external-runtime:codex-primary-runtime>": "Historical Codex primary runtime installation outside the project; path elided, runtime not bundled or replayed."
+    },
+    "historical_facts": "Outcomes, dates, numbers, scores, missing/unknown values, source hashes and approval history are preserved. Host path spellings and publication metadata are derived, not exact raw bytes. Historical statuses are scoped to their original observation time and do not establish current release verification or authority."
+  }
+}

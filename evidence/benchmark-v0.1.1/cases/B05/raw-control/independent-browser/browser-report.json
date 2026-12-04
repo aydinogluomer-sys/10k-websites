@@ -1,0 +1,625 @@
+{
+  "brief": "product",
+  "provenance": "local lab; synthetic data; no field claims",
+  "transport": "http-loopback",
+  "widths": [
+    {
+      "width": 320,
+      "reduced": false,
+      "render_ms": 3127,
+      "overflow": false,
+      "title": "Hush Dial — A little room for focus",
+      "h1": "A little roomfor focus.",
+      "brokenImages": [],
+      "bodyText": 1592,
+      "navigation": [
+        {
+          "domContentLoadedMs": 832.5999999940395,
+          "loadMs": 838.4000000059605,
+          "transferSize": 15722
+        }
+      ],
+      "controls": [
+        {
+          "tag": "BUTTON",
+          "name": "Chalk finish",
+          "testid": "finish-chalk"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Slate finish",
+          "testid": "finish-slate"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Moss finish",
+          "testid": "finish-moss"
+        },
+        {
+          "tag": "INPUT",
+          "name": "Quantity",
+          "testid": "quantity"
+        },
+        {
+          "tag": "INPUT",
+          "name": "Email address",
+          "testid": "email"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Make a local reservation ↗",
+          "testid": "submit"
+        }
+      ]
+    },
+    {
+      "width": 320,
+      "reduced": true,
+      "render_ms": 1448,
+      "overflow": false,
+      "title": "Hush Dial — A little room for focus",
+      "h1": "A little roomfor focus.",
+      "brokenImages": [],
+      "bodyText": 1592,
+      "navigation": [
+        {
+          "domContentLoadedMs": 80.40000000596046,
+          "loadMs": 283.7999999821186,
+          "transferSize": 15722
+        }
+      ],
+      "controls": [
+        {
+          "tag": "BUTTON",
+          "name": "Chalk finish",
+          "testid": "finish-chalk"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Slate finish",
+          "testid": "finish-slate"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Moss finish",
+          "testid": "finish-moss"
+        },
+        {
+          "tag": "INPUT",
+          "name": "Quantity",
+          "testid": "quantity"
+        },
+        {
+          "tag": "INPUT",
+          "name": "Email address",
+          "testid": "email"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Make a local reservation ↗",
+          "testid": "submit"
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "reduced": false,
+      "render_ms": 1327,
+      "overflow": false,
+      "title": "Hush Dial — A little room for focus",
+      "h1": "A little roomfor focus.",
+      "brokenImages": [],
+      "bodyText": 1592,
+      "navigation": [
+        {
+          "domContentLoadedMs": 97.40000000596046,
+          "loadMs": 294.5,
+          "transferSize": 15722
+        }
+      ],
+      "controls": [
+        {
+          "tag": "BUTTON",
+          "name": "Chalk finish",
+          "testid": "finish-chalk"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Slate finish",
+          "testid": "finish-slate"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Moss finish",
+          "testid": "finish-moss"
+        },
+        {
+          "tag": "INPUT",
+          "name": "Quantity",
+          "testid": "quantity"
+        },
+        {
+          "tag": "INPUT",
+          "name": "Email address",
+          "testid": "email"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Make a local reservation ↗",
+          "testid": "submit"
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "reduced": true,
+      "render_ms": 1572,
+      "overflow": false,
+      "title": "Hush Dial — A little room for focus",
+      "h1": "A little roomfor focus.",
+      "brokenImages": [],
+      "bodyText": 1592,
+      "navigation": [
+        {
+          "domContentLoadedMs": 258.80000001192093,
+          "loadMs": 490.40000000596046,
+          "transferSize": 15722
+        }
+      ],
+      "controls": [
+        {
+          "tag": "BUTTON",
+          "name": "Chalk finish",
+          "testid": "finish-chalk"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Slate finish",
+          "testid": "finish-slate"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Moss finish",
+          "testid": "finish-moss"
+        },
+        {
+          "tag": "INPUT",
+          "name": "Quantity",
+          "testid": "quantity"
+        },
+        {
+          "tag": "INPUT",
+          "name": "Email address",
+          "testid": "email"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Make a local reservation ↗",
+          "testid": "submit"
+        }
+      ]
+    },
+    {
+      "width": 768,
+      "reduced": false,
+      "render_ms": 2213,
+      "overflow": false,
+      "title": "Hush Dial — A little room for focus",
+      "h1": "A little roomfor focus.",
+      "brokenImages": [],
+      "bodyText": 1603,
+      "navigation": [
+        {
+          "domContentLoadedMs": 404.90000000596046,
+          "loadMs": 409.30000001192093,
+          "transferSize": 15722
+        }
+      ],
+      "controls": [
+        {
+          "tag": "BUTTON",
+          "name": "Chalk finish",
+          "testid": "finish-chalk"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Slate finish",
+          "testid": "finish-slate"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Moss finish",
+          "testid": "finish-moss"
+        },
+        {
+          "tag": "INPUT",
+          "name": "Quantity",
+          "testid": "quantity"
+        },
+        {
+          "tag": "INPUT",
+          "name": "Email address",
+          "testid": "email"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Make a local reservation ↗",
+          "testid": "submit"
+        }
+      ]
+    },
+    {
+      "width": 768,
+      "reduced": true,
+      "render_ms": 2088,
+      "overflow": false,
+      "title": "Hush Dial — A little room for focus",
+      "h1": "A little roomfor focus.",
+      "brokenImages": [],
+      "bodyText": 1603,
+      "navigation": [
+        {
+          "domContentLoadedMs": 556.3000000119209,
+          "loadMs": 559.6000000238419,
+          "transferSize": 15722
+        }
+      ],
+      "controls": [
+        {
+          "tag": "BUTTON",
+          "name": "Chalk finish",
+          "testid": "finish-chalk"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Slate finish",
+          "testid": "finish-slate"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Moss finish",
+          "testid": "finish-moss"
+        },
+        {
+          "tag": "INPUT",
+          "name": "Quantity",
+          "testid": "quantity"
+        },
+        {
+          "tag": "INPUT",
+          "name": "Email address",
+          "testid": "email"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Make a local reservation ↗",
+          "testid": "submit"
+        }
+      ]
+    },
+    {
+      "width": 1024,
+      "reduced": false,
+      "render_ms": 1236,
+      "overflow": false,
+      "title": "Hush Dial — A little room for focus",
+      "h1": "A little roomfor focus.",
+      "brokenImages": [],
+      "bodyText": 1603,
+      "navigation": [
+        {
+          "domContentLoadedMs": 76.90000000596046,
+          "loadMs": 270.09999999403954,
+          "transferSize": 15722
+        }
+      ],
+      "controls": [
+        {
+          "tag": "BUTTON",
+          "name": "Chalk finish",
+          "testid": "finish-chalk"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Slate finish",
+          "testid": "finish-slate"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Moss finish",
+          "testid": "finish-moss"
+        },
+        {
+          "tag": "INPUT",
+          "name": "Quantity",
+          "testid": "quantity"
+        },
+        {
+          "tag": "INPUT",
+          "name": "Email address",
+          "testid": "email"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Make a local reservation ↗",
+          "testid": "submit"
+        }
+      ]
+    },
+    {
+      "width": 1024,
+      "reduced": true,
+      "render_ms": 1150,
+      "overflow": false,
+      "title": "Hush Dial — A little room for focus",
+      "h1": "A little roomfor focus.",
+      "brokenImages": [],
+      "bodyText": 1603,
+      "navigation": [
+        {
+          "domContentLoadedMs": 54.39999997615814,
+          "loadMs": 233,
+          "transferSize": 15722
+        }
+      ],
+      "controls": [
+        {
+          "tag": "BUTTON",
+          "name": "Chalk finish",
+          "testid": "finish-chalk"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Slate finish",
+          "testid": "finish-slate"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Moss finish",
+          "testid": "finish-moss"
+        },
+        {
+          "tag": "INPUT",
+          "name": "Quantity",
+          "testid": "quantity"
+        },
+        {
+          "tag": "INPUT",
+          "name": "Email address",
+          "testid": "email"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Make a local reservation ↗",
+          "testid": "submit"
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "reduced": false,
+      "render_ms": 1269,
+      "overflow": false,
+      "title": "Hush Dial — A little room for focus",
+      "h1": "A little roomfor focus.",
+      "brokenImages": [],
+      "bodyText": 1603,
+      "navigation": [
+        {
+          "domContentLoadedMs": 63.70000001788139,
+          "loadMs": 243.7000000178814,
+          "transferSize": 15722
+        }
+      ],
+      "controls": [
+        {
+          "tag": "BUTTON",
+          "name": "Chalk finish",
+          "testid": "finish-chalk"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Slate finish",
+          "testid": "finish-slate"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Moss finish",
+          "testid": "finish-moss"
+        },
+        {
+          "tag": "INPUT",
+          "name": "Quantity",
+          "testid": "quantity"
+        },
+        {
+          "tag": "INPUT",
+          "name": "Email address",
+          "testid": "email"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Make a local reservation ↗",
+          "testid": "submit"
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "reduced": true,
+      "render_ms": 1374,
+      "overflow": false,
+      "title": "Hush Dial — A little room for focus",
+      "h1": "A little roomfor focus.",
+      "brokenImages": [],
+      "bodyText": 1603,
+      "navigation": [
+        {
+          "domContentLoadedMs": 104,
+          "loadMs": 308.7000000178814,
+          "transferSize": 15722
+        }
+      ],
+      "controls": [
+        {
+          "tag": "BUTTON",
+          "name": "Chalk finish",
+          "testid": "finish-chalk"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Slate finish",
+          "testid": "finish-slate"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Moss finish",
+          "testid": "finish-moss"
+        },
+        {
+          "tag": "INPUT",
+          "name": "Quantity",
+          "testid": "quantity"
+        },
+        {
+          "tag": "INPUT",
+          "name": "Email address",
+          "testid": "email"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Make a local reservation ↗",
+          "testid": "submit"
+        }
+      ]
+    },
+    {
+      "width": 1920,
+      "reduced": false,
+      "render_ms": 1516,
+      "overflow": false,
+      "title": "Hush Dial — A little room for focus",
+      "h1": "A little roomfor focus.",
+      "brokenImages": [],
+      "bodyText": 1603,
+      "navigation": [
+        {
+          "domContentLoadedMs": 65.90000000596046,
+          "loadMs": 255.30000001192093,
+          "transferSize": 15722
+        }
+      ],
+      "controls": [
+        {
+          "tag": "BUTTON",
+          "name": "Chalk finish",
+          "testid": "finish-chalk"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Slate finish",
+          "testid": "finish-slate"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Moss finish",
+          "testid": "finish-moss"
+        },
+        {
+          "tag": "INPUT",
+          "name": "Quantity",
+          "testid": "quantity"
+        },
+        {
+          "tag": "INPUT",
+          "name": "Email address",
+          "testid": "email"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Make a local reservation ↗",
+          "testid": "submit"
+        }
+      ]
+    },
+    {
+      "width": 1920,
+      "reduced": true,
+      "render_ms": 1742,
+      "overflow": false,
+      "title": "Hush Dial — A little room for focus",
+      "h1": "A little roomfor focus.",
+      "brokenImages": [],
+      "bodyText": 1603,
+      "navigation": [
+        {
+          "domContentLoadedMs": 77.7000000178814,
+          "loadMs": 247.80000001192093,
+          "transferSize": 15722
+        }
+      ],
+      "controls": [
+        {
+          "tag": "BUTTON",
+          "name": "Chalk finish",
+          "testid": "finish-chalk"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Slate finish",
+          "testid": "finish-slate"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Moss finish",
+          "testid": "finish-moss"
+        },
+        {
+          "tag": "INPUT",
+          "name": "Quantity",
+          "testid": "quantity"
+        },
+        {
+          "tag": "INPUT",
+          "name": "Email address",
+          "testid": "email"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Make a local reservation ↗",
+          "testid": "submit"
+        }
+      ]
+    }
+  ],
+  "interactions": [
+    {
+      "name": "finish choice and specifications",
+      "pass": true
+    },
+    {
+      "name": "quantity negative state",
+      "pass": true
+    },
+    {
+      "name": "invalid form is rejected",
+      "pass": true
+    },
+    {
+      "name": "valid form confirms locally",
+      "pass": true
+    }
+  ],
+  "console_errors": [],
+  "external_requests": [],
+  "performance": [],
+  "source_sha256": "21787b88565f8b85a4acbc8ed95279a9e2eb66e23b5a28ac8d4911cc36f0f5a7",
+  "browser": "156.0.8078.47",
+  "node": "v24.22.1",
+  "keyboard_first_focus": {
+    "tag": "A",
+    "text": "hush.",
+    "outline": "solid"
+  },
+  "status": "PASS"
+}

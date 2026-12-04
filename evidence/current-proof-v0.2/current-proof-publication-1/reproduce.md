@@ -1,0 +1,11 @@
+# Reproduction pointers
+
+This staging tree assembles existing evidence; none of the commands below ran during assembly. Original observation times and exact input hashes determine each result. Availability of tools is separate from permission to run browsers, install packages, contact providers or execute experiments.
+
+The selected clean-clone source is in `source/selected-candidate/`. Its82 files bind commit1203 and the fresh-clone receipt. Core/media commands are retained in `records/fresh-clone-1/verification/verification.json` and the six matrix reports, including exact command arguments and original log hashes. From that source tree, the portable core examples are `python -B tests/run_core.py`, `node --test tests/portable/independent.test.mjs` and the individual media unittest commands recorded in those reports. Installed optional dependencies are required where the original report declares them; they are not bundled.
+
+The final showcase source24 is in `records/showcases-9/source-snapshot/`; its `tests/showcases/run.mjs`, user-manual and offline-session recorders are exact source bytes. The earlier manual source19 is separately retained under `records/user-manual-after-2/source-snapshot/`. Three changed inputs are enumerated in index.json; do not substitute the later app when claiming reproduction of the earlier14 groups.
+
+Browser fixture source is in the selected source tree. The exact reports retain `{repo}`, `{report}` and `{python}` argument placeholders; `<external-runtime:...>` indicates an omitted host installation, not a file in this staging tree. Browser/module/package versions are historical observations. React95 input identities include dependency and build hashes; dependency/build directories are deliberately omitted. Journey reports retain expected negative-control failures. Re-running checks could produce new evidence but cannot rewrite these original outcomes.
+
+Additional original orchestration/probe scripts are hash-bound in command-pointers.json. They are pointers for a reviewer, not executed or silently treated as portable runnable replacements. Harness prospective review retains its own input hashes; private registration, oracle, seed and raw native diagnostic content are excluded. This bundle does not authorize or report an experiment.

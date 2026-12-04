@@ -1,0 +1,1501 @@
+{
+  "scope": "FIELD initial/offline catalog lifecycle: restored local rows, truthful partial metrics and retry",
+  "browser": "156.0.8078.80",
+  "zoom": "CSS viewports only; no actual browser zoom, physical mobile device or screen reader",
+  "cases": [
+    {
+      "name": "offline-f5-restored-local-390",
+      "observations": {
+        "offline": {
+          "tasks": [
+            {
+              "id": "FD—1046",
+              "title": "F5 ağ hatasında da görünen yerel iş",
+              "priority": "Normal",
+              "owner": "Deniz Kaya",
+              "due": "Tarih belirlenmedi",
+              "description": "Bu sekmede eklediğin yerel iş kaydı.",
+              "completed": false
+            },
+            {
+              "id": "FD—1047",
+              "title": "Tamamlanan yerel iş",
+              "priority": "Normal",
+              "owner": "Deniz Kaya",
+              "due": "Tarih belirlenmedi",
+              "description": "Bu sekmede eklediğin yerel iş kaydı.",
+              "completed": true
+            }
+          ],
+          "rows": [
+            {
+              "id": "FD—1046",
+              "text": "F5 ağ hatasında da görünen yerel işDeniz Kaya"
+            }
+          ],
+          "detail": "F5 ağ hatasında da görünen yerel iş",
+          "detailNone": false,
+          "detailId": "FD—1046",
+          "metrics": {
+            "open": "1/ 2 yerel",
+            "done": "1iş",
+            "priority": "0yüksek öncelik",
+            "progress": "50%",
+            "labels": [
+              "Yerel açık işler",
+              "Yerel tamamlanan",
+              "Yerel öncelikli",
+              "Yerel ilerleme"
+            ]
+          },
+          "notice": "Yalnız bu sekmedeki yerel işler gösteriliyor; katalogdaki diğer işler ve toplamlar bilinmiyor. Tekrar denediğinde saklanan tamamlama durumları birleştirilir.",
+          "status": "1 yerel açık iş · katalog yüklenemedi.",
+          "emptyMessage": "Bu sekmede açık yerel iş yok. Katalogdaki diğer işlerin durumu bilinmiyor; tekrar deneyebilir veya yeni bir iş ekleyebilirsin.",
+          "errorVisible": true,
+          "focus": {
+            "tag": "BODY",
+            "id": ""
+          }
+        },
+        "completedOffline": {
+          "tasks": [
+            {
+              "id": "FD—1046",
+              "title": "F5 ağ hatasında da görünen yerel iş",
+              "priority": "Normal",
+              "owner": "Deniz Kaya",
+              "due": "Tarih belirlenmedi",
+              "description": "Bu sekmede eklediğin yerel iş kaydı.",
+              "completed": false
+            },
+            {
+              "id": "FD—1047",
+              "title": "Tamamlanan yerel iş",
+              "priority": "Normal",
+              "owner": "Deniz Kaya",
+              "due": "Tarih belirlenmedi",
+              "description": "Bu sekmede eklediğin yerel iş kaydı.",
+              "completed": true
+            }
+          ],
+          "rows": [
+            {
+              "id": "FD—1047",
+              "text": "Tamamlanan yerel işDeniz Kaya"
+            }
+          ],
+          "detail": "Tamamlanan yerel iş",
+          "detailNone": false,
+          "detailId": "FD—1047",
+          "metrics": {
+            "open": "1/ 2 yerel",
+            "done": "1iş",
+            "priority": "0yüksek öncelik",
+            "progress": "50%",
+            "labels": [
+              "Yerel açık işler",
+              "Yerel tamamlanan",
+              "Yerel öncelikli",
+              "Yerel ilerleme"
+            ]
+          },
+          "notice": "Yalnız bu sekmedeki yerel işler gösteriliyor; katalogdaki diğer işler ve toplamlar bilinmiyor. Tekrar denediğinde saklanan tamamlama durumları birleştirilir.",
+          "status": "1 yerel tamamlanan iş",
+          "emptyMessage": "Henüz tamamlanan iş yok. Açık işlerden birini inceleyerek başlayabilirsin.",
+          "errorVisible": true,
+          "focus": {
+            "tag": "BUTTON",
+            "id": ""
+          }
+        },
+        "recovered": {
+          "tasks": [
+            {
+              "id": "FD—1042",
+              "title": "Sevkiyat etiketlerini kontrol et",
+              "owner": "Deniz Kaya",
+              "priority": "Yüksek",
+              "due": "Bugün, 14.00",
+              "description": "Çıkış öncesinde dört paletin etiket kodlarını çalışma listesiyle karşılaştır.",
+              "completed": true
+            },
+            {
+              "id": "FD—1043",
+              "title": "Numune paketini hazırla",
+              "owner": "Ece Yılmaz",
+              "priority": "Yüksek",
+              "due": "Bugün, 16.30",
+              "description": "Konsept numune paketinin içerik listesini ve koruyucu ambalajını gözden geçir.",
+              "completed": false
+            },
+            {
+              "id": "FD—1044",
+              "title": "Haftalık stok notlarını güncelle",
+              "owner": "Deniz Kaya",
+              "priority": "Normal",
+              "due": "Yarın, 10.00",
+              "description": "Bu örnek çalışma alanındaki stok notlarını ekip özeti için düzenle.",
+              "completed": false
+            },
+            {
+              "id": "FD—1045",
+              "title": "Atölye yerleşimini gözden geçir",
+              "owner": "Arda Şen",
+              "priority": "Normal",
+              "due": "Yarın, 15.00",
+              "description": "Ortak çalışma alanındaki geçişleri ve malzeme yerleşimini bir sonraki toplantı için değerlendir.",
+              "completed": false
+            },
+            {
+              "id": "FD—1046",
+              "title": "F5 ağ hatasında da görünen yerel iş",
+              "priority": "Normal",
+              "owner": "Deniz Kaya",
+              "due": "Tarih belirlenmedi",
+              "description": "Bu sekmede eklediğin yerel iş kaydı.",
+              "completed": false
+            },
+            {
+              "id": "FD—1047",
+              "title": "Tamamlanan yerel iş",
+              "priority": "Normal",
+              "owner": "Deniz Kaya",
+              "due": "Tarih belirlenmedi",
+              "description": "Bu sekmede eklediğin yerel iş kaydı.",
+              "completed": true
+            }
+          ],
+          "rows": [
+            {
+              "id": "FD—1043",
+              "text": "Numune paketini hazırlaEce Yılmaz"
+            },
+            {
+              "id": "FD—1044",
+              "text": "Haftalık stok notlarını güncelleDeniz Kaya"
+            },
+            {
+              "id": "FD—1045",
+              "text": "Atölye yerleşimini gözden geçirArda Şen"
+            },
+            {
+              "id": "FD—1046",
+              "text": "F5 ağ hatasında da görünen yerel işDeniz Kaya"
+            }
+          ],
+          "detail": "F5 ağ hatasında da görünen yerel iş",
+          "detailNone": false,
+          "detailId": "FD—1046",
+          "metrics": {
+            "open": "4/ 14 toplam",
+            "done": "10iş",
+            "priority": "1yüksek öncelik",
+            "progress": "71%",
+            "labels": [
+              "Açık işler",
+              "Bugün tamamlanan",
+              "Öncelikli işler",
+              "Günün ilerlemesi"
+            ]
+          },
+          "notice": "Yalnız bu sekmedeki yerel işler gösteriliyor; katalogdaki diğer işler ve toplamlar bilinmiyor. Tekrar denediğinde saklanan tamamlama durumları birleştirilir.",
+          "status": "4 açık iş",
+          "emptyMessage": "İş kuyruğunu temizledin. Yeni bir iş ekleyebilirsin.",
+          "errorVisible": false,
+          "focus": {
+            "tag": "BUTTON",
+            "id": "refresh"
+          }
+        },
+        "ids": [
+          "FD—1046",
+          "FD—1047",
+          "FD—1048"
+        ],
+        "final": {
+          "tasks": [
+            {
+              "id": "FD—1042",
+              "title": "Sevkiyat etiketlerini kontrol et",
+              "owner": "Deniz Kaya",
+              "priority": "Yüksek",
+              "due": "Bugün, 14.00",
+              "description": "Çıkış öncesinde dört paletin etiket kodlarını çalışma listesiyle karşılaştır.",
+              "completed": true
+            },
+            {
+              "id": "FD—1043",
+              "title": "Numune paketini hazırla",
+              "owner": "Ece Yılmaz",
+              "priority": "Yüksek",
+              "due": "Bugün, 16.30",
+              "description": "Konsept numune paketinin içerik listesini ve koruyucu ambalajını gözden geçir.",
+              "completed": false
+            },
+            {
+              "id": "FD—1044",
+              "title": "Haftalık stok notlarını güncelle",
+              "owner": "Deniz Kaya",
+              "priority": "Normal",
+              "due": "Yarın, 10.00",
+              "description": "Bu örnek çalışma alanındaki stok notlarını ekip özeti için düzenle.",
+              "completed": false
+            },
+            {
+              "id": "FD—1045",
+              "title": "Atölye yerleşimini gözden geçir",
+              "owner": "Arda Şen",
+              "priority": "Normal",
+              "due": "Yarın, 15.00",
+              "description": "Ortak çalışma alanındaki geçişleri ve malzeme yerleşimini bir sonraki toplantı için değerlendir.",
+              "completed": false
+            },
+            {
+              "id": "FD—1046",
+              "title": "F5 ağ hatasında da görünen yerel iş",
+              "priority": "Normal",
+              "owner": "Deniz Kaya",
+              "due": "Tarih belirlenmedi",
+              "description": "Bu sekmede eklediğin yerel iş kaydı.",
+              "completed": false
+            },
+            {
+              "id": "FD—1047",
+              "title": "Tamamlanan yerel iş",
+              "priority": "Normal",
+              "owner": "Deniz Kaya",
+              "due": "Tarih belirlenmedi",
+              "description": "Bu sekmede eklediğin yerel iş kaydı.",
+              "completed": true
+            },
+            {
+              "id": "FD—1048",
+              "title": "Tekrar denemeden sonraki kayıt",
+              "owner": "Deniz Kaya",
+              "priority": "Normal",
+              "due": "Tarih belirlenmedi",
+              "description": "Bu açık oturumda eklediğin yeni iş kaydı.",
+              "completed": false
+            }
+          ],
+          "rows": [
+            {
+              "id": "FD—1043",
+              "text": "Numune paketini hazırlaEce Yılmaz"
+            },
+            {
+              "id": "FD—1044",
+              "text": "Haftalık stok notlarını güncelleDeniz Kaya"
+            },
+            {
+              "id": "FD—1045",
+              "text": "Atölye yerleşimini gözden geçirArda Şen"
+            },
+            {
+              "id": "FD—1046",
+              "text": "F5 ağ hatasında da görünen yerel işDeniz Kaya"
+            },
+            {
+              "id": "FD—1048",
+              "text": "Tekrar denemeden sonraki kayıtDeniz Kaya"
+            }
+          ],
+          "detail": "Tekrar denemeden sonraki kayıt",
+          "detailNone": false,
+          "detailId": "FD—1048",
+          "metrics": {
+            "open": "5/ 15 toplam",
+            "done": "10iş",
+            "priority": "1yüksek öncelik",
+            "progress": "67%",
+            "labels": [
+              "Açık işler",
+              "Bugün tamamlanan",
+              "Öncelikli işler",
+              "Günün ilerlemesi"
+            ]
+          },
+          "notice": "Yalnız bu sekmedeki yerel işler gösteriliyor; katalogdaki diğer işler ve toplamlar bilinmiyor. Tekrar denediğinde saklanan tamamlama durumları birleştirilir.",
+          "status": "Tekrar denemeden sonraki kayıt iş kuyruğuna eklendi.",
+          "emptyMessage": "İş kuyruğunu temizledin. Yeni bir iş ekleyebilirsin.",
+          "errorVisible": false,
+          "focus": {
+            "tag": "BUTTON",
+            "id": ""
+          }
+        }
+      },
+      "status": "PASS",
+      "pageErrors": []
+    },
+    {
+      "name": "initial-offline-no-cache-390",
+      "observations": {
+        "initial": {
+          "tasks": [],
+          "rows": [],
+          "detail": "Sevkiyat etiketlerini kontrol et",
+          "detailNone": true,
+          "detailId": "—",
+          "metrics": {
+            "open": "0/ 0 yerel",
+            "done": "0iş",
+            "priority": "0yüksek öncelik",
+            "progress": "0%",
+            "labels": [
+              "Yerel açık işler",
+              "Yerel tamamlanan",
+              "Yerel öncelikli",
+              "Yerel ilerleme"
+            ]
+          },
+          "notice": "Yalnız bu sekmedeki yerel işler gösteriliyor; katalogdaki diğer işler ve toplamlar bilinmiyor. Tekrar denediğinde saklanan tamamlama durumları birleştirilir.",
+          "status": "0 yerel açık iş · katalog yüklenemedi.",
+          "emptyMessage": "Bu sekmede açık yerel iş yok. Katalogdaki diğer işlerin durumu bilinmiyor; tekrar deneyebilir veya yeni bir iş ekleyebilirsin.",
+          "errorVisible": true,
+          "focus": {
+            "tag": "BODY",
+            "id": ""
+          }
+        },
+        "created": {
+          "tasks": [
+            {
+              "id": "FD—1046",
+              "title": "Katalog yokken oluşturulan yerel iş",
+              "owner": "Deniz Kaya",
+              "priority": "Normal",
+              "due": "Tarih belirlenmedi",
+              "description": "Bu açık oturumda eklediğin yeni iş kaydı.",
+              "completed": false
+            }
+          ],
+          "rows": [
+            {
+              "id": "FD—1046",
+              "text": "Katalog yokken oluşturulan yerel işDeniz Kaya"
+            }
+          ],
+          "detail": "Katalog yokken oluşturulan yerel iş",
+          "detailNone": false,
+          "detailId": "FD—1046",
+          "metrics": {
+            "open": "1/ 1 yerel",
+            "done": "0iş",
+            "priority": "0yüksek öncelik",
+            "progress": "0%",
+            "labels": [
+              "Yerel açık işler",
+              "Yerel tamamlanan",
+              "Yerel öncelikli",
+              "Yerel ilerleme"
+            ]
+          },
+          "notice": "Yalnız bu sekmedeki yerel işler gösteriliyor; katalogdaki diğer işler ve toplamlar bilinmiyor. Tekrar denediğinde saklanan tamamlama durumları birleştirilir.",
+          "status": "Katalog yokken oluşturulan yerel iş iş kuyruğuna eklendi.",
+          "emptyMessage": "Bu sekmede açık yerel iş yok. Katalogdaki diğer işlerin durumu bilinmiyor; tekrar deneyebilir veya yeni bir iş ekleyebilirsin.",
+          "errorVisible": true,
+          "focus": {
+            "tag": "BUTTON",
+            "id": ""
+          }
+        },
+        "recovered": {
+          "tasks": [
+            {
+              "id": "FD—1042",
+              "title": "Sevkiyat etiketlerini kontrol et",
+              "owner": "Deniz Kaya",
+              "priority": "Yüksek",
+              "due": "Bugün, 14.00",
+              "description": "Çıkış öncesinde dört paletin etiket kodlarını çalışma listesiyle karşılaştır.",
+              "completed": false
+            },
+            {
+              "id": "FD—1043",
+              "title": "Numune paketini hazırla",
+              "owner": "Ece Yılmaz",
+              "priority": "Yüksek",
+              "due": "Bugün, 16.30",
+              "description": "Konsept numune paketinin içerik listesini ve koruyucu ambalajını gözden geçir.",
+              "completed": false
+            },
+            {
+              "id": "FD—1044",
+              "title": "Haftalık stok notlarını güncelle",
+              "owner": "Deniz Kaya",
+              "priority": "Normal",
+              "due": "Yarın, 10.00",
+              "description": "Bu örnek çalışma alanındaki stok notlarını ekip özeti için düzenle.",
+              "completed": false
+            },
+            {
+              "id": "FD—1045",
+              "title": "Atölye yerleşimini gözden geçir",
+              "owner": "Arda Şen",
+              "priority": "Normal",
+              "due": "Yarın, 15.00",
+              "description": "Ortak çalışma alanındaki geçişleri ve malzeme yerleşimini bir sonraki toplantı için değerlendir.",
+              "completed": false
+            },
+            {
+              "id": "FD—1046",
+              "title": "Katalog yokken oluşturulan yerel iş",
+              "owner": "Deniz Kaya",
+              "priority": "Normal",
+              "due": "Tarih belirlenmedi",
+              "description": "Bu açık oturumda eklediğin yeni iş kaydı.",
+              "completed": false
+            }
+          ],
+          "rows": [
+            {
+              "id": "FD—1042",
+              "text": "Sevkiyat etiketlerini kontrol etDeniz Kaya"
+            },
+            {
+              "id": "FD—1043",
+              "text": "Numune paketini hazırlaEce Yılmaz"
+            },
+            {
+              "id": "FD—1044",
+              "text": "Haftalık stok notlarını güncelleDeniz Kaya"
+            },
+            {
+              "id": "FD—1045",
+              "text": "Atölye yerleşimini gözden geçirArda Şen"
+            },
+            {
+              "id": "FD—1046",
+              "text": "Katalog yokken oluşturulan yerel işDeniz Kaya"
+            }
+          ],
+          "detail": "Katalog yokken oluşturulan yerel iş",
+          "detailNone": false,
+          "detailId": "FD—1046",
+          "metrics": {
+            "open": "5/ 13 toplam",
+            "done": "8iş",
+            "priority": "2yüksek öncelik",
+            "progress": "62%",
+            "labels": [
+              "Açık işler",
+              "Bugün tamamlanan",
+              "Öncelikli işler",
+              "Günün ilerlemesi"
+            ]
+          },
+          "notice": "Yalnız bu sekmedeki yerel işler gösteriliyor; katalogdaki diğer işler ve toplamlar bilinmiyor. Tekrar denediğinde saklanan tamamlama durumları birleştirilir.",
+          "status": "5 açık iş",
+          "emptyMessage": "İş kuyruğunu temizledin. Yeni bir iş ekleyebilirsin.",
+          "errorVisible": false,
+          "focus": {
+            "tag": "BUTTON",
+            "id": "refresh"
+          }
+        }
+      },
+      "status": "PASS",
+      "pageErrors": []
+    },
+    {
+      "name": "known-catalog-refresh-error-390",
+      "observations": {
+        "before": {
+          "tasks": [
+            {
+              "id": "FD—1042",
+              "title": "Sevkiyat etiketlerini kontrol et",
+              "owner": "Deniz Kaya",
+              "priority": "Yüksek",
+              "due": "Bugün, 14.00",
+              "description": "Çıkış öncesinde dört paletin etiket kodlarını çalışma listesiyle karşılaştır.",
+              "completed": false
+            },
+            {
+              "id": "FD—1043",
+              "title": "Numune paketini hazırla",
+              "owner": "Ece Yılmaz",
+              "priority": "Yüksek",
+              "due": "Bugün, 16.30",
+              "description": "Konsept numune paketinin içerik listesini ve koruyucu ambalajını gözden geçir.",
+              "completed": false
+            },
+            {
+              "id": "FD—1044",
+              "title": "Haftalık stok notlarını güncelle",
+              "owner": "Deniz Kaya",
+              "priority": "Normal",
+              "due": "Yarın, 10.00",
+              "description": "Bu örnek çalışma alanındaki stok notlarını ekip özeti için düzenle.",
+              "completed": false
+            },
+            {
+              "id": "FD—1045",
+              "title": "Atölye yerleşimini gözden geçir",
+              "owner": "Arda Şen",
+              "priority": "Normal",
+              "due": "Yarın, 15.00",
+              "description": "Ortak çalışma alanındaki geçişleri ve malzeme yerleşimini bir sonraki toplantı için değerlendir.",
+              "completed": false
+            }
+          ],
+          "rows": [
+            {
+              "id": "FD—1042",
+              "text": "Sevkiyat etiketlerini kontrol etDeniz Kaya"
+            },
+            {
+              "id": "FD—1043",
+              "text": "Numune paketini hazırlaEce Yılmaz"
+            },
+            {
+              "id": "FD—1044",
+              "text": "Haftalık stok notlarını güncelleDeniz Kaya"
+            },
+            {
+              "id": "FD—1045",
+              "text": "Atölye yerleşimini gözden geçirArda Şen"
+            }
+          ],
+          "detail": "Sevkiyat etiketlerini kontrol et",
+          "detailNone": false,
+          "detailId": "FD—1042",
+          "metrics": {
+            "open": "4/ 12 toplam",
+            "done": "8iş",
+            "priority": "2yüksek öncelik",
+            "progress": "67%",
+            "labels": [
+              "Açık işler",
+              "Bugün tamamlanan",
+              "Öncelikli işler",
+              "Günün ilerlemesi"
+            ]
+          },
+          "notice": "Son görülen kayıtlar aşağıda korunuyor.",
+          "status": "4 açık iş",
+          "emptyMessage": "İş kuyruğunu temizledin. Yeni bir iş ekleyebilirsin.",
+          "errorVisible": false,
+          "focus": {
+            "tag": "BODY",
+            "id": ""
+          }
+        },
+        "failed": {
+          "tasks": [
+            {
+              "id": "FD—1042",
+              "title": "Sevkiyat etiketlerini kontrol et",
+              "owner": "Deniz Kaya",
+              "priority": "Yüksek",
+              "due": "Bugün, 14.00",
+              "description": "Çıkış öncesinde dört paletin etiket kodlarını çalışma listesiyle karşılaştır.",
+              "completed": false
+            },
+            {
+              "id": "FD—1043",
+              "title": "Numune paketini hazırla",
+              "owner": "Ece Yılmaz",
+              "priority": "Yüksek",
+              "due": "Bugün, 16.30",
+              "description": "Konsept numune paketinin içerik listesini ve koruyucu ambalajını gözden geçir.",
+              "completed": false
+            },
+            {
+              "id": "FD—1044",
+              "title": "Haftalık stok notlarını güncelle",
+              "owner": "Deniz Kaya",
+              "priority": "Normal",
+              "due": "Yarın, 10.00",
+              "description": "Bu örnek çalışma alanındaki stok notlarını ekip özeti için düzenle.",
+              "completed": false
+            },
+            {
+              "id": "FD—1045",
+              "title": "Atölye yerleşimini gözden geçir",
+              "owner": "Arda Şen",
+              "priority": "Normal",
+              "due": "Yarın, 15.00",
+              "description": "Ortak çalışma alanındaki geçişleri ve malzeme yerleşimini bir sonraki toplantı için değerlendir.",
+              "completed": false
+            }
+          ],
+          "rows": [
+            {
+              "id": "FD—1042",
+              "text": "Sevkiyat etiketlerini kontrol etDeniz Kaya"
+            },
+            {
+              "id": "FD—1043",
+              "text": "Numune paketini hazırlaEce Yılmaz"
+            },
+            {
+              "id": "FD—1044",
+              "text": "Haftalık stok notlarını güncelleDeniz Kaya"
+            },
+            {
+              "id": "FD—1045",
+              "text": "Atölye yerleşimini gözden geçirArda Şen"
+            }
+          ],
+          "detail": "Sevkiyat etiketlerini kontrol et",
+          "detailNone": false,
+          "detailId": "FD—1042",
+          "metrics": {
+            "open": "4/ 12 toplam",
+            "done": "8iş",
+            "priority": "2yüksek öncelik",
+            "progress": "67%",
+            "labels": [
+              "Açık işler",
+              "Bugün tamamlanan",
+              "Öncelikli işler",
+              "Günün ilerlemesi"
+            ]
+          },
+          "notice": "Son başarıyla yüklenen katalog ve bu sekmedeki yerel kayıtlar aşağıda korunuyor.",
+          "status": "4 açık iş · yenileme başarısız.",
+          "emptyMessage": "İş kuyruğunu temizledin. Yeni bir iş ekleyebilirsin.",
+          "errorVisible": true,
+          "focus": {
+            "tag": "BUTTON",
+            "id": "retry"
+          }
+        },
+        "recovered": {
+          "tasks": [
+            {
+              "id": "FD—1042",
+              "title": "Sevkiyat etiketlerini kontrol et",
+              "owner": "Deniz Kaya",
+              "priority": "Yüksek",
+              "due": "Bugün, 14.00",
+              "description": "Çıkış öncesinde dört paletin etiket kodlarını çalışma listesiyle karşılaştır.",
+              "completed": false
+            },
+            {
+              "id": "FD—1043",
+              "title": "Numune paketini hazırla",
+              "owner": "Ece Yılmaz",
+              "priority": "Yüksek",
+              "due": "Bugün, 16.30",
+              "description": "Konsept numune paketinin içerik listesini ve koruyucu ambalajını gözden geçir.",
+              "completed": false
+            },
+            {
+              "id": "FD—1044",
+              "title": "Haftalık stok notlarını güncelle",
+              "owner": "Deniz Kaya",
+              "priority": "Normal",
+              "due": "Yarın, 10.00",
+              "description": "Bu örnek çalışma alanındaki stok notlarını ekip özeti için düzenle.",
+              "completed": false
+            },
+            {
+              "id": "FD—1045",
+              "title": "Atölye yerleşimini gözden geçir",
+              "owner": "Arda Şen",
+              "priority": "Normal",
+              "due": "Yarın, 15.00",
+              "description": "Ortak çalışma alanındaki geçişleri ve malzeme yerleşimini bir sonraki toplantı için değerlendir.",
+              "completed": false
+            }
+          ],
+          "rows": [
+            {
+              "id": "FD—1042",
+              "text": "Sevkiyat etiketlerini kontrol etDeniz Kaya"
+            },
+            {
+              "id": "FD—1043",
+              "text": "Numune paketini hazırlaEce Yılmaz"
+            },
+            {
+              "id": "FD—1044",
+              "text": "Haftalık stok notlarını güncelleDeniz Kaya"
+            },
+            {
+              "id": "FD—1045",
+              "text": "Atölye yerleşimini gözden geçirArda Şen"
+            }
+          ],
+          "detail": "Sevkiyat etiketlerini kontrol et",
+          "detailNone": false,
+          "detailId": "FD—1042",
+          "metrics": {
+            "open": "4/ 12 toplam",
+            "done": "8iş",
+            "priority": "2yüksek öncelik",
+            "progress": "67%",
+            "labels": [
+              "Açık işler",
+              "Bugün tamamlanan",
+              "Öncelikli işler",
+              "Günün ilerlemesi"
+            ]
+          },
+          "notice": "Son başarıyla yüklenen katalog ve bu sekmedeki yerel kayıtlar aşağıda korunuyor.",
+          "status": "4 açık iş",
+          "emptyMessage": "İş kuyruğunu temizledin. Yeni bir iş ekleyebilirsin.",
+          "errorVisible": false,
+          "focus": {
+            "tag": "BUTTON",
+            "id": "refresh"
+          }
+        }
+      },
+      "status": "PASS",
+      "pageErrors": []
+    },
+    {
+      "name": "offline-f5-restored-local-1440",
+      "observations": {
+        "offline": {
+          "tasks": [
+            {
+              "id": "FD—1046",
+              "title": "F5 ağ hatasında da görünen yerel iş",
+              "priority": "Normal",
+              "owner": "Deniz Kaya",
+              "due": "Tarih belirlenmedi",
+              "description": "Bu sekmede eklediğin yerel iş kaydı.",
+              "completed": false
+            },
+            {
+              "id": "FD—1047",
+              "title": "Tamamlanan yerel iş",
+              "priority": "Normal",
+              "owner": "Deniz Kaya",
+              "due": "Tarih belirlenmedi",
+              "description": "Bu sekmede eklediğin yerel iş kaydı.",
+              "completed": true
+            }
+          ],
+          "rows": [
+            {
+              "id": "FD—1046",
+              "text": "F5 ağ hatasında da görünen yerel işDeniz Kaya"
+            }
+          ],
+          "detail": "F5 ağ hatasında da görünen yerel iş",
+          "detailNone": false,
+          "detailId": "FD—1046",
+          "metrics": {
+            "open": "1/ 2 yerel",
+            "done": "1iş",
+            "priority": "0yüksek öncelik",
+            "progress": "50%",
+            "labels": [
+              "Yerel açık işler",
+              "Yerel tamamlanan",
+              "Yerel öncelikli",
+              "Yerel ilerleme"
+            ]
+          },
+          "notice": "Yalnız bu sekmedeki yerel işler gösteriliyor; katalogdaki diğer işler ve toplamlar bilinmiyor. Tekrar denediğinde saklanan tamamlama durumları birleştirilir.",
+          "status": "1 yerel açık iş · katalog yüklenemedi.",
+          "emptyMessage": "Bu sekmede açık yerel iş yok. Katalogdaki diğer işlerin durumu bilinmiyor; tekrar deneyebilir veya yeni bir iş ekleyebilirsin.",
+          "errorVisible": true,
+          "focus": {
+            "tag": "BODY",
+            "id": ""
+          }
+        },
+        "completedOffline": {
+          "tasks": [
+            {
+              "id": "FD—1046",
+              "title": "F5 ağ hatasında da görünen yerel iş",
+              "priority": "Normal",
+              "owner": "Deniz Kaya",
+              "due": "Tarih belirlenmedi",
+              "description": "Bu sekmede eklediğin yerel iş kaydı.",
+              "completed": false
+            },
+            {
+              "id": "FD—1047",
+              "title": "Tamamlanan yerel iş",
+              "priority": "Normal",
+              "owner": "Deniz Kaya",
+              "due": "Tarih belirlenmedi",
+              "description": "Bu sekmede eklediğin yerel iş kaydı.",
+              "completed": true
+            }
+          ],
+          "rows": [
+            {
+              "id": "FD—1047",
+              "text": "Tamamlanan yerel işDeniz Kaya"
+            }
+          ],
+          "detail": "Tamamlanan yerel iş",
+          "detailNone": false,
+          "detailId": "FD—1047",
+          "metrics": {
+            "open": "1/ 2 yerel",
+            "done": "1iş",
+            "priority": "0yüksek öncelik",
+            "progress": "50%",
+            "labels": [
+              "Yerel açık işler",
+              "Yerel tamamlanan",
+              "Yerel öncelikli",
+              "Yerel ilerleme"
+            ]
+          },
+          "notice": "Yalnız bu sekmedeki yerel işler gösteriliyor; katalogdaki diğer işler ve toplamlar bilinmiyor. Tekrar denediğinde saklanan tamamlama durumları birleştirilir.",
+          "status": "1 yerel tamamlanan iş",
+          "emptyMessage": "Henüz tamamlanan iş yok. Açık işlerden birini inceleyerek başlayabilirsin.",
+          "errorVisible": true,
+          "focus": {
+            "tag": "BUTTON",
+            "id": ""
+          }
+        },
+        "recovered": {
+          "tasks": [
+            {
+              "id": "FD—1042",
+              "title": "Sevkiyat etiketlerini kontrol et",
+              "owner": "Deniz Kaya",
+              "priority": "Yüksek",
+              "due": "Bugün, 14.00",
+              "description": "Çıkış öncesinde dört paletin etiket kodlarını çalışma listesiyle karşılaştır.",
+              "completed": true
+            },
+            {
+              "id": "FD—1043",
+              "title": "Numune paketini hazırla",
+              "owner": "Ece Yılmaz",
+              "priority": "Yüksek",
+              "due": "Bugün, 16.30",
+              "description": "Konsept numune paketinin içerik listesini ve koruyucu ambalajını gözden geçir.",
+              "completed": false
+            },
+            {
+              "id": "FD—1044",
+              "title": "Haftalık stok notlarını güncelle",
+              "owner": "Deniz Kaya",
+              "priority": "Normal",
+              "due": "Yarın, 10.00",
+              "description": "Bu örnek çalışma alanındaki stok notlarını ekip özeti için düzenle.",
+              "completed": false
+            },
+            {
+              "id": "FD—1045",
+              "title": "Atölye yerleşimini gözden geçir",
+              "owner": "Arda Şen",
+              "priority": "Normal",
+              "due": "Yarın, 15.00",
+              "description": "Ortak çalışma alanındaki geçişleri ve malzeme yerleşimini bir sonraki toplantı için değerlendir.",
+              "completed": false
+            },
+            {
+              "id": "FD—1046",
+              "title": "F5 ağ hatasında da görünen yerel iş",
+              "priority": "Normal",
+              "owner": "Deniz Kaya",
+              "due": "Tarih belirlenmedi",
+              "description": "Bu sekmede eklediğin yerel iş kaydı.",
+              "completed": false
+            },
+            {
+              "id": "FD—1047",
+              "title": "Tamamlanan yerel iş",
+              "priority": "Normal",
+              "owner": "Deniz Kaya",
+              "due": "Tarih belirlenmedi",
+              "description": "Bu sekmede eklediğin yerel iş kaydı.",
+              "completed": true
+            }
+          ],
+          "rows": [
+            {
+              "id": "FD—1043",
+              "text": "Numune paketini hazırlaEce Yılmaz"
+            },
+            {
+              "id": "FD—1044",
+              "text": "Haftalık stok notlarını güncelleDeniz Kaya"
+            },
+            {
+              "id": "FD—1045",
+              "text": "Atölye yerleşimini gözden geçirArda Şen"
+            },
+            {
+              "id": "FD—1046",
+              "text": "F5 ağ hatasında da görünen yerel işDeniz Kaya"
+            }
+          ],
+          "detail": "F5 ağ hatasında da görünen yerel iş",
+          "detailNone": false,
+          "detailId": "FD—1046",
+          "metrics": {
+            "open": "4/ 14 toplam",
+            "done": "10iş",
+            "priority": "1yüksek öncelik",
+            "progress": "71%",
+            "labels": [
+              "Açık işler",
+              "Bugün tamamlanan",
+              "Öncelikli işler",
+              "Günün ilerlemesi"
+            ]
+          },
+          "notice": "Yalnız bu sekmedeki yerel işler gösteriliyor; katalogdaki diğer işler ve toplamlar bilinmiyor. Tekrar denediğinde saklanan tamamlama durumları birleştirilir.",
+          "status": "4 açık iş",
+          "emptyMessage": "İş kuyruğunu temizledin. Yeni bir iş ekleyebilirsin.",
+          "errorVisible": false,
+          "focus": {
+            "tag": "BUTTON",
+            "id": "refresh"
+          }
+        },
+        "ids": [
+          "FD—1046",
+          "FD—1047",
+          "FD—1048"
+        ],
+        "final": {
+          "tasks": [
+            {
+              "id": "FD—1042",
+              "title": "Sevkiyat etiketlerini kontrol et",
+              "owner": "Deniz Kaya",
+              "priority": "Yüksek",
+              "due": "Bugün, 14.00",
+              "description": "Çıkış öncesinde dört paletin etiket kodlarını çalışma listesiyle karşılaştır.",
+              "completed": true
+            },
+            {
+              "id": "FD—1043",
+              "title": "Numune paketini hazırla",
+              "owner": "Ece Yılmaz",
+              "priority": "Yüksek",
+              "due": "Bugün, 16.30",
+              "description": "Konsept numune paketinin içerik listesini ve koruyucu ambalajını gözden geçir.",
+              "completed": false
+            },
+            {
+              "id": "FD—1044",
+              "title": "Haftalık stok notlarını güncelle",
+              "owner": "Deniz Kaya",
+              "priority": "Normal",
+              "due": "Yarın, 10.00",
+              "description": "Bu örnek çalışma alanındaki stok notlarını ekip özeti için düzenle.",
+              "completed": false
+            },
+            {
+              "id": "FD—1045",
+              "title": "Atölye yerleşimini gözden geçir",
+              "owner": "Arda Şen",
+              "priority": "Normal",
+              "due": "Yarın, 15.00",
+              "description": "Ortak çalışma alanındaki geçişleri ve malzeme yerleşimini bir sonraki toplantı için değerlendir.",
+              "completed": false
+            },
+            {
+              "id": "FD—1046",
+              "title": "F5 ağ hatasında da görünen yerel iş",
+              "priority": "Normal",
+              "owner": "Deniz Kaya",
+              "due": "Tarih belirlenmedi",
+              "description": "Bu sekmede eklediğin yerel iş kaydı.",
+              "completed": false
+            },
+            {
+              "id": "FD—1047",
+              "title": "Tamamlanan yerel iş",
+              "priority": "Normal",
+              "owner": "Deniz Kaya",
+              "due": "Tarih belirlenmedi",
+              "description": "Bu sekmede eklediğin yerel iş kaydı.",
+              "completed": true
+            },
+            {
+              "id": "FD—1048",
+              "title": "Tekrar denemeden sonraki kayıt",
+              "owner": "Deniz Kaya",
+              "priority": "Normal",
+              "due": "Tarih belirlenmedi",
+              "description": "Bu açık oturumda eklediğin yeni iş kaydı.",
+              "completed": false
+            }
+          ],
+          "rows": [
+            {
+              "id": "FD—1043",
+              "text": "Numune paketini hazırlaEce Yılmaz"
+            },
+            {
+              "id": "FD—1044",
+              "text": "Haftalık stok notlarını güncelleDeniz Kaya"
+            },
+            {
+              "id": "FD—1045",
+              "text": "Atölye yerleşimini gözden geçirArda Şen"
+            },
+            {
+              "id": "FD—1046",
+              "text": "F5 ağ hatasında da görünen yerel işDeniz Kaya"
+            },
+            {
+              "id": "FD—1048",
+              "text": "Tekrar denemeden sonraki kayıtDeniz Kaya"
+            }
+          ],
+          "detail": "Tekrar denemeden sonraki kayıt",
+          "detailNone": false,
+          "detailId": "FD—1048",
+          "metrics": {
+            "open": "5/ 15 toplam",
+            "done": "10iş",
+            "priority": "1yüksek öncelik",
+            "progress": "67%",
+            "labels": [
+              "Açık işler",
+              "Bugün tamamlanan",
+              "Öncelikli işler",
+              "Günün ilerlemesi"
+            ]
+          },
+          "notice": "Yalnız bu sekmedeki yerel işler gösteriliyor; katalogdaki diğer işler ve toplamlar bilinmiyor. Tekrar denediğinde saklanan tamamlama durumları birleştirilir.",
+          "status": "Tekrar denemeden sonraki kayıt iş kuyruğuna eklendi.",
+          "emptyMessage": "İş kuyruğunu temizledin. Yeni bir iş ekleyebilirsin.",
+          "errorVisible": false,
+          "focus": {
+            "tag": "BUTTON",
+            "id": ""
+          }
+        }
+      },
+      "status": "PASS",
+      "pageErrors": []
+    },
+    {
+      "name": "initial-offline-no-cache-1440",
+      "observations": {
+        "initial": {
+          "tasks": [],
+          "rows": [],
+          "detail": "Sevkiyat etiketlerini kontrol et",
+          "detailNone": true,
+          "detailId": "—",
+          "metrics": {
+            "open": "0/ 0 yerel",
+            "done": "0iş",
+            "priority": "0yüksek öncelik",
+            "progress": "0%",
+            "labels": [
+              "Yerel açık işler",
+              "Yerel tamamlanan",
+              "Yerel öncelikli",
+              "Yerel ilerleme"
+            ]
+          },
+          "notice": "Yalnız bu sekmedeki yerel işler gösteriliyor; katalogdaki diğer işler ve toplamlar bilinmiyor. Tekrar denediğinde saklanan tamamlama durumları birleştirilir.",
+          "status": "0 yerel açık iş · katalog yüklenemedi.",
+          "emptyMessage": "Bu sekmede açık yerel iş yok. Katalogdaki diğer işlerin durumu bilinmiyor; tekrar deneyebilir veya yeni bir iş ekleyebilirsin.",
+          "errorVisible": true,
+          "focus": {
+            "tag": "BODY",
+            "id": ""
+          }
+        },
+        "created": {
+          "tasks": [
+            {
+              "id": "FD—1046",
+              "title": "Katalog yokken oluşturulan yerel iş",
+              "owner": "Deniz Kaya",
+              "priority": "Normal",
+              "due": "Tarih belirlenmedi",
+              "description": "Bu açık oturumda eklediğin yeni iş kaydı.",
+              "completed": false
+            }
+          ],
+          "rows": [
+            {
+              "id": "FD—1046",
+              "text": "Katalog yokken oluşturulan yerel işDeniz Kaya"
+            }
+          ],
+          "detail": "Katalog yokken oluşturulan yerel iş",
+          "detailNone": false,
+          "detailId": "FD—1046",
+          "metrics": {
+            "open": "1/ 1 yerel",
+            "done": "0iş",
+            "priority": "0yüksek öncelik",
+            "progress": "0%",
+            "labels": [
+              "Yerel açık işler",
+              "Yerel tamamlanan",
+              "Yerel öncelikli",
+              "Yerel ilerleme"
+            ]
+          },
+          "notice": "Yalnız bu sekmedeki yerel işler gösteriliyor; katalogdaki diğer işler ve toplamlar bilinmiyor. Tekrar denediğinde saklanan tamamlama durumları birleştirilir.",
+          "status": "Katalog yokken oluşturulan yerel iş iş kuyruğuna eklendi.",
+          "emptyMessage": "Bu sekmede açık yerel iş yok. Katalogdaki diğer işlerin durumu bilinmiyor; tekrar deneyebilir veya yeni bir iş ekleyebilirsin.",
+          "errorVisible": true,
+          "focus": {
+            "tag": "BUTTON",
+            "id": ""
+          }
+        },
+        "recovered": {
+          "tasks": [
+            {
+              "id": "FD—1042",
+              "title": "Sevkiyat etiketlerini kontrol et",
+              "owner": "Deniz Kaya",
+              "priority": "Yüksek",
+              "due": "Bugün, 14.00",
+              "description": "Çıkış öncesinde dört paletin etiket kodlarını çalışma listesiyle karşılaştır.",
+              "completed": false
+            },
+            {
+              "id": "FD—1043",
+              "title": "Numune paketini hazırla",
+              "owner": "Ece Yılmaz",
+              "priority": "Yüksek",
+              "due": "Bugün, 16.30",
+              "description": "Konsept numune paketinin içerik listesini ve koruyucu ambalajını gözden geçir.",
+              "completed": false
+            },
+            {
+              "id": "FD—1044",
+              "title": "Haftalık stok notlarını güncelle",
+              "owner": "Deniz Kaya",
+              "priority": "Normal",
+              "due": "Yarın, 10.00",
+              "description": "Bu örnek çalışma alanındaki stok notlarını ekip özeti için düzenle.",
+              "completed": false
+            },
+            {
+              "id": "FD—1045",
+              "title": "Atölye yerleşimini gözden geçir",
+              "owner": "Arda Şen",
+              "priority": "Normal",
+              "due": "Yarın, 15.00",
+              "description": "Ortak çalışma alanındaki geçişleri ve malzeme yerleşimini bir sonraki toplantı için değerlendir.",
+              "completed": false
+            },
+            {
+              "id": "FD—1046",
+              "title": "Katalog yokken oluşturulan yerel iş",
+              "owner": "Deniz Kaya",
+              "priority": "Normal",
+              "due": "Tarih belirlenmedi",
+              "description": "Bu açık oturumda eklediğin yeni iş kaydı.",
+              "completed": false
+            }
+          ],
+          "rows": [
+            {
+              "id": "FD—1042",
+              "text": "Sevkiyat etiketlerini kontrol etDeniz Kaya"
+            },
+            {
+              "id": "FD—1043",
+              "text": "Numune paketini hazırlaEce Yılmaz"
+            },
+            {
+              "id": "FD—1044",
+              "text": "Haftalık stok notlarını güncelleDeniz Kaya"
+            },
+            {
+              "id": "FD—1045",
+              "text": "Atölye yerleşimini gözden geçirArda Şen"
+            },
+            {
+              "id": "FD—1046",
+              "text": "Katalog yokken oluşturulan yerel işDeniz Kaya"
+            }
+          ],
+          "detail": "Katalog yokken oluşturulan yerel iş",
+          "detailNone": false,
+          "detailId": "FD—1046",
+          "metrics": {
+            "open": "5/ 13 toplam",
+            "done": "8iş",
+            "priority": "2yüksek öncelik",
+            "progress": "62%",
+            "labels": [
+              "Açık işler",
+              "Bugün tamamlanan",
+              "Öncelikli işler",
+              "Günün ilerlemesi"
+            ]
+          },
+          "notice": "Yalnız bu sekmedeki yerel işler gösteriliyor; katalogdaki diğer işler ve toplamlar bilinmiyor. Tekrar denediğinde saklanan tamamlama durumları birleştirilir.",
+          "status": "5 açık iş",
+          "emptyMessage": "İş kuyruğunu temizledin. Yeni bir iş ekleyebilirsin.",
+          "errorVisible": false,
+          "focus": {
+            "tag": "BUTTON",
+            "id": "refresh"
+          }
+        }
+      },
+      "status": "PASS",
+      "pageErrors": []
+    },
+    {
+      "name": "known-catalog-refresh-error-1440",
+      "observations": {
+        "before": {
+          "tasks": [
+            {
+              "id": "FD—1042",
+              "title": "Sevkiyat etiketlerini kontrol et",
+              "owner": "Deniz Kaya",
+              "priority": "Yüksek",
+              "due": "Bugün, 14.00",
+              "description": "Çıkış öncesinde dört paletin etiket kodlarını çalışma listesiyle karşılaştır.",
+              "completed": false
+            },
+            {
+              "id": "FD—1043",
+              "title": "Numune paketini hazırla",
+              "owner": "Ece Yılmaz",
+              "priority": "Yüksek",
+              "due": "Bugün, 16.30",
+              "description": "Konsept numune paketinin içerik listesini ve koruyucu ambalajını gözden geçir.",
+              "completed": false
+            },
+            {
+              "id": "FD—1044",
+              "title": "Haftalık stok notlarını güncelle",
+              "owner": "Deniz Kaya",
+              "priority": "Normal",
+              "due": "Yarın, 10.00",
+              "description": "Bu örnek çalışma alanındaki stok notlarını ekip özeti için düzenle.",
+              "completed": false
+            },
+            {
+              "id": "FD—1045",
+              "title": "Atölye yerleşimini gözden geçir",
+              "owner": "Arda Şen",
+              "priority": "Normal",
+              "due": "Yarın, 15.00",
+              "description": "Ortak çalışma alanındaki geçişleri ve malzeme yerleşimini bir sonraki toplantı için değerlendir.",
+              "completed": false
+            }
+          ],
+          "rows": [
+            {
+              "id": "FD—1042",
+              "text": "Sevkiyat etiketlerini kontrol etDeniz Kaya"
+            },
+            {
+              "id": "FD—1043",
+              "text": "Numune paketini hazırlaEce Yılmaz"
+            },
+            {
+              "id": "FD—1044",
+              "text": "Haftalık stok notlarını güncelleDeniz Kaya"
+            },
+            {
+              "id": "FD—1045",
+              "text": "Atölye yerleşimini gözden geçirArda Şen"
+            }
+          ],
+          "detail": "Sevkiyat etiketlerini kontrol et",
+          "detailNone": false,
+          "detailId": "FD—1042",
+          "metrics": {
+            "open": "4/ 12 toplam",
+            "done": "8iş",
+            "priority": "2yüksek öncelik",
+            "progress": "67%",
+            "labels": [
+              "Açık işler",
+              "Bugün tamamlanan",
+              "Öncelikli işler",
+              "Günün ilerlemesi"
+            ]
+          },
+          "notice": "Son görülen kayıtlar aşağıda korunuyor.",
+          "status": "4 açık iş",
+          "emptyMessage": "İş kuyruğunu temizledin. Yeni bir iş ekleyebilirsin.",
+          "errorVisible": false,
+          "focus": {
+            "tag": "BODY",
+            "id": ""
+          }
+        },
+        "failed": {
+          "tasks": [
+            {
+              "id": "FD—1042",
+              "title": "Sevkiyat etiketlerini kontrol et",
+              "owner": "Deniz Kaya",
+              "priority": "Yüksek",
+              "due": "Bugün, 14.00",
+              "description": "Çıkış öncesinde dört paletin etiket kodlarını çalışma listesiyle karşılaştır.",
+              "completed": false
+            },
+            {
+              "id": "FD—1043",
+              "title": "Numune paketini hazırla",
+              "owner": "Ece Yılmaz",
+              "priority": "Yüksek",
+              "due": "Bugün, 16.30",
+              "description": "Konsept numune paketinin içerik listesini ve koruyucu ambalajını gözden geçir.",
+              "completed": false
+            },
+            {
+              "id": "FD—1044",
+              "title": "Haftalık stok notlarını güncelle",
+              "owner": "Deniz Kaya",
+              "priority": "Normal",
+              "due": "Yarın, 10.00",
+              "description": "Bu örnek çalışma alanındaki stok notlarını ekip özeti için düzenle.",
+              "completed": false
+            },
+            {
+              "id": "FD—1045",
+              "title": "Atölye yerleşimini gözden geçir",
+              "owner": "Arda Şen",
+              "priority": "Normal",
+              "due": "Yarın, 15.00",
+              "description": "Ortak çalışma alanındaki geçişleri ve malzeme yerleşimini bir sonraki toplantı için değerlendir.",
+              "completed": false
+            }
+          ],
+          "rows": [
+            {
+              "id": "FD—1042",
+              "text": "Sevkiyat etiketlerini kontrol etDeniz Kaya"
+            },
+            {
+              "id": "FD—1043",
+              "text": "Numune paketini hazırlaEce Yılmaz"
+            },
+            {
+              "id": "FD—1044",
+              "text": "Haftalık stok notlarını güncelleDeniz Kaya"
+            },
+            {
+              "id": "FD—1045",
+              "text": "Atölye yerleşimini gözden geçirArda Şen"
+            }
+          ],
+          "detail": "Sevkiyat etiketlerini kontrol et",
+          "detailNone": false,
+          "detailId": "FD—1042",
+          "metrics": {
+            "open": "4/ 12 toplam",
+            "done": "8iş",
+            "priority": "2yüksek öncelik",
+            "progress": "67%",
+            "labels": [
+              "Açık işler",
+              "Bugün tamamlanan",
+              "Öncelikli işler",
+              "Günün ilerlemesi"
+            ]
+          },
+          "notice": "Son başarıyla yüklenen katalog ve bu sekmedeki yerel kayıtlar aşağıda korunuyor.",
+          "status": "4 açık iş · yenileme başarısız.",
+          "emptyMessage": "İş kuyruğunu temizledin. Yeni bir iş ekleyebilirsin.",
+          "errorVisible": true,
+          "focus": {
+            "tag": "BUTTON",
+            "id": "retry"
+          }
+        },
+        "recovered": {
+          "tasks": [
+            {
+              "id": "FD—1042",
+              "title": "Sevkiyat etiketlerini kontrol et",
+              "owner": "Deniz Kaya",
+              "priority": "Yüksek",
+              "due": "Bugün, 14.00",
+              "description": "Çıkış öncesinde dört paletin etiket kodlarını çalışma listesiyle karşılaştır.",
+              "completed": false
+            },
+            {
+              "id": "FD—1043",
+              "title": "Numune paketini hazırla",
+              "owner": "Ece Yılmaz",
+              "priority": "Yüksek",
+              "due": "Bugün, 16.30",
+              "description": "Konsept numune paketinin içerik listesini ve koruyucu ambalajını gözden geçir.",
+              "completed": false
+            },
+            {
+              "id": "FD—1044",
+              "title": "Haftalık stok notlarını güncelle",
+              "owner": "Deniz Kaya",
+              "priority": "Normal",
+              "due": "Yarın, 10.00",
+              "description": "Bu örnek çalışma alanındaki stok notlarını ekip özeti için düzenle.",
+              "completed": false
+            },
+            {
+              "id": "FD—1045",
+              "title": "Atölye yerleşimini gözden geçir",
+              "owner": "Arda Şen",
+              "priority": "Normal",
+              "due": "Yarın, 15.00",
+              "description": "Ortak çalışma alanındaki geçişleri ve malzeme yerleşimini bir sonraki toplantı için değerlendir.",
+              "completed": false
+            }
+          ],
+          "rows": [
+            {
+              "id": "FD—1042",
+              "text": "Sevkiyat etiketlerini kontrol etDeniz Kaya"
+            },
+            {
+              "id": "FD—1043",
+              "text": "Numune paketini hazırlaEce Yılmaz"
+            },
+            {
+              "id": "FD—1044",
+              "text": "Haftalık stok notlarını güncelleDeniz Kaya"
+            },
+            {
+              "id": "FD—1045",
+              "text": "Atölye yerleşimini gözden geçirArda Şen"
+            }
+          ],
+          "detail": "Sevkiyat etiketlerini kontrol et",
+          "detailNone": false,
+          "detailId": "FD—1042",
+          "metrics": {
+            "open": "4/ 12 toplam",
+            "done": "8iş",
+            "priority": "2yüksek öncelik",
+            "progress": "67%",
+            "labels": [
+              "Açık işler",
+              "Bugün tamamlanan",
+              "Öncelikli işler",
+              "Günün ilerlemesi"
+            ]
+          },
+          "notice": "Son başarıyla yüklenen katalog ve bu sekmedeki yerel kayıtlar aşağıda korunuyor.",
+          "status": "4 açık iş",
+          "emptyMessage": "İş kuyruğunu temizledin. Yeni bir iş ekleyebilirsin.",
+          "errorVisible": false,
+          "focus": {
+            "tag": "BUTTON",
+            "id": "refresh"
+          }
+        }
+      },
+      "status": "PASS",
+      "pageErrors": []
+    }
+  ],
+  "summary": {
+    "passed": 6,
+    "failed": 0
+  }
+}

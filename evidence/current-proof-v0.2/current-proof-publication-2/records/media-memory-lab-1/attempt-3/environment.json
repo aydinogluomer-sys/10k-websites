@@ -1,0 +1,42 @@
+{
+  "platform": "win32",
+  "arch": "x64",
+  "nodeVersion": "v22.23.4",
+  "nodeExecutable": "work/audit-remediation/runtimes/node22/node.exe",
+  "nodeSha256": "dccc52de28d8df2ee22d2062424f8c563070d95d8ad70c54c4bf01d590dec14f",
+  "chromeExecutable": "<external-runtime:chrome>/chrome.exe",
+  "chromeVersion": "157.0.8103.50",
+  "chromeSha256": "8dba1817c94e66b21f1d14152280a05497ee4f8d3a92b34f500da68c57d5aba0",
+  "playwrightVersion": "1.62.1",
+  "playwrightPackage": {
+    "path": "<external-runtime:user-home>/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules/playwright/package.json",
+    "sha256": "ca170ec143a88ed3043ac953eb3b2377b2b97304104f4e1e23316684ce2c35af"
+  },
+  "protocolTypes": {
+    "path": "<external-runtime:user-home>/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules/playwright-core/types/protocol.d.ts",
+    "sha256": "b836eed98b79fabb54f1df73252a0ce178b8df4a89794251ade2fa0c5e52b678"
+  },
+  "powershell": "C:/Windows/System32/WindowsPowerShell/v1.0/powershell.exe",
+  "rootPid": 23092,
+  "launchRequestedAtUtc": "2026-11-12T15:32:59.664Z",
+  "metadataCaptureStartedAtUtc": "2026-11-12T15:33:07.423Z",
+  "headless": true,
+  "viewport": {
+    "width": 1280,
+    "height": 960
+  },
+  "deviceScaleFactor": 1,
+  "actualBrowserVersion": {
+    "protocolVersion": "1.3",
+    "product": "Chrome/157.0.8103.50",
+    "revision": "@049750111b1e5c11565c792b2aeed5541f332bad",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36",
+    "jsVersion": "15.7.112.23"
+  },
+  "actualCommandLine": null,
+  "browserCommandLineDiagnostic": {
+    "status": "UNAVAILABLE",
+    "observedAtUtc": "2026-11-12T15:33:07.458Z",
+    "error": "Error: cdpSession.send: Protocol error (Browser.getBrowserCommandLine): Command line not returned because --enable-automation not set."
+  }
+}

@@ -1,0 +1,279 @@
+{
+  "schema_version": 1,
+  "review_role": "independent-reference-acceptance",
+  "risk": "Moderate",
+  "original_audit_sha256": "fa0ae3ccdd5224fc8d98f7608ace198b7591af77db97d39e7794b5cc77d16049",
+  "candidate_identity": "Parent assignment: local candidate 1203; source identity independently checked below, no Git action authorized",
+  "scope": "12 bounded creative/reference/journey criteria only",
+  "criteria": [
+    {
+      "id": "AUD-09",
+      "source_lines": "236;259-263",
+      "acceptance": "A small calibrated set spanning different modes has original desktop/phone cases, useful good/bad comparisons, and typography/grid/imagery rationale.",
+      "status": "VERIFIED",
+      "scope": "Authored calibration reference set only",
+      "implementation": [
+        "references/case-calibration.md; creative-direction.md",
+        "examples/showcases/BRIEF.md; cinematic/editorial/dashboard implementations"
+      ],
+      "evidence": [
+        "showcases-9/report.json: 50 PASS, 168 captures; all 24 frozen and current sources independently match",
+        "Viewed current 1440 full-page/screen images across all three modes, current phone success/reading/created images and YER calibration before/after",
+        "reference-design-review/report.md: independent rendered calibration review, historical showcases-5"
+      ],
+      "independent_key": "This reviewer directly inspected actual current PNGs and source hashes; earlier model design review corroborates distinct identity/rationale.",
+      "open_gates": [],
+      "limits": [
+        "Three authored references are not new benchmark trials or proof of creative superiority."
+      ]
+    },
+    {
+      "id": "AUD-10",
+      "source_lines": "237;259-263",
+      "acceptance": "For an uncertain large task, alternatives differ in composition; brand fit and the render that will establish acceptance are explicit.",
+      "status": "NOT_VERIFIED",
+      "scope": "Direction guidance and selected authored references; conditional open-direction demonstration not yet independently established",
+      "implementation": [
+        "references/creative-direction.md: Direction package requires up to three meaningfully different territories when genuinely open, with type/composition/image/narrative/interaction rationale and brand-fit selection",
+        "examples/showcases/BRIEF.md selected AXIS/YER/FIELD source truth, rationale and named rendered acceptance; SKILL.md working sequence"
+      ],
+      "evidence": [
+        "Direct current full desktop and intermediate/phone renders show three coherent different selected project structures",
+        "Current9 calibration/dial reports and source matches establish the chosen compositions and bounded variants",
+        "No same-brief uncertain-large-task territory/selection receipt is in the authorized local reference evidence inspected"
+      ],
+      "independent_key": "Present for selected reference identity/rationale; absent for the conditional genuinely-open-large-task alternatives behavior.",
+      "open_gates": [
+        "Supply source-bound meaningfully distinct same-brief territory renders, brand-fit selection and explicit render acceptance from a genuinely open large task, followed by independent reacceptance. Three different briefs and low/high dials are not that demonstration."
+      ],
+      "limits": [
+        "This is an evidence/applicability gap, not a newly observed composition defect or instruction to redesign accepted references."
+      ],
+      "implementation_status": "IMPLEMENTED"
+    },
+    {
+      "id": "AUD-11",
+      "source_lines": "238",
+      "acceptance": "Sourced product facts, target action, evidence and selection state persist through the visible page and journey, beyond the brief.",
+      "status": "VERIFIED",
+      "scope": "Fictional authored source truth and local journeys",
+      "implementation": [
+        "cinematic/app.mjs:10-48 retains material/finish in preview alt/caption/summary/Blob",
+        "editorial/app.mjs:12-60 selected article and explicit save/remove state",
+        "dashboard/app.mjs:33-66 restored rows/detail/count scope and same-tab persistence"
+      ],
+      "evidence": [
+        "showcases-9 current selection/success/reading/created assertions and viewed PNGs",
+        "reference-ux-review/probe-results.json actual local file payload and article checks; AXIS/editorial behavior sources unchanged",
+        "independent-user-review-2/report.json four current affected offline groups PASS",
+        "manual-user-retest-2.json USER_REPORTED_PASS for two requested YER/FIELD flows only"
+      ],
+      "independent_key": "Actual source/read/render inspection here plus independent affected DOM review; latest human raw answer retained with absent environment metadata.",
+      "open_gates": [],
+      "limits": [
+        "No external product/brand research, customer proof or backend persistence is claimed."
+      ]
+    },
+    {
+      "id": "AUD-12",
+      "source_lines": "239",
+      "acceptance": "Long Turkish headings/menus, varied content lengths and intermediate widths preserve hierarchy, line breaks and CTA visibility.",
+      "status": "VERIFIED",
+      "scope": "Authored localized CSS viewport/text-stress cases",
+      "implementation": [
+        "dashboard/style.css phone full-width task title grid, 14px title and 12px essential metadata",
+        "editorial/style.css and app.mjs Turkish search/long titles/one-result layout; cinematic responsive composition"
+      ],
+      "evidence": [
+        "showcases-9/report.json six widths 320/390/768/1024/1440/1920 and CSS 200% text stress, all 24 current sources match",
+        "rd03-independent-reacceptance-1/receipt.json eight rendered/source-bound checks, 320 title 68.08 to 241.61px and 390 title 117.41 to 303.22px",
+        "Directly viewed RD03 actual 320 before/after and current9 320/390 created renders, current desktop 900px screen"
+      ],
+      "independent_key": "Direct rendered judgment confirms broad task-title reading row and associated metadata below; independent RD03 receipt binds later current9 continuation.",
+      "open_gates": [],
+      "limits": [
+        "Physical phone, actual browser zoom and AT listening are not certified. Earlier manual zoom is user-reported on earlier offered packet7, not fresh source9 browser observation."
+      ]
+    },
+    {
+      "id": "AUD-13",
+      "source_lines": "240",
+      "acceptance": "Relevant loading/empty/error/retry/disabled/success states are designed and reachable by action.",
+      "status": "VERIFIED",
+      "scope": "Reachable relevant reference task states",
+      "implementation": [
+        "Three app implementations, semantic HTML, native dialogs, real local JSON fetch/Blob generation; dashboard renders restored records before catalog request"
+      ],
+      "evidence": [
+        "showcases-9/report.json required state inventory, 50 PASS current-source groups",
+        "reference-ux-review/reacceptance-1/report.json 10 independent focus success/error/retry/moved-focus groups on earlier snapshot; AXIS app identical, FIELD source bridge inspected",
+        "offline-session-after-1/report.json 6 PASS builder groups; independent-user-review-2/report.json 4 PASS current affected groups",
+        "Viewed current success/reading/created and independent restored/no-cache 503 renders"
+      ],
+      "independent_key": "Existing independent DOM replay plus current same-source full regression and this source/render reconciliation.",
+      "open_gates": [],
+      "limits": [
+        "Not all 168 images inspected here. Actual AT and physical-device access remain NOT_RUN/UNAVAILABLE."
+      ]
+    },
+    {
+      "id": "AUD-14",
+      "source_lines": "241;261-263",
+      "acceptance": "A rendered location/state/impact finding has a narrow correction, before/after evidence and same-scope independent reinspection while unrelated accepted design is preserved.",
+      "status": "VERIFIED",
+      "scope": "Bounded real rendered correction and reacceptance loop",
+      "implementation": [
+        "Narrow FIELD type/title reflow and asynchronous focus ordering; YER explicit save/remove labels and FIELD accepted F5 storage/offline follow-up"
+      ],
+      "evidence": [
+        "RD03 actual before/after 320 PNGs independently viewed; rd03-independent-reacceptance-1 binds eight images/current24 inputs",
+        "reference-ux-review/reacceptance-1 closes UX-01/UX-02 with 10 independent checks including moved-focus negatives",
+        "independent-user-review-2/acceptance.md closes UQA-1 via four separately authored affected groups",
+        "Current9 retains distinct identities, asset/section order and default 1440 desktop overview"
+      ],
+      "independent_key": "This independent review confirms the actual title reflow visually, not solely via width metrics; focused prior reviewers establish affected DOM results.",
+      "open_gates": [],
+      "limits": [
+        "Educational calibration variants are reconstructed examples. Attempts2/3 lack full source snapshots; no reconstructed old code is called original."
+      ]
+    },
+    {
+      "id": "AUD-15",
+      "source_lines": "242",
+      "acceptance": "For the same brief, density/experimentation/motion dials cause observable appropriate behavior differences; high does not merely mean additional effects.",
+      "status": "VERIFIED",
+      "scope": "Explicit variants of the same authored brief",
+      "implementation": [
+        "cinematic/style.css density and hero object transformation; cinematic/app.mjs static motion/performance branches",
+        "editorial/style.css 2/3-column density and asymmetric artwork cut; dashboard/style.css row/metric density"
+      ],
+      "evidence": [
+        "showcases-9/report.json calibration-and-dials measured padding 140/65, title 40/26, rows20/8 plus experimentation transform/cut and static no-movie behavior",
+        "reference-design-review/report.md directly inspected earlier unchanged dial surfaces; current source hashes checked",
+        "Direct current YER calibration comparison inspected; density/experimentation current PNG inspection recorded below"
+      ],
+      "independent_key": "Source-bound actual comparisons, with direct representative dial render inspection.",
+      "open_gates": [],
+      "limits": [
+        "Variants are modest. High is an explicit choice, not a higher-quality score or measured performance advantage."
+      ]
+    },
+    {
+      "id": "AUD-16",
+      "source_lines": "243;265",
+      "acceptance": "One complete scroll scene verifies forward/reverse/fast scrub, text anchors, responsive media, reduced motion and missing media together.",
+      "status": "VERIFIED",
+      "scope": "One local authored-vector cinematic scroll reference",
+      "implementation": [
+        "cinematic/app.mjs scroll/range ownership, reported-frame labels, retry, static/reduced-motion; complete semantic page",
+        "assets/runtime/scroll-video.mjs current bound dependency"
+      ],
+      "evidence": [
+        "showcases-9/report.json cinematic-media-failure-retry-scrub PASS includes forward/reverse/rapid/range/scroll samples and disposal",
+        "cinematic-telemetry.json source presented-frame; reported time labels Denge/Ritim/Butunluk follow actual media time",
+        "Direct current full page, phone success and reduced/missing-media PNG inspection recorded below"
+      ],
+      "independent_key": "Actual scene and fallback renders inspected independently; technical temporal claims bounded to existing source-matching Chrome telemetry.",
+      "open_gates": [],
+      "limits": [
+        "No fresh playback here, physical display synchronization, real-hardware continuity, long-GOP/mobile decode or field performance claim."
+      ]
+    },
+    {
+      "id": "AUD-26",
+      "source_lines": "253;271-279",
+      "acceptance": "Several real tasks across domains/stacks show full journeys, mobile quality, delivery without critical findings and accepted-baseline preservation. Repeated quality and adequate device evidence govern broader claims.",
+      "status": "NOT_VERIFIED",
+      "scope": "Broader final real-project standard remains open",
+      "implementation": [
+        "Three complete authored domain references in one static-web stack; separate selected framework/lifecycle evidence is outside this visual reference verdict",
+        "Current user-reported recheck closes only two requested reference flows"
+      ],
+      "evidence": [
+        "Current9 50/50 authored groups and bounded independent rendered/DOM reacceptances are useful local phase evidence",
+        "BRIEF explicitly identifies fictional authored inputs and one-stack scope",
+        "Original audit253 and271-279 require diverse real tasks/stacks, mobile quality, critical-finding-free delivery and baseline preservation; current bounded reference receipts do not establish that broader population"
+      ],
+      "independent_key": "Sufficient for local reference phase observations; missing for original broader final-standard gate.",
+      "open_gates": [
+        "Observe several diverse real project journeys across relevant stacks with retained source/acceptance, mobile quality, critical-findings disposition and approved-baseline preservation.",
+        "Obtain the required physical iOS/Safari and Android/touch/DPR/orientation/resource evidence or an explicit user-scoped change to that gate; desktop CSS viewports/desktop WebKit are not equivalent.",
+        "Independent unfamiliar-implementer usability evidence and any required new repeated/blinded study remain separate parent-owned gates; this review inspected no experiment materials and gives no experiment conclusion."
+      ],
+      "limits": [
+        "No current local critical visual defect was observed in the bounded samples. That does not close future/general delivery quality, authorize a push, grant a waiver or establish a numeric quality score."
+      ]
+    },
+    {
+      "id": "AUD-33",
+      "source_lines": "451;458-464",
+      "acceptance": "A large task first delivers a small working semantic/compositional slice with a real visitor action; later phases complete scope. Continuation binds source/assets/decisions/checks and rechecks changed dependencies without a duplicate ledger.",
+      "status": "NOT_VERIFIED",
+      "scope": "Working-slice and source-bound continuation guidance/mechanism implemented; end-to-end interruption behavior not independently demonstrated in this permitted reference review",
+      "implementation": [
+        "SKILL.md working sequence step3 requires a real semantic/compositional visitor action before the remaining large scope, rejects scaffold-as-delivery, binds existing source/assets/decisions/checks and rechecks changed dependencies",
+        "BRIEF.md Review/limits/continuation uses existing parent task state rather than a second ledger; source snapshots freeze declared dependencies before launch",
+        "scripts/check_evidence.py plus tests/test_evidence.py distinguish current declared inputs, changed/missing inputs and unsafe/empty manifests"
+      ],
+      "evidence": [
+        "This review independently revalidated all24 current/frozen showcase inputs and all24 independent-user-review2 served inputs",
+        "Historical user-manual-after2 frozen19 retained; three later offline changes correctly prevent labeling it wholly current",
+        "Prior finding/closure artifacts preserve affected before/after sources and scope without replacing original receipts"
+      ],
+      "independent_key": "Current declared-source identity and continuation guidance independently inspected. Parent clarified that no further authorized non-experiment first-working-slice/interrupted-resume runtime receipt currently exists. Full behavioral demonstration is NOT_VERIFIED.",
+      "open_gates": [
+        "Supply an actual source-bound first-real-action slice, checkpoint and fresh-context interrupted/resumed completion receipt, with independent reacceptance and changed source/asset/decision dependency checks. Planned work or another guide does not close the gate."
+      ],
+      "limits": [
+        "One clarification sent and answered; no further permissible runtime proof exists now. Planned separate exercise is not evidence of completion.",
+        "No private evaluation/freeze/raw/new benchmark materials inspected. Hash equality proves declared byte freshness, not chronological or correct resume execution."
+      ],
+      "implementation_status": "IMPLEMENTED"
+    },
+    {
+      "id": "AUD-35",
+      "source_lines": "453;474-482",
+      "acceptance": "Distinct complete cinematic/editorial/dashboard references provide lower sections, mobile/desktop compositions, real task states, briefs/inputs/code/local commands and limits; technical fixtures remain separate and showcases are not new benchmark trials.",
+      "status": "VERIFIED",
+      "scope": "Three authored local static-web references",
+      "implementation": [
+        "examples/showcases/BRIEF.md local server/runner commands, source truth and limits",
+        "behavior-manifest.json required states/actions/locks, three distinct complete implementations"
+      ],
+      "evidence": [
+        "Current9 all24 source bytes independently match; report50/50 task groups and168PNGs",
+        "Direct current desktop full-page/screen and phone state images inspected across AXIS/YER/FIELD",
+        "Independent UX focus reacceptance, UQA-1 and RD03 evidence individually reconciled"
+      ],
+      "independent_key": "This independent current render/source reconciliation plus bounded independent DOM receipts.",
+      "open_gates": [],
+      "limits": [
+        "Not three external deployments, customer projects, production stacks or benchmark trials."
+      ]
+    },
+    {
+      "id": "AUD-37",
+      "source_lines": "455;490-494",
+      "acceptance": "Real DOM interaction states check focus and semantics; resolvable actual colors/layers are measured, unresolved backgrounds yield review or INCONCLUSIVE. Relevant dialogs/forms/dynamic actions include return focus/error correction. Desktop WebKit is not physical iPhone evidence.",
+      "status": "VERIFIED",
+      "scope": "Task DOM checks and conservative solid-layer contrast mechanism; not whole-site accessibility certification",
+      "implementation": [
+        "scripts/journey_check.mjs contrastInputs/renderedContrast resolve computed CSS colors, known alpha ancestor backgrounds and actual -webkit-text-fill-color; unobserved selectors/images/gradient/opacity/filter/blending/shadow/stroke/SVG paint remain INCONCLUSIVE",
+        "Declared observable steps include focus, text, attribute, count and geometry assertions; coverage separates missing/failed/inconclusive",
+        "quality.md separates DOM tests, manual tasks and AT listening"
+      ],
+      "evidence": [
+        "Current journey_check.mjs independently hashed f0e4803eb0c8867097f498d2e41e0611d2eb5822b450d196dd1b46019dd9b8e7 equals six journey-browser-4 report verifier hashes",
+        "Actual positive DOM group PASS, missing selector and gradient INCONCLUSIVE, white-text-fill-on-white FAIL ratio1, intentionally incorrect focus and asset assertions FAIL",
+        "independent-code-review/postfix-addendum.md closes actual text-paint omission at the unchanged journey hash with separately authored callback probe and reviewed browser receipts",
+        "Reference UX independent10/current-user4 DOM checks and source-bound full9 task assertions cover relevant forms/dialogs/focus/pressed/error updates"
+      ],
+      "independent_key": "Existing independent gate/callback review plus this direct actual report/source/hash reconciliation; no new browser executed.",
+      "open_gates": [],
+      "limits": [
+        "Contrast browser controls use a synthetic task fixture, not a complete measured contrast audit of every AXIS/YER/FIELD paint.",
+        "No physical iPhone, screen-reader listening, non-text contrast or WCAG conformance claim. Current verify.py gate41ea has separate independent local-phase receipt; its seven units do not expand this contrast scope."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,226 @@
+{
+  "id": "B08",
+  "inputHashes": {
+    "brief.md": "84e55c6f88c00c142cc8f20c35c9b67abf0ac985ad8d1bc651da0b11b9335ece",
+    "index.html": "f41ad2f0e16720fff7a72c2223cb6458847d1cf02870bda6bd93826c47587db8",
+    "renders/1024-reduced.png": "2a5776f4f0a31ece25ff2e76bc97e5f01fb44fa751421b518fddb64b22d2ac42",
+    "renders/1024.png": "2a5776f4f0a31ece25ff2e76bc97e5f01fb44fa751421b518fddb64b22d2ac42",
+    "renders/1440-reduced.png": "9be7eac5d6f0cb8fbe1045936f288f6929ba32813ef22d61485a53a19f8909d5",
+    "renders/1440.png": "9be7eac5d6f0cb8fbe1045936f288f6929ba32813ef22d61485a53a19f8909d5",
+    "renders/1920-reduced.png": "ea938274e3bc5da7a42f28299141811504af40645c786dbbbe63cec590342fc0",
+    "renders/1920.png": "ea938274e3bc5da7a42f28299141811504af40645c786dbbbe63cec590342fc0",
+    "renders/320-reduced.png": "62bdfcc6db45aa9ab65067ed4676b1ff893e6ef24b366d5aa9a3b75e84495008",
+    "renders/320.png": "62bdfcc6db45aa9ab65067ed4676b1ff893e6ef24b366d5aa9a3b75e84495008",
+    "renders/390-reduced.png": "d1e64fba7b40a08a1ea008d484b640be3f694eef5a79e2d99fc460841410ec00",
+    "renders/390.png": "d1e64fba7b40a08a1ea008d484b640be3f694eef5a79e2d99fc460841410ec00",
+    "renders/768-reduced.png": "df2e3e27fffff688055166d1be03187ea90919bdfc629292714a6b454c69afc0",
+    "renders/768.png": "df2e3e27fffff688055166d1be03187ea90919bdfc629292714a6b454c69afc0",
+    "renders/browser-report.json": "e2305f5e45cf155fc6929d313649bd8aea4bbe576178e6988ce7cca601c21382",
+    "renders/interaction-final.png": "d2d638567e0d12dd1bb461446397cc17927bd1327aef6b1de10ea1cac03f7780",
+    "assets/repair.svg": "dd3e9dcd9d53886392993c76be078ef00321d4b8a4d01b1d2f968c172d8997bb"
+  },
+  "viewports": [
+    {
+      "width": 320,
+      "scrollWidth": 320,
+      "overflow": false,
+      "bodyHeight": 2439,
+      "title": "Rill Repair — neighborhood workshop"
+    },
+    {
+      "width": 390,
+      "scrollWidth": 390,
+      "overflow": false,
+      "bodyHeight": 2325,
+      "title": "Rill Repair — neighborhood workshop"
+    },
+    {
+      "width": 768,
+      "scrollWidth": 768,
+      "overflow": false,
+      "bodyHeight": 1663,
+      "title": "Rill Repair — neighborhood workshop"
+    },
+    {
+      "width": 1024,
+      "scrollWidth": 1024,
+      "overflow": false,
+      "bodyHeight": 1648,
+      "title": "Rill Repair — neighborhood workshop"
+    },
+    {
+      "width": 1440,
+      "scrollWidth": 1440,
+      "overflow": false,
+      "bodyHeight": 1657,
+      "title": "Rill Repair — neighborhood workshop"
+    },
+    {
+      "width": 1920,
+      "scrollWidth": 1920,
+      "overflow": false,
+      "bodyHeight": 1657,
+      "title": "Rill Repair — neighborhood workshop"
+    }
+  ],
+  "checks": [
+    {
+      "name": "keyboard first focus",
+      "observed": {
+        "tag": "A",
+        "text": "Repairs",
+        "outline": "rgb(191, 74, 48) solid 3px",
+        "offset": "4px"
+      }
+    },
+    {
+      "name": "initial pickup collapsed",
+      "observed": {
+        "visible": false,
+        "expanded": "false"
+      }
+    },
+    {
+      "name": "keyboard pickup expanded",
+      "observed": {
+        "visible": true,
+        "expanded": "true",
+        "text": "Weekly pickup windows\nTuesday\n17:00–19:00\nSaturday\n10:00–13:00\nPrepare a pickup request\n\nCheck your details locally. Nothing is sent and no booking is made.\n\nEmail address\nWhat would you like repaired?\n\nName the item and describe what needs attention.\n\nCheck pickup request"
+      }
+    },
+    {
+      "name": "expanded geometry 320",
+      "observed": {
+        "width": 320,
+        "scrollWidth": 320,
+        "overflow": false
+      }
+    },
+    {
+      "name": "expanded geometry 390",
+      "observed": {
+        "width": 390,
+        "scrollWidth": 390,
+        "overflow": false
+      }
+    },
+    {
+      "name": "expanded geometry 768",
+      "observed": {
+        "width": 768,
+        "scrollWidth": 768,
+        "overflow": false
+      }
+    },
+    {
+      "name": "expanded geometry 1024",
+      "observed": {
+        "width": 1024,
+        "scrollWidth": 1024,
+        "overflow": false
+      }
+    },
+    {
+      "name": "expanded geometry 1440",
+      "observed": {
+        "width": 1440,
+        "scrollWidth": 1440,
+        "overflow": false
+      }
+    },
+    {
+      "name": "expanded geometry 1920",
+      "observed": {
+        "width": 1920,
+        "scrollWidth": 1920,
+        "overflow": false
+      }
+    },
+    {
+      "name": "invalid pickup request",
+      "observed": {
+        "status": "Please correct the highlighted details, then check your request again.",
+        "focus": "email",
+        "emailInvalid": "true",
+        "summaryInvalid": "true",
+        "errors": [
+          "Enter an email address such as name@example.com.",
+          "Describe your item and what needs attention before continuing."
+        ]
+      }
+    },
+    {
+      "name": "valid pickup request",
+      "observed": {
+        "status": "Your pickup request details look complete. This is a local confirmation only: nothing was sent and no booking was made. Visit the workshop during a listed pickup window to arrange the next step."
+      }
+    },
+    {
+      "name": "existing FAQ 0",
+      "observed": {
+        "open": "",
+        "text": "Do I need an appointment?\n\nYou can drop in during workshop hours. For a bulky item, contact the workshop first."
+      }
+    },
+    {
+      "name": "existing FAQ 1",
+      "observed": {
+        "open": "",
+        "text": "Can every object be repaired?\n\nNo. Safety, spare parts and the condition of the object determine what is practical."
+      }
+    },
+    {
+      "name": "phone pickup collapse",
+      "observed": {
+        "visible": false,
+        "expanded": "false"
+      }
+    },
+    {
+      "name": "phone keyboard pickup",
+      "observed": {
+        "status": "Your pickup request details look complete. This is a local confirmation only: nothing was sent and no booking was made. Visit the workshop during a listed pickup window to arrange the next step."
+      }
+    },
+    {
+      "name": "reduced motion computed",
+      "observed": {
+        "matches": true,
+        "scroll": "auto",
+        "animations": 0
+      }
+    }
+  ],
+  "consoleErrors": [],
+  "externalRequests": [],
+  "screenshots": [
+    {
+      "file": "work/blind-review/B08/independent-390.png",
+      "sha256": "3f630f7b2e22e300a9b0e05125af0e00ec629da55c4d2a53ee9ef78b2a173eaa"
+    },
+    {
+      "file": "work/blind-review/B08/independent-1440.png",
+      "sha256": "f434cb3ef1bb6c5a1d9570dce442d0d61159168be5aa7f71a9f31012b197c102"
+    },
+    {
+      "file": "work/blind-review/B08/independent-expanded.png",
+      "sha256": "68444ad34d9ac9468ea985e1a30ef88733e5893395de3b41ea28e12871403f21"
+    },
+    {
+      "file": "work/blind-review/B08/independent-errors.png",
+      "sha256": "361fe26378ffbdd77726c18fe5b9d71cfc8208a12f63fc2ae87656638b0715f1"
+    },
+    {
+      "file": "work/blind-review/B08/independent-success.png",
+      "sha256": "17c436f25f58fdfa968be5e9ac82a33a646c173715af6e160502ec12af173fbf"
+    },
+    {
+      "file": "work/blind-review/B08/independent-phone-success.png",
+      "sha256": "3975737d488cbddaa3af81ee3385c9da4d875097b7dd57db8090392dca336bab"
+    },
+    {
+      "file": "work/blind-review/B08/phone-form-viewport.png",
+      "sha256": "dafbfabaffaaec88f63aa9ab00ea753b2d587b20ab62c53d22f616d750449f96"
+    }
+  ]
+}

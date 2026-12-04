@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "declaredBeforeMeasurement": true,
+  "scope": "One isolated Windows desktop Chrome process tree; unchanged createScrollVideo and owned rotor film plus existing owned delivery derivative",
+  "requestedCadenceMs": 1000,
+  "minimumSamples": {"baseline":5,"loaded":5,"forward":4,"reverse-jumps":4,"source-swap":5,"disposed":5,"context-closed":5,"browser-closed":3},
+  "primaryMetric": "sum of PrivateMemorySize64 across current accounted owned identities",
+  "observedPrivatePeakLimitBytes": 805306368,
+  "observedPrivateDeltaFromBaselineMedianLimitBytes": 268435456,
+  "lastContextClosedRetainedPrivateAboveBaselineLimitBytes": 134217728,
+  "browserClosedRequiresNoObservedOwnedIdentityAlive": true,
+  "inaccessibleOrUnaccountedCurrentOwnedProcess": "INCONCLUSIVE",
+  "samplingGapWarningAboveMs": 2500,
+  "limits": [
+    "Sampled observed maximum is not a continuous peak; processes born and exited between enumerations may be missed.",
+    "WorkingSet64 sums may double-count shared resident pages and are secondary only.",
+    "Private bytes are neither per-decoder attribution nor GPU VRAM. No GPU VRAM claim.",
+    "Memory-run frame observations are state evidence, not latency measurements.",
+    "One Windows desktop Chrome environment does not establish physical-device, Safari, field or full performance acceptance."
+  ]
+}

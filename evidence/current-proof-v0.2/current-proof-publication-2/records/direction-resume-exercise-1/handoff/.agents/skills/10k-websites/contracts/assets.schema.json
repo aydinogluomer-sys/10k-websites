@@ -1,0 +1,34 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:10k-websites:assets:1",
+  "title": "Local media asset manifest v1",
+  "description": "Structural asset manifest. Full acceptance also requires quality.py assets_contract: unique IDs/paths, known parents, acyclic media ancestry, finite/depth-bounded metadata, integer representation and <=80M declared pixels. quality.py assets additionally validates contained resolved local paths, SHA256 and supported image header dimensions. Header checks do not establish decoding, continuity, identity or rights.",
+  "$comment": "JSON Schema alone is not the complete semantic validator: ancestry across referenced IDs and the width*height limit are enforced by assets_contract. Unlike media ancestry, component dependency graphs may report cycles. See scripts/quality.py and tests/test_contract_consistency.py. JSON Schema treats 1 and 1.0 as equal integral values; the Python API requires actual int values for integer fields.",
+  "type": "object", "additionalProperties": false, "required": ["schema_version", "assets"],
+  "properties": {
+    "schema_version": {"const": 1},
+    "assets": {
+      "type": "array",
+      "items": {
+        "type": "object", "additionalProperties": false,
+        "required": ["id", "path", "sha256", "media_type", "width", "height", "provenance", "status", "parents"],
+        "properties": {
+          "id": {"$ref": "#/$defs/text"},
+          "path": {"$ref": "#/$defs/text", "description": "Relative project path. Runtime rejects traversal, drive/absolute paths and symlinks resolving outside the selected root."},
+          "sha256": {"$ref": "#/$defs/hash"},
+          "media_type": {"$ref": "#/$defs/text"},
+          "width": {"type": "integer", "minimum": 1, "maximum": 16384},
+          "height": {"type": "integer", "minimum": 1, "maximum": 16384},
+          "provenance": {
+            "type": "object", "additionalProperties": false, "required": ["source", "rights"],
+            "properties": {"source": {"$ref": "#/$defs/text"}, "rights": {"$ref": "#/$defs/text"}, "provider": {"$ref": "#/$defs/text"}, "reference_hash": {"$ref": "#/$defs/text"}}
+          },
+          "status": {"enum": ["proposed", "accepted", "rejected", "superseded"]},
+          "parents": {"type": "array", "uniqueItems": true, "items": {"$ref": "#/$defs/text"}},
+          "model": {}, "settings": {}, "prompt_hash": {"$ref": "#/$defs/hash"}, "created": {}, "cost": {"type": "number", "minimum": 0}, "continuity": {}
+        }
+      }
+    }
+  },
+  "$defs": {"text": {"type": "string", "pattern": "\\S"}, "hash": {"type": "string", "pattern": "^[0-9a-f]{64}$"}}
+}

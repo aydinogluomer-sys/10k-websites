@@ -1,0 +1,19 @@
+# Prospective single-context delta review
+
+Decision: **ACCEPT_PROSPECTIVE_SINGLE_CONTEXT_DELTA** for the source identities in `receipt.json`. No actionable defect was found in this bounded delta. This report neither approves a live launch nor closes whole-campaign/release acceptance.
+
+The shared `execute` command supplies `--disable multi_agent --disable multi_agent_v2` before `exec` for both authoring and routing. It supplies no model/reasoning override. Authoring prompts apply the same prohibition on delegation, another model and nested Codex to all four arms; routing adds the corresponding prohibition without changing the incoming request or forcing an activation decision. The existing mocked execute test now checks both disabled features and the absence of a model override. All **18** offline tests passed again during this independent review.
+
+The read-only feature-list raw record shows both features as `stable false` under CLI0.167.0-alpha.3.2. Its receipt says persistent configuration was unchanged and no model generation occurred. This supports compatibility of the process feature flags; it is not a live model-admission or behavioral-compliance result. `common.py` and `native_owner.py` remain byte-identical to the previously accepted HR-01/HR-02 fixes.
+
+`amendments.md` explicitly records the prospective clarification and is now selected into the registration freeze alongside the brief and pre-registration. The private registration SHA256 remains `a8ae17c85665eefb7972e6663bed38a2b9d21952eb64bba1a2e73df08fc542a8`; every original registered input still matches its registered hash. The review serialized no private seed, order, expected decision or oracle content. The candidate brief remains `f92e30602e35ccb4da647e954762f23b550fe2adb2c71d862c9f907dc2e04730`. No existing trial is being repaired or replaced by this clarification. The final source freeze must bind the new amendment and command implementation before execution.
+
+The interpretation is appropriately narrowed: this stage measures skill/instruction use under a common single-author policy, including co-use with engineering-core; it cannot estimate the potential benefit of delegated teams. Feature disabling is native capability control, while prohibitions on external/nested model calls are also protocol instructions. Do not describe the latter as an adversarial OS security boundary; retain actual traces and adjudicate any observed violation.
+
+The supplied prompt-render diagnostics used two dummy prompts and retained the initial Windows-decoding failure separately. Their raw SHA256 identities match the summary. The summary reports zero of 28 long body-line fingerprints in each rendered initial input; the catalog diagnostic reports one 10k-websites entry. These are narrow initial-input observations, not routing outcomes. They do not establish what a later real exec may inject or read, that an unobserved body read never happened, or that an aliased non-project-local path indicates catalog contamination. The private native prompt JSON was not republished by this reviewer.
+
+Source hashes matched before and after the checks. Original HR reports, failures and the earlier postfix acceptance remain unchanged. No candidate source, native CLI process, model, browser, global setting, purchase, approval record or GitHub ref was changed by this review.
+
+### Execution Summary
+
+Policy: engineering-core. Risk: Moderate. Status: VERIFIED. Changed: independent delta review and evidence only. Verified: shared argv, both prompt policies, unchanged registration/input identities, amendment freeze selection, prior ownership-fix identities, diagnostic raw bindings and eighteen offline checks. Limitations: scoped prospective review; actual freeze, launch approval, live campaign behavior, independent rendered judgments and release/device obligations remain separate.

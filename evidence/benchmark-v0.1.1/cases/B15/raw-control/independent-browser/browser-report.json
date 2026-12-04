@@ -1,0 +1,949 @@
+{
+  "brief": "editorial",
+  "provenance": "local lab; synthetic data; no field claims",
+  "transport": "http-loopback",
+  "widths": [
+    {
+      "width": 320,
+      "reduced": false,
+      "render_ms": 2189,
+      "overflow": false,
+      "title": "Estuary — Field Notes",
+      "h1": "The city,at water level.",
+      "brokenImages": [],
+      "bodyText": 1532,
+      "navigation": [
+        {
+          "domContentLoadedMs": 407.19999998807907,
+          "loadMs": 724.8999999761581,
+          "transferSize": 18525
+        }
+      ],
+      "controls": [
+        {
+          "tag": "BUTTON",
+          "name": "Read the field note ↗",
+          "testid": "open-lead"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "All notes",
+          "testid": "filter-all"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Infrastructure",
+          "testid": "filter-infrastructure"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "People",
+          "testid": "filter-people"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Ecology",
+          "testid": "filter-ecology"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Read story ↗"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Read story ↗"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Read story ↗"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "+ Save the lead story",
+          "testid": "save-story"
+        },
+        {
+          "tag": "INPUT",
+          "name": "Leave an email with your reading list",
+          "testid": "email"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Keep my place ↗",
+          "testid": "submit"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Close ×",
+          "testid": "close-detail"
+        }
+      ]
+    },
+    {
+      "width": 320,
+      "reduced": true,
+      "render_ms": 2250,
+      "overflow": false,
+      "title": "Estuary — Field Notes",
+      "h1": "The city,at water level.",
+      "brokenImages": [],
+      "bodyText": 1532,
+      "navigation": [
+        {
+          "domContentLoadedMs": 63.09999996423721,
+          "loadMs": 305.80000001192093,
+          "transferSize": 18525
+        }
+      ],
+      "controls": [
+        {
+          "tag": "BUTTON",
+          "name": "Read the field note ↗",
+          "testid": "open-lead"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "All notes",
+          "testid": "filter-all"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Infrastructure",
+          "testid": "filter-infrastructure"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "People",
+          "testid": "filter-people"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Ecology",
+          "testid": "filter-ecology"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Read story ↗"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Read story ↗"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Read story ↗"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "+ Save the lead story",
+          "testid": "save-story"
+        },
+        {
+          "tag": "INPUT",
+          "name": "Leave an email with your reading list",
+          "testid": "email"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Keep my place ↗",
+          "testid": "submit"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Close ×",
+          "testid": "close-detail"
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "reduced": false,
+      "render_ms": 1466,
+      "overflow": false,
+      "title": "Estuary — Field Notes",
+      "h1": "The city,at water level.",
+      "brokenImages": [],
+      "bodyText": 1532,
+      "navigation": [
+        {
+          "domContentLoadedMs": 77.30000001192093,
+          "loadMs": 346.30000001192093,
+          "transferSize": 18525
+        }
+      ],
+      "controls": [
+        {
+          "tag": "BUTTON",
+          "name": "Read the field note ↗",
+          "testid": "open-lead"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "All notes",
+          "testid": "filter-all"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Infrastructure",
+          "testid": "filter-infrastructure"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "People",
+          "testid": "filter-people"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Ecology",
+          "testid": "filter-ecology"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Read story ↗"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Read story ↗"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Read story ↗"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "+ Save the lead story",
+          "testid": "save-story"
+        },
+        {
+          "tag": "INPUT",
+          "name": "Leave an email with your reading list",
+          "testid": "email"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Keep my place ↗",
+          "testid": "submit"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Close ×",
+          "testid": "close-detail"
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "reduced": true,
+      "render_ms": 2759,
+      "overflow": false,
+      "title": "Estuary — Field Notes",
+      "h1": "The city,at water level.",
+      "brokenImages": [],
+      "bodyText": 1532,
+      "navigation": [
+        {
+          "domContentLoadedMs": 58,
+          "loadMs": 292.89999997615814,
+          "transferSize": 18525
+        }
+      ],
+      "controls": [
+        {
+          "tag": "BUTTON",
+          "name": "Read the field note ↗",
+          "testid": "open-lead"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "All notes",
+          "testid": "filter-all"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Infrastructure",
+          "testid": "filter-infrastructure"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "People",
+          "testid": "filter-people"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Ecology",
+          "testid": "filter-ecology"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Read story ↗"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Read story ↗"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Read story ↗"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "+ Save the lead story",
+          "testid": "save-story"
+        },
+        {
+          "tag": "INPUT",
+          "name": "Leave an email with your reading list",
+          "testid": "email"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Keep my place ↗",
+          "testid": "submit"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Close ×",
+          "testid": "close-detail"
+        }
+      ]
+    },
+    {
+      "width": 768,
+      "reduced": false,
+      "render_ms": 1548,
+      "overflow": false,
+      "title": "Estuary — Field Notes",
+      "h1": "The city,at water level.",
+      "brokenImages": [],
+      "bodyText": 1544,
+      "navigation": [
+        {
+          "domContentLoadedMs": 82.89999997615814,
+          "loadMs": 622,
+          "transferSize": 18525
+        }
+      ],
+      "controls": [
+        {
+          "tag": "BUTTON",
+          "name": "Read the field note ↗",
+          "testid": "open-lead"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "All notes",
+          "testid": "filter-all"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Infrastructure",
+          "testid": "filter-infrastructure"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "People",
+          "testid": "filter-people"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Ecology",
+          "testid": "filter-ecology"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Read story ↗"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Read story ↗"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Read story ↗"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "+ Save the lead story",
+          "testid": "save-story"
+        },
+        {
+          "tag": "INPUT",
+          "name": "Leave an email with your reading list",
+          "testid": "email"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Keep my place ↗",
+          "testid": "submit"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Close ×",
+          "testid": "close-detail"
+        }
+      ]
+    },
+    {
+      "width": 768,
+      "reduced": true,
+      "render_ms": 6065,
+      "overflow": false,
+      "title": "Estuary — Field Notes",
+      "h1": "The city,at water level.",
+      "brokenImages": [],
+      "bodyText": 1544,
+      "navigation": [
+        {
+          "domContentLoadedMs": 395.60000002384186,
+          "loadMs": 418,
+          "transferSize": 18525
+        }
+      ],
+      "controls": [
+        {
+          "tag": "BUTTON",
+          "name": "Read the field note ↗",
+          "testid": "open-lead"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "All notes",
+          "testid": "filter-all"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Infrastructure",
+          "testid": "filter-infrastructure"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "People",
+          "testid": "filter-people"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Ecology",
+          "testid": "filter-ecology"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Read story ↗"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Read story ↗"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Read story ↗"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "+ Save the lead story",
+          "testid": "save-story"
+        },
+        {
+          "tag": "INPUT",
+          "name": "Leave an email with your reading list",
+          "testid": "email"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Keep my place ↗",
+          "testid": "submit"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Close ×",
+          "testid": "close-detail"
+        }
+      ]
+    },
+    {
+      "width": 1024,
+      "reduced": false,
+      "render_ms": 1378,
+      "overflow": false,
+      "title": "Estuary — Field Notes",
+      "h1": "The city,at water level.",
+      "brokenImages": [],
+      "bodyText": 1544,
+      "navigation": [
+        {
+          "domContentLoadedMs": 362.60000002384186,
+          "loadMs": 365.4000000357628,
+          "transferSize": 18525
+        }
+      ],
+      "controls": [
+        {
+          "tag": "BUTTON",
+          "name": "Read the field note ↗",
+          "testid": "open-lead"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "All notes",
+          "testid": "filter-all"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Infrastructure",
+          "testid": "filter-infrastructure"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "People",
+          "testid": "filter-people"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Ecology",
+          "testid": "filter-ecology"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Read story ↗"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Read story ↗"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Read story ↗"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "+ Save the lead story",
+          "testid": "save-story"
+        },
+        {
+          "tag": "INPUT",
+          "name": "Leave an email with your reading list",
+          "testid": "email"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Keep my place ↗",
+          "testid": "submit"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Close ×",
+          "testid": "close-detail"
+        }
+      ]
+    },
+    {
+      "width": 1024,
+      "reduced": true,
+      "render_ms": 1696,
+      "overflow": false,
+      "title": "Estuary — Field Notes",
+      "h1": "The city,at water level.",
+      "brokenImages": [],
+      "bodyText": 1544,
+      "navigation": [
+        {
+          "domContentLoadedMs": 450.2000000476837,
+          "loadMs": 454.30000001192093,
+          "transferSize": 18525
+        }
+      ],
+      "controls": [
+        {
+          "tag": "BUTTON",
+          "name": "Read the field note ↗",
+          "testid": "open-lead"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "All notes",
+          "testid": "filter-all"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Infrastructure",
+          "testid": "filter-infrastructure"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "People",
+          "testid": "filter-people"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Ecology",
+          "testid": "filter-ecology"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Read story ↗"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Read story ↗"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Read story ↗"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "+ Save the lead story",
+          "testid": "save-story"
+        },
+        {
+          "tag": "INPUT",
+          "name": "Leave an email with your reading list",
+          "testid": "email"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Keep my place ↗",
+          "testid": "submit"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Close ×",
+          "testid": "close-detail"
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "reduced": false,
+      "render_ms": 1575,
+      "overflow": false,
+      "title": "Estuary — Field Notes",
+      "h1": "The city,at water level.",
+      "brokenImages": [],
+      "bodyText": 1544,
+      "navigation": [
+        {
+          "domContentLoadedMs": 381.5,
+          "loadMs": 386.2000000476837,
+          "transferSize": 18525
+        }
+      ],
+      "controls": [
+        {
+          "tag": "BUTTON",
+          "name": "Read the field note ↗",
+          "testid": "open-lead"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "All notes",
+          "testid": "filter-all"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Infrastructure",
+          "testid": "filter-infrastructure"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "People",
+          "testid": "filter-people"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Ecology",
+          "testid": "filter-ecology"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Read story ↗"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Read story ↗"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Read story ↗"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "+ Save the lead story",
+          "testid": "save-story"
+        },
+        {
+          "tag": "INPUT",
+          "name": "Leave an email with your reading list",
+          "testid": "email"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Keep my place ↗",
+          "testid": "submit"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Close ×",
+          "testid": "close-detail"
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "reduced": true,
+      "render_ms": 1423,
+      "overflow": false,
+      "title": "Estuary — Field Notes",
+      "h1": "The city,at water level.",
+      "brokenImages": [],
+      "bodyText": 1544,
+      "navigation": [
+        {
+          "domContentLoadedMs": 72.5,
+          "loadMs": 310.5,
+          "transferSize": 18525
+        }
+      ],
+      "controls": [
+        {
+          "tag": "BUTTON",
+          "name": "Read the field note ↗",
+          "testid": "open-lead"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "All notes",
+          "testid": "filter-all"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Infrastructure",
+          "testid": "filter-infrastructure"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "People",
+          "testid": "filter-people"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Ecology",
+          "testid": "filter-ecology"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Read story ↗"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Read story ↗"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Read story ↗"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "+ Save the lead story",
+          "testid": "save-story"
+        },
+        {
+          "tag": "INPUT",
+          "name": "Leave an email with your reading list",
+          "testid": "email"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Keep my place ↗",
+          "testid": "submit"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Close ×",
+          "testid": "close-detail"
+        }
+      ]
+    },
+    {
+      "width": 1920,
+      "reduced": false,
+      "render_ms": 1330,
+      "overflow": false,
+      "title": "Estuary — Field Notes",
+      "h1": "The city,at water level.",
+      "brokenImages": [],
+      "bodyText": 1544,
+      "navigation": [
+        {
+          "domContentLoadedMs": 53.59999996423721,
+          "loadMs": 280.19999998807907,
+          "transferSize": 18525
+        }
+      ],
+      "controls": [
+        {
+          "tag": "BUTTON",
+          "name": "Read the field note ↗",
+          "testid": "open-lead"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "All notes",
+          "testid": "filter-all"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Infrastructure",
+          "testid": "filter-infrastructure"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "People",
+          "testid": "filter-people"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Ecology",
+          "testid": "filter-ecology"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Read story ↗"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Read story ↗"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Read story ↗"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "+ Save the lead story",
+          "testid": "save-story"
+        },
+        {
+          "tag": "INPUT",
+          "name": "Leave an email with your reading list",
+          "testid": "email"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Keep my place ↗",
+          "testid": "submit"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Close ×",
+          "testid": "close-detail"
+        }
+      ]
+    },
+    {
+      "width": 1920,
+      "reduced": true,
+      "render_ms": 1779,
+      "overflow": false,
+      "title": "Estuary — Field Notes",
+      "h1": "The city,at water level.",
+      "brokenImages": [],
+      "bodyText": 1544,
+      "navigation": [
+        {
+          "domContentLoadedMs": 44.59999996423721,
+          "loadMs": 271.89999997615814,
+          "transferSize": 18525
+        }
+      ],
+      "controls": [
+        {
+          "tag": "BUTTON",
+          "name": "Read the field note ↗",
+          "testid": "open-lead"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "All notes",
+          "testid": "filter-all"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Infrastructure",
+          "testid": "filter-infrastructure"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "People",
+          "testid": "filter-people"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Ecology",
+          "testid": "filter-ecology"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Read story ↗"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Read story ↗"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Read story ↗"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "+ Save the lead story",
+          "testid": "save-story"
+        },
+        {
+          "tag": "INPUT",
+          "name": "Leave an email with your reading list",
+          "testid": "email"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Keep my place ↗",
+          "testid": "submit"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Close ×",
+          "testid": "close-detail"
+        }
+      ]
+    }
+  ],
+  "interactions": [
+    {
+      "name": "filter and story panel",
+      "pass": true
+    },
+    {
+      "name": "reading list state",
+      "pass": true
+    },
+    {
+      "name": "invalid form is rejected",
+      "pass": true
+    },
+    {
+      "name": "valid form confirms locally",
+      "pass": true
+    }
+  ],
+  "console_errors": [],
+  "external_requests": [],
+  "performance": [],
+  "source_sha256": "683eeb18a5b434edcc6ed69c0b1873db8db37944edb5f5865daa5e5c3d9c4b16",
+  "browser": "156.0.8078.48",
+  "node": "v24.22.1",
+  "keyboard_first_focus": {
+    "tag": "A",
+    "text": "Skip to content",
+    "outline": "solid"
+  },
+  "status": "PASS"
+}

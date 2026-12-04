@@ -1,0 +1,40 @@
+{
+  "at_utc": "2026-11-12T15:08:45.401Z",
+  "scope": "Builder self-evidence only; root independent reacceptance separate",
+  "environment": {
+    "node": "v22.23.4",
+    "platform": "win32",
+    "headless": true,
+    "DPR": 1,
+    "physical_device": false,
+    "assistive_technology": "NOT_RUN",
+    "actual_browser_zoom": "NOT_RUN",
+    "base": "http://127.0.0.1:53192",
+    "serverPid": 3928,
+    "chromePid": 21140,
+    "profile": "work/audit-remediation/direction-resume-exercise-1/handoff/progress/runtime-selfcheck-01/owned-chrome-profile"
+  },
+  "source": {
+    "index.html": "41dc243b775347a1c407d406accf590238e4e6ede4fe4a0ca24a99e4f7d73971",
+    "style.css": "92bbb8e88751e0f575067173534b2e3088b5c9b36fa03a28a2c777ba394e7cc5",
+    "app.js": "11a4e538a24175e5ad90759ac3ec728537f5e398854106edb309278759be0b78",
+    "continuation.js": "9431640f7497c0345d668c3482198998af5a3ff6d532ceb94030c6ab2da5af60",
+    "assets/rotor.svg": "52ce453683a92a28e06f62e4012642476e8b075331f9bdd3369c0edc1457efbe"
+  },
+  "checks": [],
+  "captures": [],
+  "errors": [
+    "Error: Chrome did not expose owned CDP endpoint. [1112/180845.831:ERROR:third_party\\crashpad\\crashpad\\util\\win\\registration_protocol_win.cc:136] TransactNamedPipe: Boru sonlandı. (0x6D)\r\n[1112/180846.068:ERROR:third_party\\crashpad\\crashpad\\client\\crashpad_client_win.cc:145] crash server failed to launch, self-terminating\r\n\n    at work/audit-remediation/direction-resume-exercise-1/handoff/progress/phase2-runtime-selfcheck.cjs:14:902"
+  ],
+  "requests": [],
+  "closure": {
+    "browserCloseRequested": false,
+    "chromePid": 21140,
+    "chromeExitCode": 4294930433,
+    "chromeSignal": null,
+    "chromeProcessExited": true,
+    "serverClosed": true
+  },
+  "status": "HARNESS_OR_RUNTIME_EXCEPTION",
+  "finished_utc": "2026-11-12T15:08:46.129Z"
+}

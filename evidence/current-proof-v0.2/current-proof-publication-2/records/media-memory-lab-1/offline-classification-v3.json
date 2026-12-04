@@ -1,0 +1,190 @@
+{
+  "status": "PASS",
+  "kind": "SYNTHETIC_CLASSIFICATION_AND_IDENTITY_NEGATIVE_CHECKS_NOT_OS_MEMORY_OR_BROWSER",
+  "atUtc": "2026-11-12T15:22:05.330Z",
+  "parserResult": "PowerShell v3 parser PASS",
+  "caseCount": 30,
+  "checks": [
+    {
+      "name": "Same-sample CIM identity plus exact lookup-missing and bounded fresh absence",
+      "expectedAccountingComplete": true,
+      "actualAccountingComplete": true,
+      "terminalDepartureCount": 1
+    },
+    {
+      "name": "Confirmed exited handle and corroborated same creation identity",
+      "expectedAccountingComplete": true,
+      "actualAccountingComplete": true,
+      "terminalDepartureCount": 1
+    },
+    {
+      "name": "Read-stage InvalidOperation plus fresh direct absence",
+      "expectedAccountingComplete": true,
+      "actualAccountingComplete": true,
+      "terminalDepartureCount": 1
+    },
+    {
+      "name": "Live complete PID/start/CIM identity remains accounted",
+      "expectedAccountingComplete": true,
+      "actualAccountingComplete": true,
+      "terminalDepartureCount": 0
+    },
+    {
+      "name": "No CIM creation corroboration remains incomplete",
+      "expectedAccountingComplete": false,
+      "actualAccountingComplete": false,
+      "terminalDepartureCount": 0
+    },
+    {
+      "name": "No CIM name/parent corroboration remains incomplete",
+      "expectedAccountingComplete": false,
+      "actualAccountingComplete": false,
+      "terminalDepartureCount": 0
+    },
+    {
+      "name": "Wrong primary lookup stage remains incomplete",
+      "expectedAccountingComplete": false,
+      "actualAccountingComplete": false,
+      "terminalDepartureCount": 0
+    },
+    {
+      "name": "Missing post-read timestamp remains incomplete",
+      "expectedAccountingComplete": false,
+      "actualAccountingComplete": false,
+      "terminalDepartureCount": 0
+    },
+    {
+      "name": "Post-read timestamp before start remains incomplete",
+      "expectedAccountingComplete": false,
+      "actualAccountingComplete": false,
+      "terminalDepartureCount": 0
+    },
+    {
+      "name": "No bounded fresh confirmation remains incomplete",
+      "expectedAccountingComplete": false,
+      "actualAccountingComplete": false,
+      "terminalDepartureCount": 0
+    },
+    {
+      "name": "Confirmation access denied remains incomplete",
+      "expectedAccountingComplete": false,
+      "actualAccountingComplete": false,
+      "terminalDepartureCount": 0
+    },
+    {
+      "name": "Confirmation found live/reused PID remains incomplete",
+      "expectedAccountingComplete": false,
+      "actualAccountingComplete": false,
+      "terminalDepartureCount": 0
+    },
+    {
+      "name": "Confirmation wrong read stage remains incomplete",
+      "expectedAccountingComplete": false,
+      "actualAccountingComplete": false,
+      "terminalDepartureCount": 0
+    },
+    {
+      "name": "Confirmation preceding original read remains incomplete",
+      "expectedAccountingComplete": false,
+      "actualAccountingComplete": false,
+      "terminalDepartureCount": 0
+    },
+    {
+      "name": "Primary denial cannot be relabeled terminal after later absence",
+      "expectedAccountingComplete": false,
+      "actualAccountingComplete": false,
+      "terminalDepartureCount": 0
+    },
+    {
+      "name": "Primary unreadable cannot be relabeled terminal",
+      "expectedAccountingComplete": false,
+      "actualAccountingComplete": false,
+      "terminalDepartureCount": 0
+    },
+    {
+      "name": "Live unaccounted remains incomplete",
+      "expectedAccountingComplete": false,
+      "actualAccountingComplete": false,
+      "terminalDepartureCount": 0
+    },
+    {
+      "name": "Mismatched CIM PID identity remains incomplete",
+      "expectedAccountingComplete": false,
+      "actualAccountingComplete": false,
+      "terminalDepartureCount": 0
+    },
+    {
+      "name": "Future CIM creation remains incomplete",
+      "expectedAccountingComplete": false,
+      "actualAccountingComplete": false,
+      "terminalDepartureCount": 0
+    },
+    {
+      "name": "PID reuse/start mismatch cannot adopt old terminal identity",
+      "expectedAccountingComplete": false,
+      "actualAccountingComplete": false,
+      "terminalDepartureCount": 0
+    },
+    {
+      "name": "Alive PID reuse/CIM mismatch remains incomplete",
+      "expectedAccountingComplete": false,
+      "actualAccountingComplete": false,
+      "terminalDepartureCount": 0
+    },
+    {
+      "name": "Live row missing counters remains incomplete",
+      "expectedAccountingComplete": false,
+      "actualAccountingComplete": false,
+      "terminalDepartureCount": 0
+    },
+    {
+      "name": "Enumeration failure stays incomplete",
+      "expectedAccountingComplete": false,
+      "actualAccountingComplete": false,
+      "terminalDepartureCount": 0
+    },
+    {
+      "name": "CDP failure stays incomplete",
+      "expectedAccountingComplete": false,
+      "actualAccountingComplete": false,
+      "terminalDepartureCount": 1
+    },
+    {
+      "name": "CDP PID with no row remains incomplete",
+      "expectedAccountingComplete": false,
+      "actualAccountingComplete": false
+    },
+    {
+      "name": "Previously observed missing identity outside current set remains explicit post-close",
+      "expectedAccountingComplete": true,
+      "actualAccountingComplete": true,
+      "terminalDepartureCount": 0
+    },
+    {
+      "name": "Same prior start identity is covered by the same evidenced current departure",
+      "expectedAccountingComplete": true,
+      "actualAccountingComplete": true,
+      "terminalDepartureCount": 1
+    },
+    {
+      "name": "Different/reused prior identity cannot borrow terminal evidence",
+      "expectedAccountingComplete": false,
+      "actualAccountingComplete": false,
+      "terminalDepartureCount": 1
+    },
+    {
+      "name": "Unknown no-CIM current candidate remains incomplete without CDP",
+      "expectedAccountingComplete": false,
+      "actualAccountingComplete": false,
+      "terminalDepartureCount": 0
+    },
+    {
+      "name": "Previously tracked denied identity remains incomplete after close",
+      "expectedAccountingComplete": false,
+      "actualAccountingComplete": false,
+      "terminalDepartureCount": 0
+    }
+  ],
+  "noBrowserServerOrOsProcessProbeExecuted": true,
+  "noRawObservationReclassified": true
+}

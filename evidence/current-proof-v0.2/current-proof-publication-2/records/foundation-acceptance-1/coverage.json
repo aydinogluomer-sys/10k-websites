@@ -1,0 +1,752 @@
+{
+  "review": "foundation-acceptance-1",
+  "criteria": [
+    {
+      "id": "AUD-01",
+      "original_source_lines": [
+        147,
+        153,
+        228
+      ],
+      "original_acceptance": "Exclude VCS/cache/output files from the package limit; clean clone and exported payload select the same distributable content. Original 479-file observation remains historical; AUD-25 intentionally makes the current installation leaner.",
+      "implementation": [
+        {
+          "path": "work/github-push/10k-websites/scripts/distribution.py",
+          "sha256": "2b220480aadf7267d14d126eff19c2bc94d95e013c7eec1dd307cae26c35e7d2"
+        },
+        {
+          "path": "work/github-push/10k-websites/scripts/validate_bundle.py",
+          "sha256": "4011df45c9c903d1381376bcd26ac58fa615f4137b92564b4254fb4955f2c622"
+        },
+        {
+          "path": "work/github-push/10k-websites/scripts/build_bundle.py",
+          "sha256": "c1d443d87305642c65e4c7a4efad87df8b8448c5f5eb3874890d6d554ae8440a"
+        },
+        {
+          "path": "work/github-push/10k-websites/distribution.json",
+          "sha256": "0f0ac5fc93980da74ea7c02eb093258a27c357d4ae9b316f3611a279da889ec7"
+        },
+        {
+          "path": "work/github-push/10k-websites/tests/test_distribution.py",
+          "sha256": "4ebafe50eece7d556bb7bd5c9c664ce8653246fd71bad0985d66754d84136519"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "work/audit-remediation/fresh-clone-1/receipt.json",
+          "sha256": "6f4a7d68d1713da5b00d637941706d0374c35b46a6ef6cdd447b07f81acc72ae"
+        },
+        {
+          "path": "work/audit-remediation/fresh-clone-1/inputs.json",
+          "sha256": "7c235bf9b74f75e119cf863eae7a5df04b603a0e2432f5e81998b4ec926aea93"
+        },
+        {
+          "path": "work/audit-remediation/fresh-clone-1/verify.log",
+          "sha256": "2cb2f0b9f0721a8236231f6107ca28e3718fc65831a594ac8d40dacc71a960f6"
+        },
+        {
+          "path": "work/audit-remediation/historical-source-binding-2.json",
+          "sha256": "5043de8c0c9f0c314b1012f2387a746b4ae4aba77d94c2b7a4e4767cefa8f73f"
+        }
+      ],
+      "observations": [
+        "Current checkout is clean at 1203d8cb517dd066587de84d6c74693331f7383c.",
+        "All 82 selected fresh-clone input hashes match actual current files. All three clone receipt log hashes match actual logs.",
+        "Distribution tests explicitly add 210 VCS/output/cache files plus .pyc and compare identical clone/export inventory; actual payload bound and escape rejection remain.",
+        "Builder fresh-clone receipt records selected clone/export equivalence and selected-files=82; original 479 baseline is retained separately."
+      ],
+      "independent_key": {
+        "status": "AVAILABLE_FOR_LOCAL_PHASE",
+        "basis": "This read-only acceptance mapping against actual source and hash-verified fresh-clone evidence; no candidate edit."
+      },
+      "recommended_local_status": "PHASE_VERIFIED",
+      "open_gate": "None for package selection. Artifact publication/release remains separately gated."
+    },
+    {
+      "id": "AUD-02",
+      "original_source_lines": [
+        155,
+        161,
+        229
+      ],
+      "original_acceptance": "Documented executable acceptance commands resolve modules in a fresh clone; retain archived originals and version the current executable view separately.",
+      "implementation": [
+        {
+          "path": "work/github-push/10k-websites/tests/portable/README.md",
+          "sha256": "d2979b9a4f63e65a269ee18dd3934e03284c678c19cf0ca7b9d4e112c047f655"
+        },
+        {
+          "path": "work/github-push/10k-websites/tests/portable/provenance.json",
+          "sha256": "c8eb429e6785b551681784e2449fbd3511440fa8139b1f605c51d742fe0af344"
+        },
+        {
+          "path": "work/github-push/10k-websites/tests/portable/independent.test.mjs",
+          "sha256": "7cb3e1254c53a71267ab3afe34efa1c91a51ef5fea0c0cf2710f816baf6e9cb9"
+        },
+        {
+          "path": "work/github-push/10k-websites/tests/test_verification_command.py",
+          "sha256": "2af066e977c0be6e749143c4041d001d0fa08f19c416e00a283d834d46205fb3"
+        },
+        {
+          "path": "work/github-push/10k-websites/scripts/verify.py",
+          "sha256": "41eaeca0823a4810ad9e12663dea71c33a9373337daa58da0cf05a51317ca37f"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "work/audit-remediation/fresh-clone-1/receipt.json",
+          "sha256": "6f4a7d68d1713da5b00d637941706d0374c35b46a6ef6cdd447b07f81acc72ae"
+        },
+        {
+          "path": "work/audit-remediation/fresh-clone-1/verify.log",
+          "sha256": "2cb2f0b9f0721a8236231f6107ca28e3718fc65831a594ac8d40dacc71a960f6"
+        },
+        {
+          "path": "work/audit-remediation/local-phase-coverage-1/receipt.json",
+          "sha256": "05d6ec3f4fb8b60dbb2b1dfa1ade6c01d7234f366913e5853d6f47f217825ddd"
+        }
+      ],
+      "observations": [
+        "Portable view provenance pins original df9d31e commit, original test SHA9465031da09c3e33e17b0755bdd2915f530efac54efb23e469aedf549c4b25b3 and derived SHA7cb3e1254c53a71267ab3afe34efa1c91a51ef5fea0c0cf2710f816baf6e9cb9.",
+        "Only two import prefixes change; current verification test checks exact transformed bytes.",
+        "README distinguishes old failing repro and evidence-rewriting finalizer as historical, outside current acceptance; they are not silently rewritten.",
+        "Actual fresh clone core record includes portable execution; current independent gate reacceptance includes unchanged-assertions test."
+      ],
+      "independent_key": {
+        "status": "AVAILABLE_FOR_LOCAL_PHASE",
+        "basis": "Read-only source/provenance comparison plus current41ea gate reacceptance log and fresh-clone hashes."
+      },
+      "recommended_local_status": "PHASE_VERIFIED",
+      "open_gate": "None for portable current executable acceptance; historical repros intentionally remain historical."
+    },
+    {
+      "id": "AUD-03",
+      "original_source_lines": [
+        113,
+        119,
+        230
+      ],
+      "original_acceptance": "Make all16historical HTML artifacts, relevant desktop/phone/state images, briefs, version and hash manifest available for outside review; sanitize private data without erasing original failures.",
+      "implementation": [
+        {
+          "path": "work/github-push/10k-websites/evidence/benchmark-v0.1.1/README.md",
+          "sha256": "3dabd1a41f554948319152e7f6c4c2ab3fd878b3491d20e4a769ecc21d9201f9"
+        },
+        {
+          "path": "work/github-push/10k-websites/evidence/benchmark-v0.1.1/source-index.json",
+          "sha256": "b8586154854171d939ad162deb42ee83e09907e8276d1d54729de1ca2e3ee209"
+        },
+        {
+          "path": "work/github-push/10k-websites/evidence/benchmark-v0.1.1/final-manifest.json",
+          "sha256": "92254e13d5c1a5aab0662abb68e01afc80fe74fc0b9e2e96caecb7da68e2cc2d"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "work/audit-remediation/public-view-independent-review-1.json",
+          "sha256": "111c196724bb3fe100d2db646bcb52463a1603a388853094b1e5acc86491952a"
+        },
+        {
+          "path": "work/audit-remediation/fresh-clone-1/verification/verification.json",
+          "sha256": "cd28bd19e04a53eb294675c71c3000c4a73c86ca85e7b129b1c20934cf93086d"
+        },
+        {
+          "path": "work/audit-remediation/current-proof-independent-validation-1.json",
+          "sha256": "4b71c0b986d86d49a1109018de109612bdfb78b21af28babe150d11b8185cd81"
+        }
+      ],
+      "observations": [
+        "Actual source-index metadata contains16site/index.html files,370PNGcaptures and20briefs, historical commitdf9d31e, and explicitly4failed-no-output casesB07/B12/B14/B16. No creative quality evaluation or benchmark output content was read.",
+        "514archive entries independently checked by this reviewer for actual file containment/bytes/SHA with zero mismatch; manifest SHA92254e13d5c1a5aab0662abb68e01afc80fe74fc0b9e2e96caecb7da68e2cc2d.",
+        "Gallery/local-preview entry point and project-relative source-index allow artifact review. Source-index labels the privacy-derived comparison separately and links original/derived identities; raw traces/auth are deliberately excluded.",
+        "Existing independent public-view receipt matches actual derived views and accepted archive manifests; actual clean-clone archive checks confirm current preserved bytes.",
+        "Candidate local repository has not been pushed. Prepared artifacts do not establish that the new review bundle is already externally hosted."
+      ],
+      "independent_key": {
+        "status": "AVAILABLE_FOR_LOCAL_ARCHIVE",
+        "basis": "Existing independent publication acceptance plus this manifest-byte/provenance/path metadata review and current clone execution."
+      },
+      "recommended_local_status": "PHASE_VERIFIED_LOCAL_ARCHIVE",
+      "open_gate": "Conditional external GitHub publication remains pending all original acceptance/release gates. This local verdict does not claim external publication or new benchmark quality."
+    },
+    {
+      "id": "AUD-04",
+      "original_source_lines": [
+        231
+      ],
+      "original_acceptance": "Provide one entry command with separate core/optional browser-media/archive results; unavailable browser never becomes a full requested-scope PASS; new outputs never overwrite old evidence.",
+      "implementation": [
+        {
+          "path": "work/github-push/10k-websites/scripts/verify.py",
+          "sha256": "41eaeca0823a4810ad9e12663dea71c33a9373337daa58da0cf05a51317ca37f"
+        },
+        {
+          "path": "work/github-push/10k-websites/scripts/environment.py",
+          "sha256": "49b764092f8ecea6ccca72f01397709717234dddd7f4fae1711609a16e884d73"
+        },
+        {
+          "path": "work/github-push/10k-websites/tests/test_verification_command.py",
+          "sha256": "2af066e977c0be6e749143c4041d001d0fa08f19c416e00a283d834d46205fb3"
+        },
+        {
+          "path": "work/github-push/10k-websites/docs/verification.md",
+          "sha256": "0360de23baed9cab12ef9858aab0bd40bbfd8f8499195f4087b8750f4d9cdac9"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "work/audit-remediation/fresh-clone-1/verification/verification.json",
+          "sha256": "cd28bd19e04a53eb294675c71c3000c4a73c86ca85e7b129b1c20934cf93086d"
+        },
+        {
+          "path": "work/audit-remediation/verification-browser-4/verification.json",
+          "sha256": "1bd008887524462730786d8987a167936ddcb7973ce4d4f890ca1e8b7d521b7d"
+        },
+        {
+          "path": "work/audit-remediation/local-phase-coverage-1/receipt.json",
+          "sha256": "05d6ec3f4fb8b60dbb2b1dfa1ade6c01d7234f366913e5853d6f47f217825ddd"
+        }
+      ],
+      "observations": [
+        "verify.py output is outside source and mkdir(exist_ok=False), hashes every execution log, records source inventory before/after, returns distinct status/exit codes.",
+        "archive_checks reads actual size/SHA and rejects escapes; old source inputs resolve at pinned v0.1.1 Git objects, never against modified source.",
+        "Requested unavailable browser and skipped required tests aggregate PARTIAL. Actual Node skip/todo in TAP/spec and empty discovery independently produce PARTIAL against current verify SHA41eaeca0823a4810ad9e12663dea71c33a9373337daa58da0cf05a51317ca37f. All five probe log hashes match.",
+        "Current gate test SHA2af066e977c0be6e749143c4041d001d0fa08f19c416e00a283d834d46205fb3 matches independent receipt; seven unit checks passed with zero skips.",
+        "Fresh clone core+media/archive logs and verification-browser-4 core+media+browser/archive logs all match their recorded hashes. A core-only requested-scope PASS explicitly leaves browser NOT_REQUESTED."
+      ],
+      "independent_key": {
+        "status": "AVAILABLE_FOR_LOCAL_PHASE",
+        "basis": "Current local-phase-coverage-1 independent reacceptance plus this source/actual-log hash review; older4fe gate closure is not reused as current41ea proof."
+      },
+      "recommended_local_status": "PHASE_VERIFIED",
+      "open_gate": "None for current local verification entry. Real-device/AT and hosted CI are not certified by this result."
+    },
+    {
+      "id": "AUD-05",
+      "original_source_lines": [
+        195,
+        199,
+        232
+      ],
+      "original_acceptance": "Configure continuous verification and a supported runtime matrix; test declared minimum Python/Node versions or narrow the claim to measured support.",
+      "implementation": [
+        {
+          "path": "work/github-push/10k-websites/.github/workflows/verification.yml",
+          "sha256": "fca34a23c56a7986d4d33b8f5b8f726c01dabc21a80f2928dae4bcb7bb14fc59"
+        },
+        {
+          "path": "work/github-push/10k-websites/requirements-dev.txt",
+          "sha256": "a30bee00dd023f0265a7e80fbaf923f94cf4a15531ca21fd0445023474b04335"
+        },
+        {
+          "path": "work/github-push/10k-websites/README.md",
+          "sha256": "1ca3e1873363e5ca422cf6b5ac2ae16d549b3e0fbbca0a0b9ccdd9b3e5d2f2c8"
+        },
+        {
+          "path": "work/github-push/10k-websites/docs/verification.md",
+          "sha256": "0360de23baed9cab12ef9858aab0bd40bbfd8f8499195f4087b8750f4d9cdac9"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "work/audit-remediation/local-matrix-attempt-4.json",
+          "sha256": "2a2257c1ad52eaf0b2a6d1c4573429b0b3128fa6804253ca241f82ea1898c48b"
+        },
+        {
+          "path": "work/audit-remediation/matrix-attempt4-inputs.json",
+          "sha256": "0a7d0a9b70bc77bd3e88edba4bc2ca568d0fef7230952ebd3855fbad9aeb4309"
+        },
+        {
+          "path": "work/audit-remediation/precommit-doc-only-delta.json",
+          "sha256": "e42e3bf2b05e9a4878bcd12ff89378fc5a1c13a0a28ce4f45795b9db84c555f6"
+        }
+      ],
+      "observations": [
+        "Workflow has Python3.12/3.14 \u00d7 Node22/24/26, optional browser/media and Windows harness jobs; actions are pinned and no deploy is configured.",
+        "All six local actual Windows matrix report hashes match; each core command log hash matches and required core commands have zero skips. Tested versions3.12.14/3.14.6 \u00d722.23.4/24.22.1/26.3.0.",
+        "Actual current-vs-matrix82 comparison changes only docs/current-status.md; recorded precommit delta identifies its exact before/after SHA. Runtime/code/tests/fixtures remain byte-current.",
+        "README calls3.12/22 compatibility targets and explicitly says configuration is not a completed run. Hosted Linux CI is NOT_RUN."
+      ],
+      "independent_key": {
+        "status": "AVAILABLE_FOR_LOCAL_MATRIX_ONLY",
+        "basis": "Read-only current workflow inspection and independent hash validation of all six report/core-log sets."
+      },
+      "recommended_local_status": "PHASE_VERIFIED_LOCAL_MATRIX",
+      "open_gate": "Hosted GitHub Linux CI execution remains NOT_RUN; do not translate local Windows coverage into a hosted-CI pass or release closure."
+    },
+    {
+      "id": "AUD-08",
+      "original_source_lines": [
+        187,
+        193,
+        235
+      ],
+      "original_acceptance": "Reject two-way and longer asset ancestry cycles; runtime validator and published schema produce expected outcomes on the same examples, with the complete semantic contract explicit.",
+      "implementation": [
+        {
+          "path": "work/github-push/10k-websites/scripts/quality.py",
+          "sha256": "3544ba15291370cb598fa25e37bba7697131491a7e28b7d3050aafa97bfce820"
+        },
+        {
+          "path": "work/github-push/10k-websites/contracts/assets.schema.json",
+          "sha256": "dc32e9d26ecc1ab8030553030904871ac3ae3f2c2658c42f89c946b08cfb3971"
+        },
+        {
+          "path": "work/github-push/10k-websites/contracts/creative.schema.json",
+          "sha256": "247d3972bb444878489f54a919a20c4e3fa0a68bd4b78c70272dfee6b1b1523c"
+        },
+        {
+          "path": "work/github-push/10k-websites/contracts/snapshot.schema.json",
+          "sha256": "429622ba0ef695d95579881d2f8844531d7437b4754fe915133214545d3ae935"
+        },
+        {
+          "path": "work/github-push/10k-websites/tests/test_asset_lineage.py",
+          "sha256": "fb71fdf663632f74f711076e003e4f86104e86244d7cee45d5a15a546d704536"
+        },
+        {
+          "path": "work/github-push/10k-websites/tests/test_contract_consistency.py",
+          "sha256": "cdf0aca393f75032b4491ad46833a9751a8d799f8ed737818d947aee5c581a35"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "work/audit-remediation/mechanisms/verification.json",
+          "sha256": "73d2aca6e697f5db403c60166cf0459c9381ce98dc974cb57301c6f017380f70"
+        },
+        {
+          "path": "work/audit-remediation/mechanisms/mechanism-tests.txt",
+          "sha256": "984cc73b04447c1b7bf51a6acdd7420f5328f4894ab3b45ed438c095432596aa"
+        },
+        {
+          "path": "work/audit-remediation/independent-code-review/review.md",
+          "sha256": "d6039eea475be8f37e97e79b792a67eaca2b533d7c6427a435c768c1caaf7c2e"
+        },
+        {
+          "path": "work/audit-remediation/independent-code-review/asset-lineage.log",
+          "sha256": "c992d1edf39cc9c1e39a6225da380dcc4ca39555e1dd720ae24916da71034dc8"
+        },
+        {
+          "path": "work/audit-remediation/independent-code-review/contract-parity.log",
+          "sha256": "96da2c49e1ecfa73a6e3252d090f74146bd01d0b19d7e1417f7070d05c4cd403"
+        },
+        {
+          "path": "work/audit-remediation/fresh-clone-1/verification/python-unit.log",
+          "sha256": "194204bfb544421550fb7f085b82967293204fa8a7824939102750c688ccd3e8"
+        }
+      ],
+      "observations": [
+        "Current quality.py uses iterative DFS, rejects visiting back-edges, covers disconnected components and avoids recursion failure. Component dependency-cycle policy remains separate.",
+        "Eight lineage tests cover2/3node cycles, disconnected cycle,2500-node valid chain,1500-node back-edge, unknown/self parent, no input mutation and CLI rejection.",
+        "Seven Draft2020-12 parity tests compare valid and invalid structural fixtures for all3contracts, retain all7modes and explicitly test schema-only limitations on cross-row ancestry, unique IDs, pixel product and integer representation.",
+        "assets schema explicitly directs complete acceptance through quality.py; it does not misrepresent arbitrary lineage checking as pure JSON Schema.",
+        "Every mechanism recorded current-source SHA matches actual current file; both mechanism execution-log SHAs match. Existing independent review pins unchanged quality SHA3544ba15291370cb598fa25e37bba7697131491a7e28b7d3050aafa97bfce820 and independently ran8+7tests. Fresh-clone required Python core also passed these tests."
+      ],
+      "independent_key": {
+        "status": "AVAILABLE_FOR_LOCAL_PHASE",
+        "basis": "Independent8lineage/7parity logs on unchanged current source, reconciled with actual implementation and mechanism hashes."
+      },
+      "recommended_local_status": "PHASE_VERIFIED",
+      "open_gate": "None for documented structural-plus-semantic contract; schema-only ancestry proof is explicitly not claimed."
+    },
+    {
+      "id": "AUD-24",
+      "original_source_lines": [
+        201,
+        205,
+        251
+      ],
+      "original_acceptance": "Separate current summary from immutable historical observations; identify snapshot/version, observation/attempt scope and supersession where necessary. Past user approval must never authorize a new action.",
+      "implementation": [
+        {
+          "path": "work/github-push/10k-websites/docs/current-status.md",
+          "sha256": "77ac5a595d5c05d1548df9a28e98bfb1097c0edad2c2073ac77ce9ab48aca2ae"
+        },
+        {
+          "path": "work/github-push/10k-websites/docs/history/index.json",
+          "sha256": "3823cd4b12ceccd333a84a549282a71e55171374fcb700803bb6aa754fb32fd0"
+        },
+        {
+          "path": "work/github-push/10k-websites/docs/verification.md",
+          "sha256": "0360de23baed9cab12ef9858aab0bd40bbfd8f8499195f4087b8750f4d9cdac9"
+        },
+        {
+          "path": "work/github-push/10k-websites/README.md",
+          "sha256": "1ca3e1873363e5ca422cf6b5ac2ae16d549b3e0fbbca0a0b9ccdd9b3e5d2f2c8"
+        },
+        {
+          "path": "work/github-push/10k-websites/evidence/release-v0.1.1/source-index.json",
+          "sha256": "78c8db9aab19724f2757ba4a6547cfa3f94de0edafc027a71be86aed25653bca"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "work/audit-remediation/historical-source-binding-1.json",
+          "sha256": "5f1a6baaffc978158c9e100db3d37fe771b18496a60a5961bb5be353c1e92f98"
+        },
+        {
+          "path": "work/audit-remediation/historical-source-binding-2.json",
+          "sha256": "5043de8c0c9f0c314b1012f2387a746b4ae4aba77d94c2b7a4e4767cefa8f73f"
+        },
+        {
+          "path": "work/audit-remediation/fresh-clone-1/verification/verification.json",
+          "sha256": "cd28bd19e04a53eb294675c71c3000c4a73c86ca85e7b129b1c20934cf93086d"
+        },
+        {
+          "path": "work/audit-remediation/current-proof-independent-validation-1.json",
+          "sha256": "4b71c0b986d86d49a1109018de109612bdfb78b21af28babe150d11b8185cd81"
+        },
+        {
+          "path": "work/audit-remediation/current-proof-publication-1/staging/source-index.json",
+          "sha256": "dff5dec833ee05ab11a7edef06e8fba292e2c3b2fee9071c7db88ab4bc50a9b5"
+        },
+        {
+          "path": "work/audit-remediation/current-proof-publication-1/staging/README.md",
+          "sha256": "793b840bc81d8864ee1987615b24e67075951b260a6c9f509573f695e528d2b2"
+        }
+      ],
+      "observations": [
+        "History index identifies seven material historic checkpoint/approval/verification records, source SHA/version/scope and superseding record; pinned44input history is explicitly NOT_ASSERTED for current source.",
+        "Current status is expressly a dated2026-11-11 pre-freeze progress snapshot and NOT_VERIFIED release, not an up-to-date completion authority. Later current proof staging preserves separate dated attempts and source identities.",
+        "Reusable README/SKILL/verification and historical release index explicitly prohibit carrying past approval/UUID/account authority to a new request, charge or publication. UNKNOWN historical provider outcome stays UNKNOWN.",
+        "Historical source-binding2 pins binding1 SHA and reports exact479baseline+19core preservation. Current clone archive scope independently separates historical-byte integrity from current tests."
+      ],
+      "independent_key": {
+        "status": "AVAILABLE_FOR_LOCAL_PROVENANCE_SCOPE",
+        "basis": "This read-only authority/snapshot mapping, actual index/schema inspection and current hash-bound clone/archive plus independently validated supporting publication."
+      },
+      "recommended_local_status": "PHASE_VERIFIED_LOCAL_PROVENANCE",
+      "open_gate": "Refresh final candidate summary only when final acceptance exists; current dated progress snapshot must not be promoted to release authority."
+    },
+    {
+      "id": "AUD-25",
+      "original_source_lines": [
+        252
+      ],
+      "original_acceptance": "Install reusable runtime/references without the heavyweight experiment archive; keep the archive versioned and hash-bound, preserving history while reducing routine loading.",
+      "implementation": [
+        {
+          "path": "work/github-push/10k-websites/distribution.json",
+          "sha256": "0f0ac5fc93980da74ea7c02eb093258a27c357d4ae9b316f3611a279da889ec7"
+        },
+        {
+          "path": "work/github-push/10k-websites/scripts/distribution.py",
+          "sha256": "2b220480aadf7267d14d126eff19c2bc94d95e013c7eec1dd307cae26c35e7d2"
+        },
+        {
+          "path": "work/github-push/10k-websites/scripts/build_bundle.py",
+          "sha256": "c1d443d87305642c65e4c7a4efad87df8b8448c5f5eb3874890d6d554ae8440a"
+        },
+        {
+          "path": "work/github-push/10k-websites/scripts/install_bundle.py",
+          "sha256": "2266040487f8dfdb4e4d116e4e54e275882b775659cda3add44bb3ec20a18e7b"
+        },
+        {
+          "path": "work/github-push/10k-websites/docs/quickstart.md",
+          "sha256": "ac7b9dc1717e2ee2fb65380a19b9bd4c31a670b4853adc2b6479d7c2148e51c9"
+        },
+        {
+          "path": "work/github-push/10k-websites/evidence/benchmark-v0.1.1/source-index.json",
+          "sha256": "b8586154854171d939ad162deb42ee83e09907e8276d1d54729de1ca2e3ee209"
+        },
+        {
+          "path": "work/github-push/10k-websites/evidence/benchmark-v0.1.1/final-manifest.json",
+          "sha256": "92254e13d5c1a5aab0662abb68e01afc80fe74fc0b9e2e96caecb7da68e2cc2d"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "work/audit-remediation/install-firstuse-2/receipt.json",
+          "sha256": "fb510dbeb1c372f568a6bd299def4d57b0703163cbd83d9f06251490c6b491ca"
+        },
+        {
+          "path": "work/audit-remediation/fresh-clone-1/receipt.json",
+          "sha256": "6f4a7d68d1713da5b00d637941706d0374c35b46a6ef6cdd447b07f81acc72ae"
+        },
+        {
+          "path": "work/audit-remediation/installer-independent-review-postfix-2/adjudication.json",
+          "sha256": "797d67092cb3d13dffda269eab9fc31cb86d1e2fa322cc8d81c4f80d92b57689"
+        },
+        {
+          "path": "work/audit-remediation/historical-source-binding-2.json",
+          "sha256": "5043de8c0c9f0c314b1012f2387a746b4ae4aba77d94c2b7a4e4767cefa8f73f"
+        }
+      ],
+      "observations": [
+        "Explicit lean selector includes82required guidance/runtime/contracts/tests/reference/research files, excludes heavyweight docs/evidence/evals/showcase/framework archives from installation. Build adds one exact hash manifest and protects source/no-overwrite.",
+        "Actual task-local82file build203940bytes installs83members, required core verifies PASS with archive NOT_INCLUDED; conflict preserves original user bytes and exact replacement/restore succeed.",
+        "All82 runtime source hashes match fresh-clone current input inventory. Installer identity/race and packed-limit deltas have independent current SHA-bound acceptance.",
+        "Historical16site/370PNG archive stays in versioned repository with final manifest; raw originals preserved, new proof staging separate."
+      ],
+      "independent_key": {
+        "status": "AVAILABLE_FOR_LOCAL_PHASE",
+        "basis": "Current byte identity review plus independently accepted installer and hash-bound fresh-clone/integration evidence."
+      },
+      "recommended_local_status": "PHASE_VERIFIED",
+      "open_gate": "External/publication placement and final tested-commit release remain separate; no automatic heavy install or release claimed."
+    },
+    {
+      "id": "AUD-28",
+      "original_source_lines": [
+        341,
+        357,
+        363
+      ],
+      "original_acceptance": "A new user follows documented installation and completes a sample task. Five short TR/EN examples show inputs/expected output/checks. Discover Python/Node and separate optional media/browser tools without default installs. If local installation exists, verify preview/conflict/preserved changes/backup/rollback using environment-approved locations.",
+      "implementation": [
+        {
+          "path": "work/github-push/10k-websites/docs/quickstart.md",
+          "sha256": "ac7b9dc1717e2ee2fb65380a19b9bd4c31a670b4853adc2b6479d7c2148e51c9"
+        },
+        {
+          "path": "work/github-push/10k-websites/scripts/environment.py",
+          "sha256": "49b764092f8ecea6ccca72f01397709717234dddd7f4fae1711609a16e884d73"
+        },
+        {
+          "path": "work/github-push/10k-websites/scripts/install_bundle.py",
+          "sha256": "2266040487f8dfdb4e4d116e4e54e275882b775659cda3add44bb3ec20a18e7b"
+        },
+        {
+          "path": "work/github-push/10k-websites/tests/test_install_bundle.py",
+          "sha256": "b72a2da9f57962e87ff3fbdeb9403c3c4f6dee8bc916d943dd0457b9f6c095f3"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "work/audit-remediation/install-firstuse-2/receipt.json",
+          "sha256": "fb510dbeb1c372f568a6bd299def4d57b0703163cbd83d9f06251490c6b491ca"
+        },
+        {
+          "path": "work/audit-remediation/installer-independent-review-postfix-2/adjudication.json",
+          "sha256": "797d67092cb3d13dffda269eab9fc31cb86d1e2fa322cc8d81c4f80d92b57689"
+        },
+        {
+          "path": "work/audit-remediation/installer-independent-review-postfix-2/probe-results.json",
+          "sha256": "779f287f48032fde5c59f84a4a7bbc46caf5975ab249db0739657576e8364b77"
+        },
+        {
+          "path": "work/audit-remediation/fresh-clone-1/receipt.json",
+          "sha256": "6f4a7d68d1713da5b00d637941706d0374c35b46a6ef6cdd447b07f81acc72ae"
+        }
+      ],
+      "observations": [
+        "Quickstart has five bilingual cinematic/product/dashboard/enhancement/audit examples with inputs, expected outcomes and meaningful checks; managed skill mechanism is preferred, no universal target path is imposed.",
+        "Environment tool separates required Python/Node from optional Pillow/FFmpeg/browser and performs discovery only, no default dependency installation.",
+        "Actual task-local installer integration proves preview/new install/required core/conflict/replace/restore and one active discovery skill; independent final installer receipt is current for SHA2266040487f8dfdb4e4d116e4e54e275882b775659cda3add44bb3ec20a18e7b and current test SHAb72a2da9f57962e87ff3fbdeb9403c3c4f6dee8bc916d943dd0457b9f6c095f3. All proof hashes and build/verify hashes match actual files.",
+        "Full source review retains bounded read, same captured archive buffer for hashing/parsing, exact current-target identity, outside-discovery backup, manifest/path/size validation and rollback.",
+        "Original acceptance goes beyond installation/tooling: no current completed sample website task by new/unfamiliar implementer exists. Orchestrator explicitly confirmed this after this reviewer raised the concrete gap; prospective observations have not started."
+      ],
+      "independent_key": {
+        "status": "AVAILABLE_FOR_DOCS_INSTALLER_ONLY",
+        "basis": "Current independent installer boundary acceptance and this actual source/log-hash mapping. No independent first-use sample-task outcome key exists."
+      },
+      "recommended_local_status": "IMPLEMENTED_PARTIAL_ACCEPTANCE",
+      "open_gate": "AUD28-FIRSTUSE: actual newcomer/unfamiliar implementer must complete one documented sample task using installed package/brief/docs, with output, observed tool use, misunderstandings/intervention and task checks recorded. Installation/core PASS alone is insufficient; planned trials are not results."
+    },
+    {
+      "id": "AUD-30",
+      "original_source_lines": [
+        343,
+        379,
+        383
+      ],
+      "original_acceptance": "Release tag points to the tested commit, with user-visible changes, runtime/schema compatibility, supported versions and migration notes. Commit/tag count alone is not quality evidence.",
+      "implementation": [
+        {
+          "path": "work/github-push/10k-websites/VERSION",
+          "sha256": "c58a749f70f5e1ba5394ebcdbfcfa02fa938c4a173d8e41e6c476a7c8b2acddd"
+        },
+        {
+          "path": "work/github-push/10k-websites/docs/releases/0.2.0.md",
+          "sha256": "23cf5f42d87a126897d9fddcbbbdbdc88f7ba58e2dbd1fc6e7f89d0aa22bc54b"
+        },
+        {
+          "path": "work/github-push/10k-websites/README.md",
+          "sha256": "1ca3e1873363e5ca422cf6b5ac2ae16d549b3e0fbbca0a0b9ccdd9b3e5d2f2c8"
+        },
+        {
+          "path": "work/github-push/10k-websites/docs/current-status.md",
+          "sha256": "77ac5a595d5c05d1548df9a28e98bfb1097c0edad2c2073ac77ce9ab48aca2ae"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "work/audit-remediation/local-candidate-commit-1.json",
+          "sha256": "7636467f4486ca7343e0a3b6aff682290348c6d6da0f0d610876c58a13eb102c"
+        },
+        {
+          "path": "work/audit-remediation/fresh-clone-1/receipt.json",
+          "sha256": "6f4a7d68d1713da5b00d637941706d0374c35b46a6ef6cdd447b07f81acc72ae"
+        },
+        {
+          "path": "work/audit-remediation/local-matrix-attempt-4.json",
+          "sha256": "2a2257c1ad52eaf0b2a6d1c4573429b0b3128fa6804253ca241f82ea1898c48b"
+        }
+      ],
+      "observations": [
+        "Candidate release notes describe concrete visible changes, preserved mode IDs, new indirect-lineage rejection, lean installation migration and narrowed Python3.12/Node22 supported targets.",
+        "Release notes explicitly say candidate not released and require actual tested-commit acceptance before creating a tag. Current local candidate commit has no release/tag/push claim.",
+        "No tag/push/release is authorized by a historical receipt or this local review."
+      ],
+      "independent_key": {
+        "status": "AVAILABLE_FOR_PREPARATION_ONLY",
+        "basis": "Read-only notes/source/tested-local-commit mapping; release auditor/tag identity key does not yet exist."
+      },
+      "recommended_local_status": "IMPLEMENTED_RELEASE_PREPARATION",
+      "open_gate": "PENDING_FUTURE_RELEASE_GATE: after all required original acceptance closes, fresh release audit and actual current tests must bind the exact release commit/tag. Hosted CI remains NOT_RUN; no tag/push/release here."
+    },
+    {
+      "id": "AUD-34",
+      "original_source_lines": [
+        452,
+        466,
+        472
+      ],
+      "original_acceptance": "Explicitly map public task categories to all schema/runtime mode IDs; document premium-business or migrate compatibly; do not silently invalidate old contracts.",
+      "implementation": [
+        {
+          "path": "work/github-push/10k-websites/SKILL.md",
+          "sha256": "3372edb4d45db7f234a8bf6ef11f566b9bbd17f673f83d47288aab9c075febcd"
+        },
+        {
+          "path": "work/github-push/10k-websites/references/creative-direction.md",
+          "sha256": "c6eb6ea9a49a23c2f8aa9114695a9de4df9bf08033ddf72b26fc98e9c08dbaa8"
+        },
+        {
+          "path": "work/github-push/10k-websites/contracts/creative.schema.json",
+          "sha256": "247d3972bb444878489f54a919a20c4e3fa0a68bd4b78c70272dfee6b1b1523c"
+        },
+        {
+          "path": "work/github-push/10k-websites/scripts/quality.py",
+          "sha256": "3544ba15291370cb598fa25e37bba7697131491a7e28b7d3050aafa97bfce820"
+        },
+        {
+          "path": "work/github-push/10k-websites/tests/test_contract_consistency.py",
+          "sha256": "cdf0aca393f75032b4491ad46833a9751a8d799f8ed737818d947aee5c581a35"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "work/audit-remediation/independent-code-review/contract-parity.log",
+          "sha256": "96da2c49e1ecfa73a6e3252d090f74146bd01d0b19d7e1417f7070d05c4cd403"
+        },
+        {
+          "path": "work/audit-remediation/mechanisms/verification.json",
+          "sha256": "73d2aca6e697f5db403c60166cf0459c9381ce98dc974cb57301c6f017380f70"
+        },
+        {
+          "path": "work/audit-remediation/fresh-clone-1/verification/python-unit.log",
+          "sha256": "194204bfb544421550fb7f085b82967293204fa8a7824939102750c688ccd3e8"
+        }
+      ],
+      "observations": [
+        "SKILL mode table has7explicit rows; Business/services maps to premium-business. Creative-direction lists the same7IDs.",
+        "quality.CREATIVE_MODES centralizes exactly the published creative enum. Base-to-current diff retains old enum values; no silent removal or newly incompatible ID was introduced.",
+        "Parity test compares enum sets and accepts a valid contract for every old mode including premium-business; independent7test parity run and current fresh-clone core agree."
+      ],
+      "independent_key": {
+        "status": "AVAILABLE_FOR_LOCAL_PHASE",
+        "basis": "Read-only public-category/code/schema reconciliation plus source-current independent parity and clone execution."
+      },
+      "recommended_local_status": "PHASE_VERIFIED",
+      "open_gate": "None for explicit mode mapping and backwards-compatible acceptance."
+    },
+    {
+      "id": "AUD-38",
+      "original_source_lines": [
+        456,
+        496,
+        500
+      ],
+      "original_acceptance": "Preserve raw historical records and create separately identified portable/privacy-controlled views. Bind originals and derivations by hashes; normalize project paths, check actual project-file references and separately declare external Python/Node/skill tools.",
+      "implementation": [
+        {
+          "path": "work/github-push/10k-websites/tests/portable/provenance.json",
+          "sha256": "c8eb429e6785b551681784e2449fbd3511440fa8139b1f605c51d742fe0af344"
+        },
+        {
+          "path": "work/github-push/10k-websites/evidence/benchmark-v0.1.1/source-index.json",
+          "sha256": "b8586154854171d939ad162deb42ee83e09907e8276d1d54729de1ca2e3ee209"
+        },
+        {
+          "path": "work/github-push/10k-websites/evidence/release-v0.1.1/source-index.json",
+          "sha256": "78c8db9aab19724f2757ba4a6547cfa3f94de0edafc027a71be86aed25653bca"
+        },
+        {
+          "path": "work/github-push/10k-websites/docs/verification.md",
+          "sha256": "0360de23baed9cab12ef9858aab0bd40bbfd8f8499195f4087b8750f4d9cdac9"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "work/audit-remediation/public-view-independent-review-1.json",
+          "sha256": "111c196724bb3fe100d2db646bcb52463a1603a388853094b1e5acc86491952a"
+        },
+        {
+          "path": "work/audit-remediation/historical-source-binding-2.json",
+          "sha256": "5043de8c0c9f0c314b1012f2387a746b4ae4aba77d94c2b7a4e4767cefa8f73f"
+        },
+        {
+          "path": "work/audit-remediation/current-proof-independent-validation-1.json",
+          "sha256": "4b71c0b986d86d49a1109018de109612bdfb78b21af28babe150d11b8185cd81"
+        },
+        {
+          "path": "work/audit-remediation/current-proof-publication-1/staging/source-index.json",
+          "sha256": "dff5dec833ee05ab11a7edef06e8fba292e2c3b2fee9071c7db88ab4bc50a9b5"
+        },
+        {
+          "path": "work/audit-remediation/current-proof-publication-1/staging/final-manifest.json",
+          "sha256": "5cce1c000bbb33033ae4a59aa5329e5b2b2549977aa01f52fd2b321bcf38290a"
+        },
+        {
+          "path": "work/audit-remediation/current-proof-publication-1/staging/validation.json",
+          "sha256": "bba44f47a43b97a9f92efce38486f99511b5d4fcf28eded73587443bb71c04ee"
+        },
+        {
+          "path": "work/audit-remediation/current-proof-publication-1/staging/README.md",
+          "sha256": "793b840bc81d8864ee1987615b24e67075951b260a6c9f509573f695e528d2b2"
+        },
+        {
+          "path": "work/audit-remediation/current-proof-publication-1/staging/command-pointers.json",
+          "sha256": "7005777b152b383faba589e57a6d9587365123e72ecf917d32febe508a6d5084"
+        },
+        {
+          "path": "work/audit-remediation/current-proof-publication-1/staging/exclusions.json",
+          "sha256": "0a55ddf9cb2acb2677ec4641a891d9ff38a5d91314e21c74780f351b4eea2c8a"
+        },
+        {
+          "path": "work/audit-remediation/validate_publication_independently.py",
+          "sha256": "11b8913ba764403639bd50000467039b01752168e4c6ff72a4955876ab2b0483"
+        }
+      ],
+      "observations": [
+        "Historical source indexes distinguish exact bytes and3independently reviewed portable derived JSON views. Their actual current derived SHAs match the accepted review receipt; raw originals are not rewritten.",
+        "Current supporting proof publication is now finalized staging, not the unfinished earlier draft:533payload files and final manifest SHA5cce1c000bbb33033ae4a59aa5329e5b2b2549977aa01f52fd2b321bcf38290a. This reviewer checked all533payload actual byte sizes/SHA and all526original source identities with zero mismatch.",
+        "Source-index has506exact originals/20explicit derived records; all168current final showcase PNGs are exact. Source-index SHAdff5dec833ee05ab11a7edef06e8fba292e2c3b2fee9071c7db88ab4bc50a9b5 and validator source SHA match independent controller receipt.",
+        "Independent validator actual source compares allowed path transformations recursively, preserves JSON types/keys/list lengths/non-string values, checks50exact source aliases, scans279text files and records225allowed string-leaf changes with zero absolute host path flags. Its execution receipt is assembly validation only.",
+        "README/source-index/exclusions explain original-project-relative path resolution, omitted runtime binaries/caches/private material, hash-bound command pointers and external runtime placeholders. Original report hashes intentionally refer to originals, with derived mapping separate.",
+        "No current native evaluation private inputs/results were read. Publication assembly does not create new underlying execution, unfamiliar-user evidence or release acceptance."
+      ],
+      "independent_key": {
+        "status": "AVAILABLE_FOR_LOCAL_PUBLICATION_ASSEMBLY",
+        "basis": "Independent controller validation separate from publisher plus this actual final-manifest/source-index/source-identity review; existing historical views retain prior independent key."
+      },
+      "recommended_local_status": "PHASE_VERIFIED_LOCAL_PUBLICATION_ASSEMBLY",
+      "open_gate": "Supporting proof staging has not yet been added to repository or pushed. Preserve accepted byte identities on addition; external publication and fresh release audit remain separate."
+    }
+  ],
+  "review_state": "COMPLETE_BOUNDED_REVIEW",
+  "original_audit_sha256": "fa0ae3ccdd5224fc8d98f7608ace198b7591af77db97d39e7794b5cc77d16049",
+  "candidate_commit": "1203d8cb517dd066587de84d6c74693331f7383c",
+  "risk": "Moderate",
+  "release_verdict": "NOT_ISSUED_LOCAL_PHASE_REVIEW_ONLY",
+  "findings": [
+    {
+      "id": "FOUNDATION-AUD28-FIRSTUSE",
+      "severity": "Acceptance gap",
+      "criterion": "AUD-28",
+      "state": "OPEN",
+      "description": "Installation/tooling verified but no current newcomer/unfamiliar implementer has completed the documented sample task.",
+      "closure": "Actual task/output/tool-use and checks evidence, independent acceptance; do not infer from installation receipt."
+    }
+  ]
+}

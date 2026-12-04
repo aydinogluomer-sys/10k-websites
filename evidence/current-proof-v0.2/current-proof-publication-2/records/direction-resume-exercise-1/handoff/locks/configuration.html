@@ -1,0 +1,22 @@
+<section class="configuration" aria-labelledby="configuration-title">
+      <div class="section-heading"><h2 id="configuration-title">Yapılandırma notu</h2><p>Seçin, adlandırın, yerel bir metin dosyası olarak alın.</p></div>
+      <form id="configuration" autocomplete="off" aria-describedby="appearance-note local-note">
+        <fieldset class="appearance-options"><legend><span class="step">01</span> Malzeme görünümü</legend><div class="choices"><label class="choice"><input type="radio" name="appearance" value="steel" checked required><span>Çelik</span><span class="swatch steel" aria-hidden="true"></span></label><label class="choice"><input type="radio" name="appearance" value="aluminium" required><span>Alüminyum</span><span class="swatch aluminium" aria-hidden="true"></span></label></div></fieldset>
+        <figure class="product-stage" aria-labelledby="product-caption">
+          <div class="object-label"><span>R12 / çizim</span><span>06 bağlantı · 01 merkez</span></div>
+          <img src="assets/rotor.svg" width="960" height="720" alt="Altı çevresel bağlantı noktası ve bir merkez açıklığı olan özgün halka biçimli ürün çizimi.">
+          <figcaption id="product-caption">Kaynak çizim bütünüyle korunur. Seçiminiz aşağıdaki ton örneğine ve yapılandırma notuna yansır.</figcaption>
+          <div class="preview-strip" data-preview data-appearance="steel" data-finish="graphite"><span class="tone-sample" aria-hidden="true"></span><div><span class="micro">Görünüm önizlemesi</span><p class="selection-summary" aria-live="polite" aria-atomic="true"><span data-summary-appearance>Çelik</span> <span aria-hidden="true">/</span> <span data-summary-finish>Grafit</span></p></div></div>
+        </figure>
+        <fieldset class="finish-options"><legend><span class="step">02</span> Yüzey görünümü</legend><div class="choices"><label class="choice"><input type="radio" name="finish" value="graphite" checked required><span>Grafit</span><span class="swatch graphite" aria-hidden="true"></span></label><label class="choice"><input type="radio" name="finish" value="natural" required><span>Doğal</span><span class="swatch natural" aria-hidden="true"></span></label></div></fieldset>
+        <p class="appearance-note" id="appearance-note">Seçenekler yalnız görsel sunum içindir. Gerçek malzeme, üretim veya performans taahhüdü içermez.</p>
+        <div class="project-fields">
+          <div class="field"><label for="project-name">Proje adı <span>gerekli</span></label><input id="project-name" name="project" type="text" maxlength="80" required aria-describedby="project-help project-error"><p class="field-help" id="project-help">En fazla 80 karakter.</p><p class="error" id="project-error" hidden></p></div>
+          <div class="field"><label for="project-note">Kısa not <span>isteğe bağlı</span></label><textarea id="project-note" name="note" rows="2" maxlength="500" aria-describedby="note-help"></textarea><p class="field-help" id="note-help">En fazla 500 karakter.</p></div>
+          <div class="action-area"><button type="submit" id="prepare" disabled>Yapılandırma notunu hazırla <span aria-hidden="true">↗</span></button><p class="local-note" id="local-note">Yalnız bu sayfada hazırlanır; hiçbir yere gönderilmez. Yenilemeden önce dosyanızı indirin.</p></div>
+        </div>
+        <p class="status" id="status" role="status" aria-live="polite"></p>
+        <section class="prepared-panel" id="prepared-panel" aria-labelledby="prepared-title" hidden><h3 id="prepared-title" tabindex="-1">Notunuz hazır</h3><p>Metni kontrol edin; dosyayı indirin veya kopyalayın.</p><pre id="prepared-content" tabindex="0" aria-label="Hazırlanan yapılandırma notu"></pre><a id="download" class="download" download="dongu-r12-yapilandirma.txt">Metin dosyasını indir <span aria-hidden="true">↓</span></a></section>
+        <noscript><p class="error">Dosyayı hazırlamak için JavaScript gerekir. Ürün çizimi ve seçenekler bu sayfada okunabilir; notunuzu elle kaydedebilirsiniz.</p></noscript>
+      </form>
+    </section>

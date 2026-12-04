@@ -1,0 +1,24 @@
+{
+  "label": "B12",
+  "brief": "editorial",
+  "started_utc": "2026-10-29T05:01:25.055625+00:00",
+  "elapsed_seconds": 186.556,
+  "exit_code": 1,
+  "timed_out": true,
+  "rate_limited": false,
+  "html_exists": false,
+  "output_produced": false,
+  "html_sha256": null,
+  "initial_html_sha256": null,
+  "notes_exists": false,
+  "tokens": null,
+  "runtime_errors": [],
+  "event_types": {
+    "turn.started": 1,
+    "item.started": 3,
+    "item.completed": 5,
+    "thread.started": 1
+  },
+  "media_spend": 0,
+  "status": "FAILED"
+}

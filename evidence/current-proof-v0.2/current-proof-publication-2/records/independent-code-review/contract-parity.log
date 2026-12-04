@@ -1,0 +1,12 @@
+test_ancestry_and_unique_ids_require_the_complete_semantic_contract (test_contract_consistency.ContractConsistencyTests.test_ancestry_and_unique_ids_require_the_complete_semantic_contract) ... ok
+test_asset_structural_mutations_agree (test_contract_consistency.ContractConsistencyTests.test_asset_structural_mutations_agree) ... ok
+test_creative_structural_mutations_agree (test_contract_consistency.ContractConsistencyTests.test_creative_structural_mutations_agree) ... ok
+test_duplicate_section_ids_and_integer_representation_are_explicit_extra_checks (test_contract_consistency.ContractConsistencyTests.test_duplicate_section_ids_and_integer_representation_are_explicit_extra_checks) ... ok
+test_missing_required_unknown_fields_and_wrong_versions_agree (test_contract_consistency.ContractConsistencyTests.test_missing_required_unknown_fields_and_wrong_versions_agree) ... ok
+test_snapshot_structural_mutations_agree (test_contract_consistency.ContractConsistencyTests.test_snapshot_structural_mutations_agree) ... ok
+test_valid_contracts_and_all_backward_compatible_modes (test_contract_consistency.ContractConsistencyTests.test_valid_contracts_and_all_backward_compatible_modes) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.127s
+
+OK

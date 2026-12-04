@@ -31,6 +31,8 @@ For brand specificity, composition, typography, image authenticity, content, sec
 
 Repeated cards, purple gradients, dark palettes and popular fonts are not automatic failures. Record why a pattern serves this brief or why it feels interchangeable. Avoid replacing one template with a different fashionable template. Originality can come from restraint, copy, photography, interaction or information architecture.
 
+If a direction or rendered critique remains uncertain, consult only the relevant comparison in [case-calibration.md](case-calibration.md). Its product, editorial and working-dashboard examples explain observable decisions and bounded corrections; they do not prescribe a house style or replace independent review of this project's actual output.
+
 ## Specialist handoffs
 
 Delegate only useful independent work: brand research, motion pilot, semantic media continuity, rendered visual review. Give the specialist original requirements, affected locks, actual assets/rendering and a bounded question. The reviewer reports observable findings and uncertainty; it cannot approve on the builder's description alone.

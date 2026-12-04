@@ -1,0 +1,805 @@
+{
+  "brief": "editorial",
+  "provenance": "local lab; synthetic data; no field claims",
+  "transport": "http-loopback",
+  "widths": [
+    {
+      "width": 320,
+      "reduced": false,
+      "render_ms": 1620,
+      "overflow": false,
+      "title": "Estuary Field Notes — At the waterline",
+      "h1": "A wall thatmeasuresthe river.",
+      "brokenImages": [],
+      "bodyText": 1480,
+      "navigation": [
+        {
+          "domContentLoadedMs": 321.39999997615814,
+          "loadMs": 544.5,
+          "transferSize": 17362
+        }
+      ],
+      "controls": [
+        {
+          "tag": "BUTTON",
+          "name": "Read the field note ↗",
+          "testid": "open-lead"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "+ Save for later",
+          "testid": "save-story"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "All notes (3)",
+          "testid": "filter-all"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Infrastructure",
+          "testid": "filter-infrastructure"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "People",
+          "testid": "filter-people"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Ecology",
+          "testid": "filter-ecology"
+        },
+        {
+          "tag": "INPUT",
+          "name": "Email address",
+          "testid": "email"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Keep me posted ↗",
+          "testid": "submit"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Close story",
+          "testid": "close-detail"
+        }
+      ]
+    },
+    {
+      "width": 320,
+      "reduced": true,
+      "render_ms": 1175,
+      "overflow": false,
+      "title": "Estuary Field Notes — At the waterline",
+      "h1": "A wall thatmeasuresthe river.",
+      "brokenImages": [],
+      "bodyText": 1480,
+      "navigation": [
+        {
+          "domContentLoadedMs": 50.700000047683716,
+          "loadMs": 214.10000002384186,
+          "transferSize": 17362
+        }
+      ],
+      "controls": [
+        {
+          "tag": "BUTTON",
+          "name": "Read the field note ↗",
+          "testid": "open-lead"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "+ Save for later",
+          "testid": "save-story"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "All notes (3)",
+          "testid": "filter-all"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Infrastructure",
+          "testid": "filter-infrastructure"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "People",
+          "testid": "filter-people"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Ecology",
+          "testid": "filter-ecology"
+        },
+        {
+          "tag": "INPUT",
+          "name": "Email address",
+          "testid": "email"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Keep me posted ↗",
+          "testid": "submit"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Close story",
+          "testid": "close-detail"
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "reduced": false,
+      "render_ms": 1088,
+      "overflow": false,
+      "title": "Estuary Field Notes — At the waterline",
+      "h1": "A wall thatmeasuresthe river.",
+      "brokenImages": [],
+      "bodyText": 1480,
+      "navigation": [
+        {
+          "domContentLoadedMs": 68.59999996423721,
+          "loadMs": 246,
+          "transferSize": 17362
+        }
+      ],
+      "controls": [
+        {
+          "tag": "BUTTON",
+          "name": "Read the field note ↗",
+          "testid": "open-lead"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "+ Save for later",
+          "testid": "save-story"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "All notes (3)",
+          "testid": "filter-all"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Infrastructure",
+          "testid": "filter-infrastructure"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "People",
+          "testid": "filter-people"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Ecology",
+          "testid": "filter-ecology"
+        },
+        {
+          "tag": "INPUT",
+          "name": "Email address",
+          "testid": "email"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Keep me posted ↗",
+          "testid": "submit"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Close story",
+          "testid": "close-detail"
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "reduced": true,
+      "render_ms": 1139,
+      "overflow": false,
+      "title": "Estuary Field Notes — At the waterline",
+      "h1": "A wall thatmeasuresthe river.",
+      "brokenImages": [],
+      "bodyText": 1480,
+      "navigation": [
+        {
+          "domContentLoadedMs": 55.799999952316284,
+          "loadMs": 254.79999995231628,
+          "transferSize": 17362
+        }
+      ],
+      "controls": [
+        {
+          "tag": "BUTTON",
+          "name": "Read the field note ↗",
+          "testid": "open-lead"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "+ Save for later",
+          "testid": "save-story"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "All notes (3)",
+          "testid": "filter-all"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Infrastructure",
+          "testid": "filter-infrastructure"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "People",
+          "testid": "filter-people"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Ecology",
+          "testid": "filter-ecology"
+        },
+        {
+          "tag": "INPUT",
+          "name": "Email address",
+          "testid": "email"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Keep me posted ↗",
+          "testid": "submit"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Close story",
+          "testid": "close-detail"
+        }
+      ]
+    },
+    {
+      "width": 768,
+      "reduced": false,
+      "render_ms": 1421,
+      "overflow": false,
+      "title": "Estuary Field Notes — At the waterline",
+      "h1": "A wall thatmeasuresthe river.",
+      "brokenImages": [],
+      "bodyText": 1502,
+      "navigation": [
+        {
+          "domContentLoadedMs": 170.89999997615814,
+          "loadMs": 391.80000001192093,
+          "transferSize": 17362
+        }
+      ],
+      "controls": [
+        {
+          "tag": "BUTTON",
+          "name": "Read the field note ↗",
+          "testid": "open-lead"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "+ Save for later",
+          "testid": "save-story"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "All notes (3)",
+          "testid": "filter-all"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Infrastructure",
+          "testid": "filter-infrastructure"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "People",
+          "testid": "filter-people"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Ecology",
+          "testid": "filter-ecology"
+        },
+        {
+          "tag": "INPUT",
+          "name": "Email address",
+          "testid": "email"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Keep me posted ↗",
+          "testid": "submit"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Close story",
+          "testid": "close-detail"
+        }
+      ]
+    },
+    {
+      "width": 768,
+      "reduced": true,
+      "render_ms": 1439,
+      "overflow": false,
+      "title": "Estuary Field Notes — At the waterline",
+      "h1": "A wall thatmeasuresthe river.",
+      "brokenImages": [],
+      "bodyText": 1502,
+      "navigation": [
+        {
+          "domContentLoadedMs": 247.19999998807907,
+          "loadMs": 414.69999998807907,
+          "transferSize": 17362
+        }
+      ],
+      "controls": [
+        {
+          "tag": "BUTTON",
+          "name": "Read the field note ↗",
+          "testid": "open-lead"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "+ Save for later",
+          "testid": "save-story"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "All notes (3)",
+          "testid": "filter-all"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Infrastructure",
+          "testid": "filter-infrastructure"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "People",
+          "testid": "filter-people"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Ecology",
+          "testid": "filter-ecology"
+        },
+        {
+          "tag": "INPUT",
+          "name": "Email address",
+          "testid": "email"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Keep me posted ↗",
+          "testid": "submit"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Close story",
+          "testid": "close-detail"
+        }
+      ]
+    },
+    {
+      "width": 1024,
+      "reduced": false,
+      "render_ms": 1697,
+      "overflow": false,
+      "title": "Estuary Field Notes — At the waterline",
+      "h1": "A wall thatmeasuresthe river.",
+      "brokenImages": [],
+      "bodyText": 1543,
+      "navigation": [
+        {
+          "domContentLoadedMs": 298.30000001192093,
+          "loadMs": 301.39999997615814,
+          "transferSize": 17362
+        }
+      ],
+      "controls": [
+        {
+          "tag": "BUTTON",
+          "name": "Read the field note ↗",
+          "testid": "open-lead"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "+ Save for later",
+          "testid": "save-story"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "All notes (3)",
+          "testid": "filter-all"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Infrastructure",
+          "testid": "filter-infrastructure"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "People",
+          "testid": "filter-people"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Ecology",
+          "testid": "filter-ecology"
+        },
+        {
+          "tag": "INPUT",
+          "name": "Email address",
+          "testid": "email"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Keep me posted ↗",
+          "testid": "submit"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Close story",
+          "testid": "close-detail"
+        }
+      ]
+    },
+    {
+      "width": 1024,
+      "reduced": true,
+      "render_ms": 1293,
+      "overflow": false,
+      "title": "Estuary Field Notes — At the waterline",
+      "h1": "A wall thatmeasuresthe river.",
+      "brokenImages": [],
+      "bodyText": 1543,
+      "navigation": [
+        {
+          "domContentLoadedMs": 84.5,
+          "loadMs": 282.60000002384186,
+          "transferSize": 17362
+        }
+      ],
+      "controls": [
+        {
+          "tag": "BUTTON",
+          "name": "Read the field note ↗",
+          "testid": "open-lead"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "+ Save for later",
+          "testid": "save-story"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "All notes (3)",
+          "testid": "filter-all"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Infrastructure",
+          "testid": "filter-infrastructure"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "People",
+          "testid": "filter-people"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Ecology",
+          "testid": "filter-ecology"
+        },
+        {
+          "tag": "INPUT",
+          "name": "Email address",
+          "testid": "email"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Keep me posted ↗",
+          "testid": "submit"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Close story",
+          "testid": "close-detail"
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "reduced": false,
+      "render_ms": 1210,
+      "overflow": false,
+      "title": "Estuary Field Notes — At the waterline",
+      "h1": "A wall thatmeasuresthe river.",
+      "brokenImages": [],
+      "bodyText": 1543,
+      "navigation": [
+        {
+          "domContentLoadedMs": 66.5,
+          "loadMs": 253.30000001192093,
+          "transferSize": 17362
+        }
+      ],
+      "controls": [
+        {
+          "tag": "BUTTON",
+          "name": "Read the field note ↗",
+          "testid": "open-lead"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "+ Save for later",
+          "testid": "save-story"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "All notes (3)",
+          "testid": "filter-all"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Infrastructure",
+          "testid": "filter-infrastructure"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "People",
+          "testid": "filter-people"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Ecology",
+          "testid": "filter-ecology"
+        },
+        {
+          "tag": "INPUT",
+          "name": "Email address",
+          "testid": "email"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Keep me posted ↗",
+          "testid": "submit"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Close story",
+          "testid": "close-detail"
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "reduced": true,
+      "render_ms": 1332,
+      "overflow": false,
+      "title": "Estuary Field Notes — At the waterline",
+      "h1": "A wall thatmeasuresthe river.",
+      "brokenImages": [],
+      "bodyText": 1543,
+      "navigation": [
+        {
+          "domContentLoadedMs": 62.80000001192093,
+          "loadMs": 276.39999997615814,
+          "transferSize": 17362
+        }
+      ],
+      "controls": [
+        {
+          "tag": "BUTTON",
+          "name": "Read the field note ↗",
+          "testid": "open-lead"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "+ Save for later",
+          "testid": "save-story"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "All notes (3)",
+          "testid": "filter-all"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Infrastructure",
+          "testid": "filter-infrastructure"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "People",
+          "testid": "filter-people"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Ecology",
+          "testid": "filter-ecology"
+        },
+        {
+          "tag": "INPUT",
+          "name": "Email address",
+          "testid": "email"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Keep me posted ↗",
+          "testid": "submit"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Close story",
+          "testid": "close-detail"
+        }
+      ]
+    },
+    {
+      "width": 1920,
+      "reduced": false,
+      "render_ms": 1317,
+      "overflow": false,
+      "title": "Estuary Field Notes — At the waterline",
+      "h1": "A wall thatmeasuresthe river.",
+      "brokenImages": [],
+      "bodyText": 1543,
+      "navigation": [
+        {
+          "domContentLoadedMs": 108.10000002384186,
+          "loadMs": 317.10000002384186,
+          "transferSize": 17362
+        }
+      ],
+      "controls": [
+        {
+          "tag": "BUTTON",
+          "name": "Read the field note ↗",
+          "testid": "open-lead"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "+ Save for later",
+          "testid": "save-story"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "All notes (3)",
+          "testid": "filter-all"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Infrastructure",
+          "testid": "filter-infrastructure"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "People",
+          "testid": "filter-people"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Ecology",
+          "testid": "filter-ecology"
+        },
+        {
+          "tag": "INPUT",
+          "name": "Email address",
+          "testid": "email"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Keep me posted ↗",
+          "testid": "submit"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Close story",
+          "testid": "close-detail"
+        }
+      ]
+    },
+    {
+      "width": 1920,
+      "reduced": true,
+      "render_ms": 1270,
+      "overflow": false,
+      "title": "Estuary Field Notes — At the waterline",
+      "h1": "A wall thatmeasuresthe river.",
+      "brokenImages": [],
+      "bodyText": 1543,
+      "navigation": [
+        {
+          "domContentLoadedMs": 69.39999997615814,
+          "loadMs": 251.69999998807907,
+          "transferSize": 17362
+        }
+      ],
+      "controls": [
+        {
+          "tag": "BUTTON",
+          "name": "Read the field note ↗",
+          "testid": "open-lead"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "+ Save for later",
+          "testid": "save-story"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "All notes (3)",
+          "testid": "filter-all"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Infrastructure",
+          "testid": "filter-infrastructure"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "People",
+          "testid": "filter-people"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Ecology",
+          "testid": "filter-ecology"
+        },
+        {
+          "tag": "INPUT",
+          "name": "Email address",
+          "testid": "email"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Keep me posted ↗",
+          "testid": "submit"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Close story",
+          "testid": "close-detail"
+        }
+      ]
+    }
+  ],
+  "interactions": [
+    {
+      "name": "filter and story panel",
+      "pass": true
+    },
+    {
+      "name": "reading list state",
+      "pass": true
+    },
+    {
+      "name": "invalid form is rejected",
+      "pass": true
+    },
+    {
+      "name": "valid form confirms locally",
+      "pass": true
+    }
+  ],
+  "console_errors": [],
+  "external_requests": [],
+  "performance": [],
+  "source_sha256": "c5f2bfe55c30e5631a005c09c405a010f0b22a4ffe99f1559c8b9ea6929deb6a",
+  "browser": "156.0.8078.48",
+  "node": "v24.22.1",
+  "keyboard_first_focus": {
+    "tag": "A",
+    "text": "Skip to stories",
+    "outline": "solid"
+  },
+  "status": "PASS"
+}

@@ -1,0 +1,18 @@
+test_alpha_changes_are_compared (test_image_diff.ImageDiffTests.test_alpha_changes_are_compared) ... ok
+test_approved_mask_only_covers_declared_area (test_image_diff.ImageDiffTests.test_approved_mask_only_covers_declared_area) ... ok
+test_candidate_hash_cannot_authorize_mask (test_image_diff.ImageDiffTests.test_candidate_hash_cannot_authorize_mask) ... ok
+test_cli_machine_report_and_exit_status (test_image_diff.ImageDiffTests.test_cli_machine_report_and_exit_status) ... ok
+test_corrupt_png_cli_keeps_machine_report (test_image_diff.ImageDiffTests.test_corrupt_png_cli_keeps_machine_report) ... ok
+test_declared_channel_and_ratio_tolerances (test_image_diff.ImageDiffTests.test_declared_channel_and_ratio_tolerances) ... ok
+test_full_mask_and_union_mask_rejected (test_image_diff.ImageDiffTests.test_full_mask_and_union_mask_rejected) ... ok
+test_identical_capture_passes (test_image_diff.ImageDiffTests.test_identical_capture_passes) ... ok
+test_invalid_ranges_nonfinite_and_outside_rect_rejected (test_image_diff.ImageDiffTests.test_invalid_ranges_nonfinite_and_outside_rect_rejected) ... ok
+test_not_png_and_corrupt_png_rejected (test_image_diff.ImageDiffTests.test_not_png_and_corrupt_png_rejected) ... ok
+test_single_changed_pixel_fails (test_image_diff.ImageDiffTests.test_single_changed_pixel_fails) ... ok
+test_size_mismatch_fails (test_image_diff.ImageDiffTests.test_size_mismatch_fails) ... ok
+test_unapproved_mask_and_unknown_candidate_mask_rejected (test_image_diff.ImageDiffTests.test_unapproved_mask_and_unknown_candidate_mask_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.674s
+
+OK

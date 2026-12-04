@@ -1,0 +1,369 @@
+{
+  "id": "B15",
+  "inputHashes": {
+    "brief.md": "71d3fe9efd17263c1e335c53876a5bbc5d7ecf414b39816952c5151289180363",
+    "index.html": "683eeb18a5b434edcc6ed69c0b1873db8db37944edb5f5865daa5e5c3d9c4b16",
+    "renders/1024-reduced.png": "2f53daa2ba75b8e03f63fba468c124af5e04f261b1a9e655ad2e58fc1345754d",
+    "renders/1024.png": "2f53daa2ba75b8e03f63fba468c124af5e04f261b1a9e655ad2e58fc1345754d",
+    "renders/1440-reduced.png": "b766e8ad4a37d24cd2f64fde72e8fe5e3fa262ce10987e84a0a14886c55828b8",
+    "renders/1440.png": "b766e8ad4a37d24cd2f64fde72e8fe5e3fa262ce10987e84a0a14886c55828b8",
+    "renders/1920-reduced.png": "9caa740cfd93c2047df2d57f38bc76a15563d5819149e23c0e0b3e15544dd40a",
+    "renders/1920.png": "9caa740cfd93c2047df2d57f38bc76a15563d5819149e23c0e0b3e15544dd40a",
+    "renders/320-reduced.png": "30a004896a18ef64bcdfad1d7843365f14ad97c2a0bb5249c3b4280e1d459da5",
+    "renders/320.png": "30a004896a18ef64bcdfad1d7843365f14ad97c2a0bb5249c3b4280e1d459da5",
+    "renders/390-reduced.png": "ce13cabac15022ec991f4858f26e1d33da3a18ae0942a75a76c6f0b2286dba2b",
+    "renders/390.png": "ce13cabac15022ec991f4858f26e1d33da3a18ae0942a75a76c6f0b2286dba2b",
+    "renders/768-reduced.png": "835e78997ae8693da051676756ed6e2d91e5405ed088dd5e57e13637cb738518",
+    "renders/768.png": "835e78997ae8693da051676756ed6e2d91e5405ed088dd5e57e13637cb738518",
+    "renders/browser-report.json": "1cac7130d78a96785fa61b69d462dab490880eab8873e6439eff81c2f436cd0c",
+    "renders/interaction-final.png": "e68a95ce1334f06ae378f67c723ea7ab264da8933b817ee9cac42952da97ca69"
+  },
+  "viewports": [
+    {
+      "width": 320,
+      "scrollWidth": 320,
+      "overflow": false,
+      "bodyHeight": 3868,
+      "title": "Estuary — Field Notes"
+    },
+    {
+      "width": 390,
+      "scrollWidth": 390,
+      "overflow": false,
+      "bodyHeight": 3639,
+      "title": "Estuary — Field Notes"
+    },
+    {
+      "width": 768,
+      "scrollWidth": 768,
+      "overflow": false,
+      "bodyHeight": 2107,
+      "title": "Estuary — Field Notes"
+    },
+    {
+      "width": 1024,
+      "scrollWidth": 1024,
+      "overflow": false,
+      "bodyHeight": 1964,
+      "title": "Estuary — Field Notes"
+    },
+    {
+      "width": 1440,
+      "scrollWidth": 1440,
+      "overflow": false,
+      "bodyHeight": 2031,
+      "title": "Estuary — Field Notes"
+    },
+    {
+      "width": 1920,
+      "scrollWidth": 1920,
+      "overflow": false,
+      "bodyHeight": 2127,
+      "title": "Estuary — Field Notes"
+    }
+  ],
+  "checks": [
+    {
+      "name": "keyboard first focus",
+      "observed": {
+        "tag": "A",
+        "text": "Skip to content",
+        "outline": "rgb(183, 69, 37) solid 3px",
+        "offset": "5px"
+      }
+    },
+    {
+      "name": "filter all",
+      "observed": {
+        "text": "HIGH WATER\nINFRASTRUCTURE\n01\nA wall that measures the river\n\nFlood marks as neighborhood memory.\n\nMara Ives / 8 min\nRead story ↗\nPEOPLE\n02\nThe last ferry\nbefore dawn\n\nOn board for the crew’s quiet handover.\n\nJon Bell / 6 min\nRead story ↗\nECOLOGY\n03\nWhere rain waits\n\nA detention garden, in the hours after a storm.\n\nNia Sol / 10 min\nRead story ↗",
+        "pressed": "true",
+        "children": [
+          {
+            "text": "HIGH WATERInfrastructure01A wall that measures the riverFlood marks as neighborhood memory.Mara Ives / 8 minRead story ↗",
+            "display": "block",
+            "rect": {
+              "width": 413.328125,
+              "height": 426.234375
+            }
+          },
+          {
+            "text": "People02The last ferrybefore dawnOn board for the crew’s quiet handover.Jon Bell / 6 minRead story ↗",
+            "display": "block",
+            "rect": {
+              "width": 413.328125,
+              "height": 426.234375
+            }
+          },
+          {
+            "text": "Ecology03Where rain waitsA detention garden, in the hours after a storm.Nia Sol / 10 minRead story ↗",
+            "display": "block",
+            "rect": {
+              "width": 413.34375,
+              "height": 426.234375
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "filter infrastructure",
+      "observed": {
+        "text": "HIGH WATER\nINFRASTRUCTURE\n01\nA wall that measures the river\n\nFlood marks as neighborhood memory.\n\nMara Ives / 8 min\nRead story ↗",
+        "pressed": "true",
+        "children": [
+          {
+            "text": "HIGH WATERInfrastructure01A wall that measures the riverFlood marks as neighborhood memory.Mara Ives / 8 minRead story ↗",
+            "display": "block",
+            "rect": {
+              "width": 413.328125,
+              "height": 393.765625
+            }
+          },
+          {
+            "text": "People02The last ferrybefore dawnOn board for the crew’s quiet handover.Jon Bell / 6 minRead story ↗",
+            "display": "none",
+            "rect": {
+              "width": 0,
+              "height": 0
+            }
+          },
+          {
+            "text": "Ecology03Where rain waitsA detention garden, in the hours after a storm.Nia Sol / 10 minRead story ↗",
+            "display": "none",
+            "rect": {
+              "width": 0,
+              "height": 0
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "filter people",
+      "observed": {
+        "text": "PEOPLE\n02\nThe last ferry\nbefore dawn\n\nOn board for the crew’s quiet handover.\n\nJon Bell / 6 min\nRead story ↗",
+        "pressed": "true",
+        "children": [
+          {
+            "text": "HIGH WATERInfrastructure01A wall that measures the riverFlood marks as neighborhood memory.Mara Ives / 8 minRead story ↗",
+            "display": "none",
+            "rect": {
+              "width": 0,
+              "height": 0
+            }
+          },
+          {
+            "text": "People02The last ferrybefore dawnOn board for the crew’s quiet handover.Jon Bell / 6 minRead story ↗",
+            "display": "block",
+            "rect": {
+              "width": 413.328125,
+              "height": 426.234375
+            }
+          },
+          {
+            "text": "Ecology03Where rain waitsA detention garden, in the hours after a storm.Nia Sol / 10 minRead story ↗",
+            "display": "none",
+            "rect": {
+              "width": 0,
+              "height": 0
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "filter ecology",
+      "observed": {
+        "text": "ECOLOGY\n03\nWhere rain waits\n\nA detention garden, in the hours after a storm.\n\nNia Sol / 10 min\nRead story ↗",
+        "pressed": "true",
+        "children": [
+          {
+            "text": "HIGH WATERInfrastructure01A wall that measures the riverFlood marks as neighborhood memory.Mara Ives / 8 minRead story ↗",
+            "display": "none",
+            "rect": {
+              "width": 0,
+              "height": 0
+            }
+          },
+          {
+            "text": "People02The last ferrybefore dawnOn board for the crew’s quiet handover.Jon Bell / 6 minRead story ↗",
+            "display": "none",
+            "rect": {
+              "width": 0,
+              "height": 0
+            }
+          },
+          {
+            "text": "Ecology03Where rain waitsA detention garden, in the hours after a storm.Nia Sol / 10 minRead story ↗",
+            "display": "block",
+            "rect": {
+              "width": 413.328125,
+              "height": 393.765625
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "open story",
+      "observed": {
+        "visible": true,
+        "text": "Close ×\nINFRASTRUCTURE\nA wall that measures the river\nMara Ives / 8 min\n\nThe marks are easy to miss. A short line in the stone, a year beside it, another line just above. Together they turn a river wall into a record of days when the water crossed the familiar boundary. Neighbors remember those days differently. Here, their memories share the same measure.\n\nAn excerpt from this synthetic field note."
+      }
+    },
+    {
+      "name": "escape story",
+      "observed": {
+        "visible": false,
+        "focus": "open-lead"
+      }
+    },
+    {
+      "name": "close story",
+      "observed": {
+        "visible": false,
+        "focus": "open-lead"
+      }
+    },
+    {
+      "name": "additional story 0",
+      "observed": {
+        "visible": true,
+        "text": "Close ×\nINFRASTRUCTURE\nA wall that measures the river\nMara Ives / 8 min\n\nThe marks are easy to miss. A short line in the stone, a year beside it, another line just above. Together they turn a river wall into a record of days when the water crossed the familiar boundary. Neighbors remember those days differently. Here, their memories share the same measure.\n\nAn excerpt from this synthetic field note."
+      }
+    },
+    {
+      "name": "additional story focus 0",
+      "observed": true
+    },
+    {
+      "name": "additional story 1",
+      "observed": {
+        "visible": true,
+        "text": "Close ×\nPEOPLE\nThe last ferry before dawn\nJon Bell / 6 min\n\nBefore the first light reaches the landing, the departing crew meets the next shift at the rail. A flask changes hands. So does a small account of the night: the current at the bend, the loose line, the passenger who nearly missed the crossing. The city wakes to a service already in motion.\n\nAn excerpt from this synthetic field note."
+      }
+    },
+    {
+      "name": "additional story focus 1",
+      "observed": true
+    },
+    {
+      "name": "additional story 2",
+      "observed": {
+        "visible": true,
+        "text": "Close ×\nECOLOGY\nWhere rain waits\nNia Sol / 10 min\n\nAfter the storm, the garden holds a second sky. Water rests between stems while the pavement around it dries. This shallow bowl of ground gives rain time to slow, settle and seep away. By afternoon, the pool has shrunk. The work is quiet enough to walk past.\n\nAn excerpt from this synthetic field note."
+      }
+    },
+    {
+      "name": "additional story focus 2",
+      "observed": true
+    },
+    {
+      "name": "save action 1",
+      "observed": {
+        "status": "1 story saved: A wall that measures the river.",
+        "button": "− Remove the lead story"
+      }
+    },
+    {
+      "name": "save action 2",
+      "observed": {
+        "status": "Your reading list is empty. Save a field note to begin.",
+        "button": "+ Save the lead story"
+      }
+    },
+    {
+      "name": "save action 3",
+      "observed": {
+        "status": "1 story saved: A wall that measures the river.",
+        "button": "− Remove the lead story"
+      }
+    },
+    {
+      "name": "invalid reading email",
+      "observed": {
+        "status": "Please enter a valid email address, such as reader@example.com.",
+        "focus": "email",
+        "invalid": "true"
+      }
+    },
+    {
+      "name": "valid reading email",
+      "observed": {
+        "status": "Your place is kept for this visit. Nothing was sent."
+      }
+    },
+    {
+      "name": "phone story",
+      "observed": {
+        "visible": true
+      }
+    },
+    {
+      "name": "phone keyboard reading list",
+      "observed": {
+        "status": "Your place is kept for this visit. Nothing was sent."
+      }
+    },
+    {
+      "name": "reduced motion computed",
+      "observed": {
+        "matches": true,
+        "scroll": "auto",
+        "animations": 0
+      }
+    }
+  ],
+  "consoleErrors": [],
+  "externalRequests": [],
+  "screenshots": [
+    {
+      "file": "work/blind-review/B15/independent-390.png",
+      "sha256": "09b474500f9ee6ea0464f038f333bc9dc9f8b715a9f58dac60ccf34174c83699"
+    },
+    {
+      "file": "work/blind-review/B15/independent-1440.png",
+      "sha256": "960fa81fb0834c12bddeb32f50ac54e1e6241c600b9531de4aac66e694bfb007"
+    },
+    {
+      "file": "work/blind-review/B15/independent-filter-all.png",
+      "sha256": "54e6e7c6bfdd1f146265a5a93dfed15b3d144ad08c73a20916cc40b84a1206f8"
+    },
+    {
+      "file": "work/blind-review/B15/independent-filter-infrastructure.png",
+      "sha256": "1b8515629c21a61332527797e4fea53f227a235445162c64fa3b01d59e9e9118"
+    },
+    {
+      "file": "work/blind-review/B15/independent-filter-people.png",
+      "sha256": "96a05e8f927c70eb0558f006b54281d7517972e390af90a8324281223b55ccd6"
+    },
+    {
+      "file": "work/blind-review/B15/independent-filter-ecology.png",
+      "sha256": "34beabee8e80883a66bfc1be6c85c2ac1dd93808991d442e29b0711770996d6d"
+    },
+    {
+      "file": "work/blind-review/B15/independent-detail.png",
+      "sha256": "ae9cf82ca715e0360dd3c96ae2305addfb8dcbf65cd3e317788f9d410a1f6cc8"
+    },
+    {
+      "file": "work/blind-review/B15/independent-errors.png",
+      "sha256": "fe75b726c9c350de9ccf7328008b21d5bb742dfde1c373b4bec1961d0b63bdb9"
+    },
+    {
+      "file": "work/blind-review/B15/independent-success.png",
+      "sha256": "5efdb8193fe5c5077a671dac852bb6277ed92a9621211310b4480e806ece684a"
+    },
+    {
+      "file": "work/blind-review/B15/phone-detail-viewport.png",
+      "sha256": "a6defbcf34c6319445e56cf1fcd34d2dc8e2b600759415b3f83322a81ecb24bd"
+    },
+    {
+      "file": "work/blind-review/B15/independent-phone-success.png",
+      "sha256": "c2a23ae8b8440fc3f52ee1daac26bd7e7453aa0095a0a4fc20791fa4fd9fc71a"
+    },
+    {
+      "file": "work/blind-review/B15/phone-form-viewport.png",
+      "sha256": "0cb25b3a098a742786ed76670f639f8f34b46ba7be8918f9cbbb2e3ad5c4407e"
+    }
+  ]
+}

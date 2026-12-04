@@ -1,0 +1,282 @@
+{
+  "schema_version": 1,
+  "review": "Independent media/framework/manual phase acceptance",
+  "mode": "Formal Spec Team Mode",
+  "risk": "High",
+  "candidate_assigned": "1203d8cb517dd066587de84d6c74693331f7383c",
+  "repo": "work/github-push/10k-websites",
+  "scope": [
+    "AUD-17",
+    "AUD-18",
+    "AUD-19",
+    "AUD-20",
+    "AUD-27",
+    "AUD-32",
+    "AUD-36"
+  ],
+  "no_whole_release_verdict": true,
+  "reviewer_implementation_edits": 0,
+  "requirements": [
+    {
+      "id": "AUD-17",
+      "source": {
+        "path": "work/audit-remediation/original-audit.md",
+        "line": 244,
+        "acceptance": "Yetkili akışta gerçek asset kimliği, başarısızlık/tekrar davranışı ve kaynak kaydı kanıtlanır; mock açıkça ayrı kalır. Her vendor zorunlu değildir.",
+        "sha256": "fa0ae3ccdd5224fc8d98f7608ace198b7591af77db97d39e7794b5cc77d16049"
+      },
+      "implementation": [
+        "scripts/media_existing.py:22-99",
+        "tests/test_media_existing.py",
+        "examples/showcases/cinematic/rotor.svg:4-5",
+        "tests/showcases/build-media.mjs",
+        "references/media-production.md:5-25"
+      ],
+      "exact_proof": [
+        "existing-media-1/operation.json: five actual FFmpeg/ffprobe commands exit0 with matching raw-log hashes; source/master SHA6f52513f…d3f9c, derivative SHAd83e6098…35671, 150307bytes,960x720→640x480,4.083333s",
+        "existing-media-1/assets.json: delivery→master lineage; existing-authorized-media, provider_called=false and charge NOT_APPLICABLE",
+        "verification-browser-4/verification.json media-test_media_existing.py:3/3 actual tests, exit0, skipped0; bound raw log90e0614d…0825",
+        "all49-row-major.png independently viewed, ffprobe49frames0..48 at0..4s; same six attachment points and central aperture; derivative four-frame sheet also independently viewed"
+      ],
+      "source_freshness": "All source/master/delivery/contact-sheet/operation-log bindings checked. Current media_existing.py,quality.py,test_media_existing.py and technical fixture equal the tested82-source map. Map digest a5a6fd…0272 matches verification report; only docs/current-status.md differs today and post-doc map equals current82.",
+      "independent_key": {
+        "available": true,
+        "scope": "Existing authorized authored-vector film processing, failure/fresh retry/no receipt overwrite and gross framewise geometry continuity",
+        "excluded": [
+          "Provider generation/charge/idempotency",
+          "Fine lettering",
+          "Real-time playback",
+          "Filmed physical hardware or customer subject identity"
+        ]
+      },
+      "recommended_scoped_status": "VERIFIED",
+      "accepted_scope": "The selected existing-media route only; no new adapter is required by this alternative acceptance.",
+      "remaining_gate": [
+        "No remaining gate for this selected local route. Any later generative/customer-media route requires its own authorization and semantic/provider evidence."
+      ]
+    },
+    {
+      "id": "AUD-18",
+      "source": {
+        "path": "work/audit-remediation/original-audit.md",
+        "line": 245,
+        "acceptance": "Hedef cihazda decode/seek gecikmesi, dosya boyutu, ana thread ve statik fallback ölçülür; poster ve okunabilir içerik yükleme öncesinde işe yarar.",
+        "sha256": "fa0ae3ccdd5224fc8d98f7608ace198b7591af77db97d39e7794b5cc77d16049"
+      },
+      "implementation": [
+        "scripts/media_budget.mjs:9-144",
+        "examples/showcases/cinematic/app.mjs:51-94",
+        "examples/showcases/cinematic/index.html:4-9"
+      ],
+      "exact_proof": [
+        "media-budget-lab/attempt-2/report.json: Windows10.0.26200, i5-8265U,8logicalCPUs,8.434GBRAM,Node26.3.0,headlessChromium156.0.8078.80,1440x900,DPR1,unthrottled loopback",
+        "Raw30/30 actual presented samples independently recomputed: nearest-rank p95=31.100000001490116ms, max44.80000000447035ms, median25.150000002235174ms; progress order exactly declared; maximum target/media-time error0.066667s within declared0.108333s tolerance",
+        "812712media bytes; loadeddata113.89999999850988ms after response release; long-task observer supported, zero entries in1193.6000000014901ms interval",
+        "Budget hash9ec11399…f1c2 matches; every declared metric <= its predeclared limit; same budget and inputs in retained attempt1, which failed initial loopback navigation before any sample",
+        "Before-media and performance-high PNGs independently inspected; script actually holds video response, exercises local file completion in performance-high/missing-media/reduced-motion fallbacks; media requests0/1/0"
+      ],
+      "source_freshness": "All7 measured input hashes equal both preserved snapshots and current source. Parent raw-report hash binding matches. Budget and raw samples recomputed independently; no new browser measurement.",
+      "independent_key": {
+        "available": true,
+        "scope": "Predeclared desktop Chromium lab and emulated narrow static fallback",
+        "excluded": [
+          "Isolated decoder latency",
+          "GPU/decoder/process memory",
+          "Low-power physical tiers",
+          "Safari/iOS/Android",
+          "Constrained-network or field performance"
+        ]
+      },
+      "recommended_scoped_status": "VERIFIED",
+      "accepted_scope": "The expressly declared Windows/headless-Chromium desktop reference budget. Request-to-presented combines scheduling/seek/decode/compositor callback.",
+      "remaining_gate": [
+        "Physical mobile/resource acceptance remains AUD-20. RGBA frame arithmetic is estimated capacity, not measured memory; it cannot close AUD-36 memory testing. No universal renderer/device performance claim."
+      ]
+    },
+    {
+      "id": "AUD-19",
+      "source": {
+        "path": "work/audit-remediation/original-audit.md",
+        "line": 246,
+        "acceptance": "Remount, route çıkışı/girişi, SSR/hydration varsa ilgili davranış ve kaynak temizliği test edilir. Mevcut stack zorla değiştirilmez.",
+        "sha256": "fa0ae3ccdd5224fc8d98f7608ace198b7591af77db97d39e7794b5cc77d16049"
+      },
+      "implementation": [
+        "examples/framework-react/app.mjs:5-27",
+        "examples/framework-react/client.mjs:1-4",
+        "examples/framework-react/server.mjs:10-23",
+        "examples/framework-react/browser-test.mjs:12-49",
+        "assets/runtime/scroll-video.mjs:139-156"
+      ],
+      "exact_proof": [
+        "react-browser-4/results.json:15/15 actual desktop-Chromium groups: semantic SSR, development StrictMode setup/cleanup/setup, hydration error collection, route+history exit/return, form, narrow overflow, presented-frame event, live reduced motion, root unmount, runtime errors, no-JS route and missing media",
+        "browser-test.mjs oracle independently read: real hydrateRoot/StrictMode; effect cleanup disposes controller; equality active/setup/cleanup assertions; before/after inventory asserts identical source/build/installed React dependency bytes",
+        "verification-browser-4/node-unit.log:36/36 passed no skips, including mocked callback/listener/timer teardown and obsolete-generation guards"
+      ],
+      "source_freshness": "All95 inputs-before hashes equal inputs-after and current source/build/dependency files. Canonical compact input-map SHA6b026bb5…dbc1 equals results.json binding. Runtime tests are source-bound through82-map/a5a6fd…0272.",
+      "independent_key": {
+        "available": true,
+        "scope": "This local React19.3.1/ReactDOM19.3.1 SSR reference, Node22.23.4 and observed desktopChromium156.0.8078.80",
+        "excluded": [
+          "Other framework integrations",
+          "Framework-wide production certification",
+          "Physical mobile"
+        ]
+      },
+      "recommended_scoped_status": "VERIFIED",
+      "accepted_scope": "Selected React reference; no evidence supports extending this result to every framework or browser version.",
+      "remaining_gate": [
+        "No remaining gate for this chosen framework reference. Other selected frameworks would need their own actual lifecycle evidence."
+      ]
+    },
+    {
+      "id": "AUD-20",
+      "source": {
+        "path": "work/audit-remediation/original-audit.md",
+        "line": 247,
+        "acceptance": "En az hedef Safari/iOS ve Android/touch akışları, DPR/orientation ve sınırlı kaynak koşulları gözlenir; desteklenmeyen durumlar açık kalır.",
+        "sha256": "fa0ae3ccdd5224fc8d98f7608ace198b7591af77db97d39e7794b5cc77d16049"
+      },
+      "implementation": [
+        "docs/manual-acceptance.md:5-17",
+        "docs/current-status.md:16",
+        "examples/showcases and framework-react responsive/static routes"
+      ],
+      "exact_proof": [
+        "manual-user-report-1.md explicitly states real iOS/Android unavailable/not run; real screen reader not run",
+        "showcases-9/report.json explicitly physicalDevice=false,screenReader=false,DPR1; source24/24 current; desktop viewport coverage does not execute physical touch/DPR/orientation",
+        "react-browser-4 and media-budget-lab are desktopChromium, not physical mobile or Safari receipts"
+      ],
+      "source_freshness": "Original unavailability report retained. Supplemental showcase24 source/snapshot hashes match current. There is no physical-device run to bind.",
+      "independent_key": {
+        "available": false,
+        "supported_subscope": "Desktop responsive/fallback evidence only",
+        "missing": "Required actual target Safari/iOS and Android/touch capability"
+      },
+      "recommended_scoped_status": "BLOCKED",
+      "accepted_scope": "No physical-device acceptance granted.",
+      "remaining_gate": [
+        "Obtain actual iOS/Safari and Android/touch task receipts with device/OS/browser versions, actual DPR, portrait+landscape, touch and forward/reverse/static/loading/error/retry observations, and available constrained-resource/network setting/results. Retain unavailable measurements explicitly. No waiver recorded."
+      ]
+    },
+    {
+      "id": "AUD-27",
+      "source": {
+        "path": "work/audit-remediation/original-audit.md",
+        "line": 340,
+        "acceptance": "Cinematic, dashboard ve editorial örneklerinde gerçek görevler klavye, ekran okuyucu ve zoom/reflow ile tamamlanır; kullanılan cihaz/tarayıcı/yardımcı teknoloji ve bulunan kusurlar kaydedilir.",
+        "sha256": "fa0ae3ccdd5224fc8d98f7608ace198b7591af77db97d39e7794b5cc77d16049"
+      },
+      "implementation": [
+        "docs/manual-acceptance.md:7-26",
+        "examples/showcases/cinematic",
+        "examples/showcases/editorial",
+        "examples/showcases/dashboard"
+      ],
+      "exact_proof": [
+        "manual-user-report-1.md USER_REPORTED: AXIS keyboard/material/finish validation+actual downloaded text,100/200/400% real browser zoom; YER save/remove and FIELD F5/reopen failures preserved",
+        "manual-user-retest-2.json USER_REPORTED raw answer “geçt”, interpreted only as both requested YER/FIELD fixed flows; offered showcases-9 pack SHAa722bf…0244, not independently supplied by user; OS/browser versions and retest zoom NOT_SUPPLIED",
+        "showcases-9/report.json supplementary automated50PASS/0FAIL,168captures,24current sources; user-manual-after-2/report.json14automated cases is CSS viewports only, not manual zoom/AT evidence"
+      ],
+      "source_freshness": "User report has offered input identity, not independently user-attested source hash. The initial AXIS/zoom report is historical scoped observation; retest provides no new AT/device/version evidence. Current showcase24 hashes checked separately, without retroactively upgrading user report.",
+      "independent_key": {
+        "available": false,
+        "supported_subscope": "Retained user-reported desktop keyboard/download/real zoom observations and narrow YER/FIELD retest; current automated support",
+        "missing": "Real screen-reader task listening, actual AT/device/browser versions and complete per-mode manual same-condition receipts"
+      },
+      "recommended_scoped_status": "BLOCKED",
+      "accepted_scope": "Manual user observations retain their exact reported scope; no WCAG or AT certification.",
+      "remaining_gate": [
+        "Complete cinematic/dashboard/editorial screen-reader tasks with actual AT/version, headings/landmarks/options, validation/status/success speech and task outcome; record tester/date/device/OS/browser/zoom settings. Record unperformed error/retry and mode-specific keyboard/200/400% reflow tasks as not run until actually observed. No release waiver."
+      ]
+    },
+    {
+      "id": "AUD-32",
+      "source": {
+        "path": "work/audit-remediation/original-audit.md",
+        "line": 345,
+        "acceptance": "Kullanıldığında istek, sağlayıcının döndürdüğü iş kimliği, kabul durumu, çıktı kimliği ve gerçekleşen ücret/kredi tüketimi ilişkilendirilir. Bilinmeyen sonuç UNKNOWN olarak kalır; yeniden gönderimden önce desteklenen durum/makbuz kontrolü yapılır.",
+        "sha256": "fa0ae3ccdd5224fc8d98f7608ace198b7591af77db97d39e7794b5cc77d16049"
+      },
+      "implementation": [
+        "references/media-production.md:13-19",
+        "docs/provider-capabilities.md:19-23",
+        "docs/evidence/higgsfield/status.json",
+        "scripts/media_existing.py:38-42"
+      ],
+      "exact_proof": [
+        "Historical Higgsfield record status SUBMISSION_OUTCOME_UNKNOWN_TRANSPORT_TIMEOUT; clientUUID ae452215-2de8-4cbe-81d3-3b6e238d88ec, quoted0.125credits; generation_submitted/actual_charge/receipt/generated_asset all null",
+        "Record explicitly says reused UUID is logical identity; last empty Assets view does not prove no job/charge; retry_rule permits supported receipt checks, forbids new logical generation for unknown outcome",
+        "Current media-production guidance preserves UNKNOWN/no silent resubmit and separates current authorization/request/provider job/accepted/output/charge facts",
+        "Existing local operation explicitly provider_called=false,provider_job_id=null,provider_charge=NOT_APPLICABLE_NO_PROVIDER_OPERATION,historical_provider_outcome=NOT_RECONCILED_BY_LOCAL_PROCESSING"
+      ],
+      "source_freshness": "Historical status and current documentation independently read and hashed; selected current local-media operation+asset/log hashes match. No provider call, lookup or resubmission made by this reviewer.",
+      "independent_key": {
+        "available": true,
+        "scope": "Correct explicit UNKNOWN handling and no invented provider reconciliation on the selected existing-media route",
+        "excluded": [
+          "Provider accepted job",
+          "Generated output",
+          "Actual billed credits",
+          "Provider idempotency"
+        ]
+      },
+      "recommended_scoped_status": "VERIFIED",
+      "accepted_scope": "Operational handling and selected local-media alternative only. Original acceptance explicitly permits UNKNOWN and does not require Higgsfield dependency.",
+      "remaining_gate": [
+        "Historical provider acceptance/output/charge remain UNKNOWN, not resolved by this review. Before any new submission follow supported status/receipt lookup with current authority; absent capability keeps UNKNOWN. No current live adapter claim is accepted."
+      ]
+    },
+    {
+      "id": "AUD-36",
+      "source": {
+        "path": "work/audit-remediation/original-audit.md",
+        "line": 454,
+        "acceptance": "Alternatif renderer yalnız hedef cihazda ölçülen ihtiyaçla seçilir. Bellek/decoder/seek, ters scroll, ani atlama, kaynak değişimi, fallback ve teardown sınanır.",
+        "sha256": "fa0ae3ccdd5224fc8d98f7608ace198b7591af77db97d39e7794b5cc77d16049"
+      },
+      "implementation": [
+        "assets/runtime/scroll-video.mjs:47-70,83-128,139-156,192-217",
+        "tests/runtime/scroll-video.test.mjs:35-166",
+        "examples/showcases/cinematic/app.mjs:55-75",
+        "scripts/media_budget.mjs"
+      ],
+      "exact_proof": [
+        "Media-budget raw30samples covers forward/reverse/jump requests with real presented callbacks; all pass current predeclared desktop budget, so existing video retained and no alternate canvas/WebGL renderer added",
+        "createTimeline is a pure mediaTime sample; source independently inspected. Current source-bound node log36/36 includes same-time repeat after backward/arbitrary jumps, coalescing, replacement stale-callback rejection, reduced/error fallback and idempotent teardown",
+        "React15groups add actual remount/route/root teardown and real presented events; before/after95 source/current bindings match",
+        "Memory evidence is only960*720*4=2764800RGBAbytes. Report explicitly has no decoder/GPU/process-memory measurement; no physical-device/long-GOP claim is supported"
+      ],
+      "source_freshness": "All7 media inputs and95React inputs current; runtime/test byte identities source-bound via canonical82map. Same budget retained after attempt1 environment failure, no threshold moved.",
+      "independent_key": {
+        "available": false,
+        "supported_subscope": "Keep-video choice in declared desktop lab; deterministic media-time mapping, real reverse/jump callbacks and tested source-replacement/fallback/cleanup logic",
+        "missing": "Original explicit memory-testing subscope; actual memory is unavailable, arithmetic frame-size proxy is not equivalent"
+      },
+      "recommended_scoped_status": "NOT_VERIFIED",
+      "accepted_scope": "Partial independent acceptance only. No alternate-renderer bounded frame cache/decode queue exists, so those alternative-specific obligations are not activated.",
+      "remaining_gate": [
+        "Provide actual target-context memory/resource evidence for the explicit memory subscope or obtain explicit user adjudication of an equivalent bounded resource proof. Keep decoder/request-to-presented distinction. Physical iOS/Android/resource tier acceptance remains AUD-20."
+      ]
+    }
+  ],
+  "summary": {
+    "VERIFIED_scoped": [
+      "AUD-17",
+      "AUD-18",
+      "AUD-19",
+      "AUD-32"
+    ],
+    "NOT_VERIFIED": [
+      "AUD-36"
+    ],
+    "BLOCKED": [
+      "AUD-20",
+      "AUD-27"
+    ]
+  },
+  "receipt": "receipt.json",
+  "clarification_cycles": 1,
+  "review_cycles": 1,
+  "generated_at_utc": "2026-11-12T08:47:47.010297+00:00"
+}

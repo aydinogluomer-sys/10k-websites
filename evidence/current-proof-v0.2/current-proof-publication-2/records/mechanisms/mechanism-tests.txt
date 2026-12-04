@@ -1,0 +1,27 @@
+test_cli_reports_cycle_as_invalid_contract (test_asset_lineage.AssetLineageTests.test_cli_reports_cycle_as_invalid_contract) ... ok
+test_component_graph_cycle_policy_is_unchanged (test_asset_lineage.AssetLineageTests.test_component_graph_cycle_policy_is_unchanged) ... ok
+test_cycle_in_disconnected_component_is_rejected (test_asset_lineage.AssetLineageTests.test_cycle_in_disconnected_component_is_rejected) ... ok
+test_diamond_and_shared_ancestor_are_valid_regardless_of_array_order (test_asset_lineage.AssetLineageTests.test_diamond_and_shared_ancestor_are_valid_regardless_of_array_order) ... ok
+test_indirect_two_and_three_node_cycles_rejected_without_mutation (test_asset_lineage.AssetLineageTests.test_indirect_two_and_three_node_cycles_rejected_without_mutation) ... ok
+test_long_chain_back_edge_rejected (test_asset_lineage.AssetLineageTests.test_long_chain_back_edge_rejected) ... ok
+test_long_derivation_chain_has_no_python_recursion_limit (test_asset_lineage.AssetLineageTests.test_long_derivation_chain_has_no_python_recursion_limit) ... ok
+test_unknown_and_self_parent_still_rejected (test_asset_lineage.AssetLineageTests.test_unknown_and_self_parent_still_rejected) ... ok
+test_external_archive_link_is_not_a_required_installation_file (test_bundle.BundleTests.test_external_archive_link_is_not_a_required_installation_file) ... ok
+test_missing_selected_file_and_missing_reference_fail (test_bundle.BundleTests.test_missing_selected_file_and_missing_reference_fail) ... ok
+test_nonfinite_json_in_distribution_is_rejected (test_bundle.BundleTests.test_nonfinite_json_in_distribution_is_rejected) ... ok
+test_real_distribution_limit_is_not_relaxed_for_a_clone (test_bundle.BundleTests.test_real_distribution_limit_is_not_relaxed_for_a_clone) ... ok
+test_real_git_metadata_caches_and_outputs_do_not_change_export_inventory (test_bundle.BundleTests.test_real_git_metadata_caches_and_outputs_do_not_change_export_inventory) ... ok
+test_reference_to_excluded_history_is_not_mistaken_for_shipped_file (test_bundle.BundleTests.test_reference_to_excluded_history_is_not_mistaken_for_shipped_file) ... ok
+test_relative_reference_escape_fails_even_when_destination_exists (test_bundle.BundleTests.test_relative_reference_escape_fails_even_when_destination_exists) ... ok
+test_ancestry_and_unique_ids_require_the_complete_semantic_contract (test_contract_consistency.ContractConsistencyTests.test_ancestry_and_unique_ids_require_the_complete_semantic_contract) ... ok
+test_asset_structural_mutations_agree (test_contract_consistency.ContractConsistencyTests.test_asset_structural_mutations_agree) ... ok
+test_creative_structural_mutations_agree (test_contract_consistency.ContractConsistencyTests.test_creative_structural_mutations_agree) ... ok
+test_duplicate_section_ids_and_integer_representation_are_explicit_extra_checks (test_contract_consistency.ContractConsistencyTests.test_duplicate_section_ids_and_integer_representation_are_explicit_extra_checks) ... ok
+test_missing_required_unknown_fields_and_wrong_versions_agree (test_contract_consistency.ContractConsistencyTests.test_missing_required_unknown_fields_and_wrong_versions_agree) ... ok
+test_snapshot_structural_mutations_agree (test_contract_consistency.ContractConsistencyTests.test_snapshot_structural_mutations_agree) ... ok
+test_valid_contracts_and_all_backward_compatible_modes (test_contract_consistency.ContractConsistencyTests.test_valid_contracts_and_all_backward_compatible_modes) ... ok
+
+----------------------------------------------------------------------
+Ran 22 tests in 5.684s
+
+OK

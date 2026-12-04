@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "source_commit": "df9d31e9de72d42efa146c1e39cb5a1532696d25",
+  "source": "docs/evidence/runtime-review/independent.test.mjs",
+  "source_sha256": "9465031da09c3e33e17b0755bdd2915f530efac54efb23e469aedf549c4b25b3",
+  "derived": "tests/portable/independent.test.mjs",
+  "derived_sha256": "7cb3e1254c53a71267ab3afe34efa1c91a51ef5fea0c0cf2710f816baf6e9cb9",
+  "transformation": {
+    "from": "../../outputs/10k-websites/assets/runtime/",
+    "to": "../../assets/runtime/",
+    "occurrences": 2
+  },
+  "test_assertions_changed": false
+}

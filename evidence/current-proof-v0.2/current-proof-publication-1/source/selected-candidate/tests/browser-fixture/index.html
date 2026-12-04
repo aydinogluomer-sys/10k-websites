@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Original synthetic web verification fixture</title>
+<link rel="icon" href="data:,">
+<style>
+:root{--surface:#f0f0e8;--ink:#112a31;--accent:#cc4b22;--space:clamp(20px,5vw,80px);--radius:4px;--motion-duration:180ms;color:var(--ink);background:var(--surface);font:16px/1.5 Arial,sans-serif}
+*{box-sizing:border-box}body{margin:0}button,a{font:inherit}button{min-height:44px;padding:8px 16px;border:1px solid currentColor;border-radius:var(--radius);background:var(--surface);color:var(--ink);cursor:pointer}a{color:inherit}button:focus-visible,a:focus-visible{outline:3px solid var(--accent);outline-offset:4px}header,main,footer{padding:24px var(--space)}header{border-bottom:1px solid #112a3150;display:flex;justify-content:space-between;align-items:center;gap:12px}.logo{font-weight:800;letter-spacing:-.06em;font-size:24px}nav{position:absolute;right:var(--space);top:90px;padding:20px;z-index:5;background:var(--surface);border:1px solid;box-shadow:0 12px 30px #112a3120}nav a{display:block;padding:12px}h1{font:600 clamp(40px,8vw,108px)/.98 Georgia,serif;max-width:12ch;margin:0 0 30px;letter-spacing:-.05em}h2{font-size:clamp(24px,3vw,40px);line-height:1.1}p{max-width:62ch}.eyebrow{color:var(--accent);font-weight:700}.hero{display:grid;grid-template-columns:1.1fr 1fr;align-items:center;gap:40px;padding-block:56px}figure{margin:0}img{display:block;width:100%;height:auto}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-block:40px;padding:28px 0;border-block:1px solid #112a3140}.stats strong{font-size:30px}.stats p{margin:0}.details{max-width:1000px;padding:30px 0 50px}.pulse{width:12px;height:12px;background:var(--accent);border-radius:50%;display:inline-block;animation:pulse 1.4s infinite alternate}footer{border-top:1px solid #112a3140;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}dialog{max-width:min(90vw,500px);border:1px solid;padding:30px;background:var(--surface);color:var(--ink)}dialog::backdrop{background:#112a3166}dialog input{font:inherit;width:100%;padding:12px;margin-block:10px 20px}body[data-mode=dashboard] h1{font-family:Arial,sans-serif;max-width:18ch;font-size:clamp(38px,5vw,70px)}body[data-mode=portfolio] h1{font-style:italic}body[data-mode=product]{--surface:#eae9ee;--ink:#282235;--accent:#6c329d}body[data-mode=portfolio]{--surface:#f7eadf;--ink:#38241e;--accent:#994a2c}body[data-mode=dashboard]{--surface:#f5f8fa;--ink:#122c45;--accent:#1758ac}@keyframes pulse{to{opacity:.2;transform:scale(.65)}}@media(max-width:700px){.hero{grid-template-columns:1fr;padding-block:38px;gap:20px}figure{max-width:520px}.stats{grid-template-columns:1fr;gap:18px}.stats div{display:flex;justify-content:space-between;gap:12px}header .logo{font-size:20px}}@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body data-mode="industrial">
+<header data-geometry="header"><a class="logo" href="#" data-copy="brand">FORM / 24</a><button id="menu-toggle" aria-expanded="false" aria-controls="menu">Menu</button><nav id="menu" aria-label="Main" hidden><a href="#details">Capabilities</a><a href="#footer">Contact</a></nav></header>
+<main>
+<section class="hero" data-section="hero" data-geometry="hero"><div><p class="eyebrow" data-copy="eyebrow">SYNTHETIC INDUSTRIAL STUDIO</p><h1 data-copy="headline">Precision you can see.</h1><p data-copy="intro">An original test company. A considered presentation of materials, processes and decisions, made for repeatable local verification.</p><button id="open-dialog">Discuss a project</button></div><figure><img src="plate.svg" alt="Original technical drawing of a precision metal component" width="600" height="500" data-asset="hero-component"><figcaption>Original synthetic illustration · no client or third-party brand</figcaption></figure></section>
+<section class="stats" data-section="evidence" data-geometry="evidence"><div><strong>01</strong><p>Study the material</p></div><div><strong>02</strong><p>Resolve the geometry</p></div><div><strong>03</strong><p>Verify the result</p></div></section>
+<section id="details" class="details" data-section="details" data-geometry="details"><span class="pulse" aria-hidden="true"></span><h2 data-copy="detail-title">Every decision leaves a trace.</h2><p>These statements describe this synthetic fixture. They are not real business claims, measured performance or an award submission.</p></section>
+</main>
+<footer id="footer" data-section="footer" data-geometry="footer"><span data-copy="footer">FORM / 24 — Original verification fixture</span><a href="#details">Review the process</a></footer>
+<dialog id="project-dialog" aria-labelledby="dialog-title"><h2 id="dialog-title">Project enquiry preview</h2><p>This local dialog sends no messages.</p><label for="project-name">Project name</label><input id="project-name" autocomplete="off"><button id="close-dialog">Close preview</button></dialog>
+<script>
+const query=new URLSearchParams(location.search),mode=query.get('mode')||'industrial';
+const content={industrial:['FORM / 24','SYNTHETIC INDUSTRIAL STUDIO','Precision you can see.'],product:['ARC AUDIO','SYNTHETIC PRODUCT STUDY','Less noise. More presence.'],dashboard:['OPERATIONS / 24','SYNTHETIC OPERATIONS WORKSPACE','A clear view of the work.'],portfolio:['ELIN STUDIO','SYNTHETIC EDITORIAL PORTFOLIO','Ideas with a point of view.']};
+document.body.dataset.mode=Object.hasOwn(content,mode)?mode:'industrial';
+const selected=content[document.body.dataset.mode];for(const [i,key] of ['brand','eyebrow','headline'].entries())document.querySelector(`[data-copy="${key}"]`).textContent=selected[i];
+const toggle=document.querySelector('#menu-toggle'),menu=document.querySelector('#menu'),dialog=document.querySelector('dialog'),open=document.querySelector('#open-dialog');
+if(!query.has('broken'))toggle.addEventListener('click',()=>{const expanded=toggle.getAttribute('aria-expanded')==='true';toggle.setAttribute('aria-expanded',String(!expanded));menu.hidden=expanded;});
+document.addEventListener('keydown',event=>{if(event.key==='Escape'&&!menu.hidden){menu.hidden=true;toggle.setAttribute('aria-expanded','false');toggle.focus();}});
+open.addEventListener('click',()=>dialog.showModal());document.querySelector('#close-dialog').addEventListener('click',()=>dialog.close());dialog.addEventListener('close',()=>open.focus());
+if(query.has('overflow')){const bad=document.createElement('div');bad.style.width='2400px';bad.textContent='Injected overflow';document.body.append(bad);}
+if(query.has('footer-regression'))document.querySelector('[data-copy="footer"]').textContent='UNAUTHORIZED FOOTER CHANGE';
+if(query.has('local-change'))document.querySelector('[data-copy="headline"]').textContent='Precision, made visible.';
+if(query.has('typography-change'))document.querySelector('h1').style.fontSize='clamp(36px,6vw,72px)';
+if(query.has('missing'))document.querySelector('img').src='missing-asset.svg';
+if(query.has('partial')){const partial=document.createElement('img');partial.src='range-plate.svg';partial.alt='Injected partial response identity control';partial.hidden=true;partial.dataset.asset='partial-control';document.body.append(partial);}
+if(query.has('lazy')){const section=document.createElement('section');section.style.marginTop='12000px';section.dataset.section='lazy-media';const lazy=document.createElement('img');lazy.loading='lazy';lazy.src='lazy-plate.svg';lazy.alt='Original below-fold lazy-loading control';lazy.width=600;lazy.height=500;lazy.dataset.asset='lazy-control';section.append(lazy);document.body.append(section);}
+if(query.has('pageerror'))setTimeout(()=>{throw new Error('Injected fixture pageerror');},0);
+document.documentElement.dataset.ready='true';
+</script>
+</body>
+</html>

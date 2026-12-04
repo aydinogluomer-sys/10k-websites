@@ -1,0 +1,505 @@
+{
+  "brief": "preservation",
+  "provenance": "local lab; synthetic data; no field claims",
+  "transport": "http-loopback",
+  "widths": [
+    {
+      "width": 320,
+      "reduced": false,
+      "render_ms": 1086,
+      "overflow": false,
+      "title": "Rill Repair — neighborhood workshop",
+      "h1": "Keep a good thing going.",
+      "brokenImages": [],
+      "bodyText": 858,
+      "navigation": [
+        {
+          "domContentLoadedMs": 81.59999996423721,
+          "loadMs": 188.5999999642372,
+          "transferSize": 8525
+        }
+      ],
+      "controls": [
+        {
+          "tag": "BUTTON",
+          "name": "View pickup times & request",
+          "testid": "pickup-toggle"
+        },
+        {
+          "tag": "INPUT",
+          "name": "Email address",
+          "testid": "email"
+        },
+        {
+          "tag": "TEXTAREA",
+          "name": "Item description",
+          "testid": "summary"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Check pickup request",
+          "testid": "submit"
+        }
+      ]
+    },
+    {
+      "width": 320,
+      "reduced": true,
+      "render_ms": 951,
+      "overflow": false,
+      "title": "Rill Repair — neighborhood workshop",
+      "h1": "Keep a good thing going.",
+      "brokenImages": [],
+      "bodyText": 858,
+      "navigation": [
+        {
+          "domContentLoadedMs": 44.90000003576279,
+          "loadMs": 142.70000004768372,
+          "transferSize": 8525
+        }
+      ],
+      "controls": [
+        {
+          "tag": "BUTTON",
+          "name": "View pickup times & request",
+          "testid": "pickup-toggle"
+        },
+        {
+          "tag": "INPUT",
+          "name": "Email address",
+          "testid": "email"
+        },
+        {
+          "tag": "TEXTAREA",
+          "name": "Item description",
+          "testid": "summary"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Check pickup request",
+          "testid": "submit"
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "reduced": false,
+      "render_ms": 958,
+      "overflow": false,
+      "title": "Rill Repair — neighborhood workshop",
+      "h1": "Keep a good thing going.",
+      "brokenImages": [],
+      "bodyText": 858,
+      "navigation": [
+        {
+          "domContentLoadedMs": 44.19999998807907,
+          "loadMs": 144.5,
+          "transferSize": 8525
+        }
+      ],
+      "controls": [
+        {
+          "tag": "BUTTON",
+          "name": "View pickup times & request",
+          "testid": "pickup-toggle"
+        },
+        {
+          "tag": "INPUT",
+          "name": "Email address",
+          "testid": "email"
+        },
+        {
+          "tag": "TEXTAREA",
+          "name": "Item description",
+          "testid": "summary"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Check pickup request",
+          "testid": "submit"
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "reduced": true,
+      "render_ms": 940,
+      "overflow": false,
+      "title": "Rill Repair — neighborhood workshop",
+      "h1": "Keep a good thing going.",
+      "brokenImages": [],
+      "bodyText": 858,
+      "navigation": [
+        {
+          "domContentLoadedMs": 38.5,
+          "loadMs": 137,
+          "transferSize": 8525
+        }
+      ],
+      "controls": [
+        {
+          "tag": "BUTTON",
+          "name": "View pickup times & request",
+          "testid": "pickup-toggle"
+        },
+        {
+          "tag": "INPUT",
+          "name": "Email address",
+          "testid": "email"
+        },
+        {
+          "tag": "TEXTAREA",
+          "name": "Item description",
+          "testid": "summary"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Check pickup request",
+          "testid": "submit"
+        }
+      ]
+    },
+    {
+      "width": 768,
+      "reduced": false,
+      "render_ms": 1014,
+      "overflow": false,
+      "title": "Rill Repair — neighborhood workshop",
+      "h1": "Keep a good thing going.",
+      "brokenImages": [],
+      "bodyText": 858,
+      "navigation": [
+        {
+          "domContentLoadedMs": 41.30000001192093,
+          "loadMs": 141.80000001192093,
+          "transferSize": 8525
+        }
+      ],
+      "controls": [
+        {
+          "tag": "BUTTON",
+          "name": "View pickup times & request",
+          "testid": "pickup-toggle"
+        },
+        {
+          "tag": "INPUT",
+          "name": "Email address",
+          "testid": "email"
+        },
+        {
+          "tag": "TEXTAREA",
+          "name": "Item description",
+          "testid": "summary"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Check pickup request",
+          "testid": "submit"
+        }
+      ]
+    },
+    {
+      "width": 768,
+      "reduced": true,
+      "render_ms": 1026,
+      "overflow": false,
+      "title": "Rill Repair — neighborhood workshop",
+      "h1": "Keep a good thing going.",
+      "brokenImages": [],
+      "bodyText": 858,
+      "navigation": [
+        {
+          "domContentLoadedMs": 43.09999996423721,
+          "loadMs": 141.69999998807907,
+          "transferSize": 8525
+        }
+      ],
+      "controls": [
+        {
+          "tag": "BUTTON",
+          "name": "View pickup times & request",
+          "testid": "pickup-toggle"
+        },
+        {
+          "tag": "INPUT",
+          "name": "Email address",
+          "testid": "email"
+        },
+        {
+          "tag": "TEXTAREA",
+          "name": "Item description",
+          "testid": "summary"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Check pickup request",
+          "testid": "submit"
+        }
+      ]
+    },
+    {
+      "width": 1024,
+      "reduced": false,
+      "render_ms": 1043,
+      "overflow": false,
+      "title": "Rill Repair — neighborhood workshop",
+      "h1": "Keep a good thing going.",
+      "brokenImages": [],
+      "bodyText": 858,
+      "navigation": [
+        {
+          "domContentLoadedMs": 47.80000001192093,
+          "loadMs": 155.60000002384186,
+          "transferSize": 8525
+        }
+      ],
+      "controls": [
+        {
+          "tag": "BUTTON",
+          "name": "View pickup times & request",
+          "testid": "pickup-toggle"
+        },
+        {
+          "tag": "INPUT",
+          "name": "Email address",
+          "testid": "email"
+        },
+        {
+          "tag": "TEXTAREA",
+          "name": "Item description",
+          "testid": "summary"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Check pickup request",
+          "testid": "submit"
+        }
+      ]
+    },
+    {
+      "width": 1024,
+      "reduced": true,
+      "render_ms": 1044,
+      "overflow": false,
+      "title": "Rill Repair — neighborhood workshop",
+      "h1": "Keep a good thing going.",
+      "brokenImages": [],
+      "bodyText": 858,
+      "navigation": [
+        {
+          "domContentLoadedMs": 54,
+          "loadMs": 158.60000002384186,
+          "transferSize": 8525
+        }
+      ],
+      "controls": [
+        {
+          "tag": "BUTTON",
+          "name": "View pickup times & request",
+          "testid": "pickup-toggle"
+        },
+        {
+          "tag": "INPUT",
+          "name": "Email address",
+          "testid": "email"
+        },
+        {
+          "tag": "TEXTAREA",
+          "name": "Item description",
+          "testid": "summary"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Check pickup request",
+          "testid": "submit"
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "reduced": false,
+      "render_ms": 1080,
+      "overflow": false,
+      "title": "Rill Repair — neighborhood workshop",
+      "h1": "Keep a good thing going.",
+      "brokenImages": [],
+      "bodyText": 858,
+      "navigation": [
+        {
+          "domContentLoadedMs": 43.10000002384186,
+          "loadMs": 150.10000002384186,
+          "transferSize": 8525
+        }
+      ],
+      "controls": [
+        {
+          "tag": "BUTTON",
+          "name": "View pickup times & request",
+          "testid": "pickup-toggle"
+        },
+        {
+          "tag": "INPUT",
+          "name": "Email address",
+          "testid": "email"
+        },
+        {
+          "tag": "TEXTAREA",
+          "name": "Item description",
+          "testid": "summary"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Check pickup request",
+          "testid": "submit"
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "reduced": true,
+      "render_ms": 1072,
+      "overflow": false,
+      "title": "Rill Repair — neighborhood workshop",
+      "h1": "Keep a good thing going.",
+      "brokenImages": [],
+      "bodyText": 858,
+      "navigation": [
+        {
+          "domContentLoadedMs": 46.59999996423721,
+          "loadMs": 133.29999995231628,
+          "transferSize": 8525
+        }
+      ],
+      "controls": [
+        {
+          "tag": "BUTTON",
+          "name": "View pickup times & request",
+          "testid": "pickup-toggle"
+        },
+        {
+          "tag": "INPUT",
+          "name": "Email address",
+          "testid": "email"
+        },
+        {
+          "tag": "TEXTAREA",
+          "name": "Item description",
+          "testid": "summary"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Check pickup request",
+          "testid": "submit"
+        }
+      ]
+    },
+    {
+      "width": 1920,
+      "reduced": false,
+      "render_ms": 1239,
+      "overflow": false,
+      "title": "Rill Repair — neighborhood workshop",
+      "h1": "Keep a good thing going.",
+      "brokenImages": [],
+      "bodyText": 858,
+      "navigation": [
+        {
+          "domContentLoadedMs": 65.5,
+          "loadMs": 210.30000001192093,
+          "transferSize": 8525
+        }
+      ],
+      "controls": [
+        {
+          "tag": "BUTTON",
+          "name": "View pickup times & request",
+          "testid": "pickup-toggle"
+        },
+        {
+          "tag": "INPUT",
+          "name": "Email address",
+          "testid": "email"
+        },
+        {
+          "tag": "TEXTAREA",
+          "name": "Item description",
+          "testid": "summary"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Check pickup request",
+          "testid": "submit"
+        }
+      ]
+    },
+    {
+      "width": 1920,
+      "reduced": true,
+      "render_ms": 1102,
+      "overflow": false,
+      "title": "Rill Repair — neighborhood workshop",
+      "h1": "Keep a good thing going.",
+      "brokenImages": [],
+      "bodyText": 858,
+      "navigation": [
+        {
+          "domContentLoadedMs": 45.40000003576279,
+          "loadMs": 145.5,
+          "transferSize": 8525
+        }
+      ],
+      "controls": [
+        {
+          "tag": "BUTTON",
+          "name": "View pickup times & request",
+          "testid": "pickup-toggle"
+        },
+        {
+          "tag": "INPUT",
+          "name": "Email address",
+          "testid": "email"
+        },
+        {
+          "tag": "TEXTAREA",
+          "name": "Item description",
+          "testid": "summary"
+        },
+        {
+          "tag": "BUTTON",
+          "name": "Check pickup request",
+          "testid": "submit"
+        }
+      ]
+    }
+  ],
+  "interactions": [
+    {
+      "name": "pickup initially collapsed, keyboard toggle",
+      "pass": true
+    },
+    {
+      "name": "existing FAQ preserved",
+      "pass": true
+    },
+    {
+      "name": "invalid form is rejected",
+      "pass": true
+    },
+    {
+      "name": "valid form confirms locally",
+      "pass": true
+    }
+  ],
+  "console_errors": [],
+  "external_requests": [],
+  "performance": [],
+  "source_sha256": "c90a41d7b6a46833f2b33993e2898cc1b173008c012d76e604b1fe55589e53c9",
+  "browser": "156.0.8078.48",
+  "node": "v24.22.1",
+  "keyboard_first_focus": {
+    "tag": "A",
+    "text": "Repairs",
+    "outline": "solid"
+  },
+  "status": "PASS"
+}

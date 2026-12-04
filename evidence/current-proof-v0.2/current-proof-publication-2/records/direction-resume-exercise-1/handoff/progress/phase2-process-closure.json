@@ -1,0 +1,7 @@
+{
+  "at_utc": "2026-11-12T15:11:21.5530301Z",
+  "measured_owned_profile": "work/audit-remediation/direction-resume-exercise-1/handoff/progress/runtime-selfcheck-02/owned-chrome-profile",
+  "remaining_owned_chrome_processes": [],
+  "remaining_count": 0,
+  "scope": "Read-only process identity query; no broad termination"
+}

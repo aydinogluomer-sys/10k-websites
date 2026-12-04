@@ -1,0 +1,9 @@
+{
+    "controllerName":  "powershell.exe",
+    "permission":  "require_escalated read-only owned local event observation; no privileges enabled",
+    "controllerPid":  6380,
+    "childStartsAuthorized":  1,
+    "controllerActiveFromUtc":  "2026-11-12T15:51:49.2327341Z",
+    "subscriptionAttempts":  1,
+    "preparationSha256":  "25858834d50ca8944d04fb51a4e426139ae5714d9427de07b5cfad97fbb88db7"
+}

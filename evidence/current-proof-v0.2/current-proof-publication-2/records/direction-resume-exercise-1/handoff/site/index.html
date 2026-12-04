@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="DÖNGÜ — Atölye R12 için yerel görsel yapılandırma notu. Sentetik tasarım gösterimi.">
+  <title>DÖNGÜ — Atölye R12 · Görsel yapılandırma</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+  <script src="continuation.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#configuration">Yapılandırmaya geç</a>
+  <header class="masthead"><p class="brand">DÖNGÜ<span>Atölye R12</span></p><p class="edition">Sentetik tasarım gösterimi</p><span class="header-mark" aria-hidden="true">+ / R12</span></header>
+  <main class="work-sheet">
+    <section class="introduction" aria-labelledby="page-title"><p class="eyebrow">Bir parça.<br>Açık bir karar.</p><h1 id="page-title">Bir parçanın bütün kararlarını aynı notta tutun.</h1><p class="intro-copy">Atölyenizin görsel kararını açıkça kaydedin. R12 için bir görünüm, bir yüzey ve projenize ait kısa bir not.</p></section>
+    <section class="configuration" aria-labelledby="configuration-title">
+      <div class="section-heading"><h2 id="configuration-title">Yapılandırma notu</h2><p>Seçin, adlandırın, yerel bir metin dosyası olarak alın.</p></div>
+      <form id="configuration" autocomplete="off" aria-describedby="appearance-note local-note">
+        <fieldset class="appearance-options"><legend><span class="step">01</span> Malzeme görünümü</legend><div class="choices"><label class="choice"><input type="radio" name="appearance" value="steel" checked required><span>Çelik</span><span class="swatch steel" aria-hidden="true"></span></label><label class="choice"><input type="radio" name="appearance" value="aluminium" required><span>Alüminyum</span><span class="swatch aluminium" aria-hidden="true"></span></label></div></fieldset>
+        <figure class="product-stage" aria-labelledby="product-caption">
+          <div class="object-label"><span>R12 / çizim</span><span>06 bağlantı · 01 merkez</span></div>
+          <img src="assets/rotor.svg" width="960" height="720" alt="Altı çevresel bağlantı noktası ve bir merkez açıklığı olan özgün halka biçimli ürün çizimi.">
+          <figcaption id="product-caption">Kaynak çizim bütünüyle korunur. Seçiminiz aşağıdaki ton örneğine ve yapılandırma notuna yansır.</figcaption>
+          <div class="preview-strip" data-preview data-appearance="steel" data-finish="graphite"><span class="tone-sample" aria-hidden="true"></span><div><span class="micro">Görünüm önizlemesi</span><p class="selection-summary" aria-live="polite" aria-atomic="true"><span data-summary-appearance>Çelik</span> <span aria-hidden="true">/</span> <span data-summary-finish>Grafit</span></p></div></div>
+        </figure>
+        <fieldset class="finish-options"><legend><span class="step">02</span> Yüzey görünümü</legend><div class="choices"><label class="choice"><input type="radio" name="finish" value="graphite" checked required><span>Grafit</span><span class="swatch graphite" aria-hidden="true"></span></label><label class="choice"><input type="radio" name="finish" value="natural" required><span>Doğal</span><span class="swatch natural" aria-hidden="true"></span></label></div></fieldset>
+        <p class="appearance-note" id="appearance-note">Seçenekler yalnız görsel sunum içindir. Gerçek malzeme, üretim veya performans taahhüdü içermez.</p>
+        <div class="project-fields">
+          <div class="field"><label for="project-name">Proje adı <span>gerekli</span></label><input id="project-name" name="project" type="text" maxlength="80" required aria-describedby="project-help project-error"><p class="field-help" id="project-help">En fazla 80 karakter.</p><p class="error" id="project-error" hidden></p></div>
+          <div class="field"><label for="project-note">Kısa not <span>isteğe bağlı</span></label><textarea id="project-note" name="note" rows="2" maxlength="500" aria-describedby="note-help"></textarea><p class="field-help" id="note-help">En fazla 500 karakter.</p></div>
+          <div class="action-area"><button type="submit" id="prepare" disabled>Yapılandırma notunu hazırla <span aria-hidden="true">↗</span></button><p class="local-note" id="local-note">Yalnız bu sayfada hazırlanır; hiçbir yere gönderilmez. Yenilemeden önce dosyanızı indirin.</p></div>
+        </div>
+        <p class="status" id="status" role="status" aria-live="polite"></p>
+        <section class="prepared-panel" id="prepared-panel" aria-labelledby="prepared-title" hidden><h3 id="prepared-title" tabindex="-1">Notunuz hazır</h3><p>Metni kontrol edin; dosyayı indirin veya kopyalayın.</p><pre id="prepared-content" tabindex="0" aria-label="Hazırlanan yapılandırma notu"></pre><a id="download" class="download" download="dongu-r12-yapilandirma.txt">Metin dosyasını indir <span aria-hidden="true">↓</span></a></section>
+        <noscript><p class="error">Dosyayı hazırlamak için JavaScript gerekir. Ürün çizimi ve seçenekler bu sayfada okunabilir; notunuzu elle kaydedebilirsiniz.</p></noscript>
+      </form>
+    </section>
+
+    <nav class="p2-nav" aria-label="Sayfa bölümleri">
+      <span class="p2-kicker">R12 / karar rehberi</span>
+      <a href="#reading-guide">Görsel kararlar</a><a href="#comparison">Tonları karşılaştır</a><a href="#note-guide">Notunuzu alın</a><a href="#questions">Sorular</a>
+    </nav>
+    <section class="p2-reading p2-section" id="reading-guide" aria-labelledby="reading-title">
+      <div class="p2-section-head"><p class="p2-kicker">03 / Görsel kararlar</p><h2 id="reading-title">Aynı çizim.<br>İki görsel karar.</h2></div>
+      <div class="p2-reading-body"><p class="p2-lead">Önce görünümü, sonra yüzey tonunu düşünün. Ortaya çıkan birleşimi projenizin adı ve kısa notuyla birlikte kaydedin.</p>
+        <dl class="p2-definitions"><div><dt><span>01</span> Malzeme görünümü</dt><dd>Çelik ve alüminyum, ton örneğinin iki görsel yorumudur. Gerçek malzeme seçimi anlamına gelmez.</dd></div><div><dt><span>02</span> Yüzey görünümü</dt><dd>Grafit koyu griye, doğal açık tonlara yönelir. Bu sayfadaki örnekler yalnız ekrandaki görünümü karşılaştırır.</dd></div><div><dt><span>R12</span> Değişmeyen çizim</dt><dd>Altı bağlantı noktası ve bir merkez açıklığı korunur. Seçimler çizimi değiştirmez; ton örneğine ve metin notuna yansır.</dd></div></dl>
+      </div>
+    </section>
+    <section class="p2-comparison p2-section" id="comparison" aria-labelledby="comparison-title">
+      <div class="p2-comparison-head"><div><p class="p2-kicker">04 / Ton karşılaştırması</p><h2 id="comparison-title">Dört birleşim.<br>Yan yana bir karar.</h2></div><p>Örnekler, yapılandırmadaki ton şeridiyle aynı görsel dili kullanır. Bir birleşimi seçtiğinizde mevcut forma dönersiniz; yazdığınız proje ve kısa not korunur.</p></div>
+      <div class="p2-comparison-grid">
+        <article class="p2-option" aria-labelledby="steel-graphite-title"><div class="p2-sample p2-sample-sg" aria-hidden="true"></div><div class="p2-option-title"><h3 id="steel-graphite-title">Çelik <span>/ Grafit</span></h3><span class="p2-current" data-p2-current="steel:graphite" hidden>Formda seçili</span></div><p>Orta tonlu gri geçiş; koyu gri uçlar.</p><a class="p2-choice" href="#configuration" data-p2-appearance="steel" data-p2-finish="graphite">Çelik / Grafit seç <span aria-hidden="true">↗</span></a></article>
+        <article class="p2-option" aria-labelledby="steel-natural-title"><div class="p2-sample p2-sample-sn" aria-hidden="true"></div><div class="p2-option-title"><h3 id="steel-natural-title">Çelik <span>/ Doğal</span></h3><span class="p2-current" data-p2-current="steel:natural" hidden>Formda seçili</span></div><p>Açık nötr geçiş; gri uçlar.</p><a class="p2-choice" href="#configuration" data-p2-appearance="steel" data-p2-finish="natural">Çelik / Doğal seç <span aria-hidden="true">↗</span></a></article>
+        <article class="p2-option" aria-labelledby="aluminium-graphite-title"><div class="p2-sample p2-sample-ag" aria-hidden="true"></div><div class="p2-option-title"><h3 id="aluminium-graphite-title">Alüminyum <span>/ Grafit</span></h3><span class="p2-current" data-p2-current="aluminium:graphite" hidden>Formda seçili</span></div><p>Soğuk gri geçiş; açık orta ton.</p><a class="p2-choice" href="#configuration" data-p2-appearance="aluminium" data-p2-finish="graphite">Alüminyum / Grafit seç <span aria-hidden="true">↗</span></a></article>
+        <article class="p2-option" aria-labelledby="aluminium-natural-title"><div class="p2-sample p2-sample-an" aria-hidden="true"></div><div class="p2-option-title"><h3 id="aluminium-natural-title">Alüminyum <span>/ Doğal</span></h3><span class="p2-current" data-p2-current="aluminium:natural" hidden>Formda seçili</span></div><p>Daha açık orta ton; soğuk gri uçlar.</p><a class="p2-choice" href="#configuration" data-p2-appearance="aluminium" data-p2-finish="natural">Alüminyum / Doğal seç <span aria-hidden="true">↗</span></a></article>
+      </div>
+      <p class="p2-comparison-note">Bu tonlar bir malzeme numunesi veya üretim tarifi değildir. Gerçek malzeme, üretim ve performans bu gösterimin kapsamı dışındadır.</p>
+      <noscript><p class="p2-static-note">Bağlantılar yapılandırmaya götürür. Görünüm ve yüzey seçimini formdaki seçeneklerden yapın. JavaScript kapalıyken notunuzu elle kaydedebilirsiniz.</p></noscript>
+    </section>
+    <section class="p2-note-guide p2-section" id="note-guide" aria-labelledby="note-guide-title">
+      <div class="p2-section-head"><p class="p2-kicker">05 / Karardan nota</p><h2 id="note-guide-title">Kararı yazın.<br>Yanınıza alın.</h2><a class="p2-text-link" href="#configuration">Yapılandırmaya dön <span aria-hidden="true">↑</span></a></div>
+      <ol class="p2-note-steps"><li><h3>Birleşimi belirleyin</h3><p>Karşılaştırmadan bir ton seçin veya formdaki iki seçenek grubunu kullanın. Seçiminiz ton şeridinde ve özette görünür.</p></li><li><h3>Projeye bağlayın</h3><p>Proje adını yazın; isterseniz kısa bir bağlam ekleyin. Örneğin: “Sunum için açık ton alternatifi.”</p></li><li><h3>Kontrol edin, indirin</h3><p>“Yapılandırma notunu hazırla” ile metni görün. İçeriği kontrol edip UTF-8 metin dosyasını indirin veya metni kopyalayın.</p></li></ol>
+      <p class="p2-lifetime"><strong>Yalnız açık sayfada.</strong> Bilgiler gönderilmez veya kalıcı saklanmaz. Yenilemeden önce dosyanızı indirin. Hazırladıktan sonra bir seçimi, proje adını ya da kısa notu değiştirirseniz eski indirme kaldırılır; notu yeniden hazırlayın.</p>
+    </section>
+    <section class="p2-faq p2-section" id="questions" aria-labelledby="questions-title">
+      <div class="p2-section-head"><p class="p2-kicker">06 / Sorular</p><h2 id="questions-title">Notun sınırları,<br>açıkça.</h2></div>
+      <div class="p2-faq-list"><details><summary>Ton seçimi ürün çizimini değiştirir mi?</summary><p>Hayır. Özgün R12 çizimi korunur. Seçiminiz yalnız görünüm önizlemesindeki ton şeridini, seçim özetini ve hazırlanan metni değiştirir.</p></details><details><summary>Bu, gerçek malzeme veya üretim kararı mı?</summary><p>Bu sayfa sentetik bir görsel tasarım gösterimidir. Çelik, alüminyum, grafit ve doğal adları görünümü tarif eder; üretim, dayanım, ağırlık veya fiyat bilgisi vermez.</p></details><details><summary>Proje ve kısa not ne kadar süre kalır?</summary><p>Yalnız bu açık sayfada kalır. Bölüm bağlantılarıyla dolaşırken korunur; sayfayı yenilemek veya kapatmak bilgileri kaybettirir. İndirdiğiniz metin dosyasını cihazınızda saklayabilirsiniz.</p></details><details><summary>Neden değişiklikten sonra yeniden hazırlamalıyım?</summary><p>Eski dosyanın yeni kararınız gibi görünmemesi için indirme bağlantısı kaldırılır. Güncel seçim ve bilgilerinizle “Yapılandırma notunu hazırla” eylemini tekrar kullanın.</p></details><details><summary>Dosya indirilemiyorsa ne yapabilirim?</summary><p>Hazırlanan metni sayfadaki metin alanından seçip kopyalayabilirsiniz. JavaScript kapalıysa çizim, açıklamalar ve seçenekler okunabilir; seçiminizi ve proje notunuzu elle kaydedin.</p></details></div>
+    </section>
+  </main>
+  <footer class="p2-footer"><div class="p2-footer-top"><p class="p2-footer-brand">DÖNGÜ <span>Atölye R12</span></p><nav aria-label="Alt bilgi bağlantıları"><a href="#comparison">Ton karşılaştırması</a><a href="#configuration">Yapılandırma notu</a><a href="#page-title">Başa dön ↑</a></nav></div><div class="p2-footer-bottom"><p>Bir görsel karar kaydı.<br>Sentetik, yerel tasarım gösterimi.</p><p>06 bağlantı / 01 merkez<br>Gönderim yok · Kalıcı kayıt yok</p></div></footer>
+</body>
+</html>

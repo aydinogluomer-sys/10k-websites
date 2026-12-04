@@ -1,0 +1,250 @@
+{
+  "phase": "after-close",
+  "startedAtUtc": "2026-11-12T09:14:49.499Z",
+  "finishedAtUtc": "2026-11-12T09:14:49.769Z",
+  "preparationPath": "work/audit-remediation/media-memory-lab-1/preparation.json",
+  "preparationSha256": "d2e79efd5eda4c7404f6cf7d1975ec51be1497c63af61c2733fb60e04cddac84",
+  "preparedInputCount": 18,
+  "environmentCount": 4,
+  "allMatch": true,
+  "rows": [
+    {
+      "name": "runtime",
+      "category": "prepared-input",
+      "path": "work/github-push/10k-websites/assets/runtime/scroll-video.mjs",
+      "expectedSha256": "eaf407bc8eb6ed0639ac23d6acf1a72926fc8b5e94b19160432017d12da7ae7d",
+      "expectedBytes": 10324,
+      "observedSha256": "eaf407bc8eb6ed0639ac23d6acf1a72926fc8b5e94b19160432017d12da7ae7d",
+      "observedBytes": 10324,
+      "observedAtUtc": "2026-11-12T09:14:49.502Z",
+      "matches": true
+    },
+    {
+      "name": "runtimeApi",
+      "category": "prepared-input",
+      "path": "work/github-push/10k-websites/references/runtime-api.md",
+      "expectedSha256": "abb76c9b0a39b7d0707102bbe9e921a2eed85a2dc724a229f71ee4812104265d",
+      "expectedBytes": 12327,
+      "observedSha256": "abb76c9b0a39b7d0707102bbe9e921a2eed85a2dc724a229f71ee4812104265d",
+      "observedBytes": 12327,
+      "observedAtUtc": "2026-11-12T09:14:49.502Z",
+      "matches": true
+    },
+    {
+      "name": "motion",
+      "category": "prepared-input",
+      "path": "work/github-push/10k-websites/references/motion.md",
+      "expectedSha256": "850d4b9a2190bb36e1f17f26590eee29ed58a6abc9e8e4d1eab7d92b4352d9cd",
+      "expectedBytes": 3205,
+      "observedSha256": "850d4b9a2190bb36e1f17f26590eee29ed58a6abc9e8e4d1eab7d92b4352d9cd",
+      "observedBytes": 3205,
+      "observedAtUtc": "2026-11-12T09:14:49.503Z",
+      "matches": true
+    },
+    {
+      "name": "rotor",
+      "category": "prepared-input",
+      "path": "work/github-push/10k-websites/examples/showcases/cinematic/rotor.mp4",
+      "expectedSha256": "6f52513f7c78fe8c68967ccdbd8a96ed1cb18d0d0ebe501731323df3bf7d3f9c",
+      "expectedBytes": 812712,
+      "observedSha256": "6f52513f7c78fe8c68967ccdbd8a96ed1cb18d0d0ebe501731323df3bf7d3f9c",
+      "observedBytes": 812712,
+      "observedAtUtc": "2026-11-12T09:14:49.505Z",
+      "matches": true
+    },
+    {
+      "name": "fallback",
+      "category": "prepared-input",
+      "path": "work/github-push/10k-websites/examples/showcases/cinematic/rotor.svg",
+      "expectedSha256": "52ce453683a92a28e06f62e4012642476e8b075331f9bdd3369c0edc1457efbe",
+      "expectedBytes": 3007,
+      "observedSha256": "52ce453683a92a28e06f62e4012642476e8b075331f9bdd3369c0edc1457efbe",
+      "observedBytes": 3007,
+      "observedAtUtc": "2026-11-12T09:14:49.506Z",
+      "matches": true
+    },
+    {
+      "name": "delivery",
+      "category": "prepared-input",
+      "path": "work/audit-remediation/existing-media-1/delivery.mp4",
+      "expectedSha256": "d83e6098dec261fdd0e10aab4e435cc2c23231d54bfa1998c2f184c689a35671",
+      "expectedBytes": 150307,
+      "observedSha256": "d83e6098dec261fdd0e10aab4e435cc2c23231d54bfa1998c2f184c689a35671",
+      "observedBytes": 150307,
+      "observedAtUtc": "2026-11-12T09:14:49.507Z",
+      "matches": true
+    },
+    {
+      "name": "operation",
+      "category": "prepared-input",
+      "path": "work/audit-remediation/existing-media-1/operation.json",
+      "expectedSha256": "53ca24624f4fc3e3c29eeb6999cfc52527e05f36a78e84603d37e2095e0a4b0d",
+      "expectedBytes": 4630,
+      "observedSha256": "53ca24624f4fc3e3c29eeb6999cfc52527e05f36a78e84603d37e2095e0a4b0d",
+      "observedBytes": 4630,
+      "observedAtUtc": "2026-11-12T09:14:49.507Z",
+      "matches": true
+    },
+    {
+      "name": "registry",
+      "category": "prepared-input",
+      "path": "work/audit-remediation/existing-media-1/assets.json",
+      "expectedSha256": "d65f685872aece0233f741d70c2c0747e1db831cd7d05efe95c3311d429f005b",
+      "expectedBytes": 1163,
+      "observedSha256": "d65f685872aece0233f741d70c2c0747e1db831cd7d05efe95c3311d429f005b",
+      "observedBytes": 1163,
+      "observedAtUtc": "2026-11-12T09:14:49.508Z",
+      "matches": true
+    },
+    {
+      "name": "budget.json",
+      "category": "prepared-input",
+      "path": "work/audit-remediation/media-memory-lab-1/budget.json",
+      "expectedSha256": "b3b205dac651934610163f56721b3b9ca2a15092018d87d30eff68a324107b32",
+      "expectedBytes": 1354,
+      "observedSha256": "b3b205dac651934610163f56721b3b9ca2a15092018d87d30eff68a324107b32",
+      "observedBytes": 1354,
+      "observedAtUtc": "2026-11-12T09:14:49.508Z",
+      "matches": true
+    },
+    {
+      "name": "METHOD.md",
+      "category": "prepared-input",
+      "path": "work/audit-remediation/media-memory-lab-1/METHOD.md",
+      "expectedSha256": "dd34c5be8b21fa81841e65839c4e14de9adb53740a5767dfaed0230cd854d240",
+      "expectedBytes": 5135,
+      "observedSha256": "dd34c5be8b21fa81841e65839c4e14de9adb53740a5767dfaed0230cd854d240",
+      "observedBytes": 5135,
+      "observedAtUtc": "2026-11-12T09:14:49.509Z",
+      "matches": true
+    },
+    {
+      "name": "collector.ps1",
+      "category": "prepared-input",
+      "path": "work/audit-remediation/media-memory-lab-1/collector.ps1",
+      "expectedSha256": "bb102f863c8f65a29d11a707189df25ec5c3b4a1c7a5098f0907b4323533e771",
+      "expectedBytes": 6582,
+      "observedSha256": "bb102f863c8f65a29d11a707189df25ec5c3b4a1c7a5098f0907b4323533e771",
+      "observedBytes": 6582,
+      "observedAtUtc": "2026-11-12T09:14:49.509Z",
+      "matches": true
+    },
+    {
+      "name": "fixture.html",
+      "category": "prepared-input",
+      "path": "work/audit-remediation/media-memory-lab-1/fixture.html",
+      "expectedSha256": "c1bd0ae39da3cd3d64ed17ee868b44c124ede301414837ae086ea194a9959397",
+      "expectedBytes": 1249,
+      "observedSha256": "c1bd0ae39da3cd3d64ed17ee868b44c124ede301414837ae086ea194a9959397",
+      "observedBytes": 1249,
+      "observedAtUtc": "2026-11-12T09:14:49.509Z",
+      "matches": true
+    },
+    {
+      "name": "fixture.mjs",
+      "category": "prepared-input",
+      "path": "work/audit-remediation/media-memory-lab-1/fixture.mjs",
+      "expectedSha256": "87d308023b98788ea0c099341a53e1152255dcb528d097ab4b5cc33469e42959",
+      "expectedBytes": 2530,
+      "observedSha256": "87d308023b98788ea0c099341a53e1152255dcb528d097ab4b5cc33469e42959",
+      "observedBytes": 2530,
+      "observedAtUtc": "2026-11-12T09:14:49.510Z",
+      "matches": true
+    },
+    {
+      "name": "common.mjs",
+      "category": "prepared-input",
+      "path": "work/audit-remediation/media-memory-lab-1/common.mjs",
+      "expectedSha256": "b17346e71c9676ffdde723f29325589ac983b2c83d94dc061133bdc77f1857d2",
+      "expectedBytes": 4452,
+      "observedSha256": "b17346e71c9676ffdde723f29325589ac983b2c83d94dc061133bdc77f1857d2",
+      "observedBytes": 4452,
+      "observedAtUtc": "2026-11-12T09:14:49.510Z",
+      "matches": true
+    },
+    {
+      "name": "prepare.mjs",
+      "category": "prepared-input",
+      "path": "work/audit-remediation/media-memory-lab-1/prepare.mjs",
+      "expectedSha256": "8fd88eca5ff8c09f663022c80f773ed9113316c7fb91816efcec99b1e17b088e",
+      "expectedBytes": 2612,
+      "observedSha256": "8fd88eca5ff8c09f663022c80f773ed9113316c7fb91816efcec99b1e17b088e",
+      "observedBytes": 2612,
+      "observedAtUtc": "2026-11-12T09:14:49.511Z",
+      "matches": true
+    },
+    {
+      "name": "run.mjs",
+      "category": "prepared-input",
+      "path": "work/audit-remediation/media-memory-lab-1/run.mjs",
+      "expectedSha256": "9926b490cd7ea694cc8b924bf8829829f131b1337fbf13f3c657b5c8de8fe45e",
+      "expectedBytes": 11648,
+      "observedSha256": "9926b490cd7ea694cc8b924bf8829829f131b1337fbf13f3c657b5c8de8fe45e",
+      "observedBytes": 11648,
+      "observedAtUtc": "2026-11-12T09:14:49.511Z",
+      "matches": true
+    },
+    {
+      "name": "report.mjs",
+      "category": "prepared-input",
+      "path": "work/audit-remediation/media-memory-lab-1/report.mjs",
+      "expectedSha256": "66b2dd24ba138edd2489179cbb91716aaecd7c1504791349cc3a26bcc0089283",
+      "expectedBytes": 5715,
+      "observedSha256": "66b2dd24ba138edd2489179cbb91716aaecd7c1504791349cc3a26bcc0089283",
+      "observedBytes": 5715,
+      "observedAtUtc": "2026-11-12T09:14:49.511Z",
+      "matches": true
+    },
+    {
+      "name": "offline-check.mjs",
+      "category": "prepared-input",
+      "path": "work/audit-remediation/media-memory-lab-1/offline-check.mjs",
+      "expectedSha256": "24958e09a2c305342280a968822cd93edbe34ddd8f0f01cc87adb44c442191c1",
+      "expectedBytes": 3135,
+      "observedSha256": "24958e09a2c305342280a968822cd93edbe34ddd8f0f01cc87adb44c442191c1",
+      "observedBytes": 3135,
+      "observedAtUtc": "2026-11-12T09:14:49.512Z",
+      "matches": true
+    },
+    {
+      "name": "node-executable",
+      "path": "work/audit-remediation/runtimes/node22/node.exe",
+      "expectedSha256": "dccc52de28d8df2ee22d2062424f8c563070d95d8ad70c54c4bf01d590dec14f",
+      "category": "environment-file",
+      "observedSha256": "dccc52de28d8df2ee22d2062424f8c563070d95d8ad70c54c4bf01d590dec14f",
+      "observedBytes": 87034184,
+      "observedAtUtc": "2026-11-12T09:14:49.746Z",
+      "matches": true
+    },
+    {
+      "name": "chrome-executable",
+      "path": "<external-runtime:chrome>/chrome.exe",
+      "expectedSha256": "8dba1817c94e66b21f1d14152280a05497ee4f8d3a92b34f500da68c57d5aba0",
+      "category": "environment-file",
+      "observedSha256": "8dba1817c94e66b21f1d14152280a05497ee4f8d3a92b34f500da68c57d5aba0",
+      "observedBytes": 4191896,
+      "observedAtUtc": "2026-11-12T09:14:49.766Z",
+      "matches": true
+    },
+    {
+      "name": "playwright-package",
+      "path": "<external-runtime:user-home>/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules/playwright/package.json",
+      "expectedSha256": "ca170ec143a88ed3043ac953eb3b2377b2b97304104f4e1e23316684ce2c35af",
+      "category": "environment-file",
+      "observedSha256": "ca170ec143a88ed3043ac953eb3b2377b2b97304104f4e1e23316684ce2c35af",
+      "observedBytes": 1416,
+      "observedAtUtc": "2026-11-12T09:14:49.767Z",
+      "matches": true
+    },
+    {
+      "name": "protocol-types",
+      "path": "<external-runtime:user-home>/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules/playwright-core/types/protocol.d.ts",
+      "expectedSha256": "b836eed98b79fabb54f1df73252a0ce178b8df4a89794251ade2fa0c5e52b678",
+      "category": "environment-file",
+      "observedSha256": "b836eed98b79fabb54f1df73252a0ce178b8df4a89794251ade2fa0c5e52b678",
+      "observedBytes": 823302,
+      "observedAtUtc": "2026-11-12T09:14:49.769Z",
+      "matches": true
+    }
+  ]
+}

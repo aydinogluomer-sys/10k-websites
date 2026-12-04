@@ -1,0 +1,608 @@
+{
+  "kind": "BUILDER_READ_ONLY_INSPECTION_NOT_INDEPENDENT_ACCEPTANCE",
+  "atUtc": "2026-11-12T14:57:36.057Z",
+  "retainedVerdict": "INCONCLUSIVE",
+  "verdictUnchanged": true,
+  "inputs": {
+    "report.json": {
+      "path": "work/audit-remediation/media-memory-lab-1/attempt-2/report.json",
+      "sha256": "ab576ca0176b7ed45b91f7728587340316abbbedbe65e87bc319f9ae749d04a9"
+    },
+    "samples.jsonl": {
+      "path": "work/audit-remediation/media-memory-lab-1/attempt-2/samples.jsonl",
+      "sha256": "770a1e74d4fcca55ef2985c5cb1bdb5c97557f1c0569cc62f1941010de7e8dd4"
+    },
+    "actions.jsonl": {
+      "path": "work/audit-remediation/media-memory-lab-1/attempt-2/actions.jsonl",
+      "sha256": "9e429ea954db0eb8461c1441faf25773dbb712f0f581a2f8c791fd7c42ef44b3"
+    },
+    "environment.json": {
+      "path": "work/audit-remediation/media-memory-lab-1/attempt-2/environment.json",
+      "sha256": "fb029ae3dc43bf29fbb57efd879a8837561b213fe77a21b09fbc79e20bb734b9"
+    },
+    "media-evidence.json": {
+      "path": "work/audit-remediation/media-memory-lab-1/attempt-2/media-evidence.json",
+      "sha256": "d6dd93b9d1d9183a723f01e218dbf02b213876ca835426b15f5534e86d4592fe"
+    },
+    "root-observation.json": {
+      "path": "work/audit-remediation/media-memory-lab-1/attempt-2/root-observation.json",
+      "sha256": "eeb837ed42fa5b000ee066e29758cc538bd20c2eafeceee721edcd19223ea464"
+    },
+    "initial-owned-identities.json": {
+      "path": "work/audit-remediation/media-memory-lab-1/attempt-2/initial-owned-identities.json",
+      "sha256": "9bb623aef14913a603ee0a02ab5cb4009f17c7e4818586dac3f666186b445325"
+    }
+  },
+  "original18Unchanged": true,
+  "identitySidecars": {
+    "before": true,
+    "after": true
+  },
+  "sampleCount": 38,
+  "incomplete": [
+    {
+      "index": 9,
+      "phase": "loaded",
+      "atUtc": "2026-11-12T14:55:10.423Z",
+      "enumerationSucceeded": true,
+      "cdpError": null,
+      "cdpUnaccounted": [
+        {
+          "id": 28808,
+          "type": "chrome.mojom.ProcessorMetrics"
+        }
+      ],
+      "rows": [
+        {
+          "pid": 28808,
+          "startUtc": null,
+          "identity": null,
+          "parentPid": 9944,
+          "name": "chrome.exe",
+          "creationTimeUtc": "2026-11-12T14:55:10.2790820Z",
+          "ownership": [
+            "cdp:chrome.mojom.ProcessorMetrics"
+          ],
+          "status": "missing",
+          "privateBytes": null,
+          "workingSetBytes": null,
+          "sampledAtUtc": "2026-11-12T14:55:10.7506409Z",
+          "errorType": null
+        }
+      ],
+      "classification": "Current CDP candidate missing at .NET read; incomplete accounting retained, not assumed zero/private-memory PASS"
+    },
+    {
+      "index": 26,
+      "phase": "disposed",
+      "atUtc": "2026-11-12T14:55:27.585Z",
+      "enumerationSucceeded": true,
+      "cdpError": null,
+      "cdpUnaccounted": [
+        {
+          "id": 20932,
+          "type": "chrome.mojom.UtilWin"
+        }
+      ],
+      "rows": [
+        {
+          "pid": 20932,
+          "startUtc": null,
+          "identity": null,
+          "parentPid": 9944,
+          "name": "chrome.exe",
+          "creationTimeUtc": "2026-11-12T14:55:27.1452480Z",
+          "ownership": [
+            "cdp:chrome.mojom.UtilWin"
+          ],
+          "status": "missing",
+          "privateBytes": null,
+          "workingSetBytes": null,
+          "sampledAtUtc": "2026-11-12T14:55:27.8466275Z",
+          "errorType": null
+        }
+      ],
+      "classification": "Current CDP candidate missing at .NET read; incomplete accounting retained, not assumed zero/private-memory PASS"
+    }
+  ],
+  "arithmeticCheck": {
+    "baselinePrivateMedianBytes": 82513920,
+    "observedPrivatePeakBytes": 313917440,
+    "observedPrivateDeltaBytes": 231403520,
+    "lastContextClosedPrivateBytes": 162820096,
+    "matchesRetainedReport": true,
+    "note": "Observed sums only. Missing candidate counters prevent whole-run budget PASS despite no observed numerical excess."
+  },
+  "cadence": {
+    "requestedMs": 1000,
+    "intervalCount": 37,
+    "minMs": 999.3071000000054,
+    "medianMs": 1010.9354999999996,
+    "maxMs": 4976.525600000001,
+    "gapsAboveWarning": [
+      {
+        "afterSample": 0,
+        "gapMs": 4976.525600000001
+      }
+    ]
+  },
+  "initialization": {
+    "firstSample": "2026-11-12T14:54:57.368Z",
+    "firstCollectorDurationMs": 4952.9571,
+    "firstBaseline": "2026-11-12T14:55:03.355Z",
+    "interpretation": "The 4976.5ms first-to-baseline gap spans initial bridge/identity capture and optional metadata while no fixture context existed. It is retained and excludes continuous-peak claims.",
+    "environmentLaunchAtUtcFieldMeaning": "This version records environment capture time in launchAtUtc; actual browser-launch-request timestamp is authoritative for launch order."
+  },
+  "seekTimeline": [
+    {
+      "label": "forward",
+      "values": [
+        0.15
+      ],
+      "requestAtUtc": "2026-11-12T14:55:12.891Z",
+      "settledAtUtc": "2026-11-12T14:55:12.954Z",
+      "settledMonotonicMs": 19868.5516,
+      "settledMediaTime": 0.612349,
+      "sourceLabel": "rotor",
+      "readyState": 4,
+      "nextMutationAtUtc": "2026-11-12T14:55:13.838Z",
+      "whollyPostSettleBeforeNextMutationSamples": [
+        {
+          "index": 12,
+          "phase": "forward",
+          "atUtc": "2026-11-12T14:55:13.445Z",
+          "monotonicMs": 20359.5644,
+          "accountingComplete": true
+        }
+      ]
+    },
+    {
+      "label": "forward",
+      "values": [
+        0.35
+      ],
+      "requestAtUtc": "2026-11-12T14:55:13.838Z",
+      "settledAtUtc": "2026-11-12T14:55:13.860Z",
+      "settledMonotonicMs": 20774.9735,
+      "settledMediaTime": 1.428816,
+      "sourceLabel": "rotor",
+      "readyState": 4,
+      "nextMutationAtUtc": "2026-11-12T14:55:14.858Z",
+      "whollyPostSettleBeforeNextMutationSamples": [
+        {
+          "index": 13,
+          "phase": "forward",
+          "atUtc": "2026-11-12T14:55:14.459Z",
+          "monotonicMs": 21373.8479,
+          "accountingComplete": true
+        }
+      ]
+    },
+    {
+      "label": "forward",
+      "values": [
+        0.65
+      ],
+      "requestAtUtc": "2026-11-12T14:55:14.858Z",
+      "settledAtUtc": "2026-11-12T14:55:14.882Z",
+      "settledMonotonicMs": 21796.4242,
+      "settledMediaTime": 2.653516,
+      "sourceLabel": "rotor",
+      "readyState": 4,
+      "nextMutationAtUtc": "2026-11-12T14:55:15.866Z",
+      "whollyPostSettleBeforeNextMutationSamples": [
+        {
+          "index": 14,
+          "phase": "forward",
+          "atUtc": "2026-11-12T14:55:15.474Z",
+          "monotonicMs": 22389.1639,
+          "accountingComplete": true
+        }
+      ]
+    },
+    {
+      "label": "forward",
+      "values": [
+        0.9
+      ],
+      "requestAtUtc": "2026-11-12T14:55:15.866Z",
+      "settledAtUtc": "2026-11-12T14:55:15.882Z",
+      "settledMonotonicMs": 22796.8153,
+      "settledMediaTime": 3.674099,
+      "sourceLabel": "rotor",
+      "readyState": 4,
+      "nextMutationAtUtc": "2026-11-12T14:55:16.768Z",
+      "whollyPostSettleBeforeNextMutationSamples": [
+        {
+          "index": 15,
+          "phase": "forward",
+          "atUtc": "2026-11-12T14:55:16.479Z",
+          "monotonicMs": 23393.8555,
+          "accountingComplete": true
+        }
+      ]
+    },
+    {
+      "label": "reverse-or-rapid-jumps",
+      "values": [
+        0.7
+      ],
+      "requestAtUtc": "2026-11-12T14:55:16.768Z",
+      "settledAtUtc": "2026-11-12T14:55:16.780Z",
+      "settledMonotonicMs": 23695.1124,
+      "settledMediaTime": 2.857633,
+      "sourceLabel": "rotor",
+      "readyState": 4,
+      "nextMutationAtUtc": "2026-11-12T14:55:17.874Z",
+      "whollyPostSettleBeforeNextMutationSamples": [
+        {
+          "index": 16,
+          "phase": "reverse-jumps",
+          "atUtc": "2026-11-12T14:55:17.482Z",
+          "monotonicMs": 24396.6428,
+          "accountingComplete": true
+        }
+      ]
+    },
+    {
+      "label": "reverse-or-rapid-jumps",
+      "values": [
+        0.3
+      ],
+      "requestAtUtc": "2026-11-12T14:55:17.874Z",
+      "settledAtUtc": "2026-11-12T14:55:17.890Z",
+      "settledMonotonicMs": 24804.4618,
+      "settledMediaTime": 1.224699,
+      "sourceLabel": "rotor",
+      "readyState": 4,
+      "nextMutationAtUtc": "2026-11-12T14:55:18.870Z",
+      "whollyPostSettleBeforeNextMutationSamples": [
+        {
+          "index": 17,
+          "phase": "reverse-jumps",
+          "atUtc": "2026-11-12T14:55:18.495Z",
+          "monotonicMs": 25409.5243,
+          "accountingComplete": true
+        }
+      ]
+    },
+    {
+      "label": "reverse-or-rapid-jumps",
+      "values": [
+        0.95,
+        0.05,
+        0.8,
+        0.2
+      ],
+      "requestAtUtc": "2026-11-12T14:55:18.870Z",
+      "settledAtUtc": "2026-11-12T14:55:18.904Z",
+      "settledMonotonicMs": 25818.5058,
+      "settledMediaTime": 0.816466,
+      "sourceLabel": "rotor",
+      "readyState": 4,
+      "nextMutationAtUtc": "2026-11-12T14:55:19.860Z",
+      "whollyPostSettleBeforeNextMutationSamples": [
+        {
+          "index": 18,
+          "phase": "reverse-jumps",
+          "atUtc": "2026-11-12T14:55:19.503Z",
+          "monotonicMs": 26418.0271,
+          "accountingComplete": true
+        }
+      ]
+    },
+    {
+      "label": "reverse-or-rapid-jumps",
+      "values": [
+        0.1,
+        0.9,
+        0.4
+      ],
+      "requestAtUtc": "2026-11-12T14:55:19.860Z",
+      "settledAtUtc": "2026-11-12T14:55:19.881Z",
+      "settledMonotonicMs": 26795.6601,
+      "settledMediaTime": 1.632933,
+      "sourceLabel": "rotor",
+      "readyState": 4,
+      "nextMutationAtUtc": "2026-11-12T14:55:20.856Z",
+      "whollyPostSettleBeforeNextMutationSamples": [
+        {
+          "index": 19,
+          "phase": "reverse-jumps",
+          "atUtc": "2026-11-12T14:55:20.513Z",
+          "monotonicMs": 27427.6905,
+          "accountingComplete": true
+        }
+      ]
+    },
+    {
+      "label": "delivery",
+      "values": [
+        0.5
+      ],
+      "requestAtUtc": "2026-11-12T14:55:20.911Z",
+      "settledAtUtc": "2026-11-12T14:55:20.923Z",
+      "settledMonotonicMs": 27837.9914,
+      "settledMediaTime": 2.041166,
+      "sourceLabel": "delivery",
+      "readyState": 4,
+      "nextMutationAtUtc": "2026-11-12T14:55:22.872Z",
+      "whollyPostSettleBeforeNextMutationSamples": [
+        {
+          "index": 20,
+          "phase": "source-swap",
+          "atUtc": "2026-11-12T14:55:21.527Z",
+          "monotonicMs": 28441.4521,
+          "accountingComplete": true
+        },
+        {
+          "index": 21,
+          "phase": "source-swap",
+          "atUtc": "2026-11-12T14:55:22.536Z",
+          "monotonicMs": 29450.985,
+          "accountingComplete": true
+        }
+      ]
+    },
+    {
+      "label": "delivery-reverse-jump",
+      "values": [
+        0.8,
+        0.2
+      ],
+      "requestAtUtc": "2026-11-12T14:55:22.872Z",
+      "settledAtUtc": "2026-11-12T14:55:22.899Z",
+      "settledMonotonicMs": 29814.2306,
+      "settledMediaTime": 0.816466,
+      "sourceLabel": "delivery",
+      "readyState": 4,
+      "nextMutationAtUtc": "2026-11-12T14:55:25.960Z",
+      "whollyPostSettleBeforeNextMutationSamples": [
+        {
+          "index": 22,
+          "phase": "source-swap",
+          "atUtc": "2026-11-12T14:55:23.537Z",
+          "monotonicMs": 30451.7296,
+          "accountingComplete": true
+        },
+        {
+          "index": 23,
+          "phase": "source-swap",
+          "atUtc": "2026-11-12T14:55:24.550Z",
+          "monotonicMs": 31465.0687,
+          "accountingComplete": true
+        },
+        {
+          "index": 24,
+          "phase": "source-swap",
+          "atUtc": "2026-11-12T14:55:25.559Z",
+          "monotonicMs": 32473.6143,
+          "accountingComplete": true
+        }
+      ]
+    }
+  ],
+  "cleanup": {
+    "scope": "Eight actually observed PID+StartTime identities and current owned descendant enumeration; two earlier unreadable transient CDP candidates remain part of overall INCONCLUSIVE accounting",
+    "rootPid": 9944,
+    "browserCloseReturnedAtUtc": "2026-11-12T14:55:37.098Z",
+    "knownIdentityCount": 8,
+    "samples": [
+      {
+        "index": 35,
+        "atUtc": "2026-11-12T14:55:37.099Z",
+        "enumerationSucceeded": true,
+        "accountingComplete": true,
+        "currentOwnedPids": [],
+        "privateBytes": 0,
+        "rows": [
+          {
+            "pid": 9944,
+            "startUtc": "2026-11-12T14:54:56.6727647Z",
+            "identity": "9944@2026-11-12T14:54:56.6727647Z",
+            "status": "missing",
+            "sampledAtUtc": "2026-11-12T14:55:37.3852958Z"
+          },
+          {
+            "pid": 13756,
+            "startUtc": "2026-11-12T14:54:57.1377958Z",
+            "identity": "13756@2026-11-12T14:54:57.1377958Z",
+            "status": "missing",
+            "sampledAtUtc": "2026-11-12T14:55:37.3862967Z"
+          },
+          {
+            "pid": 15984,
+            "startUtc": "2026-11-12T14:54:57.2208139Z",
+            "identity": "15984@2026-11-12T14:54:57.2208139Z",
+            "status": "missing",
+            "sampledAtUtc": "2026-11-12T14:55:37.3892941Z"
+          },
+          {
+            "pid": 21972,
+            "startUtc": "2026-11-12T14:54:56.7506776Z",
+            "identity": "21972@2026-11-12T14:54:56.7506776Z",
+            "status": "missing",
+            "sampledAtUtc": "2026-11-12T14:55:37.3922928Z"
+          },
+          {
+            "pid": 22852,
+            "startUtc": "2026-11-12T14:54:57.1227347Z",
+            "identity": "22852@2026-11-12T14:54:57.1227347Z",
+            "status": "missing",
+            "sampledAtUtc": "2026-11-12T14:55:37.3947713Z"
+          },
+          {
+            "pid": 25232,
+            "startUtc": "2026-11-12T14:55:07.7677337Z",
+            "identity": "25232@2026-11-12T14:55:07.7677337Z",
+            "status": "missing",
+            "sampledAtUtc": "2026-11-12T14:55:37.3967743Z"
+          },
+          {
+            "pid": 26900,
+            "startUtc": "2026-11-12T14:55:07.8265674Z",
+            "identity": "26900@2026-11-12T14:55:07.8265674Z",
+            "status": "missing",
+            "sampledAtUtc": "2026-11-12T14:55:37.4002950Z"
+          },
+          {
+            "pid": 30740,
+            "startUtc": "2026-11-12T14:55:07.8359541Z",
+            "identity": "30740@2026-11-12T14:55:07.8359541Z",
+            "status": "missing",
+            "sampledAtUtc": "2026-11-12T14:55:37.4012930Z"
+          }
+        ]
+      },
+      {
+        "index": 36,
+        "atUtc": "2026-11-12T14:55:38.103Z",
+        "enumerationSucceeded": true,
+        "accountingComplete": true,
+        "currentOwnedPids": [],
+        "privateBytes": 0,
+        "rows": [
+          {
+            "pid": 9944,
+            "startUtc": "2026-11-12T14:54:56.6727647Z",
+            "identity": "9944@2026-11-12T14:54:56.6727647Z",
+            "status": "missing",
+            "sampledAtUtc": "2026-11-12T14:55:38.3848806Z"
+          },
+          {
+            "pid": 13756,
+            "startUtc": "2026-11-12T14:54:57.1377958Z",
+            "identity": "13756@2026-11-12T14:54:57.1377958Z",
+            "status": "missing",
+            "sampledAtUtc": "2026-11-12T14:55:38.3858807Z"
+          },
+          {
+            "pid": 15984,
+            "startUtc": "2026-11-12T14:54:57.2208139Z",
+            "identity": "15984@2026-11-12T14:54:57.2208139Z",
+            "status": "missing",
+            "sampledAtUtc": "2026-11-12T14:55:38.3878835Z"
+          },
+          {
+            "pid": 21972,
+            "startUtc": "2026-11-12T14:54:56.7506776Z",
+            "identity": "21972@2026-11-12T14:54:56.7506776Z",
+            "status": "missing",
+            "sampledAtUtc": "2026-11-12T14:55:38.3893950Z"
+          },
+          {
+            "pid": 22852,
+            "startUtc": "2026-11-12T14:54:57.1227347Z",
+            "identity": "22852@2026-11-12T14:54:57.1227347Z",
+            "status": "missing",
+            "sampledAtUtc": "2026-11-12T14:55:38.3904102Z"
+          },
+          {
+            "pid": 25232,
+            "startUtc": "2026-11-12T14:55:07.7677337Z",
+            "identity": "25232@2026-11-12T14:55:07.7677337Z",
+            "status": "missing",
+            "sampledAtUtc": "2026-11-12T14:55:38.3924090Z"
+          },
+          {
+            "pid": 26900,
+            "startUtc": "2026-11-12T14:55:07.8265674Z",
+            "identity": "26900@2026-11-12T14:55:07.8265674Z",
+            "status": "missing",
+            "sampledAtUtc": "2026-11-12T14:55:38.3934086Z"
+          },
+          {
+            "pid": 30740,
+            "startUtc": "2026-11-12T14:55:07.8359541Z",
+            "identity": "30740@2026-11-12T14:55:07.8359541Z",
+            "status": "missing",
+            "sampledAtUtc": "2026-11-12T14:55:38.3949209Z"
+          }
+        ]
+      },
+      {
+        "index": 37,
+        "atUtc": "2026-11-12T14:55:39.115Z",
+        "enumerationSucceeded": true,
+        "accountingComplete": true,
+        "currentOwnedPids": [],
+        "privateBytes": 0,
+        "rows": [
+          {
+            "pid": 9944,
+            "startUtc": "2026-11-12T14:54:56.6727647Z",
+            "identity": "9944@2026-11-12T14:54:56.6727647Z",
+            "status": "missing",
+            "sampledAtUtc": "2026-11-12T14:55:39.3741824Z"
+          },
+          {
+            "pid": 13756,
+            "startUtc": "2026-11-12T14:54:57.1377958Z",
+            "identity": "13756@2026-11-12T14:54:57.1377958Z",
+            "status": "missing",
+            "sampledAtUtc": "2026-11-12T14:55:39.3751815Z"
+          },
+          {
+            "pid": 15984,
+            "startUtc": "2026-11-12T14:54:57.2208139Z",
+            "identity": "15984@2026-11-12T14:54:57.2208139Z",
+            "status": "missing",
+            "sampledAtUtc": "2026-11-12T14:55:39.3766901Z"
+          },
+          {
+            "pid": 21972,
+            "startUtc": "2026-11-12T14:54:56.7506776Z",
+            "identity": "21972@2026-11-12T14:54:56.7506776Z",
+            "status": "missing",
+            "sampledAtUtc": "2026-11-12T14:55:39.3766901Z"
+          },
+          {
+            "pid": 22852,
+            "startUtc": "2026-11-12T14:54:57.1227347Z",
+            "identity": "22852@2026-11-12T14:54:57.1227347Z",
+            "status": "missing",
+            "sampledAtUtc": "2026-11-12T14:55:39.3777001Z"
+          },
+          {
+            "pid": 25232,
+            "startUtc": "2026-11-12T14:55:07.7677337Z",
+            "identity": "25232@2026-11-12T14:55:07.7677337Z",
+            "status": "missing",
+            "sampledAtUtc": "2026-11-12T14:55:39.3787011Z"
+          },
+          {
+            "pid": 26900,
+            "startUtc": "2026-11-12T14:55:07.8265674Z",
+            "identity": "26900@2026-11-12T14:55:07.8265674Z",
+            "status": "missing",
+            "sampledAtUtc": "2026-11-12T14:55:39.3797046Z"
+          },
+          {
+            "pid": 30740,
+            "startUtc": "2026-11-12T14:55:07.8359541Z",
+            "identity": "30740@2026-11-12T14:55:07.8359541Z",
+            "status": "missing",
+            "sampledAtUtc": "2026-11-12T14:55:39.3807011Z"
+          }
+        ]
+      }
+    ],
+    "allKnownIdentitiesMissingAllThree": true,
+    "noObservedOwnedAliveAfterClose": true,
+    "runnerExitCode": 1,
+    "bridgeQuitAndServerCloseAwaitedByRunner": true,
+    "limitations": [
+      "No continuous lifetime observation.",
+      "This does not retrospectively repair attempt-1 cleanup or account missing .NET counters in samples 9/26.",
+      "Bridge quit/server cleanup are control-flow evidence plus invocation exit; the bridge itself is excluded from browser-tree counters."
+    ]
+  },
+  "limitations": [
+    "Sampled observed maximum is not a continuous peak; processes born and exited between enumerations may be missed.",
+    "WorkingSet64 sums may double-count shared resident pages and are secondary only.",
+    "Private bytes are neither per-decoder attribution nor GPU VRAM. No GPU VRAM claim.",
+    "Memory-run frame observations are state evidence, not latency measurements.",
+    "One Windows desktop Chrome environment does not establish physical-device, Safari, field or full performance acceptance."
+  ],
+  "phaseAcceptance": "PENDING_ROOT_AND_INDEPENDENT_REVIEW_NOT_SELF_CLOSED"
+}

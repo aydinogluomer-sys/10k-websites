@@ -1,0 +1,24 @@
+{
+  "label": "B05",
+  "brief": "product",
+  "started_utc": "2026-10-28T04:57:55.323860+00:00",
+  "elapsed_seconds": 181.932,
+  "exit_code": 1,
+  "timed_out": true,
+  "rate_limited": false,
+  "html_exists": true,
+  "output_produced": true,
+  "html_sha256": "21787b88565f8b85a4acbc8ed95279a9e2eb66e23b5a28ac8d4911cc36f0f5a7",
+  "initial_html_sha256": null,
+  "notes_exists": false,
+  "tokens": null,
+  "runtime_errors": [],
+  "event_types": {
+    "item.started": 4,
+    "turn.started": 1,
+    "item.completed": 5,
+    "thread.started": 1
+  },
+  "media_spend": 0,
+  "status": "TIMEOUT_OUTPUT"
+}

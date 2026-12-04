@@ -1,0 +1,137 @@
+{
+  "capturedAt": "2026-11-11T15:24:45.534Z",
+  "origin": "work/github-push/10k-websites",
+  "reviewerScriptSha256": "ebbca9f847f3dc80b1edb54b6841b60faebabefe8b5f7f1e4d4677b2d3a92237",
+  "files": [
+    {
+      "path": "assets/runtime/media-provider.mjs",
+      "sha256": "21c2fcfe77b3b4f47604f69ecbb8f63d7c62941c84cb0873b7ac460c85c28226"
+    },
+    {
+      "path": "assets/runtime/scroll-video.mjs",
+      "sha256": "eaf407bc8eb6ed0639ac23d6acf1a72926fc8b5e94b19160432017d12da7ae7d"
+    },
+    {
+      "path": "examples/showcases/behavior-manifest.json",
+      "sha256": "4a9e89e1f7bb1b5e2913d07556075f955f6b6a0d1e8977431b21608aa92a43d0"
+    },
+    {
+      "path": "examples/showcases/BRIEF.md",
+      "sha256": "e63652f5c23cd5194696ef6a2b7c1c0808ea2525de9610ec30d982b3589e6d5e"
+    },
+    {
+      "path": "examples/showcases/cinematic/app.mjs",
+      "sha256": "dee098bd0622af98a385b4912a5ffb4cafebcd0d7c9afc19c44541c3d5ac902b"
+    },
+    {
+      "path": "examples/showcases/cinematic/index.html",
+      "sha256": "0105d3111b487191f9647b0c81c55f2279b75ed5403dad522459106860874d6f"
+    },
+    {
+      "path": "examples/showcases/cinematic/media-build.json",
+      "sha256": "2834ed14e32dcc42aa0b2208c3b885119ca811ac203c88f505a59243ed31003e"
+    },
+    {
+      "path": "examples/showcases/cinematic/rotor.mp4",
+      "sha256": "6f52513f7c78fe8c68967ccdbd8a96ed1cb18d0d0ebe501731323df3bf7d3f9c"
+    },
+    {
+      "path": "examples/showcases/cinematic/rotor.svg",
+      "sha256": "52ce453683a92a28e06f62e4012642476e8b075331f9bdd3369c0edc1457efbe"
+    },
+    {
+      "path": "examples/showcases/cinematic/style.css",
+      "sha256": "e85dcaa5d6abfcca034f4542313be35022c6f93ff4cf7c0ed115322b5922ef32"
+    },
+    {
+      "path": "examples/showcases/dashboard/app.mjs",
+      "sha256": "30068243788ebf2e2b7f1eb6af307b7914bc1efb1f69c1c04b2e34ad3a01b64a"
+    },
+    {
+      "path": "examples/showcases/dashboard/index.html",
+      "sha256": "2f54c82c1ddf9ee55dfa2789acf3cd3f3fde0ef9d8fb2b4a843fe99de9cf4193"
+    },
+    {
+      "path": "examples/showcases/dashboard/style.css",
+      "sha256": "68dbc59a8038492027843b5c2480f083ff5354655814d15f464ff72eba4612aa"
+    },
+    {
+      "path": "examples/showcases/dashboard/tasks.json",
+      "sha256": "1fbac767dce9500cc320fec52929645e8bf94f2d436cfb0baca4c6ade47060f0"
+    },
+    {
+      "path": "examples/showcases/editorial/app.mjs",
+      "sha256": "b95f5f24c9cdfd4ca7d94f7b59341ff9f9ea96b9e400ddda15043784c05b3289"
+    },
+    {
+      "path": "examples/showcases/editorial/articles.json",
+      "sha256": "e9de7a7ad341bd2c958f1723b129c1220df4a24386e76f464d3a6ad4815b4cfc"
+    },
+    {
+      "path": "examples/showcases/editorial/index.html",
+      "sha256": "0cb91e2dda89c1f21c2ecfb2816666c45bfc26b3b25752ad5dab800f0679af25"
+    },
+    {
+      "path": "examples/showcases/editorial/style.css",
+      "sha256": "24117b3aa62c55bae32e6f118f759bc4f0239dc76744e9b71d51100ee304bc31"
+    },
+    {
+      "path": "examples/showcases/index.html",
+      "sha256": "d3952f9d4f1c2bef0af608a09bda26554725cd0ee5496d950033a00abb892cfc"
+    },
+    {
+      "path": "tests/showcases/build-media.mjs",
+      "sha256": "af62630d3f915c95b7226323491037a9755d761c0c3f2672b0f170e3fe574508"
+    },
+    {
+      "path": "tests/showcases/focus-review.mjs",
+      "sha256": "e3dd801e23d07483d163e7b8b0597b5d5e6f6b811993d4c95d644a2e6d989391"
+    },
+    {
+      "path": "tests/showcases/offline-session.mjs",
+      "sha256": "b53476b9a63833d2610145dcc15b5a6decd50d1b796e28001467aee7196542ff"
+    },
+    {
+      "path": "tests/showcases/run.mjs",
+      "sha256": "1604ab4c32891543a55d3e37c7bbb05bea4ff96f717556ff0265555c9703333c"
+    },
+    {
+      "path": "tests/showcases/user-manual.mjs",
+      "sha256": "5d4d0b2ff3325f288fee7ff784514b6e999713fa80c7636f71956b3f208643ab"
+    }
+  ],
+  "preservedPriorEvidence": [
+    {
+      "path": "report.json",
+      "sha256": "5beb77a3a4346c5a59464dd47154b6148e102d119307cf09dc316eed3e3a3069"
+    },
+    {
+      "path": "findings.md",
+      "sha256": "677bda41592879c4e7a0ac91f31ce69a6b927f5c8f59ec4b2330a91154d2d02f"
+    },
+    {
+      "path": "attempt2/report.json",
+      "sha256": "e961ea5263c670616552c341eb3fd2527f0bdb81b956a98cd91b913806b93f33"
+    },
+    {
+      "path": "attempt2/source-identity.json",
+      "sha256": "cf04d97f0242f862452fe370fda7d739ea3d0e94f9dce6a5be8695fe9146ba31"
+    },
+    {
+      "path": "attempt2/field-f5-fetch-error.png",
+      "sha256": "417f6b90447d52dc503eba359e6d686d2e2249f623cbb72f29d1918bbef7d788"
+    }
+  ],
+  "_publication_view": {
+    "kind": "PORTABLE_PRIVACY_DERIVED_VIEW",
+    "original_project_path": "work/audit-remediation/independent-user-review-2/source-identity.json",
+    "original_sha256": "343295bac5439ef1859e14d4561319d913c1169e4a59cb93a8cbca86642a0550",
+    "original_bytes": 4561,
+    "transformation": {
+      "id": "current-proof-publication-paths-v1",
+      "description": "Normalize host-absolute workspace paths to original-project-relative paths and host installation/cache paths to declared external-runtime placeholders; append explicit publication metadata to derived JSON views. Preserve all outcomes, numbers, dates, errors, unknowns, source hashes and user answers. UTF-8 JSON uses two spaces and LF; originals are never rewritten.",
+      "path_reference_basis": "Project-relative references resolve from the original authoring project root, not the staging directory. source-index.json maps included copies and aliases. External runtime placeholders declare omitted host installations, not bundled/replayed tools."
+    },
+    "historical_facts": "Original observation time and scope govern every status; derived path spellings confer no new authorization, current phase acceptance or release authority."
+  }
+}

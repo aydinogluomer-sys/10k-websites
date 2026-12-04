@@ -1,0 +1,47 @@
+{
+  "started_at_utc": "2026-11-11T15:04:06.256317+00:00",
+  "scope": "Packed-byte ceiling delta plus retained same-buffer identity and unchanged rollback source",
+  "inputs_before": {
+    "scripts/install_bundle.py": "2266040487f8dfdb4e4d116e4e54e275882b775659cda3add44bb3ec20a18e7b",
+    "tests/test_install_bundle.py": "b72a2da9f57962e87ff3fbdeb9403c3c4f6dee8bc916d943dd0457b9f6c095f3"
+  },
+  "actual_packed_limit": 83886080,
+  "targeted_unit_tests": {
+    "exit_code": 0,
+    "log_sha256": "38c2c04421adcd1a122083c8ce6f13415cd89cd314765a241731da6aeb341785"
+  },
+  "one_byte_over_boundary": {
+    "status": "PASS",
+    "real_archive_bytes": 685,
+    "patched_limit": 684,
+    "archive_open_count": 1,
+    "read_sizes": [
+      685
+    ],
+    "error": "Packed archive exceeds the installation byte limit",
+    "rejected_before_hash_and_parse": true,
+    "target_unchanged": true,
+    "backup_storage_unchanged": true
+  },
+  "exact_boundary": {
+    "status": "PASS",
+    "real_archive_bytes": 684,
+    "patched_limit": 684,
+    "returned_archive_sha256": "05d760a1c3353763ebd2e69cb9fdb89539c9decd8a7aef1f78b1f355ef9eea90",
+    "installed_version": "approved-old"
+  },
+  "unchanged_previous_logic": {
+    "comparison_source_sha256": "1ffd9bf6171b9979369fa2bf3b2c7895ec196728a54ce83360c653683f7d1f3a",
+    "install_target_and_rollback_tail_ast_equal": true,
+    "restore_ast_equal": true,
+    "zip_member_validation_ast_equal": true,
+    "scope_note": "Comparison source is retained pre-buffer-fix bytes; the separately accepted same-buffer read is explicitly inspected and exercised by the selected identity regression, not reconstructed history."
+  },
+  "inputs_after": {
+    "scripts/install_bundle.py": "2266040487f8dfdb4e4d116e4e54e275882b775659cda3add44bb3ec20a18e7b",
+    "tests/test_install_bundle.py": "b72a2da9f57962e87ff3fbdeb9403c3c4f6dee8bc916d943dd0457b9f6c095f3"
+  },
+  "candidate_unchanged": true,
+  "finished_at_utc": "2026-11-11T15:04:07.152092+00:00",
+  "status": "PASS"
+}

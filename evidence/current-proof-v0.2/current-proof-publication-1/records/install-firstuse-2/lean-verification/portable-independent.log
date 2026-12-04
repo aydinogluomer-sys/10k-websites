@@ -1,0 +1,58 @@
+TAP version 13
+# Subtest: independent: invalid dimensions are rejected before accepting a mock job
+ok 1 - independent: invalid dimensions are rejected before accepting a mock job
+  ---
+  duration_ms: 4.2471
+  type: 'test'
+  ...
+# Subtest: independent: invalid camera metadata cannot collide with valid null or mutate IDs
+ok 2 - independent: invalid camera metadata cannot collide with valid null or mutate IDs
+  ---
+  duration_ms: 1.8278
+  type: 'test'
+  ...
+# Subtest: independent: JSON request shape rejects decorated arrays at root and in camera metadata
+ok 3 - independent: JSON request shape rejects decorated arrays at root and in camera metadata
+  ---
+  duration_ms: 1.6968
+  type: 'test'
+  ...
+# Subtest: independent: finite timeline extremes have exact sensible midpoint/endpoints
+ok 4 - independent: finite timeline extremes have exact sensible midpoint/endpoints
+  ---
+  duration_ms: 1.3483
+  type: 'test'
+  ...
+# Subtest: independent: accounting failures are atomic and real overrun evidence persists
+ok 5 - independent: accounting failures are atomic and real overrun evidence persists
+  ---
+  duration_ms: 2.2251
+  type: 'test'
+  ...
+# Subtest: independent: failed construction restores owned resources and original visibility
+ok 6 - independent: failed construction restores owned resources and original visibility
+  ---
+  duration_ms: 2.2761
+  type: 'test'
+  ...
+# Subtest: independent: stale compositor callback cannot mutate after disposal
+ok 7 - independent: stale compositor callback cannot mutate after disposal
+  ---
+  duration_ms: 0.6077
+  type: 'test'
+  ...
+# Subtest: independent: mock results are expressly metadata fixtures with no quality/billing verification claim
+ok 8 - independent: mock results are expressly metadata fixtures with no quality/billing verification claim
+  ---
+  duration_ms: 0.7459
+  type: 'test'
+  ...
+1..8
+# tests 8
+# suites 0
+# pass 8
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 181.8273

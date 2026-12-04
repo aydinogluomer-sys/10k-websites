@@ -1,0 +1,8 @@
+test_actual_local_derivative_decodes_and_master_identity_is_preserved (test_media_existing.ExistingMediaTests.test_actual_local_derivative_decodes_and_master_identity_is_preserved) ... ok
+test_failed_decode_and_fresh_retry_are_distinct_without_overwriting_receipts (test_media_existing.ExistingMediaTests.test_failed_decode_and_fresh_retry_are_distinct_without_overwriting_receipts) ... ok
+test_wrong_identity_and_nonvideo_inputs_cannot_start_processing (test_media_existing.ExistingMediaTests.test_wrong_identity_and_nonvideo_inputs_cannot_start_processing) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 2.272s
+
+OK

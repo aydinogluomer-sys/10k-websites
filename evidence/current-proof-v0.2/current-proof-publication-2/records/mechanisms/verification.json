@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "status": "MECHANISMS_VERIFIED",
+  "checked_at_utc": "2026-11-04T21:27:41.482041+00:00",
+  "baseline_commit": "df9d31e9de72d42efa146c1e39cb5a1532696d25",
+  "baseline_module_sha256": {
+    "scripts/quality.py": "86ded8b4c2a1ac83eda1a99539bead311f8a62ed88fc1901eea156996797e89d",
+    "scripts/validate_bundle.py": "e7d657726df819be60f7826ac43d11ebfd7e21c6994e7f25e9ce1e32cff7268a"
+  },
+  "reproductions": {
+    "old_cycle": "ACCEPTED",
+    "new_cycle": "asset lineage cycle: a -> b -> a",
+    "old_clone": {
+      "status": "FAIL",
+      "files": 507,
+      "errors": [
+        "More than 500 skill files"
+      ],
+      "limitation": "Structural validation does not prove activation, aesthetics or runtime correctness."
+    },
+    "old_export": {
+      "status": "PASS",
+      "files": 479,
+      "errors": [],
+      "limitation": "Structural validation does not prove activation, aesthetics or runtime correctness."
+    },
+    "note": "Original executable/module bytes loaded from the pinned commit; current history was not edited."
+  },
+  "commands": [
+    {
+      "name": "original-python-tests",
+      "command": [
+        "<external-runtime:python-3.14>/python.exe",
+        "-B",
+        "-m",
+        "unittest",
+        "-v",
+        "test_activation_score",
+        "test_contrast",
+        "test_evidence",
+        "test_frame_review",
+        "test_image_diff",
+        "test_quality"
+      ],
+      "cwd": "work/github-push/10k-websites/tests",
+      "exit_code": 0,
+      "log": "original-python-tests.txt",
+      "log_sha256": "13504f54a87ca79f6074d948f2ced01db01335accd9b37c25dd09ca1a901456b"
+    },
+    {
+      "name": "mechanism-tests",
+      "command": [
+        "<external-runtime:python-3.14>/python.exe",
+        "-B",
+        "-m",
+        "unittest",
+        "-v",
+        "test_asset_lineage",
+        "test_bundle",
+        "test_contract_consistency"
+      ],
+      "cwd": "work/github-push/10k-websites/tests",
+      "exit_code": 0,
+      "log": "mechanism-tests.txt",
+      "log_sha256": "984cc73b04447c1b7bf51a6acdd7420f5328f4894ab3b45ed438c095432596aa"
+    }
+  ],
+  "python": "3.14.6 (tags/v3.14.6:c63aec6, Jun 10 2026, 10:26:10) [MSC v.1944 64 bit (AMD64)]",
+  "jsonschema": "4.25.1",
+  "schema_scope": "Draft2020-12 structural agreement; complete acceptance also requires documented runtime semantic checks.",
+  "primary_sources": [
+    "https://pypi.org/project/jsonschema/4.25.1/",
+    "https://json-schema.org/understanding-json-schema/reference/numeric"
+  ],
+  "changed_sources": {
+    "scripts/quality.py": "3544ba15291370cb598fa25e37bba7697131491a7e28b7d3050aafa97bfce820",
+    "scripts/validate_bundle.py": "4011df45c9c903d1381376bcd26ac58fa615f4137b92564b4254fb4955f2c622",
+    "contracts/assets.schema.json": "dc32e9d26ecc1ab8030553030904871ac3ae3f2c2658c42f89c946b08cfb3971",
+    "contracts/creative.schema.json": "247d3972bb444878489f54a919a20c4e3fa0a68bd4b78c70272dfee6b1b1523c",
+    "contracts/snapshot.schema.json": "429622ba0ef695d95579881d2f8844531d7437b4754fe915133214545d3ae935",
+    "tests/test_asset_lineage.py": "fb71fdf663632f74f711076e003e4f86104e86244d7cee45d5a15a546d704536",
+    "tests/test_bundle.py": "75f8e675bf6954520507e743572a71b2a493bbc348cc9cc1809f3daabeb286e3",
+    "tests/test_contract_consistency.py": "cdf0aca393f75032b4491ad46833a9751a8d799f8ed737818d947aee5c581a35"
+  }
+}

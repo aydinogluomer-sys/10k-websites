@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "status": "POST_COPY_CHECK_PASS",
+  "checked_at_utc": "2026-11-04T11:20:45.002193+00:00",
+  "scope": "LOCAL_OFFLINE_SKILL",
+  "version": "0.1.1",
+  "files": 479,
+  "source": "outputs/10k-websites",
+  "installed": "<external-runtime:codex-skills>/10k-websites",
+  "archive": "outputs/10k-websites-v0.1.1.zip",
+  "archive_sha256": "049312ba047a2e256059705a1e12aee1307375922e726229f3dbe3153185010b",
+  "archive_bytes": 10520456,
+  "source_equals_installed_equals_zip": true,
+  "full_inventory_sha256": "92c8230e3e2157e90e98f0610dca2e7bd551b447ff56fae6e646dfe9761944a7",
+  "content_manifest_sha256": "2b9a4aa129758fe10ac48b7b6a28083d723a90e6e66b890c71e6494d2e541d27",
+  "metadata_check_sha256": "8a336b53353bb1db02858ec0e5c4c70c4a550d610485b199778cb9570639e87d",
+  "install_receipt_sha256": "7d974cb80cc7e8b55c935a16ba668356f4c38ff990dae04f06c3aac70c997588",
+  "package_receipt_sha256": "4b976d855370b54d2911773ba7179f82dd224a31188f0adf451b222bffd4cea4",
+  "previous_installation_preserved": true,
+  "backup": "work/install-backups/10k-websites-20261104T112031Z-b715b9e7",
+  "engineering_core_unchanged": true,
+  "engineering_core_files_checked": 19,
+  "exports": {
+    "benchmark": {
+      "manifest": "outputs/10k-websites-evidence/benchmark/final-manifest.json",
+      "manifest_sha256": "c28dd0466bb602659a1d5f30102bfeb341b8e8a3c7b404425df5ced80926dc52",
+      "payload_files_checked": 867
+    },
+    "native": {
+      "manifest": "outputs/10k-websites-evidence/native/hash-manifest.json",
+      "manifest_sha256": "39fa4fc6d7e86ed280a11aa770c13044ddc3afd4c77ee490fd98631860d15fcb",
+      "payload_files_checked": 1139
+    }
+  },
+  "live_provider_verified": false,
+  "publication_or_deployment_performed": false,
+  "_publication_view": {
+    "kind": "PORTABLE_PRIVACY_DERIVED_VIEW",
+    "original_project_path": "outputs/10k-websites-evidence/release/post-copy-check.json",
+    "original_sha256": "09376ddca945dbc70dc5ebb9b483d0a77fd7a8c42336c59c40909aa8ddc24e67",
+    "original_bytes": 2093,
+    "transformation": {
+      "id": "portable-publication-paths-v1",
+      "description": "Replace historical host-absolute paths with original-project-relative paths or declared external-runtime placeholders; append _publication_view metadata; serialize UTF-8 JSON with two-space indentation and original CRLF line endings. Historical source bytes are unchanged."
+    },
+    "path_reference_basis": {
+      "project_relative": "Paths beginning outputs/ or work/ resolve from the original authoring project root, not this publication checkout.",
+      "<external-runtime:codex-skills>": "Historical user-level Codex skills installation outside the project; path elided, installation not bundled or replayed."
+    },
+    "historical_facts": "Outcomes, dates, numbers, scores, missing/unknown values, source hashes and approval history are preserved. Host path spellings and publication metadata are derived, not exact raw bytes. Historical statuses are scoped to their original observation time and do not establish current release verification or authority."
+  }
+}

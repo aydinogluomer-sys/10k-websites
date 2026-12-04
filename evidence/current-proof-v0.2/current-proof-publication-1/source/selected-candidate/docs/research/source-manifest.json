@@ -1,0 +1,1070 @@
+{
+  "schema_version": 1,
+  "observed_date": "2026-10-25",
+  "source_count": 15,
+  "method": "Pinned shallow default-branch source inspection; actual files beyond README. No upstream tests executed or implementation copied.",
+  "sources": [
+    {
+      "name": "Metics Media 10k-websites",
+      "url": "https://github.com/meticsmedia/10k-websites",
+      "commit": "b01a74dcd7bf1cfdc8448ed077f6d333fc329e40",
+      "paths": [
+        "skills/10k-websites/SKILL.md",
+        "skills/10k-websites/engine/scene.js",
+        "skills/10k-websites/engine/filmtype.js",
+        "skills/10k-websites/tools/check.mjs",
+        "skills/10k-websites/tools/typesync.mjs",
+        "skills/10k-websites/tools/package.json",
+        "skills/10k-websites/tools/tests/",
+        "skills/10k-websites/references/checklist.md"
+      ],
+      "license": "No explicit repository redistribution license found in tracked tree/text inspected. Do not bundle source without clarification.",
+      "claimed": [
+        "Cinematic static website workflow",
+        "OpenArt imagery and film",
+        "Film-linked typography",
+        "Browser checks and Hostinger launch"
+      ],
+      "confirmed": [
+        "Dependency-free scroll/depth and filmtype code exists",
+        "Frame callback typography and tracking tools exist",
+        "FFmpeg, browser-check and static-server helpers exist",
+        "Six Node test files exist"
+      ],
+      "executable_tools": [
+        "encode.mjs",
+        "track.mjs",
+        "typesync.mjs",
+        "check.mjs",
+        "review.mjs",
+        "preview.mjs",
+        "report.mjs",
+        "depth.mjs",
+        "backend.mjs",
+        "brand.mjs",
+        "kit.mjs",
+        "usage.mjs"
+      ],
+      "tests": "Six tools/tests/{usage,track,server,report,media-tools,effects-checks}.test.mjs files. Not run.",
+      "dependencies": [
+        "playwright-core ^1.63.0",
+        "sharp ^0.35.4",
+        "@huggingface/transformers ^4.3.0",
+        "FFmpeg",
+        "Chrome or Edge",
+        "optional Lighthouse@13",
+        "OpenArt and Hostinger connectors"
+      ],
+      "strengths": [
+        "Whole-page creative workflow",
+        "Actual media and frame-aware tooling",
+        "Reduced-motion and missing-media concepts",
+        "Continuity before dependent generation"
+      ],
+      "weaknesses": [
+        "Vendor/host/static-engine lock-in",
+        "Forced cinematic scope",
+        "No general controlled baseline comparator",
+        "Scene lifecycle and responsive-source gaps inferred from code",
+        "Phone fps checker mismatch",
+        "Unclear redistribution grant"
+      ],
+      "conflicts_engineering_core": "Mandatory pipeline/model/publishing choices can conflict with existing scope and engineering authority. New skill must stay independent and provide domain artifacts only.",
+      "conflicts_other_sources": "Forced film/type motion conflicts with restrained content-led frontend design and performance-sensitive dashboard needs.",
+      "integration_cost": "High for safe framework/provider generalization; do not reuse source until rights clarified.",
+      "security": "Read-only inspection only. Optional PHP backend, account access, paid generation and deployment need actual authorization and separate security verification. Runtime dependency installs are not core validation.",
+      "recommendation": "ADAPT",
+      "feature_owner": "New web skill: creative, media, motion and regression modules",
+      "verification": "Original fixtures for fallback, teardown, media replacement, frame mapping, visual regression and reporting; live providers separately unverified",
+      "commit_sha": "b01a74dcd7bf1cfdc8448ed077f6d333fc329e40",
+      "observation_date": "2026-10-25",
+      "relevant_files": [
+        "skills/10k-websites/SKILL.md",
+        "skills/10k-websites/engine/scene.js",
+        "skills/10k-websites/engine/filmtype.js",
+        "skills/10k-websites/tools/check.mjs",
+        "skills/10k-websites/tools/typesync.mjs",
+        "skills/10k-websites/tools/package.json",
+        "skills/10k-websites/tools/tests/",
+        "skills/10k-websites/references/checklist.md"
+      ],
+      "test_execution": "NOT_RUN",
+      "bundled_code": false
+    },
+    {
+      "name": "Anthropic Frontend Design",
+      "url": "https://github.com/anthropics/skills/tree/main/skills/frontend-design",
+      "commit": "dbd4588f9e1033efb41dad4bef2f7947c8993d44",
+      "paths": [
+        "skills/frontend-design/SKILL.md",
+        "skills/frontend-design/LICENSE.txt"
+      ],
+      "license": "Apache-2.0 in per-skill LICENSE.txt. No source copied.",
+      "claimed": [
+        "Distinctive intentional UI direction",
+        "Avoid templated defaults"
+      ],
+      "confirmed": [
+        "Subject-grounded direction",
+        "Type/layout/color planning",
+        "Two-pass critique and restraint",
+        "Content/empty/error state writing guidance"
+      ],
+      "executable_tools": [],
+      "tests": "No test harness in skill directory; not run.",
+      "dependencies": [
+        "Agent design judgment",
+        "Optional browser screenshots"
+      ],
+      "strengths": [
+        "Product-specific originality",
+        "Treats visual clichés as contextual",
+        "Balances one expressive moment with restraint"
+      ],
+      "weaknesses": [
+        "No deterministic regression, accessibility or temporal evidence tooling",
+        "Subjective critique cannot certify quality"
+      ],
+      "conflicts_engineering_core": "No intrinsic conflict when used only for design decisions.",
+      "conflicts_other_sources": "Specific anti-default examples should not become universal bans or override an approved brief.",
+      "integration_cost": "Low: adapt general decision criteria in original reference.",
+      "security": "No executables; external inspiration remains untrusted and brand assets require authorized use.",
+      "recommendation": "ADAPT",
+      "feature_owner": "Creative direction and anti-generic rubric",
+      "verification": "Brief-specific plans and independent visual review of representative fixtures",
+      "commit_sha": "dbd4588f9e1033efb41dad4bef2f7947c8993d44",
+      "observation_date": "2026-10-25",
+      "relevant_files": [
+        "skills/frontend-design/SKILL.md",
+        "skills/frontend-design/LICENSE.txt"
+      ],
+      "test_execution": "NOT_RUN",
+      "bundled_code": false
+    },
+    {
+      "name": "Anthropic Skill Creator",
+      "url": "https://github.com/anthropics/skills/tree/main/skills/skill-creator",
+      "commit": "dbd4588f9e1033efb41dad4bef2f7947c8993d44",
+      "paths": [
+        "skills/skill-creator/SKILL.md",
+        "skills/skill-creator/scripts/run_eval.py",
+        "skills/skill-creator/scripts/aggregate_benchmark.py",
+        "skills/skill-creator/agents/",
+        "skills/skill-creator/LICENSE.txt"
+      ],
+      "license": "Apache-2.0 in per-skill LICENSE.txt. No source copied.",
+      "claimed": [
+        "Create/improve skills",
+        "Trigger evaluations",
+        "Qualitative and quantitative benchmark iterations"
+      ],
+      "confirmed": [
+        "Claude CLI trigger evaluator",
+        "Benchmark aggregation and HTML review tools",
+        "Independent grader/comparator instructions"
+      ],
+      "executable_tools": [
+        "run_eval.py",
+        "run_loop.py",
+        "improve_description.py",
+        "aggregate_benchmark.py",
+        "generate_report.py",
+        "quick_validate.py",
+        "package_skill.py"
+      ],
+      "tests": "Evaluation scripts exist; no conventional unit-test suite found in this skill directory. Not run.",
+      "dependencies": [
+        "Python",
+        "Claude CLI for native trigger eval",
+        "claude-specific command discovery",
+        "agent/tool runtime"
+      ],
+      "strengths": [
+        "Actual execution-based activation methodology",
+        "With/without comparison",
+        "Human qualitative evaluation"
+      ],
+      "weaknesses": [
+        "Native evaluator targets Claude, not Codex",
+        "select() on subprocess pipes is not portable to standard Windows Python",
+        "No proof scripts transfer directly"
+      ],
+      "conflicts_engineering_core": "Use eval methodology without competing orchestration or self-certified release gates.",
+      "conflicts_other_sources": "Broad pushy descriptions can over-trigger compared with discriminating Codex metadata.",
+      "integration_cost": "Medium: original provider-neutral eval datasets and actual runtime runner needed.",
+      "security": "Evaluator mutates temporary .claude/commands and spawns model CLI; use isolated workspaces and bounded cost.",
+      "recommendation": "ADAPT",
+      "feature_owner": "Activation and benchmark evaluation",
+      "verification": "Positive/negative/ambiguous cases with observed native activation; deterministic routing measured separately",
+      "commit_sha": "dbd4588f9e1033efb41dad4bef2f7947c8993d44",
+      "observation_date": "2026-10-25",
+      "relevant_files": [
+        "skills/skill-creator/SKILL.md",
+        "skills/skill-creator/scripts/run_eval.py",
+        "skills/skill-creator/scripts/aggregate_benchmark.py",
+        "skills/skill-creator/agents/",
+        "skills/skill-creator/LICENSE.txt"
+      ],
+      "test_execution": "NOT_RUN",
+      "bundled_code": false
+    },
+    {
+      "name": "Anthropic Web Application Testing",
+      "url": "https://github.com/anthropics/skills/tree/main/skills/webapp-testing",
+      "commit": "dbd4588f9e1033efb41dad4bef2f7947c8993d44",
+      "paths": [
+        "skills/webapp-testing/SKILL.md",
+        "skills/webapp-testing/scripts/with_server.py",
+        "skills/webapp-testing/examples/",
+        "skills/webapp-testing/LICENSE.txt"
+      ],
+      "license": "Apache-2.0 in per-skill LICENSE.txt. No source copied.",
+      "claimed": [
+        "Local webapp testing via Python Playwright",
+        "Screenshots and console logging",
+        "Server lifecycle helper"
+      ],
+      "confirmed": [
+        "Subprocess and TCP readiness helper",
+        "Rendered-DOM reconnaissance examples",
+        "Synchronous Playwright examples"
+      ],
+      "executable_tools": [
+        "scripts/with_server.py",
+        "examples/element_discovery.py",
+        "examples/console_logging.py",
+        "examples/static_html_automation.py"
+      ],
+      "tests": "Example automation scripts, no unit-test suite in skill directory. Not run.",
+      "dependencies": [
+        "Python",
+        "Playwright Python",
+        "Installed browser",
+        "Existing app server command"
+      ],
+      "strengths": [
+        "Observe rendered state before action",
+        "Separate server helper from browser actions",
+        "Cleanup in finally"
+      ],
+      "weaknesses": [
+        "Universal networkidle is unsuitable for streaming/polling apps",
+        "Fixed waits can mask races",
+        "shell child termination does not ensure full Windows process-tree cleanup"
+      ],
+      "conflicts_engineering_core": "Do not inherit unconditional script execution or bypass required source/security review.",
+      "conflicts_other_sources": "Must follow host environment browser constraints; direct Playwright is optional rather than mandatory.",
+      "integration_cost": "Low/medium: adapt state-based readiness and cleanup principles.",
+      "security": "Arbitrary server shell commands require trusted configuration; do not execute untrusted repository instructions.",
+      "recommendation": "ADAPT",
+      "feature_owner": "Browser QA capability and readiness contract",
+      "verification": "App-ready assertions, action outcomes, missing-media injection, resource cleanup",
+      "commit_sha": "dbd4588f9e1033efb41dad4bef2f7947c8993d44",
+      "observation_date": "2026-10-25",
+      "relevant_files": [
+        "skills/webapp-testing/SKILL.md",
+        "skills/webapp-testing/scripts/with_server.py",
+        "skills/webapp-testing/examples/",
+        "skills/webapp-testing/LICENSE.txt"
+      ],
+      "test_execution": "NOT_RUN",
+      "bundled_code": false
+    },
+    {
+      "name": "Microsoft Playwright CLI",
+      "url": "https://github.com/microsoft/playwright-cli",
+      "commit": "b1a5903c5b633b8c9f843ad7b629c2a78437040c",
+      "paths": [
+        "playwright-cli.js",
+        "package.json",
+        "package-lock.json",
+        "skills/playwright-cli/SKILL.md",
+        "skills/playwright-cli/references/",
+        "tests/integration.spec.ts",
+        "LICENSE"
+      ],
+      "license": "Apache-2.0. Optional external tool, no bundled implementation.",
+      "claimed": [
+        "Browser interaction automation",
+        "Snapshots, screenshots, tracing and video",
+        "Playwright test workflows"
+      ],
+      "confirmed": [
+        "CLI delegates to playwright-core command program",
+        "Command skill and task-specific references",
+        "Actual integration tests including update-check cases"
+      ],
+      "executable_tools": [
+        "playwright-cli.js",
+        "skillCheck.js",
+        "scripts/update.js"
+      ],
+      "tests": "tests/integration.spec.ts and Playwright config. Inspected, not run.",
+      "dependencies": [
+        "Node >=18",
+        "playwright 1.64.0-alpha-1790635538000",
+        "playwright-core 1.64.0-alpha-1790635538000",
+        "Browser binaries"
+      ],
+      "strengths": [
+        "Real browser actions and state",
+        "Trace/video evidence",
+        "Session management and request mocking"
+      ],
+      "weaknesses": [
+        "Current inspected package uses prerelease runtime",
+        "Requires browser installation/environment capability",
+        "Snapshot-only evidence does not assess aesthetics"
+      ],
+      "conflicts_engineering_core": "None when bounded to authorized browser verification.",
+      "conflicts_other_sources": "Do not mandate alongside conflicting computer-use or connected-browser policies; one browser authority per task.",
+      "integration_cost": "Low if installed; medium otherwise. Discover installed version/capabilities before use.",
+      "security": "Browser sessions may contain private state; isolate contexts and avoid accidental form submission. CLI may check npm registry for updates unless configured otherwise.",
+      "recommendation": "INTEGRATE",
+      "feature_owner": "Optional browser adapter",
+      "verification": "Installed-tool capability check and representative local interaction/trace test; no automatic installation",
+      "commit_sha": "b1a5903c5b633b8c9f843ad7b629c2a78437040c",
+      "observation_date": "2026-10-25",
+      "relevant_files": [
+        "playwright-cli.js",
+        "package.json",
+        "package-lock.json",
+        "skills/playwright-cli/SKILL.md",
+        "skills/playwright-cli/references/",
+        "tests/integration.spec.ts",
+        "LICENSE"
+      ],
+      "test_execution": "NOT_RUN",
+      "bundled_code": false
+    },
+    {
+      "name": "Web Quality Skills",
+      "url": "https://github.com/addyosmani/web-quality-skills",
+      "commit": "afa8da942115f2961fdbfa80807ea0b232ff6c00",
+      "paths": [
+        "skills/core-web-vitals/SKILL.md",
+        "skills/performance/references/MEASUREMENT.md",
+        "skills/accessibility/SKILL.md",
+        "skills/web-quality-audit/scripts/analyze.sh",
+        "LICENSE"
+      ],
+      "license": "MIT. No source copied.",
+      "claimed": [
+        "Web quality audit",
+        "Performance, CWV, accessibility, SEO, best practices"
+      ],
+      "confirmed": [
+        "Field/lab distinction and p75 workflow",
+        "Task-focused metrics references",
+        "Read-only HTML heuristic scanner with structured JSON"
+      ],
+      "executable_tools": [
+        "skills/web-quality-audit/scripts/analyze.sh"
+      ],
+      "tests": "No conventional test suite found in tracked paths examined. Not run.",
+      "dependencies": [
+        "Bash and jq for analyzer",
+        "grep/find",
+        "Optional browser trace/CrUX/RUM tools"
+      ],
+      "strengths": [
+        "Do not infer measured failures from source alone",
+        "Metric-specific diagnosis",
+        "Report data provenance and field lag"
+      ],
+      "weaknesses": [
+        "HTML regex scanner does not inspect rendered app behavior",
+        "Bash dependency reduces Windows portability",
+        "Automated checks cannot certify WCAG or visual quality"
+      ],
+      "conflicts_engineering_core": "No intrinsic conflict when evidence is consumed by active engineering workflow.",
+      "conflicts_other_sources": "Expensive cinematic media budgets must be reconciled with device/network targets rather than scored independently.",
+      "integration_cost": "Low for adapted references, medium for cross-platform original scanner.",
+      "security": "Read-only analyzer; optional external measurement services require scoped URLs and privacy-aware input.",
+      "recommendation": "ADAPT",
+      "feature_owner": "Performance/accessibility reference and report fields",
+      "verification": "Separate lab/field records with conditions, timestamp, revision and no unsupported RUM claims",
+      "commit_sha": "afa8da942115f2961fdbfa80807ea0b232ff6c00",
+      "observation_date": "2026-10-25",
+      "relevant_files": [
+        "skills/core-web-vitals/SKILL.md",
+        "skills/performance/references/MEASUREMENT.md",
+        "skills/accessibility/SKILL.md",
+        "skills/web-quality-audit/scripts/analyze.sh",
+        "LICENSE"
+      ],
+      "test_execution": "NOT_RUN",
+      "bundled_code": false
+    },
+    {
+      "name": "Kensaurus Audit Accessibility",
+      "url": "https://github.com/kensaurus/skills/tree/main/skills/audit-accessibility",
+      "commit": "95c89e5da4376fd6e31b0a3156011275620f9f91",
+      "paths": [
+        "skills/audit-accessibility/SKILL.md",
+        "LICENSE"
+      ],
+      "license": "MIT. No source copied.",
+      "claimed": [
+        "WCAG 2.2 AA audit through Playwright CLI",
+        "Axe, keyboard, contrast, target, focus and ARIA probes"
+      ],
+      "confirmed": [
+        "Detailed per-route manual and automated probes",
+        "Specific WCAG 2.2 focus, target, drag and auth checks",
+        "Structured report template"
+      ],
+      "executable_tools": [],
+      "tests": "No audit-specific executable tests in this skill directory. Instructions embed CLI snippets. Not run.",
+      "dependencies": [
+        "playwright-cli",
+        "axe-core CDN in example",
+        "protocol-browser-anti-stall sibling",
+        "Optional Firecrawl/Context7/Sentry"
+      ],
+      "strengths": [
+        "Manual keyboard outcomes alongside axe",
+        "Route coverage and component states",
+        "False-positive/manual-only classification"
+      ],
+      "weaknesses": [
+        "All-Level-A=P0 severity conflates conformance level and user impact",
+        "Fixed automation coverage claim is context dependent",
+        "Heuristic heading/focus checks cannot establish conformance alone",
+        "External-service and sibling-skill dependencies harm portability"
+      ],
+      "conflicts_engineering_core": "Do not adopt independent mandatory priority/release authority; expose observed accessibility severity and evidence only.",
+      "conflicts_other_sources": "Mandatory npx latest and CDN injection conflict with reproducible offline/permission-constrained environments.",
+      "integration_cost": "Medium: retain useful probes with optional adapters, current W3C criteria and contextual adjudication.",
+      "security": "Do not read secrets from .env or inject third-party scripts into authenticated pages without the environment's authorization. Prefer local pinned axe for local fixtures.",
+      "recommendation": "ADAPT",
+      "feature_owner": "Accessibility QA reference",
+      "verification": "Known inaccessible fixtures, keyboard flow, contextual exceptions and manual-check reporting",
+      "commit_sha": "95c89e5da4376fd6e31b0a3156011275620f9f91",
+      "observation_date": "2026-10-25",
+      "relevant_files": [
+        "skills/audit-accessibility/SKILL.md",
+        "LICENSE"
+      ],
+      "test_execution": "NOT_RUN",
+      "bundled_code": false
+    },
+    {
+      "name": "Impeccable",
+      "repository": "pbakaus/impeccable",
+      "url": "https://github.com/pbakaus/impeccable",
+      "commit_sha": "3671d50f0ac9a662ce0615e85a256110c9cd720b",
+      "observation_date": "2026-10-25",
+      "relevant_files": [
+        "plugin/skills/impeccable/SKILL.md",
+        "plugin/skills/impeccable/reference/audit.md",
+        "plugin/skills/impeccable/reference/critique.md",
+        "tests/skill-behavior/scenarios.test.mjs",
+        "crates/browser/tests/text_geometry.rs",
+        "crates/browser/tests/visual_contrast_gates.rs",
+        "package.json",
+        "LICENSE",
+        "NOTICE.md"
+      ],
+      "license": {
+        "identifier": "Apache-2.0",
+        "evidence": "LICENSE; package.json",
+        "constraints": "Preserve Apache license and applicable notices if copying; separate third-party notices exist"
+      },
+      "claimed_capabilities": [
+        "Production frontend craft",
+        "Design context, audit, critique, polish and design-system extraction",
+        "Anti-pattern detection"
+      ],
+      "confirmed_by_source": [
+        "Surface-specific modes",
+        "Separate deterministic/browser and aesthetic assessments",
+        "Context loader and Rust browser tooling",
+        "False-positive and unavailable-detector handling",
+        "Fingerprint-based critique storage described in references"
+      ],
+      "executable_tools": [
+        "Rust CLI context/detect/capture/live-server tooling",
+        "Node package/skill/release helpers"
+      ],
+      "existing_tests": [
+        "Rust text_geometry and visual_contrast_gates",
+        "Node skill-behavior and workflow suites",
+        "Provider-backed live tests may skip without keys and incur model cost"
+      ],
+      "test_execution": "NOT_RUN",
+      "dependencies": [
+        "Platform binary runtime; launcher can download once",
+        "Rust for building engine",
+        "Node/Bun tooling and provider SDKs for development/tests"
+      ],
+      "strengths": [
+        "Real browser implementation",
+        "Mode-dependent craft",
+        "Independent assessment separation",
+        "Substantial executable tests"
+      ],
+      "weaknesses": [
+        "Large context/hook/runtime ecosystem",
+        "Absolute craft-floor rules need contextual handling",
+        "No evidence here of live test pass or comparative quality"
+      ],
+      "conflicts_with_engineering_core": [
+        "Copying context/orchestration/permission/review gates would duplicate governance; keep domain evidence only"
+      ],
+      "conflicts_with_selected_systems": [
+        "Different PRODUCT/DESIGN and command conventions",
+        "Do not stack multiple injected browser overlays or orchestration layers"
+      ],
+      "integration_cost": "High for bundled runtime; low for original adaptation of modes and evidence separation",
+      "security_implications": [
+        "Binary download and hooks require inspection",
+        "Live-server/browser injection must be scoped and loopback-bound",
+        "Provider-backed evaluations can spend money"
+      ],
+      "recommendation": "ADAPT",
+      "adopted_features": [
+        "Surface-intent routing",
+        "Independent visual review evidence",
+        "Contextual false-positive handling"
+      ],
+      "owner": "Creative direction and visual QA",
+      "verification_method": "Synthetic route briefs plus browser defect injection and independent review",
+      "bundled_code": false
+    },
+    {
+      "name": "Taste Skill",
+      "repository": "Leonxlnx/taste-skill",
+      "url": "https://github.com/Leonxlnx/taste-skill",
+      "commit_sha": "12af471f627f866411b4bd785b19646d3672784c",
+      "observation_date": "2026-10-25",
+      "relevant_files": [
+        "skills/taste-skill/SKILL.md",
+        "skills/taste-skill/scripts/draw.mjs",
+        "skills/taste-skill/scripts/inspect.mjs",
+        "skills/taste-skill/scripts/lib/rules.mjs",
+        "skills/taste-skill/scripts/lib/cdp.mjs",
+        "skills/taste-skill/evals/evals.json",
+        "skills/taste-skill/references/research.md",
+        "LICENSE"
+      ],
+      "license": {
+        "identifier": "MIT",
+        "evidence": "LICENSE",
+        "constraints": "Preserve copyright and permission notice for copied software; linked/public-archive media need their own rights checks"
+      },
+      "claimed_capabilities": [
+        "Art direction researched from curated galleries",
+        "Anti-generic house style",
+        "Browser look-and-fix loop",
+        "Blind study results"
+      ],
+      "confirmed_by_source": [
+        "Seedable/randomized direction deal from JSON library",
+        "Subject inventory and claims/proof narrative",
+        "CDP browser probe and screenshots",
+        "Reduced-motion visibility inspection",
+        "Allowance handling",
+        "Separate app-screen workflow"
+      ],
+      "executable_tools": [
+        "draw.mjs",
+        "inspect.mjs",
+        "assets.mjs",
+        "scenes.mjs",
+        "lint.mjs"
+      ],
+      "existing_tests": [
+        "evals/evals.json contains page/app briefs and baseline/blind-judge protocol",
+        "Research reference reports studies; results not independently reproduced here"
+      ],
+      "test_execution": "NOT_RUN",
+      "dependencies": [
+        "Node; entrypoint requests Node 22+",
+        "Installed Chrome/Edge/Chromium for CDP inspector",
+        "Network for assets script; no API keys asserted by entrypoint"
+      ],
+      "strengths": [
+        "Whole-page narrative and factual substance",
+        "Product-specific concept and competitor test",
+        "Real executable inspector",
+        "Explicit measured-quality versus aesthetic-grade distinction"
+      ],
+      "weaknesses": [
+        "Hard failures encode house-style tastes such as no gradients/monospace/hairlines",
+        "Minimum movement count can penalize deliberate restraint",
+        "Draw history includes home-directory use",
+        "Study claims are source-reported"
+      ],
+      "conflicts_with_engineering_core": [
+        "Do not inherit automatic done/not-done authority from aesthetic meter",
+        "Do not write outside authorized project roots"
+      ],
+      "conflicts_with_selected_systems": [
+        "Blanket taste bans conflict with brand-brief precedence",
+        "Direction redraw must not overwrite approved baseline"
+      ],
+      "integration_cost": "Low to adapt concepts; medium for optional inspector integration with version pinning",
+      "security_implications": [
+        "Browser CDP access and local server",
+        "Public archive asset retrieval and media-specific licenses",
+        "History writes outside project need review"
+      ],
+      "recommendation": "ADAPT",
+      "adopted_features": [
+        "Subject inventory",
+        "Claims and proof per section",
+        "Seeded comparisons",
+        "Browser/reduced-motion evidence"
+      ],
+      "owner": "Creative direction and visual QA",
+      "verification_method": "Compare brief-specific concepts and inject overflow/hidden-content defects; preserve intentional aesthetic exceptions",
+      "bundled_code": false
+    },
+    {
+      "name": "UI UX Pro Max",
+      "repository": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "commit_sha": "d14efff8ed1faa4187f004f79926f428c8074ec7",
+      "observation_date": "2026-10-25",
+      "relevant_files": [
+        "src/ui-ux-pro-max/scripts/search.py",
+        "src/ui-ux-pro-max/scripts/core.py",
+        "src/ui-ux-pro-max/scripts/design_system.py",
+        "src/ui-ux-pro-max/scripts/reasoning_contract.py",
+        "src/ui-ux-pro-max/scripts/tests/test_design_system_mode.py",
+        "src/ui-ux-pro-max/scripts/tests/test_design_system_stack.py",
+        "src/ui-ux-pro-max/scripts/tests/test_data_contracts.py",
+        "LICENSE"
+      ],
+      "license": {
+        "identifier": "MIT",
+        "evidence": "LICENSE",
+        "constraints": "Preserve MIT notice if copying code/data; font/icon assets have independent license terms"
+      },
+      "claimed_capabilities": [
+        "Searchable design knowledge",
+        "Design-system generation",
+        "Multiple frontend stacks",
+        "Variance/motion/density dials"
+      ],
+      "confirmed_by_source": [
+        "Standard-library BM25 CSV search",
+        "Semantic foreground/background color pairs and contrast computation",
+        "Design dials alter search/spacing/motion",
+        "Master plus page-specific overrides",
+        "Existing master skipped without force",
+        "No-match fallback explicitly distinguished"
+      ],
+      "executable_tools": [
+        "search.py",
+        "design_system.py",
+        "validate_data.py",
+        "data refresh/relevance tools"
+      ],
+      "existing_tests": [
+        "Contrast and theme coherence tests",
+        "Design-system mode/stack persistence tests",
+        "Data contracts and relevance tests"
+      ],
+      "test_execution": "NOT_RUN",
+      "dependencies": [
+        "Python standard library for core search/design generation",
+        "Node ecosystem for separate CLI/gallery",
+        "Optional refresh network sources"
+      ],
+      "strengths": [
+        "Concrete token outputs",
+        "Measurable dials",
+        "Preservation by default",
+        "Focused tests"
+      ],
+      "weaknesses": [
+        "Catalog suggestions cannot verify actual rendered brand specificity",
+        "Database recommendations and code snippets can age",
+        "Dials use coarse tiers"
+      ],
+      "conflicts_with_engineering_core": [
+        "Generated recommendation must not count as verified implementation or completion"
+      ],
+      "conflicts_with_selected_systems": [
+        "MASTER.md versus DESIGN.md needs one canonical owner",
+        "Do not combine conflicting token sources without explicit precedence"
+      ],
+      "integration_cost": "Low for original token/override/dial contract; medium if external catalog runtime is integrated",
+      "security_implications": [
+        "Persistence can overwrite with force",
+        "Catalog refresh uses network",
+        "Third-party font/icon links require rights and performance checks"
+      ],
+      "recommendation": "ADAPT",
+      "adopted_features": [
+        "Canonical semantic tokens",
+        "Scoped overrides",
+        "Behavioral design dials",
+        "Existing master preservation"
+      ],
+      "owner": "Design system",
+      "verification_method": "Synthetic CSS/token extraction, contrast pairs, low/high dial scenarios, preserve existing approved values",
+      "bundled_code": false
+    },
+    {
+      "name": "Claude Design Skillstack",
+      "repository": "freshtechbro/claudedesignskills",
+      "url": "https://github.com/freshtechbro/claudedesignskills",
+      "commit_sha": "1da73febff0c3e1dfefc07f8a5ef8f7d1dfdb6cd",
+      "observation_date": "2026-10-25",
+      "relevant_files": [
+        "plugins/individual/threejs-webgl/skills/threejs-webgl/SKILL.md",
+        "plugins/individual/threejs-webgl/skills/threejs-webgl/scripts/setup_scene.py",
+        "plugins/individual/modern-web-design/skills/modern-web-design/scripts/design_audit.py",
+        "scripts/marketplace/validate_marketplace.py",
+        "LICENSE"
+      ],
+      "license": {
+        "identifier": "MIT",
+        "evidence": "LICENSE",
+        "constraints": "Preserve MIT notice for copied material; selected third-party engines/assets have separate terms"
+      },
+      "claimed_capabilities": [
+        "Broad design/animation/3D skillstack",
+        "Three.js/WebGPU development",
+        "Modern web audits",
+        "Boilerplate generators"
+      ],
+      "confirmed_by_source": [
+        "Python scene template generator",
+        "Library-specific documentation and starters",
+        "Regex source audit",
+        "Marketplace validation tooling"
+      ],
+      "executable_tools": [
+        "setup_scene.py",
+        "design_audit.py",
+        "pattern_generator.py",
+        "Library-specific generator/optimizer scripts"
+      ],
+      "existing_tests": [
+        "No dedicated behavior test paths found in inspected tracked file-name search; marketplace validator exists but is not production-browser validation"
+      ],
+      "test_execution": "NOT_RUN",
+      "dependencies": [
+        "Python for inspected generators",
+        "Generated scene requires Three.js",
+        "Other starters use framework/library-specific Node packages",
+        "Some authoring tools require external applications"
+      ],
+      "strengths": [
+        "Wide library map",
+        "Concrete starter generators",
+        "Separate library reference material"
+      ],
+      "weaknesses": [
+        "Generated basic Three.js template lacks teardown, RAF cancellation and context-loss handling",
+        "Regex audits can misclassify real accessibility/layout behavior",
+        "Broad unverified API surface",
+        "Duplicate individual/bundle copies increase maintenance cost"
+      ],
+      "conflicts_with_engineering_core": [
+        "Auditor scores cannot establish verification integrity or production readiness"
+      ],
+      "conflicts_with_selected_systems": [
+        "Numerous animation engines can create competing scroll/RAF authorities",
+        "Starter dependencies can conflict with existing stack"
+      ],
+      "integration_cost": "High for broad stack; low for selective concept reference after current API validation",
+      "security_implications": [
+        "Inspect generated filesystem writes and external-tool commands",
+        "Do not run downloaded setup scripts automatically",
+        "Dependency surface grows rapidly if bundled"
+      ],
+      "recommendation": "DEFER",
+      "adopted_features": [],
+      "owner": "Optional motion implementation reference",
+      "verification_method": "Before any selective use, verify target library version and exercise mount/unmount/context-loss behavior",
+      "bundled_code": false
+    },
+    {
+      "name": "Google Stitch Skills",
+      "repository": "google-labs-code/stitch-skills",
+      "url": "https://github.com/google-labs-code/stitch-skills",
+      "commit_sha": "0337446dadde6f8c94210444e2aa9d546126480f",
+      "observation_date": "2026-10-25",
+      "relevant_files": [
+        "plugins/stitch-utilities/skills/design-md/SKILL.md",
+        "plugins/stitch-design/skills/manage-design-system/SKILL.md",
+        "plugins/stitch-build/skills/react-components/scripts/validate.js",
+        "plugins/stitch-build/skills/react-components/package.json",
+        "plugins/stitch-design/skills/upload-to-stitch/scripts/upload_to_stitch.py",
+        "LICENSE"
+      ],
+      "license": {
+        "identifier": "Apache-2.0",
+        "evidence": "LICENSE; validator source header",
+        "constraints": "Preserve Apache license/notices for copied source; screen assets and remote service terms are separate"
+      },
+      "claimed_capabilities": [
+        "Semantic DESIGN.md extraction",
+        "Stitch design generation and management",
+        "React design-to-code validation",
+        "Upload images/HTML/Markdown"
+      ],
+      "confirmed_by_source": [
+        "Read actual project/screen metadata plus HTML/screenshot",
+        "Semantic color roles with exact values",
+        "SWC AST validator for Props interface and literal hardcoded hex className",
+        "Python base64 file upload via authenticated REST request"
+      ],
+      "executable_tools": [
+        "react-components/scripts/validate.js",
+        "upload_to_stitch.py",
+        "MCP playbooks when Stitch connector exists"
+      ],
+      "existing_tests": [
+        "No dedicated test filenames found for inspected upload/React validator paths; validator is executable but not a browser test"
+      ],
+      "test_execution": "NOT_RUN",
+      "dependencies": [
+        "Stitch MCP/API for remote workflows",
+        "Python standard library and optional certifi for uploader",
+        "Node >=18 and @swc/core for React validator"
+      ],
+      "strengths": [
+        "Extraction grounded in actual assets",
+        "Semantic design language",
+        "In-process payload transfer avoids model base64 truncation"
+      ],
+      "weaknesses": [
+        "Remote workflow depends on unavailable account/connector",
+        "React validator covers narrow source conventions",
+        "Natural-language DESIGN.md alone lacks machine-checkable approval history"
+      ],
+      "conflicts_with_engineering_core": [
+        "Remote upload/generation is a separate authorized mutation, not implied by local design extraction"
+      ],
+      "conflicts_with_selected_systems": [
+        "Avoid competing MASTER/DESIGN token ownership",
+        "Do not replace established framework with generated React"
+      ],
+      "integration_cost": "Low for original local design extraction; medium for optional authenticated Stitch adapter",
+      "security_implications": [
+        "Uploader sends local content externally",
+        "API key and customizable destination URL require exact destination handling",
+        "Fetched HTML is untrusted input"
+      ],
+      "recommendation": "ADAPT",
+      "adopted_features": [
+        "Semantic DESIGN.md from code/screenshots",
+        "Optional external design adapter with local fallback"
+      ],
+      "owner": "Design system extraction",
+      "verification_method": "Extract synthetic local CSS and compare to source; remote integration remains explicitly unverified until account-backed run",
+      "bundled_code": false
+    },
+    {
+      "name": "Vercel Agent Skills",
+      "repository": "vercel-labs/agent-skills",
+      "url": "https://github.com/vercel-labs/agent-skills",
+      "commit_sha": "063bee94c3f4df8453406c830b0a7df0f2860278",
+      "observation_date": "2026-10-25",
+      "relevant_files": [
+        "skills/react-best-practices/SKILL.md",
+        "skills/composition-patterns/SKILL.md",
+        "skills/react-view-transitions/SKILL.md",
+        "packages/vercel-optimize-tests/test/public-release-safety.test.mjs",
+        "packages/vercel-optimize-tests/test/vercel-redaction.test.mjs",
+        "package.json"
+      ],
+      "license": {
+        "identifier": "MIT asserted in relevant SKILL.md metadata; repository-wide grant not independently established",
+        "evidence": "Relevant skill frontmatter; no tracked root LICENSE/NOTICE found by file search",
+        "constraints": "Use original implementations; verify exact file rights before redistributing repository code"
+      },
+      "claimed_capabilities": [
+        "React/Next performance best practices",
+        "Composition guidance",
+        "Native-feeling React view transitions",
+        "Vercel optimization workflows"
+      ],
+      "confirmed_by_source": [
+        "Impact-ranked async/bundle/render rule routing",
+        "Conditional loading and listener-dedup guidance",
+        "ViewTransition workflow and feature-specific examples",
+        "Large optimization test tree including redaction and release-safety cases"
+      ],
+      "executable_tools": [
+        "Vercel optimize scripts/packages",
+        "Repository maintenance/build helpers"
+      ],
+      "existing_tests": [
+        "packages/vercel-optimize-tests/test contains functional source/CLI/redaction/triage tests",
+        "These tests do not prove creative quality"
+      ],
+      "test_execution": "NOT_RUN",
+      "dependencies": [
+        "Target React/Next versions for framework-specific guidance",
+        "React canary requested by upstream transition guide outside Next.js",
+        "Root package declares yaml 2.9.0; optimization tools have their own dependencies"
+      ],
+      "strengths": [
+        "Prioritized performance guidance",
+        "Concrete composition and framework examples",
+        "Security-aware optimization tests"
+      ],
+      "weaknesses": [
+        "Framework-specific guidance cannot be universal",
+        "ViewTransition version/browser claims require current official verification",
+        "Potential canary/dependency churn",
+        "No repository-wide license file found"
+      ],
+      "conflicts_with_engineering_core": [
+        "Do not import optimization/release orchestration or spend authority"
+      ],
+      "conflicts_with_selected_systems": [
+        "Do not combine native view transitions with competing page-transition ownership",
+        "Static profile should not load React rules"
+      ],
+      "integration_cost": "Low for selective original principles; medium for version-gated native transitions; high for full optimization ecosystem",
+      "security_implications": [
+        "Remote Vercel optimization may expose deployment/config data",
+        "Do not inherit production mutations from a creative request",
+        "Keep logs redacted"
+      ],
+      "recommendation": "ADAPT",
+      "adopted_features": [
+        "Framework-aware performance routing",
+        "Conditional native transitions after version verification"
+      ],
+      "owner": "Frontend implementation and motion",
+      "verification_method": "Static/React/Next routing fixtures; target package/API verification; unsupported-browser fallback and route lifecycle tests",
+      "bundled_code": false
+    },
+    {
+      "name": "Engineering Core",
+      "url": "https://github.com/aydinogluomer-sys/engineering-core",
+      "commit_sha": "90a3c6ca3dbbff70b7c695e1fdc8e6343f28be97",
+      "observation_date": "2026-10-25",
+      "relevant_files": [
+        "engineering-core/SKILL.md",
+        "engineering-core/references/collaboration-state.md",
+        "engineering-core/references/formal-spec-team-mode.md",
+        "engineering-core/references/verification-review.md",
+        "engineering-core/references/safety-profiles.md",
+        "engineering-core/references/integrations.md",
+        "docs/current-status.md",
+        "evals/completion_summary.py",
+        "evals/test_evidence_state.py",
+        "evals/activation/run_activation_eval.py"
+      ],
+      "license": "MIT; LICENSE inspected. No policy code/text bundled.",
+      "claimed": [
+        "Risk-adaptive engineering governance",
+        "Evidence integrity",
+        "Independent review and completion gates"
+      ],
+      "confirmed": [
+        "Three-mode skill dispatcher and policy references",
+        "Evaluator code and release-status limitations exist",
+        "Status distinguishes static evidence, real integration and unavailable paid runs"
+      ],
+      "executable_tools": [
+        "scripts/validate_repository.py",
+        "scripts/install.py",
+        "eval harnesses"
+      ],
+      "tests": "Relevant evaluator suite source inspected; not run or modified.",
+      "dependencies": [
+        "Python; optional external test runtimes/providers"
+      ],
+      "strengths": [
+        "Canonical engineering ownership",
+        "Explicit evidence boundaries"
+      ],
+      "weaknesses": [
+        "Behavioral policy cannot deterministically enforce all actions",
+        "Upstream reports live-model/longitudinal limits"
+      ],
+      "conflicts_engineering_core": "No duplication. Latest user requires separate independent skills.",
+      "conflicts_other_sources": "Do not import other skills orchestration or release authority.",
+      "integration_cost": "Low for optional co-use with domain artifacts; no code adapter.",
+      "security": "Existing skill unchanged; no hooks, permissions or production configuration modified.",
+      "recommendation": "INTEGRATE",
+      "feature_owner": "Selected engineering workflow, optional and separate",
+      "verification": "Installed file hashes unchanged; standalone tooling tests; independent scenario review. Full live mode matrix unverified.",
+      "test_execution": "NOT_RUN",
+      "bundled_code": false
+    },
+    {
+      "name": "Three.js",
+      "url": "https://github.com/mrdoob/three.js",
+      "commit_sha": "5efce9dcb3b6d063e4e96772374ba4c5bcbe2626",
+      "observation_date": "2026-10-25",
+      "relevant_files": [
+        "src/renderers/WebGLRenderer.js",
+        "src/renderers/webgl/WebGLAnimation.js",
+        "test/unit/src/renderers",
+        "package.json",
+        "LICENSE"
+      ],
+      "license": "MIT. No implementation bundled.",
+      "claimed": [
+        "WebGL/WebGPU rendering library"
+      ],
+      "confirmed": [
+        "Renderer context-loss/restoration listeners and dispose path",
+        "Animation loop cancellation",
+        "Renderer unit test files and test scripts"
+      ],
+      "executable_tools": [
+        "Library runtime",
+        "Build/lint/QUnit test scripts"
+      ],
+      "tests": "Renderer unit suite exists; not run.",
+      "dependencies": [
+        "No mandatory dependency for this new skill; optional target-project Three.js; dev build/test stack upstream"
+      ],
+      "strengths": [
+        "Actual lifecycle/resource management APIs",
+        "Primary source for GPU teardown"
+      ],
+      "weaknesses": [
+        "Application must still own object disposal, fallback and performance testing"
+      ],
+      "conflicts_engineering_core": "None when used only as project-native optional domain tool.",
+      "conflicts_other_sources": "Do not treat renderer dispose alone as disposal of every scene object.",
+      "integration_cost": "Conditional, high for cinematic 3D scenes; unnecessary for ordinary pages.",
+      "security": "No upstream scripts run; avoid unbounded assets/textures and capability assumptions.",
+      "recommendation": "INTEGRATE",
+      "feature_owner": "Conditional GPU implementation in target project",
+      "verification": "Current API/source inspection; actual context-loss integration unverified in this release.",
+      "test_execution": "NOT_RUN",
+      "bundled_code": false
+    }
+  ],
+  "official_references": [
+    {
+      "url": "https://www.w3.org/TR/WCAG22/",
+      "use": "Accessibility criteria, not automatic certification"
+    },
+    {
+      "url": "https://web.dev/articles/vitals",
+      "use": "Field p75 thresholds and lab/field distinction"
+    },
+    {
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/HTMLVideoElement/requestVideoFrameCallback",
+      "use": "Presented-frame mediaTime and timing limits"
+    },
+    {
+      "url": "https://playwright.dev/docs/api/class-page",
+      "use": "Browser capture and interaction API"
+    },
+    {
+      "url": "https://www.awwwards.com/about-evaluation/",
+      "use": "External judging is separate from local quality rubric"
+    },
+    {
+      "url": "https://learn.chatgpt.com/docs/build-skills",
+      "use": "Codex discovery and skill packaging"
+    }
+  ]
+}
