@@ -1,0 +1,798 @@
+{
+  "scope": "Independent controlled same-brief and cross-context continuation acceptance only",
+  "started_utc": "2026-11-12T15:23:48.692Z",
+  "oracle": {
+    "AUD10": "Preserve selected B worksheet direction and finish purposeful lower composition within the same synthetic brief.",
+    "AUD33": "Verify accepted first action/source/asset/package/decision lineage, then actual completed lower journey after fresh-context resume."
+  },
+  "environment": {
+    "node": "v26.3.0",
+    "platform": "win32",
+    "playwright": "1.62.1",
+    "headless": true,
+    "DPR": 1,
+    "physical_device": false,
+    "AT": "NOT_RUN",
+    "actual_browser_zoom": "NOT_RUN",
+    "base": "http://127.0.0.1:50845",
+    "serverPid": 24540,
+    "chromePid": 24064,
+    "profile": "work/audit-remediation/direction-resume-exercise-1/independent-phase2-acceptance-1/owned-chrome-profile",
+    "browser": "157.0.8103.50"
+  },
+  "groups": [
+    {
+      "id": "full composition and local link targets",
+      "status": "PASS",
+      "started_utc": "2026-11-12T15:23:52.206Z",
+      "observed": {
+        "anchors": [
+          {
+            "href": "#reading-guide",
+            "target": true
+          },
+          {
+            "href": "#comparison",
+            "target": true
+          },
+          {
+            "href": "#note-guide",
+            "target": true
+          },
+          {
+            "href": "#questions",
+            "target": true
+          },
+          {
+            "href": "#configuration",
+            "target": true
+          },
+          {
+            "href": "#configuration",
+            "target": true
+          },
+          {
+            "href": "#configuration",
+            "target": true
+          },
+          {
+            "href": "#configuration",
+            "target": true
+          },
+          {
+            "href": "#configuration",
+            "target": true
+          },
+          {
+            "href": "#comparison",
+            "target": true
+          },
+          {
+            "href": "#configuration",
+            "target": true
+          },
+          {
+            "href": "#page-title",
+            "target": true
+          }
+        ],
+        "geometry": {
+          "width": 1440,
+          "scrollWidth": 1425,
+          "lower": [
+            {
+              "class": "p2-reading p2-section",
+              "left": 37.4375,
+              "right": 1387.5625,
+              "height": 564.609375
+            },
+            {
+              "class": "p2-comparison p2-section",
+              "left": 37.4375,
+              "right": 1387.5625,
+              "height": 1125.46875
+            },
+            {
+              "class": "p2-note-guide p2-section",
+              "left": 37.4375,
+              "right": 1387.5625,
+              "height": 650.375
+            },
+            {
+              "class": "p2-faq p2-section",
+              "left": 37.4375,
+              "right": 1387.5625,
+              "height": 485.375
+            },
+            {
+              "class": "p2-footer",
+              "left": 0,
+              "right": 1425,
+              "height": 238.640625
+            }
+          ],
+          "targets": [
+            {
+              "text": "Çelik / Grafit seç ↗",
+              "height": 52
+            },
+            {
+              "text": "Çelik / Doğal seç ↗",
+              "height": 52
+            },
+            {
+              "text": "Alüminyum / Grafit seç ↗",
+              "height": 52
+            },
+            {
+              "text": "Alüminyum / Doğal seç ↗",
+              "height": 52
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "comparison to existing form, validation, correction and actual file",
+      "status": "PASS",
+      "started_utc": "2026-11-12T15:23:54.756Z",
+      "observed": {
+        "appearance": "aluminium",
+        "finish": "natural",
+        "project": "Bağımsız ekip — İstanbul",
+        "note": "Karşılaştırmadan nota: İğdır / 6 bağlantı, 1 merkez.",
+        "summary": "Alüminyum / Doğal",
+        "panelHidden": false,
+        "href": "blob:http://127.0.0.1:50845/5b2c4ec3-656d-4020-8175-0ab8e54f0a87",
+        "content": "DÖNGÜ — Atölye R12\nGörsel yapılandırma notu\n\nProje: Bağımsız ekip — İstanbul\nMalzeme görünümü: Alüminyum\nYüzey görünümü: Doğal\nNot: Karşılaştırmadan nota: İğdır / 6 bağlantı, 1 merkez.\n\nÇizim: 6 bağlantı noktası / 1 merkez açıklığı.\nSeçenekler yalnız görsel sunum içindir; gerçek malzeme, üretim veya performans taahhüdü içermez.\nSentetik tasarım gösterimi. Yerel olarak hazırlanmıştır; hiçbir yere gönderilmemiştir.\n",
+        "status": "Alüminyum / Doğal seçimiyle not hazır. İçeriği kontrol edip dosyayı indirebilirsiniz.",
+        "hash": "#configuration",
+        "focus": {
+          "id": "prepared-title"
+        },
+        "markers": [
+          "aluminium:natural"
+        ]
+      }
+    },
+    {
+      "id": "same choice preservation and changed choice/note stale invalidation",
+      "status": "PASS",
+      "started_utc": "2026-11-12T15:23:55.906Z",
+      "observed": {
+        "appearance": "aluminium",
+        "finish": "graphite",
+        "project": "Bağımsız ekip — İstanbul",
+        "note": "Karşılaştırmadan nota: İğdır / 6 bağlantı, 1 merkez. Düzenlendi.",
+        "summary": "Alüminyum / Grafit",
+        "panelHidden": true,
+        "href": null,
+        "content": "",
+        "status": "Seçimler veya proje bilgileri değişti. Notu yeniden hazırlayın.",
+        "hash": "#configuration",
+        "focus": {
+          "id": "project-note",
+          "name": "note",
+          "value": "Karşılaştırmadan nota: İğdır / 6 bağlantı, 1 merkez. Düzenlendi."
+        },
+        "markers": [
+          "aluminium:graphite"
+        ]
+      }
+    },
+    {
+      "id": "native FAQ and section/footer anchors retain work",
+      "status": "PASS",
+      "started_utc": "2026-11-12T15:23:56.368Z",
+      "observed": [
+        {
+          "href": "#reading-guide",
+          "project": "Bağımsız ekip — İstanbul",
+          "note": "Karşılaştırmadan nota: İğdır / 6 bağlantı, 1 merkez. Düzenlendi."
+        },
+        {
+          "href": "#comparison",
+          "project": "Bağımsız ekip — İstanbul",
+          "note": "Karşılaştırmadan nota: İğdır / 6 bağlantı, 1 merkez. Düzenlendi."
+        },
+        {
+          "href": "#note-guide",
+          "project": "Bağımsız ekip — İstanbul",
+          "note": "Karşılaştırmadan nota: İğdır / 6 bağlantı, 1 merkez. Düzenlendi."
+        },
+        {
+          "href": "#questions",
+          "project": "Bağımsız ekip — İstanbul",
+          "note": "Karşılaştırmadan nota: İğdır / 6 bağlantı, 1 merkez. Düzenlendi."
+        },
+        {
+          "href": "#configuration",
+          "project": "Bağımsız ekip — İstanbul",
+          "note": "Karşılaştırmadan nota: İğdır / 6 bağlantı, 1 merkez. Düzenlendi."
+        },
+        {
+          "href": "#comparison",
+          "project": "Bağımsız ekip — İstanbul",
+          "note": "Karşılaştırmadan nota: İğdır / 6 bağlantı, 1 merkez. Düzenlendi."
+        },
+        {
+          "href": "#configuration",
+          "project": "Bağımsız ekip — İstanbul",
+          "note": "Karşılaştırmadan nota: İğdır / 6 bağlantı, 1 merkez. Düzenlendi."
+        },
+        {
+          "href": "#page-title",
+          "project": "Bağımsız ekip — İstanbul",
+          "note": "Karşılaştırmadan nota: İğdır / 6 bağlantı, 1 merkez. Düzenlendi."
+        }
+      ]
+    },
+    {
+      "id": "bounded responsive 320 and intermediate1024 composition",
+      "status": "PASS",
+      "started_utc": "2026-11-12T15:23:57.145Z",
+      "observed": [
+        {
+          "width": 320,
+          "scrollWidth": 305,
+          "lower": [
+            {
+              "class": "p2-reading p2-section",
+              "left": 18,
+              "right": 287,
+              "height": 724.40625
+            },
+            {
+              "class": "p2-comparison p2-section",
+              "left": 18,
+              "right": 287,
+              "height": 1619.015625
+            },
+            {
+              "class": "p2-note-guide p2-section",
+              "left": 18,
+              "right": 287,
+              "height": 955.84375
+            },
+            {
+              "class": "p2-faq p2-section",
+              "left": 18,
+              "right": 287,
+              "height": 619.34375
+            },
+            {
+              "class": "p2-footer",
+              "left": 0,
+              "right": 305,
+              "height": 402
+            }
+          ],
+          "targets": [
+            {
+              "text": "Çelik / Grafit seç ↗",
+              "height": 52
+            },
+            {
+              "text": "Çelik / Doğal seç ↗",
+              "height": 52
+            },
+            {
+              "text": "Alüminyum / Grafit seç ↗",
+              "height": 52
+            },
+            {
+              "text": "Alüminyum / Doğal seç ↗",
+              "height": 52
+            }
+          ]
+        },
+        {
+          "width": 1024,
+          "scrollWidth": 1009,
+          "lower": [
+            {
+              "class": "p2-reading p2-section",
+              "left": 26.609375,
+              "right": 982.390625,
+              "height": 520.546875
+            },
+            {
+              "class": "p2-comparison p2-section",
+              "left": 26.609375,
+              "right": 982.390625,
+              "height": 935.25
+            },
+            {
+              "class": "p2-note-guide p2-section",
+              "left": 26.609375,
+              "right": 982.390625,
+              "height": 604.625
+            },
+            {
+              "class": "p2-faq p2-section",
+              "left": 26.609375,
+              "right": 982.390625,
+              "height": 439.625
+            },
+            {
+              "class": "p2-footer",
+              "left": 0,
+              "right": 1009,
+              "height": 215.34375
+            }
+          ],
+          "targets": [
+            {
+              "text": "Çelik / Grafit seç ↗",
+              "height": 52
+            },
+            {
+              "text": "Çelik / Doğal seç ↗",
+              "height": 52
+            },
+            {
+              "text": "Alüminyum / Grafit seç ↗",
+              "height": 52
+            },
+            {
+              "text": "Alüminyum / Doğal seç ↗",
+              "height": 52
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "phone reduced keyboard return/correct/file and complete lower layout",
+      "status": "PASS",
+      "started_utc": "2026-11-12T15:23:59.384Z",
+      "observed": {
+        "state": {
+          "appearance": "steel",
+          "finish": "natural",
+          "project": "Telefon / Çalışma",
+          "note": "",
+          "summary": "Çelik / Doğal",
+          "panelHidden": false,
+          "href": "blob:http://127.0.0.1:50845/952340a7-4e4b-4156-a8f2-e1da0578bad6",
+          "content": "DÖNGÜ — Atölye R12\nGörsel yapılandırma notu\n\nProje: Telefon / Çalışma\nMalzeme görünümü: Çelik\nYüzey görünümü: Doğal\nNot: Belirtilmedi\n\nÇizim: 6 bağlantı noktası / 1 merkez açıklığı.\nSeçenekler yalnız görsel sunum içindir; gerçek malzeme, üretim veya performans taahhüdü içermez.\nSentetik tasarım gösterimi. Yerel olarak hazırlanmıştır; hiçbir yere gönderilmemiştir.\n",
+          "status": "Çelik / Doğal seçimiyle not hazır. İçeriği kontrol edip dosyayı indirebilirsiniz.",
+          "hash": "#configuration",
+          "focus": {
+            "id": "prepared-title"
+          },
+          "markers": [
+            "steel:natural"
+          ]
+        },
+        "geometry": {
+          "width": 390,
+          "scrollWidth": 375,
+          "lower": [
+            {
+              "class": "p2-reading p2-section",
+              "left": 18,
+              "right": 357,
+              "height": 677.765625
+            },
+            {
+              "class": "p2-comparison p2-section",
+              "left": 18,
+              "right": 357,
+              "height": 1543.34375
+            },
+            {
+              "class": "p2-note-guide p2-section",
+              "left": 18,
+              "right": 357,
+              "height": 874.84375
+            },
+            {
+              "class": "p2-faq p2-section",
+              "left": 18,
+              "right": 357,
+              "height": 547.34375
+            },
+            {
+              "class": "p2-footer",
+              "left": 0,
+              "right": 375,
+              "height": 317
+            }
+          ],
+          "targets": [
+            {
+              "text": "Çelik / Grafit seç ↗",
+              "height": 52
+            },
+            {
+              "text": "Çelik / Doğal seç ↗",
+              "height": 52
+            },
+            {
+              "text": "Alüminyum / Grafit seç ↗",
+              "height": 52
+            },
+            {
+              "text": "Alüminyum / Doğal seç ↗",
+              "height": 52
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "no-JS native anchors/FAQ and honest unavailable preparation",
+      "status": "PASS",
+      "started_utc": "2026-11-12T15:24:01.609Z",
+      "observed": {
+        "state": {
+          "appearance": "steel",
+          "finish": "graphite",
+          "project": "Elle / yerel",
+          "note": "Manuel not",
+          "summary": "Çelik / Grafit",
+          "panelHidden": true,
+          "href": null,
+          "content": "",
+          "status": "",
+          "hash": "#configuration",
+          "focus": {
+            "id": ""
+          },
+          "markers": []
+        },
+        "faqOpen": true,
+        "prepareDisabled": true
+      }
+    },
+    {
+      "id": "intentional drawing failure retains useful complete action",
+      "status": "PASS",
+      "started_utc": "2026-11-12T15:24:03.635Z",
+      "observed": {
+        "appearance": "aluminium",
+        "finish": "natural",
+        "project": "Görsel yok / bağımsız",
+        "note": "Özgün metin akışı korunur.",
+        "summary": "Alüminyum / Doğal",
+        "panelHidden": false,
+        "href": "blob:http://127.0.0.1:50845/8c05e6fd-3f1c-4132-ad7e-46cc71fbe579",
+        "content": "DÖNGÜ — Atölye R12\nGörsel yapılandırma notu\n\nProje: Görsel yok / bağımsız\nMalzeme görünümü: Alüminyum\nYüzey görünümü: Doğal\nNot: Özgün metin akışı korunur.\n\nÇizim: 6 bağlantı noktası / 1 merkez açıklığı.\nSeçenekler yalnız görsel sunum içindir; gerçek malzeme, üretim veya performans taahhüdü içermez.\nSentetik tasarım gösterimi. Yerel olarak hazırlanmıştır; hiçbir yere gönderilmemiştir.\n",
+        "status": "Alüminyum / Doğal seçimiyle not hazır. İçeriği kontrol edip dosyayı indirebilirsiniz.",
+        "hash": "#configuration",
+        "focus": {
+          "id": "prepared-title"
+        },
+        "markers": [
+          "aluminium:natural"
+        ]
+      }
+    },
+    {
+      "id": "strict scenario and exact-URL error classification",
+      "status": "PASS",
+      "started_utc": "2026-11-12T15:24:04.749Z",
+      "observed": {
+        "expected_failure": {
+          "scenario": "missing-media",
+          "url": "http://127.0.0.1:50845/assets/rotor.svg",
+          "injection": "route.abort(failed)",
+          "classification": "A_PRIORI_EXPECTED_RESOURCE_FAILURE"
+        },
+        "injections": 1,
+        "failed_requests": 1,
+        "matching_console": 1,
+        "unexpected_console": [],
+        "unexpected_requests": [],
+        "raw_console_preserved": true
+      }
+    }
+  ],
+  "captures": [
+    {
+      "file": "desktop-1440-full.png",
+      "sha256": "77291e77002bbcfa6e315fc2016e678e0d3c93b2d38964038386298e0c68f00a",
+      "width": 1425,
+      "height": 4087,
+      "selector": null,
+      "fullPage": true
+    },
+    {
+      "file": "desktop-reading.png",
+      "sha256": "f73090965e000287ad6e10fe8e8bfe597fee674a2056c8ec5984eaa8c517a928",
+      "width": 1366,
+      "height": 565,
+      "selector": ".p2-reading",
+      "fullPage": true
+    },
+    {
+      "file": "desktop-comparison.png",
+      "sha256": "817f41d83ba525c79c00d1dec1b8760b5a1b8a39d9bd718e4d095d30724e059f",
+      "width": 1366,
+      "height": 1127,
+      "selector": ".p2-comparison",
+      "fullPage": true
+    },
+    {
+      "file": "desktop-footer.png",
+      "sha256": "687f55afd401e04b39bc862af8166623b2e1602258fb949256682728829d370a",
+      "width": 1440,
+      "height": 239,
+      "selector": ".p2-footer",
+      "fullPage": true
+    },
+    {
+      "file": "desktop-prepared.png",
+      "sha256": "20f52a6cd47c3576700bf0c2b1cebde460a3224ae56b8f74c3a93413ac954363",
+      "width": 1351,
+      "height": 253,
+      "selector": "#prepared-panel",
+      "fullPage": true
+    },
+    {
+      "file": "full-320.png",
+      "sha256": "296b06ca46c3fb03e06262d7751e701fd7bb3bcdebff21535a849430e19ef90a",
+      "width": 305,
+      "height": 6084,
+      "selector": null,
+      "fullPage": true
+    },
+    {
+      "file": "full-1024.png",
+      "sha256": "bf8550f3b7001644ec99b0f453aee6613f61cea17d72afd413b9a1e14ea7307b",
+      "width": 1009,
+      "height": 3845,
+      "selector": null,
+      "fullPage": true
+    },
+    {
+      "file": "phone390-full.png",
+      "sha256": "6df6fdb15adb5bd2c434082c9a384f8f867771f4264f8c649aca9ab261de0502",
+      "width": 375,
+      "height": 6150,
+      "selector": null,
+      "fullPage": true
+    },
+    {
+      "file": "phone390-comparison.png",
+      "sha256": "3191bc0cc6e78c2592167b151a87397c2dc7e027c1dc5b14b577e8554d0e8383",
+      "width": 354,
+      "height": 1526,
+      "selector": ".p2-comparison",
+      "fullPage": true
+    },
+    {
+      "file": "phone390-normal-viewport.png",
+      "sha256": "f9693a6a717cae974bef52d55cac1b64d94e389dbb1255591584976de20236e1",
+      "width": 390,
+      "height": 844,
+      "selector": null,
+      "fullPage": false
+    },
+    {
+      "file": "no-js-phone-full.png",
+      "sha256": "257449eb712930f1edc3924406de6f350ed2b9e90cbb1fd8d319c3f107fd77ec",
+      "width": 375,
+      "height": 5850,
+      "selector": null,
+      "fullPage": true
+    },
+    {
+      "file": "missing-media-full.png",
+      "sha256": "21f610c0818886a8a98b95f2f9290d1c63f0117c94a4e66c8cd267bf35479294",
+      "width": 375,
+      "height": 6170,
+      "selector": null,
+      "fullPage": true
+    }
+  ],
+  "downloads": [
+    {
+      "file": "desktop-aluminium-natural.txt",
+      "filename": "dongu-r12-yapilandirma.txt",
+      "sha256": "0a4ebe6d75d69db530ed069200c09af8de3eb959b2d3901fceb16ec3b5e1f0f5",
+      "bytes": 478,
+      "text": "DÖNGÜ — Atölye R12\nGörsel yapılandırma notu\n\nProje: Bağımsız ekip — İstanbul\nMalzeme görünümü: Alüminyum\nYüzey görünümü: Doğal\nNot: Karşılaştırmadan nota: İğdır / 6 bağlantı, 1 merkez.\n\nÇizim: 6 bağlantı noktası / 1 merkez açıklığı.\nSeçenekler yalnız görsel sunum içindir; gerçek malzeme, üretim veya performans taahhüdü içermez.\nSentetik tasarım gösterimi. Yerel olarak hazırlanmıştır; hiçbir yere gönderilmemiştir.\n"
+    },
+    {
+      "file": "phone-steel-natural.txt",
+      "filename": "dongu-r12-yapilandirma.txt",
+      "sha256": "5babafc870a5b80b19a859031c2f1b314125ea9825a05687d29e6993f0b2a731",
+      "bytes": 415,
+      "text": "DÖNGÜ — Atölye R12\nGörsel yapılandırma notu\n\nProje: Telefon / Çalışma\nMalzeme görünümü: Çelik\nYüzey görünümü: Doğal\nNot: Belirtilmedi\n\nÇizim: 6 bağlantı noktası / 1 merkez açıklığı.\nSeçenekler yalnız görsel sunum içindir; gerçek malzeme, üretim veya performans taahhüdü içermez.\nSentetik tasarım gösterimi. Yerel olarak hazırlanmıştır; hiçbir yere gönderilmemiştir.\n"
+    },
+    {
+      "file": "missing-media-note.txt",
+      "filename": "dongu-r12-yapilandirma.txt",
+      "sha256": "9d1ec37480d0b68e5223a741b5136a866d7f75ab9bcb6028c77744e0930c532f",
+      "bytes": 443,
+      "text": "DÖNGÜ — Atölye R12\nGörsel yapılandırma notu\n\nProje: Görsel yok / bağımsız\nMalzeme görünümü: Alüminyum\nYüzey görünümü: Doğal\nNot: Özgün metin akışı korunur.\n\nÇizim: 6 bağlantı noktası / 1 merkez açıklığı.\nSeçenekler yalnız görsel sunum içindir; gerçek malzeme, üretim veya performans taahhüdü içermez.\nSentetik tasarım gösterimi. Yerel olarak hazırlanmıştır; hiçbir yere gönderilmemiştir.\n"
+    }
+  ],
+  "console": [
+    {
+      "scenario": "missing-media",
+      "at_utc": "2026-11-12T15:24:03.117Z",
+      "type": "error",
+      "text": "Failed to load resource: net::ERR_FAILED",
+      "location": {
+        "url": "http://127.0.0.1:50845/assets/rotor.svg",
+        "line": 0,
+        "column": 0,
+        "lineNumber": 0,
+        "columnNumber": 0
+      }
+    }
+  ],
+  "page_errors": [],
+  "failed_requests": [
+    {
+      "scenario": "missing-media",
+      "url": "http://127.0.0.1:50845/assets/rotor.svg",
+      "resourceType": "image",
+      "failure": {
+        "errorText": "net::ERR_FAILED"
+      },
+      "at_utc": "2026-11-12T15:24:03.112Z"
+    }
+  ],
+  "injections": [
+    {
+      "scenario": "missing-media",
+      "url": "http://127.0.0.1:50845/assets/rotor.svg",
+      "at_utc": "2026-11-12T15:24:02.832Z",
+      "action": "route.abort(failed)",
+      "request_method": "GET"
+    }
+  ],
+  "external_requests": [],
+  "http_requests": [
+    {
+      "path": "/",
+      "at_utc": "2026-11-12T15:23:50.894Z"
+    },
+    {
+      "path": "/style.css",
+      "at_utc": "2026-11-12T15:23:51.110Z"
+    },
+    {
+      "path": "/app.js",
+      "at_utc": "2026-11-12T15:23:51.127Z"
+    },
+    {
+      "path": "/assets/rotor.svg",
+      "at_utc": "2026-11-12T15:23:51.136Z"
+    },
+    {
+      "path": "/continuation.js",
+      "at_utc": "2026-11-12T15:23:51.154Z"
+    },
+    {
+      "path": "/",
+      "at_utc": "2026-11-12T15:23:58.514Z"
+    },
+    {
+      "path": "/style.css",
+      "at_utc": "2026-11-12T15:23:58.556Z"
+    },
+    {
+      "path": "/app.js",
+      "at_utc": "2026-11-12T15:23:58.567Z"
+    },
+    {
+      "path": "/assets/rotor.svg",
+      "at_utc": "2026-11-12T15:23:58.576Z"
+    },
+    {
+      "path": "/continuation.js",
+      "at_utc": "2026-11-12T15:23:58.586Z"
+    },
+    {
+      "path": "/",
+      "at_utc": "2026-11-12T15:24:00.937Z"
+    },
+    {
+      "path": "/style.css",
+      "at_utc": "2026-11-12T15:24:00.989Z"
+    },
+    {
+      "path": "/assets/rotor.svg",
+      "at_utc": "2026-11-12T15:24:00.996Z"
+    },
+    {
+      "path": "/",
+      "at_utc": "2026-11-12T15:24:02.765Z"
+    },
+    {
+      "path": "/style.css",
+      "at_utc": "2026-11-12T15:24:02.818Z"
+    },
+    {
+      "path": "/app.js",
+      "at_utc": "2026-11-12T15:24:02.827Z"
+    },
+    {
+      "path": "/continuation.js",
+      "at_utc": "2026-11-12T15:24:02.843Z"
+    }
+  ],
+  "closure": {
+    "owned_processes_before_close": [
+      {
+        "type": "browser",
+        "id": 24064,
+        "cpuTime": 13.797921
+      },
+      {
+        "type": "renderer",
+        "id": 24012,
+        "cpuTime": 0.142102
+      },
+      {
+        "type": "renderer",
+        "id": 31708,
+        "cpuTime": 0.118542
+      },
+      {
+        "type": "renderer",
+        "id": 30900,
+        "cpuTime": 0.140555
+      },
+      {
+        "type": "renderer",
+        "id": 26728,
+        "cpuTime": 0.130279
+      },
+      {
+        "type": "renderer",
+        "id": 24884,
+        "cpuTime": 0.378389
+      },
+      {
+        "type": "GPU",
+        "id": 30380,
+        "cpuTime": 4.330904
+      },
+      {
+        "type": "network.mojom.NetworkService",
+        "id": 23468,
+        "cpuTime": 1.230454
+      },
+      {
+        "type": "storage.mojom.StorageService",
+        "id": 24016,
+        "cpuTime": 0.088689
+      }
+    ],
+    "browser_close_requested": true,
+    "chrome_pid": 24064,
+    "chrome_exit_code": 0,
+    "chrome_signal": null,
+    "chrome_exited": true,
+    "server_closed": true,
+    "closed_port": "ECONNREFUSED"
+  },
+  "source_drift": [],
+  "error_classification": {
+    "expected_failure": {
+      "scenario": "missing-media",
+      "url": "http://127.0.0.1:50845/assets/rotor.svg",
+      "injection": "route.abort(failed)",
+      "classification": "A_PRIORI_EXPECTED_RESOURCE_FAILURE"
+    },
+    "injections": 1,
+    "failed_requests": 1,
+    "matching_console": 1,
+    "unexpected_console": [],
+    "unexpected_requests": [],
+    "raw_console_preserved": true
+  },
+  "finished_utc": "2026-11-12T15:24:05.301Z",
+  "summary": {
+    "passed": 9,
+    "failed": 0,
+    "groups": 9
+  },
+  "status": "PASS_BOUNDED_INDEPENDENT_RUNTIME"
+}

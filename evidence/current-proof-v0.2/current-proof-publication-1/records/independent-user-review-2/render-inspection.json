@@ -1,0 +1,12 @@
+[
+  {
+    "path": "work/audit-remediation/independent-user-review-2/restored-1440-503.png",
+    "sha256": "962a4168793d8d395f9a0a144fea8918119598839c33fd52dca99b50f72289ff",
+    "inspection": "Viewed actual image pixels with view_image"
+  },
+  {
+    "path": "work/audit-remediation/independent-user-review-2/no-cache-390-503.png",
+    "sha256": "e8deab57cc4832cf66eaf0c94b950ad3f4a9363492b17217619bcc726a26be5d",
+    "inspection": "Viewed actual image pixels with view_image"
+  }
+]

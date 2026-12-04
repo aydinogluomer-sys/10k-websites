@@ -1,0 +1,9 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width">
+<title>Owned rotor memory fixture</title>
+<style>body{max-width:960px;margin:2rem auto;font:18px/1.5 system-ui;padding:0 1rem}figure{margin:1rem 0}video,img{width:100%;height:auto;aspect-ratio:4/3;object-fit:contain}button,input{font:inherit}label{display:block}[hidden]{display:none!important}</style>
+<h1>Rotor study</h1><p>A locally owned mechanical rotor film. Use the position control to inspect its movement; the still image and caption explain the scene before scripting.</p>
+<figure><video id="film" hidden aria-hidden="true" muted playsinline preload="auto" src="/rotor.mp4" width="960" height="720"></video><img id="fallback" src="/rotor.svg" width="960" height="720" alt="Exploded mechanical rotor assembly with concentric circular components"><figcaption id="caption">Rotor assembly: the same owned subject is available as a complete still illustration when motion is unavailable.</figcaption></figure>
+<label for="position">Rotor position <input id="position" type="range" min="0" max="100" value="0"></label>
+<button id="reset" type="button">Return to beginning</button>
+<script type="module" src="/fixture.mjs"></script></html>

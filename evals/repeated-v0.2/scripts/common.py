@@ -116,11 +116,26 @@ def skill_config(disabled):
 
 def parse_trace(text):
     events, malformed = [], 0
-    for line in text.splitlines():
+    complete_malformed = 0
+    for line in text.splitlines(keepends=True):
         try:
-            events.append(json.loads(line))
+            event = json.loads(line)
         except json.JSONDecodeError:
             malformed += 1
+            complete_malformed += int(line.endswith(('\n', '\r')))
+            continue
+        if not isinstance(event, dict) or not isinstance(event.get('type'), str):
+            malformed += 1
+            complete_malformed += 1
+            continue
+        if event['type'] == 'item.completed':
+            item = event.get('item')
+            if (not isinstance(item, dict) or not isinstance(item.get('type'), str)
+                    or (item['type'] == 'agent_message' and not isinstance(item.get('text'), str))):
+                malformed += 1
+                complete_malformed += 1
+                continue
+        events.append(event)
     completed = [e for e in events if e.get('type') == 'turn.completed']
     messages = [e.get('item', {}).get('text', '') for e in events
                 if e.get('type') == 'item.completed'
@@ -130,19 +145,115 @@ def parse_trace(text):
     return {'turn_completed': bool(completed),
             'usage': completed[-1].get('usage') if completed else None,
             'errors': [e for e in events if e.get('type') in ('error', 'turn.failed')],
-            'malformed_lines': malformed, 'commands': commands,
+            'malformed_lines': malformed, 'complete_malformed_lines': complete_malformed,
+            'commands': commands,
             'final_message': messages[-1] if messages else None,
             'event_types': {kind: sum(e.get('type') == kind for e in events)
                             for kind in sorted({e.get('type', 'UNKNOWN') for e in events})}}
 
 
+_QUOTA_CODE = re.compile(r'(?:usage_limit(?:_reached|_exceeded)?|rate_limit_exceeded|insufficient_quota)\Z', re.I)
+_QUOTA_MESSAGE = re.compile(
+    r"^(?:you(?:['’]ve| have) (?:hit|reached|exceeded) (?:your |the |a )?(?:usage|rate) limit\b|"
+    r'(?:your |the )?(?:usage|rate) limit (?:has been )?(?:reached|exceeded)\b|'
+    r'too many requests\b|(?:HTTP(?:/[\d.]+)? )?429(?:\s|$)|'
+    r'status(?: code)?\s*[:= ]+429\b)', re.I)
+_ERROR_WRAPPER = re.compile(
+    r'^(?:(?:[A-Za-z_]\w*)?(?:Error|Exception)|API error|'
+    r'stream disconnected before completion|streaming error|request failed|'
+    r'error sending request(?: for url \([^)]*\))?|'
+    r'reconnecting(?:\.\.\.)?\s+\d+/\d+)\s*(?::|;|\.\.\.| -)\s*', re.I)
+_PAREN_RECONNECT = re.compile(r'^reconnecting(?:\.\.\.)?\s+\d+/\d+\s+\((.*)\)\s*\Z', re.I | re.S)
+_LOG_PREFIX = re.compile(r'^(?:\S+\s+)?(?:TRACE|DEBUG|INFO|WARN|ERROR)\s+[\w:.-]+:\s*')
+
+
+def _quota_message_evidence(message, allow_error_body=True):
+    if not isinstance(message, str):
+        return []
+    text = message.strip()
+    for _ in range(10):
+        reconnect = _PAREN_RECONNECT.fullmatch(text)
+        if reconnect:
+            text = reconnect.group(1).strip()
+            continue
+        unwrapped = _ERROR_WRAPPER.sub('', text, count=1)
+        if unwrapped == text:
+            break
+        text = unwrapped.strip()
+    if _QUOTA_CODE.fullmatch(text):
+        return [{'kind': 'quota_code_message', 'code': text.lower()}]
+    if _QUOTA_MESSAGE.match(text):
+        return [{'kind': 'asserted_quota_message',
+                 'message_json_sha256': hashlib.sha256(json.dumps(message, ensure_ascii=True).encode('ascii')).hexdigest()}]
+    # Decode an asserted error body, never search its serialized metadata.
+    if not allow_error_body:
+        return []
+    try:
+        value = json.loads(text)
+    except (ValueError, TypeError):
+        return []
+    if isinstance(value, dict) and ('error' in value or value.get('type') in ('error', 'turn.failed')):
+        return _quota_error_evidence(value)
+    return []
+
+
+def _quota_error_evidence(value, pointer=''):
+    if isinstance(value, str):
+        return [{**item, 'path': pointer} for item in _quota_message_evidence(value)]
+    if not isinstance(value, dict):
+        return []
+    evidence = []
+    for field in ('code', 'type', 'error_type'):
+        code = value.get(field)
+        if isinstance(code, str) and _QUOTA_CODE.fullmatch(code):
+            evidence.append({'kind': 'provider_error_code', 'path': pointer + '/' + field, 'code': code.lower()})
+    for field in ('status', 'status_code'):
+        if value.get(field) in (429, '429'):
+            evidence.append({'kind': 'provider_http_status', 'path': pointer + '/' + field, 'status': 429})
+    if 'error' in value:
+        evidence.extend(_quota_error_evidence(value['error'], pointer + '/error'))
+    evidence.extend({**item, 'path': pointer + '/message'}
+                    for item in _quota_message_evidence(value.get('message')))
+    return evidence
+
+
+def quota_evidence(stdout, stderr):
+    """Causal provider/CLI error evidence, not words in arbitrary diagnostics."""
+    evidence = []
+    for index, event in enumerate(parse_trace(stdout)['errors']):
+        evidence.extend({**item, 'source': 'stdout_provider_error', 'error_event_index': index}
+                        for item in _quota_error_evidence(event))
+    # A whole stderr error envelope is a legacy CLI error form. Incidental
+    # objects within log/validation dumps are not promoted into error records.
+    try:
+        value = json.loads(stderr)
+    except (ValueError, TypeError):
+        value = None
+    if isinstance(value, dict) and ('error' in value or value.get('type') in ('error', 'turn.failed')):
+        evidence.extend({**item, 'source': 'stderr_error_envelope'} for item in _quota_error_evidence(value))
+    lines = stderr.splitlines(keepends=True)
+    for number, line in enumerate(lines, 1):
+        text = re.sub(r'\x1b\[[0-9;]*m', '', line).strip()
+        message = _LOG_PREFIX.sub('', text, count=1)
+        asserted_body = bool(_ERROR_WRAPPER.match(message) or _PAREN_RECONNECT.fullmatch(message))
+        items = _quota_message_evidence(message, allow_error_body=asserted_body)
+        if not items and asserted_body:
+            items = _quota_message_evidence(message + '\n' + ''.join(lines[number:]))
+        evidence.extend({**item, 'source': 'stderr_asserted_message', 'line': number}
+                        for item in items)
+    return evidence
+
+
 def quota_observed(stdout, stderr):
-    # Search only provider error events and stderr; task text containing "429"
-    # must not turn into a fabricated quota rejection.
-    errors = parse_trace(stdout)['errors']
-    evidence = stderr + '\n' + json.dumps(errors)
-    return bool(re.search(r'usage[_ ]limit|rate_limit_exceeded|too many requests|'
-                          r'status(?: code)?[:= ]+429\b|"status"\s*:\s*429\b', evidence, re.I))
+    return bool(quota_evidence(stdout, stderr))
+
+
+def trace_terminal_failure(parsed, timed_out, exit_code):
+    # A real error or complete malformed record does not become a clean budget
+    # expiration merely because the deadline was also reached. An unfinished
+    # last JSON record may be the consequence of a controlled timeout.
+    return bool(parsed['errors'] or parsed['complete_malformed_lines'] or
+                (not timed_out and (exit_code != 0 or not parsed['turn_completed'] or parsed['malformed_lines'])))
 
 
 def body_read_observations(commands, skill_text):
@@ -208,6 +319,8 @@ def run_native(args, prompt, cwd, raw, ceiling):
     job = None
     process = None
     exit_code = None
+    trigger = None
+    trigger_recorded = False
     with (raw / 'stdout.jsonl').open('wb') as out, (raw / 'stderr.txt').open('wb') as err:
         try:
             job = OwnedJob()
@@ -220,15 +333,42 @@ def run_native(args, prompt, cwd, raw, ceiling):
             process.stdin.close()
             while process.poll() is None:
                 time.sleep(.25)
-                if quota_observed((raw / 'stdout.jsonl').read_text(encoding='utf-8', errors='replace'),
-                                  (raw / 'stderr.txt').read_text(encoding='utf-8', errors='replace')):
+                current_stdout = (raw / 'stdout.jsonl').read_text(encoding='utf-8', errors='replace')
+                current_stderr = (raw / 'stderr.txt').read_text(encoding='utf-8', errors='replace')
+                current_quota = quota_evidence(current_stdout, current_stderr)
+                if current_quota:
+                    trigger = {'reason': 'QUOTA_EVIDENCE', 'observed_at_utc': utc(), 'quota_evidence': current_quota}
+                    break
+                if parse_trace(current_stdout)['errors']:
+                    trigger = {'reason': 'PROVIDER_ERROR_EVENT', 'observed_at_utc': utc()}
                     break
                 if time.monotonic() - started >= ceiling:
                     timeout = True
+                    trigger = {'reason': 'TIME_BUDGET_EXPIRED', 'observed_at_utc': utc()}
                     break
         except OSError as error:
             transport_error = type(error).__name__ + ': ' + str(error)
+            trigger = {'reason': 'OWNERSHIP_OR_LAUNCH_ERROR', 'observed_at_utc': utc()}
         finally:
+            # Durable observation precedes drainage. Do not retroactively infer
+            # why an old controller stopped from its eventual exit code.
+            if trigger is None:
+                trigger = {'reason': 'PROCESS_EXIT', 'observed_at_utc': utc()}
+            try:
+                boundary_quota = quota_evidence(
+                    (raw / 'stdout.jsonl').read_text(encoding='utf-8', errors='replace'),
+                    (raw / 'stderr.txt').read_text(encoding='utf-8', errors='replace'))
+                if boundary_quota and trigger['reason'] != 'QUOTA_EVIDENCE':
+                    trigger['initial_reason'] = trigger['reason']
+                    trigger['reason'] = 'QUOTA_EVIDENCE'
+                    trigger['quota_evidence'] = boundary_quota
+                trigger['deadline_reached'] = timeout
+                dump(raw / 'termination-trigger.json', trigger, exclusive=True)
+                trigger_recorded = True
+            except Exception as error:
+                # Observation/bookkeeping failure must block continuation, but
+                # can never prevent the following unconditional owned-job drain.
+                transport_error = transport_error or 'Termination trigger could not be recorded: ' + str(error)
             # Normal parent exit is not proof that a preview server exited.
             # Drain the owned job on every path, then verify an empty job.
             if job is not None:
@@ -256,16 +396,20 @@ def run_native(args, prompt, cwd, raw, ceiling):
     stdout = (raw / 'stdout.jsonl').read_text(encoding='utf-8', errors='replace')
     stderr = (raw / 'stderr.txt').read_text(encoding='utf-8', errors='replace')
     parsed = parse_trace(stdout)
-    limited = quota_observed(stdout, stderr)
-    terminal_failure = not timeout and (exit_code != 0 or not parsed['turn_completed'] or
-                                       bool(parsed['errors']) or parsed['malformed_lines'] > 0)
+    observed_quota = quota_evidence(stdout, stderr)
+    limited = bool(observed_quota)
+    terminal_failure = trace_terminal_failure(parsed, timeout, exit_code)
     if terminal_failure and not transport_error:
         transport_error = 'Native provider/trace terminal outcome was not a clean completed turn; campaign stopped, raw events retained'
     return {'elapsed_seconds': round(time.monotonic() - started, 3),
             'exit_code': exit_code, 'timed_out': timeout, 'quota_rejected': limited,
-            'transport_error': transport_error, 'normal_exit': exit_code == 0 and parsed['turn_completed'] and not parsed['errors'] and not parsed['malformed_lines'],
+            'transport_error': transport_error, 'normal_exit': not timeout and exit_code == 0 and parsed['turn_completed'] and not parsed['errors'] and not parsed['malformed_lines'],
             'termination_error': termination_error, 'process_cleanup': cleanup,
+            'quota_evidence': observed_quota,
+            'termination_trigger': trigger, 'termination_trigger_recorded': trigger_recorded,
+            'termination_trigger_sha256': digest(raw / 'termination-trigger.json') if trigger_recorded else None,
             'turn_completed': parsed['turn_completed'], 'usage': parsed['usage'],
             'errors': parsed['errors'], 'malformed_trace_lines': parsed['malformed_lines'],
+            'complete_malformed_trace_lines': parsed['complete_malformed_lines'],
             'trace_sha256': digest(raw / 'stdout.jsonl'), 'stderr_sha256': digest(raw / 'stderr.txt'),
             'cost_usd': None, 'resource_cost_interpretation': 'Subscription usage, dollar cost unknown'}, parsed

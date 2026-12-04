@@ -1,0 +1,476 @@
+{
+  "review": "foundation-acceptance-1",
+  "state": "COMPLETE_BOUNDED_REVIEW",
+  "checked_at_utc": "2026-11-12T08:18:28.199067+00:00",
+  "checks": {
+    "original_audit": {
+      "sha256": "fa0ae3ccdd5224fc8d98f7608ace198b7591af77db97d39e7794b5cc77d16049",
+      "expected": "fa0ae3ccdd5224fc8d98f7608ace198b7591af77db97d39e7794b5cc77d16049"
+    },
+    "benchmark-v0.1.1": {
+      "manifest_sha256": "92254e13d5c1a5aab0662abb68e01afc80fe74fc0b9e2e96caecb7da68e2cc2d",
+      "entries": 514,
+      "mismatches": []
+    },
+    "release-v0.1.1": {
+      "manifest_sha256": "fdaaac926160b9880a2a2a3bb57479a21f888963e4aed930d164857e31ced87a",
+      "entries": 7,
+      "mismatches": []
+    },
+    "historical_benchmark_inventory": {
+      "source_index_sha256": "b8586154854171d939ad162deb42ee83e09907e8276d1d54729de1ca2e3ee209",
+      "index_entries": 512,
+      "site_index_html": 16,
+      "png": 370,
+      "briefs": 20,
+      "actual_sites": 16,
+      "failed_no_output": [
+        "B07",
+        "B12",
+        "B14",
+        "B16"
+      ],
+      "historical_commit": "df9d31e9de72d42efa146c1e39cb5a1532696d25"
+    },
+    "current_supporting_publication": {
+      "manifest_sha256": "5cce1c000bbb33033ae4a59aa5329e5b2b2549977aa01f52fd2b321bcf38290a",
+      "manifest_matches_independent_receipt": true,
+      "source_index_sha256": "dff5dec833ee05ab11a7edef06e8fba292e2c3b2fee9071c7db88ab4bc50a9b5",
+      "source_index_matches_independent_receipt": true,
+      "validator_matches_independent_receipt": true,
+      "payload_entries": 533,
+      "payload_mismatches": [],
+      "original_entries": 526,
+      "original_mismatches": [],
+      "exact": 506,
+      "derived": 20,
+      "current_showcase_png_exact": 168,
+      "repository_addition_performed": false
+    },
+    "historical_binding2_to_binding1": {
+      "match": true,
+      "baseline_files": 479,
+      "core_files": 19,
+      "scope": "Existing accepted original-copy identity receipt; no historical evaluation payload content read."
+    },
+    "current82": {
+      "count": 82,
+      "mismatches": [],
+      "manifest_sha256": "fd1b5af9237007f882a6699d723e379ae4618abd0b36be97969d56c3995e73ee"
+    },
+    "fresh_clone_outer_logs": [
+      {
+        "name": "verify",
+        "recorded_sha256": "2cb2f0b9f0721a8236231f6107ca28e3718fc65831a594ac8d40dacc71a960f6",
+        "actual_sha256": "2cb2f0b9f0721a8236231f6107ca28e3718fc65831a594ac8d40dacc71a960f6"
+      },
+      {
+        "name": "seven-probes",
+        "recorded_sha256": "590d67ea3381d8b876ba1e6b2bf50446418b3307ba20411ac2dfe1b9187c4342",
+        "actual_sha256": "590d67ea3381d8b876ba1e6b2bf50446418b3307ba20411ac2dfe1b9187c4342"
+      },
+      {
+        "name": "transport",
+        "recorded_sha256": "6bcb1fa40c91eb145119ad9b404bfc7d1a3eb2e1ec44b220a7cfac016c18ed75",
+        "actual_sha256": "6bcb1fa40c91eb145119ad9b404bfc7d1a3eb2e1ec44b220a7cfac016c18ed75"
+      }
+    ],
+    "execution_report_logs": [
+      {
+        "report": "work/audit-remediation/fresh-clone-1/verification/verification.json",
+        "sha256": "cd28bd19e04a53eb294675c71c3000c4a73c86ca85e7b129b1c20934cf93086d",
+        "source_manifest_sha256": "fd1b5af9237007f882a6699d723e379ae4618abd0b36be97969d56c3995e73ee",
+        "core": "PASS",
+        "media": "PASS",
+        "browser": "NOT_REQUESTED",
+        "archive": "PASS",
+        "logs": [
+          {
+            "name": "bundle",
+            "sha256": "1b124c157dd5f27c39b2230c9f238267aedb47f6a0d4871ec9215529b499e5db",
+            "matches": true
+          },
+          {
+            "name": "python-unit",
+            "sha256": "194204bfb544421550fb7f085b82967293204fa8a7824939102750c688ccd3e8",
+            "matches": true
+          },
+          {
+            "name": "node-unit",
+            "sha256": "f9729ef7c6b52599aedfdd95a6039c971d2bb466d3213bf4122f890fba6943ec",
+            "matches": true
+          },
+          {
+            "name": "portable-independent",
+            "sha256": "a8904f77cde63ab3cd76e667cdcadf8a02d74636eec159a084e34f1356d570b0",
+            "matches": true
+          },
+          {
+            "name": "media-test_frame_review.py",
+            "sha256": "1f93611fc6b37e9a5e8654e73d2c94239c262adb9089ad0ea6f6009a0f2ef123",
+            "matches": true
+          },
+          {
+            "name": "media-test_image_diff.py",
+            "sha256": "643f0c7ef7ec3d0fea18f76f8d4663cca40083108ea5ce96e8a4d845b87655a0",
+            "matches": true
+          },
+          {
+            "name": "media-test_media_existing.py",
+            "sha256": "947eb42ff4b9fb5ded152e7b61cfc0968b8d630fae2e0362856598a05363cd44",
+            "matches": true
+          }
+        ]
+      },
+      {
+        "report": "work/audit-remediation/verification-browser-4/verification.json",
+        "sha256": "1bd008887524462730786d8987a167936ddcb7973ce4d4f890ca1e8b7d521b7d",
+        "source_manifest_sha256": "a5a6fd38121d44e0ef3f385be1317d0e034b4a45712b696d93a574dbb3930272",
+        "core": "PASS",
+        "media": "PASS",
+        "browser": "PASS",
+        "archive": "PASS",
+        "logs": [
+          {
+            "name": "bundle",
+            "sha256": "1b124c157dd5f27c39b2230c9f238267aedb47f6a0d4871ec9215529b499e5db",
+            "matches": true
+          },
+          {
+            "name": "python-unit",
+            "sha256": "564cdb4258b2a41965a30ed9ed3f9b9efff5f3d225efb816361516b396ff2db4",
+            "matches": true
+          },
+          {
+            "name": "node-unit",
+            "sha256": "9857eb3cd9d390304800e05d8bd4590f943cfb8e0849ffeac101eb2893d0808c",
+            "matches": true
+          },
+          {
+            "name": "portable-independent",
+            "sha256": "94ba3254c90f6d8c4a6aadf9c748e3e4f127665d8d78db3ff8f13e4a35be9924",
+            "matches": true
+          },
+          {
+            "name": "media-test_frame_review.py",
+            "sha256": "21e67bb35612f43dbdeb4867edb4d3298241d8f6460b31f3b96b78e0918cfb01",
+            "matches": true
+          },
+          {
+            "name": "media-test_image_diff.py",
+            "sha256": "0d31f42ef9a568c1e604ee694e78d8f116b58814997cc596919738edad5620a6",
+            "matches": true
+          },
+          {
+            "name": "media-test_media_existing.py",
+            "sha256": "90e0614d2db97de4c8629ed85d7044b946ce0ea3276f8bab8088897c2fe80825",
+            "matches": true
+          },
+          {
+            "name": "browser",
+            "sha256": "e0a5ebc9e0783b6ee7b3e1b3d71c8e2ffd95db188035fe527c5e60cae78a762b",
+            "matches": true
+          }
+        ]
+      }
+    ],
+    "current_gate": {
+      "source_sha256": "41eaeca0823a4810ad9e12663dea71c33a9373337daa58da0cf05a51317ca37f",
+      "source_matches": true,
+      "tests_sha256": "2af066e977c0be6e749143c4041d001d0fa08f19c416e00a283d834d46205fb3",
+      "tests_match": true,
+      "unit_tests": 7,
+      "unit_skipped": 0,
+      "actual_probes": [
+        {
+          "name": "skip-tap",
+          "status": "PARTIAL",
+          "log_sha256": "ce09adc986d4d6b6078aa2a0a1f198d2b6ec2edfbe932e92e749e4eb160750fe",
+          "matches": true
+        },
+        {
+          "name": "skip-spec",
+          "status": "PARTIAL",
+          "log_sha256": "af3dfc7cd20b972c1d3bbfca60748a579e4a4979ef76f80f995dc4f301ae69d7",
+          "matches": true
+        },
+        {
+          "name": "todo-tap",
+          "status": "PARTIAL",
+          "log_sha256": "977fe971f33a498383871ce2bcb7dcd4ccc48e223bf4f24d488618afa47b7fbd",
+          "matches": true
+        },
+        {
+          "name": "todo-spec",
+          "status": "PARTIAL",
+          "log_sha256": "18f935edccbaaa06acb4a5c3ee774bf61b1ecb53cdc51c6d47a733e5659718e3",
+          "matches": true
+        },
+        {
+          "name": "empty-discovery",
+          "status": "PARTIAL",
+          "log_sha256": "5d8ece3a9c9de0db44efc1b2a633f302a7229afba3036a07e4c6a2c9ef1108bf",
+          "matches": true
+        }
+      ]
+    },
+    "matrix": {
+      "cells": [
+        {
+          "python": "3.12.14",
+          "node": "v22.23.4",
+          "sha256": "28c924682ffcc93c08179c504c95a73432bc5ff89f5c3e9d7cbc102771c3cf0c",
+          "report_matches": true,
+          "status": "PASS",
+          "logs": [
+            {
+              "name": "bundle",
+              "sha256": "1b124c157dd5f27c39b2230c9f238267aedb47f6a0d4871ec9215529b499e5db",
+              "matches": true,
+              "skipped": 0
+            },
+            {
+              "name": "python-unit",
+              "sha256": "90d6d49445eebfb0b19754dfcff47cab306fecd017d417ec01cc3b102da6ba64",
+              "matches": true,
+              "skipped": 0
+            },
+            {
+              "name": "node-unit",
+              "sha256": "83a52817e576f61273e7c4db8fc8648184048515a877cfb4a019e8d91c8529c4",
+              "matches": true,
+              "skipped": 0
+            },
+            {
+              "name": "portable-independent",
+              "sha256": "f7518ad3d84de2a97c2fa2581dd008b5161586ba61c1c1c9f79c6e2a58bd0444",
+              "matches": true,
+              "skipped": 0
+            }
+          ]
+        },
+        {
+          "python": "3.12.14",
+          "node": "v24.22.1",
+          "sha256": "9c401f94467272995ac1a8f14d65ed04357b9836f35f3f03870fea1f04a15b8e",
+          "report_matches": true,
+          "status": "PASS",
+          "logs": [
+            {
+              "name": "bundle",
+              "sha256": "1b124c157dd5f27c39b2230c9f238267aedb47f6a0d4871ec9215529b499e5db",
+              "matches": true,
+              "skipped": 0
+            },
+            {
+              "name": "python-unit",
+              "sha256": "5d0831e97ddefb5b06c7b60f472496acde094fe16cb5137f0f853018e6c204b7",
+              "matches": true,
+              "skipped": 0
+            },
+            {
+              "name": "node-unit",
+              "sha256": "e07817160806927cb1608c7c2e62b084b0c8ffb6a9a750bb0b1e640ec04bffa0",
+              "matches": true,
+              "skipped": 0
+            },
+            {
+              "name": "portable-independent",
+              "sha256": "25d374c4dd7234ce3728b2ba9b9d49054ebb89981c37c2083d811e3976d1eb2e",
+              "matches": true,
+              "skipped": 0
+            }
+          ]
+        },
+        {
+          "python": "3.12.14",
+          "node": "v26.3.0",
+          "sha256": "1bcc7ca61bac3f80e3357e1d7d358fab15b457d7866baf06e8e35b800afcc648",
+          "report_matches": true,
+          "status": "PASS",
+          "logs": [
+            {
+              "name": "bundle",
+              "sha256": "1b124c157dd5f27c39b2230c9f238267aedb47f6a0d4871ec9215529b499e5db",
+              "matches": true,
+              "skipped": 0
+            },
+            {
+              "name": "python-unit",
+              "sha256": "d2da1d62c8de21c5a1593e434f4d7f52a0e051c111c34c3bddda84276702565c",
+              "matches": true,
+              "skipped": 0
+            },
+            {
+              "name": "node-unit",
+              "sha256": "d6955e5982efca381611cfd4feb2792bdd14c5078b4d9ed3f9451ac1634852bb",
+              "matches": true,
+              "skipped": 0
+            },
+            {
+              "name": "portable-independent",
+              "sha256": "81147ac8e910483c90ad53d82fa1b6c6eca507819c4ee54d4f36117a4ed8f69c",
+              "matches": true,
+              "skipped": 0
+            }
+          ]
+        },
+        {
+          "python": "3.14.6",
+          "node": "v22.23.4",
+          "sha256": "17e879d62cfedf2fc6303861d55529f5b116e1f6f8534e4f384e0d521d4af03f",
+          "report_matches": true,
+          "status": "PASS",
+          "logs": [
+            {
+              "name": "bundle",
+              "sha256": "1b124c157dd5f27c39b2230c9f238267aedb47f6a0d4871ec9215529b499e5db",
+              "matches": true,
+              "skipped": 0
+            },
+            {
+              "name": "python-unit",
+              "sha256": "07772b720747e1a41b27a2eb5829490a9e499bf7110f0c03fba2a59e13343a56",
+              "matches": true,
+              "skipped": 0
+            },
+            {
+              "name": "node-unit",
+              "sha256": "2a1574294d4b32354e8437f6c31a9252a4257cc19fb743bbdb267df3cdfa9187",
+              "matches": true,
+              "skipped": 0
+            },
+            {
+              "name": "portable-independent",
+              "sha256": "98c360a07c6de088669c52437bf88dcde1eb0893da108d1ff80d186d5a8ec922",
+              "matches": true,
+              "skipped": 0
+            }
+          ]
+        },
+        {
+          "python": "3.14.6",
+          "node": "v24.22.1",
+          "sha256": "54a261f8f9f131acc38b53970256d4e3efbb1c36be56a300ed56ac705fb114c5",
+          "report_matches": true,
+          "status": "PASS",
+          "logs": [
+            {
+              "name": "bundle",
+              "sha256": "1b124c157dd5f27c39b2230c9f238267aedb47f6a0d4871ec9215529b499e5db",
+              "matches": true,
+              "skipped": 0
+            },
+            {
+              "name": "python-unit",
+              "sha256": "76c34060788db19f4115973f6723db445e75625d72ca67b0e906fd23689bf9e1",
+              "matches": true,
+              "skipped": 0
+            },
+            {
+              "name": "node-unit",
+              "sha256": "d62df940f29d2450bfbe09a8d28258049a6b8f3e4898999a3e0f78098dcc9b2b",
+              "matches": true,
+              "skipped": 0
+            },
+            {
+              "name": "portable-independent",
+              "sha256": "34f3487f86cc6762fc5ed1669fb15bde1f842ba2545ebf3c2c170a43fa7e3209",
+              "matches": true,
+              "skipped": 0
+            }
+          ]
+        },
+        {
+          "python": "3.14.6",
+          "node": "v26.3.0",
+          "sha256": "a5c86f9d4e9834611de50a4e589772384ee4b1898e68f5a1f6cec58c03a17401",
+          "report_matches": true,
+          "status": "PASS",
+          "logs": [
+            {
+              "name": "bundle",
+              "sha256": "1b124c157dd5f27c39b2230c9f238267aedb47f6a0d4871ec9215529b499e5db",
+              "matches": true,
+              "skipped": 0
+            },
+            {
+              "name": "python-unit",
+              "sha256": "1834dde27763125af386758fd65fae61ba56be1adbadd898eb652578a4fd3fbf",
+              "matches": true,
+              "skipped": 0
+            },
+            {
+              "name": "node-unit",
+              "sha256": "41399bfa7f7e180b844eae61c145f8de3ad4e5defcca42ad656bbacccc6a0d93",
+              "matches": true,
+              "skipped": 0
+            },
+            {
+              "name": "portable-independent",
+              "sha256": "f70f0e614608a72a5287438e2786e3a9558a5e91c5a46e6b776cea0f0072b431",
+              "matches": true,
+              "skipped": 0
+            }
+          ]
+        }
+      ],
+      "actual_current_delta": [
+        "docs/current-status.md"
+      ],
+      "doc_delta_receipt_sha256": "e42e3bf2b05e9a4878bcd12ff89378fc5a1c13a0a28ce4f45795b9db84c555f6"
+    },
+    "mechanisms": {
+      "source_matches": true,
+      "execution_logs": [
+        {
+          "name": "original-python-tests",
+          "sha256": "13504f54a87ca79f6074d948f2ced01db01335accd9b37c25dd09ca1a901456b",
+          "matches": true
+        },
+        {
+          "name": "mechanism-tests",
+          "sha256": "984cc73b04447c1b7bf51a6acdd7420f5328f4894ab3b45ed438c095432596aa",
+          "matches": true
+        }
+      ],
+      "independent_lineage_log_sha256": "c992d1edf39cc9c1e39a6225da380dcc4ca39555e1dd720ae24916da71034dc8",
+      "independent_parity_log_sha256": "96da2c49e1ecfa73a6e3252d090f74146bd01d0b19d7e1417f7070d05c4cd403"
+    },
+    "installer": {
+      "source_matches": true,
+      "independent_proof_hash_matches": true,
+      "build_sha256": "c18dfcf29f352181b7071f84e54fdee68b050363c51638071b549e72c5648862",
+      "build_matches": true,
+      "verification_sha256": "1cd1e2f6a85856e65d15a0e14661f6f46c2ad44c2af04d3266a1d6dd1e8cd844",
+      "verification_matches": true,
+      "first_use_sample_task": "NOT_RUN"
+    },
+    "portable": {
+      "original_sha256": "9465031da09c3e33e17b0755bdd2915f530efac54efb23e469aedf549c4b25b3",
+      "derived_sha256": "7cb3e1254c53a71267ab3afe34efa1c91a51ef5fea0c0cf2710f816baf6e9cb9",
+      "original_matches": true,
+      "derived_matches": true,
+      "only_recorded_import_rewrite": true
+    }
+  },
+  "no_candidate_edits": true,
+  "no_tests_rerun": true,
+  "new_execution_scope": "Read-only source/metadata/hash review only; no browser/server/model/network/install/Git mutation",
+  "scope_boundary": "Historical publication payloads hashed only; no creative judgment or private current native trial inputs/outputs read.",
+  "repository": {
+    "path": "work/github-push/10k-websites",
+    "head": "1203d8cb517dd066587de84d6c74693331f7383c",
+    "base": "df9d31e9de72d42efa146c1e39cb5a1532696d25",
+    "status_short": "",
+    "base_diff_stat": "630files,29920insertions,72deletions (reviewed bounded implementation deltas, not a whole-release diff audit)"
+  },
+  "recommendation": "Local foundational mechanics/provenance accepted within recorded scopes; full AUD-28 acceptance remains open and AUD-30 remains a future release gate.",
+  "acceptance_limits": [
+    "No current unfamiliar-implementer sample task outcome; planned trials remain not started.",
+    "Hosted CI NOT_RUN; no release/tag/push verdict.",
+    "AUD-03 external availability and AUD-38 supporting proof repository addition/push remain conditional future publication actions.",
+    "Physical devices/AT unavailable, unwaived; outside these12criterion mechanics acceptance.",
+    "Current proof assembly is independently accepted but does not constitute new underlying test execution."
+  ]
+}

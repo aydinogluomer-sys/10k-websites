@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "preparedAtUtc": "2026-11-12T15:51:26.451Z",
+  "scope": "One process-event capability probe; not a browser/memory measurement",
+  "nodeExecutable": "work/audit-remediation/runtimes/node22/node.exe",
+  "nodeVersion": "v22.23.4",
+  "powershell": "C:/Windows/System32/WindowsPowerShell/v1.0/powershell.exe",
+  "prerequisite": "Syntax and local command prerequisite PASS",
+  "fixedBounds": {
+    "registrationTimeoutSec": 5,
+    "readyHoldMs": 500,
+    "childRequestedExitDelayMs": 200,
+    "childMustExitBeforeMs": 1000,
+    "childWaitTimeoutMs": 3000,
+    "drainTimeoutMs": 10000,
+    "postPairQuietDrainMs": 500,
+    "maximumReceiptDelayMs": 3000,
+    "expectedExitCode": 17,
+    "maximumControlledChildren": 1,
+    "maximumProbes": 1
+  },
+  "inputs": [
+    {
+      "path": "work/audit-remediation/media-process-events-feasibility-1/METHOD.md",
+      "bytes": 4179,
+      "sha256": "64220ebf959b0f6ceeb450a396f53f1cf1f2328f17851347ebded1085f550126"
+    },
+    {
+      "path": "work/audit-remediation/media-process-events-feasibility-1/probe.ps1",
+      "bytes": 11323,
+      "sha256": "026e41d70baea382ab032bf606bfd54e83887250c9da2fc9e80402bdb283923d"
+    },
+    {
+      "path": "work/audit-remediation/media-process-events-feasibility-1/child.mjs",
+      "bytes": 108,
+      "sha256": "2f15c136308c19896430d2b161d5a4f4f6bf771a9cd79016957d66241c7b21d4"
+    },
+    {
+      "path": "work/audit-remediation/media-process-events-feasibility-1/prepare.mjs",
+      "bytes": 2427,
+      "sha256": "3a668e90ff0fe2202264d87486a7d503d98845a876ab802fb68d4886e544aafc"
+    },
+    {
+      "path": "work/audit-remediation/runtimes/node22/node.exe",
+      "bytes": 87034184,
+      "sha256": "dccc52de28d8df2ee22d2062424f8c563070d95d8ad70c54c4bf01d590dec14f"
+    },
+    {
+      "path": "C:/Windows/System32/WindowsPowerShell/v1.0/powershell.exe",
+      "bytes": 495616,
+      "sha256": "d8f182560210d43baaf767d482ad1dc1207372522e91413b9d5e515a875e552d"
+    },
+    {
+      "path": "C:/Windows/System32/wbem/krnlprov.mof",
+      "bytes": 14840,
+      "sha256": "f46526832e50f95e4e14e664a22655fd81340805b5995ff8cf1df766819124c2"
+    }
+  ],
+  "boundary": "Temporary local owned-parent-filtered events only; no privilege/policy/UAC/service/registry/permanent-consumer change; no second attempt/alternate route; no browser/server/model/network/Git/install",
+  "noEventSubscriptionOrControlledChildStartedDuringPreparation": true
+}

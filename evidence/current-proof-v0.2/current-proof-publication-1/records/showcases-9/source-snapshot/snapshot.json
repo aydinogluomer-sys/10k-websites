@@ -1,0 +1,126 @@
+{
+  "capturedAt": "2026-11-11T15:26:14.811Z",
+  "timing": "Before browser launch",
+  "files": [
+    {
+      "path": "examples/showcases/behavior-manifest.json",
+      "sha256": "4a9e89e1f7bb1b5e2913d07556075f955f6b6a0d1e8977431b21608aa92a43d0",
+      "bytes": 2137
+    },
+    {
+      "path": "examples/showcases/BRIEF.md",
+      "sha256": "e63652f5c23cd5194696ef6a2b7c1c0808ea2525de9610ec30d982b3589e6d5e",
+      "bytes": 18866
+    },
+    {
+      "path": "examples/showcases/cinematic/app.mjs",
+      "sha256": "dee098bd0622af98a385b4912a5ffb4cafebcd0d7c9afc19c44541c3d5ac902b",
+      "bytes": 6758
+    },
+    {
+      "path": "examples/showcases/cinematic/index.html",
+      "sha256": "0105d3111b487191f9647b0c81c55f2279b75ed5403dad522459106860874d6f",
+      "bytes": 6823
+    },
+    {
+      "path": "examples/showcases/cinematic/media-build.json",
+      "sha256": "2834ed14e32dcc42aa0b2208c3b885119ca811ac203c88f505a59243ed31003e",
+      "bytes": 746
+    },
+    {
+      "path": "examples/showcases/cinematic/rotor.mp4",
+      "sha256": "6f52513f7c78fe8c68967ccdbd8a96ed1cb18d0d0ebe501731323df3bf7d3f9c",
+      "bytes": 812712
+    },
+    {
+      "path": "examples/showcases/cinematic/rotor.svg",
+      "sha256": "52ce453683a92a28e06f62e4012642476e8b075331f9bdd3369c0edc1457efbe",
+      "bytes": 3007
+    },
+    {
+      "path": "examples/showcases/cinematic/style.css",
+      "sha256": "e85dcaa5d6abfcca034f4542313be35022c6f93ff4cf7c0ed115322b5922ef32",
+      "bytes": 10071
+    },
+    {
+      "path": "examples/showcases/dashboard/app.mjs",
+      "sha256": "30068243788ebf2e2b7f1eb6af307b7914bc1efb1f69c1c04b2e34ad3a01b64a",
+      "bytes": 15068
+    },
+    {
+      "path": "examples/showcases/dashboard/index.html",
+      "sha256": "2f54c82c1ddf9ee55dfa2789acf3cd3f3fde0ef9d8fb2b4a843fe99de9cf4193",
+      "bytes": 6931
+    },
+    {
+      "path": "examples/showcases/dashboard/style.css",
+      "sha256": "68dbc59a8038492027843b5c2480f083ff5354655814d15f464ff72eba4612aa",
+      "bytes": 15333
+    },
+    {
+      "path": "examples/showcases/dashboard/tasks.json",
+      "sha256": "1fbac767dce9500cc320fec52929645e8bf94f2d436cfb0baca4c6ade47060f0",
+      "bytes": 1010
+    },
+    {
+      "path": "examples/showcases/editorial/app.mjs",
+      "sha256": "b95f5f24c9cdfd4ca7d94f7b59341ff9f9ea96b9e400ddda15043784c05b3289",
+      "bytes": 8407
+    },
+    {
+      "path": "examples/showcases/editorial/articles.json",
+      "sha256": "e9de7a7ad341bd2c958f1723b129c1220df4a24386e76f464d3a6ad4815b4cfc",
+      "bytes": 3769
+    },
+    {
+      "path": "examples/showcases/editorial/index.html",
+      "sha256": "0cb91e2dda89c1f21c2ecfb2816666c45bfc26b3b25752ad5dab800f0679af25",
+      "bytes": 6794
+    },
+    {
+      "path": "examples/showcases/editorial/style.css",
+      "sha256": "24117b3aa62c55bae32e6f118f759bc4f0239dc76744e9b71d51100ee304bc31",
+      "bytes": 10954
+    },
+    {
+      "path": "examples/showcases/index.html",
+      "sha256": "d3952f9d4f1c2bef0af608a09bda26554725cd0ee5496d950033a00abb892cfc",
+      "bytes": 2139
+    },
+    {
+      "path": "tests/showcases/build-media.mjs",
+      "sha256": "af62630d3f915c95b7226323491037a9755d761c0c3f2672b0f170e3fe574508",
+      "bytes": 2271
+    },
+    {
+      "path": "tests/showcases/focus-review.mjs",
+      "sha256": "e3dd801e23d07483d163e7b8b0597b5d5e6f6b811993d4c95d644a2e6d989391",
+      "bytes": 8563
+    },
+    {
+      "path": "tests/showcases/offline-session.mjs",
+      "sha256": "b53476b9a63833d2610145dcc15b5a6decd50d1b796e28001467aee7196542ff",
+      "bytes": 11203
+    },
+    {
+      "path": "tests/showcases/run.mjs",
+      "sha256": "1604ab4c32891543a55d3e37c7bbb05bea4ff96f717556ff0265555c9703333c",
+      "bytes": 31448
+    },
+    {
+      "path": "tests/showcases/user-manual.mjs",
+      "sha256": "5d4d0b2ff3325f288fee7ff784514b6e999713fa80c7636f71956b3f208643ab",
+      "bytes": 13229
+    },
+    {
+      "path": "assets/runtime/media-provider.mjs",
+      "sha256": "21c2fcfe77b3b4f47604f69ecbb8f63d7c62941c84cb0873b7ac460c85c28226",
+      "bytes": 14029
+    },
+    {
+      "path": "assets/runtime/scroll-video.mjs",
+      "sha256": "eaf407bc8eb6ed0639ac23d6acf1a72926fc8b5e94b19160432017d12da7ae7d",
+      "bytes": 10324
+    }
+  ]
+}

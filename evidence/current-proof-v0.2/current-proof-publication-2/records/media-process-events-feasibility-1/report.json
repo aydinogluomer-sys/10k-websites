@@ -1,0 +1,90 @@
+{
+  "pollingReportsUnchanged": true,
+  "scope": "One direct-child local process-event permission/delivery capability only",
+  "registrations": [],
+  "afterIdentities": [
+    {
+      "path": "work/audit-remediation/media-process-events-feasibility-1/METHOD.md",
+      "sha256": "64220ebf959b0f6ceeb450a396f53f1cf1f2328f17851347ebded1085f550126",
+      "matches": true
+    },
+    {
+      "path": "work/audit-remediation/media-process-events-feasibility-1/probe.ps1",
+      "sha256": "026e41d70baea382ab032bf606bfd54e83887250c9da2fc9e80402bdb283923d",
+      "matches": true
+    },
+    {
+      "path": "work/audit-remediation/media-process-events-feasibility-1/child.mjs",
+      "sha256": "2f15c136308c19896430d2b161d5a4f4f6bf771a9cd79016957d66241c7b21d4",
+      "matches": true
+    },
+    {
+      "path": "work/audit-remediation/media-process-events-feasibility-1/prepare.mjs",
+      "sha256": "3a668e90ff0fe2202264d87486a7d503d98845a876ab802fb68d4886e544aafc",
+      "matches": true
+    },
+    {
+      "path": "work/audit-remediation/runtimes/node22/node.exe",
+      "sha256": "dccc52de28d8df2ee22d2062424f8c563070d95d8ad70c54c4bf01d590dec14f",
+      "matches": true
+    },
+    {
+      "path": "C:/Windows/System32/WindowsPowerShell/v1.0/powershell.exe",
+      "sha256": "d8f182560210d43baaf767d482ad1dc1207372522e91413b9d5e515a875e552d",
+      "matches": true
+    },
+    {
+      "path": "C:/Windows/System32/wbem/krnlprov.mof",
+      "sha256": "f46526832e50f95e4e14e664a22655fd81340805b5995ff8cf1df766819124c2",
+      "matches": true
+    }
+  ],
+  "expectedName": "node.exe",
+  "issues": [
+    "Capability operation failed"
+  ],
+  "chromeCoverageProven": false,
+  "childExitedObservedAtUtc": null,
+  "filterMismatchCount": 0,
+  "controllerPid": 6380,
+  "expectedExitCode": 17,
+  "processStartTimeMeasured": false,
+  "expectedChildPid": null,
+  "readyMonotonicMs": null,
+  "events": [],
+  "cleanup": {
+    "unregisterResults": [
+      {
+        "unregisteredAtUtc": "2026-11-12T15:51:49.9552760Z",
+        "remaining": 0,
+        "kind": "start"
+      },
+      {
+        "unregisteredAtUtc": "2026-11-12T15:51:49.9622870Z",
+        "remaining": 0,
+        "kind": "stop"
+      }
+    ],
+    "remainingSubscribers": 0,
+    "remainingQueuedEvents": 0,
+    "childExited": null,
+    "childDisposed": false,
+    "errors": []
+  },
+  "failure": {
+    "atUtc": "2026-11-12T15:51:49.9234328Z",
+    "exceptionBaseType": "Microsoft.Management.Infrastructure.CimException",
+    "exceptionType": "Microsoft.Management.Infrastructure.CimException",
+    "hresult": -2146233088,
+    "stage": "registration"
+  },
+  "childElapsedMs": null,
+  "secondProbeAuthorized": false,
+  "readyUtc": null,
+  "finishedAtUtc": "2026-11-12T15:51:51.3676470Z",
+  "status": "CAPABILITY_FAIL",
+  "memoryBytesMeasured": false,
+  "childStartRequestedAtUtc": null,
+  "actualExitCode": null,
+  "startedAtUtc": "2026-11-12T15:51:49.2327341Z"
+}

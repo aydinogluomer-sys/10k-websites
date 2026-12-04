@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "pointers": [
+    {
+      "original_project_path": "work/audit-remediation/run_local_matrix.py",
+      "sha256": "3200e3f55945b8d2af58efdfd0ee7d329118d1ea12a443f20b7cc9d829e97b80",
+      "bytes": 3807,
+      "execution_during_assembly": false
+    },
+    {
+      "original_project_path": "work/audit-remediation/run_fresh_clone.py",
+      "sha256": "9d810e702c50e9248cfe0160524ae614dffa7ec9bb9a7e7086a1a9418a789ba7",
+      "bytes": 3111,
+      "execution_during_assembly": false
+    },
+    {
+      "original_project_path": "work/audit-remediation/run_install_integration.py",
+      "sha256": "216600f3b85827c46000dd51b52f4a742ace0436cd404ecdc7fd2974c0fc90d7",
+      "bytes": 3873,
+      "execution_during_assembly": false
+    },
+    {
+      "original_project_path": "work/audit-remediation/user-manual-after-2/recorder.mjs",
+      "sha256": "5d4d0b2ff3325f288fee7ff784514b6e999713fa80c7636f71956b3f208643ab",
+      "bytes": 13229,
+      "execution_during_assembly": false
+    },
+    {
+      "original_project_path": "work/audit-remediation/offline-session-after-1/recorder.mjs",
+      "sha256": "b53476b9a63833d2610145dcc15b5a6decd50d1b796e28001467aee7196542ff",
+      "bytes": 11203,
+      "execution_during_assembly": false
+    },
+    {
+      "original_project_path": "work/audit-remediation/independent-user-review-2/reaccept.mjs",
+      "sha256": "ebbca9f847f3dc80b1edb54b6841b60faebabefe8b5f7f1e4d4677b2d3a92237",
+      "bytes": 11528,
+      "execution_during_assembly": false
+    },
+    {
+      "original_project_path": "work/audit-remediation/installer-independent-review-postfix-2/probe.py",
+      "sha256": "1da95e621275b78bc262dce7c58dc0344a64f1320b4dbc5c1ad098f51da78c63",
+      "bytes": 6457,
+      "execution_during_assembly": false
+    },
+    {
+      "original_project_path": "work/github-push/10k-websites/examples/framework-react/browser-test.mjs",
+      "sha256": "cb78b408ab3b43873f4c7998bb7a5defcb8659fbb0c081b0d8677a7a40b1d088",
+      "bytes": 7037,
+      "execution_during_assembly": false
+    },
+    {
+      "original_project_path": "work/github-push/10k-websites/tests/journey/browser.mjs",
+      "sha256": "a9d67f77291602e2162467e162e94646e947037837e09f4f32f9b0476583b44b",
+      "bytes": 3901,
+      "execution_during_assembly": false
+    }
+  ]
+}

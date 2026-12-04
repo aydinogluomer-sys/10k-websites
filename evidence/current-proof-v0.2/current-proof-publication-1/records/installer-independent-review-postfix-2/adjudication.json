@@ -1,0 +1,22 @@
+{
+  "decision": "ACCEPTED_WITHIN_BOUNDED_SCOPE",
+  "finding": "INSTALL-01 remains VERIFIED_FIXED",
+  "reviewed_at_utc": "2026-11-11T15:04:50.364593+00:00",
+  "source_hashes": {
+    "scripts/install_bundle.py": "2266040487f8dfdb4e4d116e4e54e275882b775659cda3add44bb3ec20a18e7b",
+    "tests/test_install_bundle.py": "b72a2da9f57962e87ff3fbdeb9403c3c4f6dee8bc916d943dd0457b9f6c095f3"
+  },
+  "actual_targeted_unit_tests": 2,
+  "candidate_edited": false,
+  "evidence": {
+    "probe.py": "1da95e621275b78bc262dce7c58dc0344a64f1320b4dbc5c1ad098f51da78c63",
+    "probe-results.json": "779f287f48032fde5c59f84a4a7bbc46caf5975ab249db0739657576e8364b77",
+    "targeted-unit-tests.log": "38c2c04421adcd1a122083c8ce6f13415cd89cd314765a241731da6aeb341785",
+    "addendum.md": "f7fdc63bf6723a5796f56723ec73a73a4a6fb8beeb9855acdd13aeaecd8a3a6b"
+  },
+  "limits": [
+    "Packed-byte delta only",
+    "Small patched-limit fixtures, not a real80MiB allocation measurement",
+    "Whole matrix/integration/release acceptance separate"
+  ]
+}

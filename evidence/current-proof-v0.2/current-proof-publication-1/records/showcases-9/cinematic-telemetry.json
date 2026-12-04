@@ -1,0 +1,261 @@
+{
+  "samples": [
+    {
+      "mediaTime": 0.4,
+      "label": "01 — Denge",
+      "transform": "translateX(2px)",
+      "latestFrame": {
+        "mediaTime": 0.333333,
+        "progress": 0.08333325,
+        "source": "presented-frame",
+        "presentedFrames": 2,
+        "expectedDisplayTime": 1263.1
+      }
+    },
+    {
+      "mediaTime": 3,
+      "label": "03 — Bütünlük",
+      "transform": "translateX(6px)",
+      "latestFrame": {
+        "mediaTime": 3,
+        "progress": 0.75,
+        "source": "presented-frame",
+        "presentedFrames": 3,
+        "expectedDisplayTime": 1417.6
+      }
+    },
+    {
+      "mediaTime": 1,
+      "label": "01 — Denge",
+      "transform": "translateX(6px)",
+      "latestFrame": {
+        "mediaTime": 1,
+        "progress": 0.25,
+        "source": "presented-frame",
+        "presentedFrames": 4,
+        "expectedDisplayTime": 1555.4
+      }
+    },
+    {
+      "mediaTime": 4,
+      "label": "03 — Bütünlük",
+      "transform": "translateX(0px)",
+      "latestFrame": {
+        "mediaTime": 4,
+        "progress": 1,
+        "source": "presented-frame",
+        "presentedFrames": 5,
+        "expectedDisplayTime": 1696.9
+      }
+    },
+    {
+      "mediaTime": 2,
+      "label": "02 — Ritim",
+      "transform": "translateX(12px)",
+      "latestFrame": {
+        "mediaTime": 2,
+        "progress": 0.5,
+        "source": "presented-frame",
+        "presentedFrames": 6,
+        "expectedDisplayTime": 1828.8
+      }
+    },
+    {
+      "mediaTime": 2,
+      "label": "02 — Ritim",
+      "transform": "translateX(12px)",
+      "latestFrame": {
+        "mediaTime": 2,
+        "progress": 0.5,
+        "source": "presented-frame",
+        "presentedFrames": 6,
+        "expectedDisplayTime": 1828.8
+      }
+    }
+  ],
+  "rapidLatest": {
+    "time": 1.4,
+    "snapshot": {
+      "mode": "active",
+      "disposed": false,
+      "desiredProgress": 0.35,
+      "inFlight": false,
+      "reduced": false,
+      "failed": false,
+      "pendingFrame": true
+    }
+  },
+  "scrollSamples": [
+    {
+      "time": 0.400555,
+      "frame": {
+        "mediaTime": 0.333333,
+        "progress": 0.08333325,
+        "source": "presented-frame",
+        "presentedFrames": 8,
+        "expectedDisplayTime": 2142.6
+      },
+      "label": "01 — Denge"
+    },
+    {
+      "time": 3.200555,
+      "frame": {
+        "mediaTime": 3.166667,
+        "progress": 0.79166675,
+        "source": "presented-frame",
+        "presentedFrames": 9,
+        "expectedDisplayTime": 2175.3
+      },
+      "label": "03 — Bütünlük"
+    },
+    {
+      "time": 1.200555,
+      "frame": {
+        "mediaTime": 1.166667,
+        "progress": 0.29166675,
+        "source": "presented-frame",
+        "presentedFrames": 10,
+        "expectedDisplayTime": 2238.4
+      },
+      "label": "01 — Denge"
+    },
+    {
+      "time": 3.799074,
+      "frame": {
+        "mediaTime": 3.75,
+        "progress": 0.9375,
+        "source": "presented-frame",
+        "presentedFrames": 11,
+        "expectedDisplayTime": 2275.8
+      },
+      "label": "03 — Bütünlük"
+    },
+    {
+      "time": 2.000554,
+      "frame": {
+        "mediaTime": 2,
+        "progress": 0.5,
+        "source": "presented-frame",
+        "presentedFrames": 12,
+        "expectedDisplayTime": 2308.4
+      },
+      "label": "02 — Ritim"
+    }
+  ],
+  "frames": [
+    {
+      "mediaTime": 3.166667,
+      "progress": 0.79166675,
+      "source": "presented-frame",
+      "presentedFrames": 1,
+      "expectedDisplayTime": 1214.2
+    },
+    {
+      "mediaTime": 0.333333,
+      "progress": 0.08333325,
+      "source": "presented-frame",
+      "presentedFrames": 2,
+      "expectedDisplayTime": 1263.1
+    },
+    {
+      "mediaTime": 3,
+      "progress": 0.75,
+      "source": "presented-frame",
+      "presentedFrames": 3,
+      "expectedDisplayTime": 1417.6
+    },
+    {
+      "mediaTime": 1,
+      "progress": 0.25,
+      "source": "presented-frame",
+      "presentedFrames": 4,
+      "expectedDisplayTime": 1555.4
+    },
+    {
+      "mediaTime": 4,
+      "progress": 1,
+      "source": "presented-frame",
+      "presentedFrames": 5,
+      "expectedDisplayTime": 1696.9
+    },
+    {
+      "mediaTime": 2,
+      "progress": 0.5,
+      "source": "presented-frame",
+      "presentedFrames": 6,
+      "expectedDisplayTime": 1828.8
+    },
+    {
+      "mediaTime": 1.333333,
+      "progress": 0.33333325,
+      "source": "presented-frame",
+      "presentedFrames": 7,
+      "expectedDisplayTime": 2098.2
+    },
+    {
+      "mediaTime": 0.333333,
+      "progress": 0.08333325,
+      "source": "presented-frame",
+      "presentedFrames": 8,
+      "expectedDisplayTime": 2142.6
+    },
+    {
+      "mediaTime": 3.166667,
+      "progress": 0.79166675,
+      "source": "presented-frame",
+      "presentedFrames": 9,
+      "expectedDisplayTime": 2175.3
+    },
+    {
+      "mediaTime": 1.166667,
+      "progress": 0.29166675,
+      "source": "presented-frame",
+      "presentedFrames": 10,
+      "expectedDisplayTime": 2238.4
+    },
+    {
+      "mediaTime": 3.75,
+      "progress": 0.9375,
+      "source": "presented-frame",
+      "presentedFrames": 11,
+      "expectedDisplayTime": 2275.8
+    },
+    {
+      "mediaTime": 2,
+      "progress": 0.5,
+      "source": "presented-frame",
+      "presentedFrames": 12,
+      "expectedDisplayTime": 2308.4
+    }
+  ],
+  "states": [
+    {
+      "mode": "fallback",
+      "reason": "media-loading"
+    },
+    {
+      "mode": "fallback",
+      "reason": "metadata-unavailable"
+    },
+    {
+      "mode": "fallback",
+      "reason": "media-error"
+    },
+    {
+      "mode": "fallback",
+      "reason": "media-loading"
+    },
+    {
+      "mode": "fallback",
+      "reason": "metadata-unavailable"
+    },
+    {
+      "mode": "fallback",
+      "reason": "media-loading"
+    },
+    {
+      "mode": "active",
+      "reason": "frame-callback"
+    }
+  ]
+}

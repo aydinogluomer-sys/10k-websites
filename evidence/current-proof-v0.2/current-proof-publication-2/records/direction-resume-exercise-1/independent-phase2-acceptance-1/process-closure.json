@@ -1,0 +1,30 @@
+{
+  "at_utc": "2026-11-12T15:24:37.1485367Z",
+  "owned_chrome_pid": 24064,
+  "owned_process_ids": [
+    24064,
+    24012,
+    31708,
+    30900,
+    26728,
+    24884,
+    30380,
+    23468,
+    24016
+  ],
+  "remaining_owned_processes": [],
+  "remaining_owned_count": 0,
+  "chrome_exit_code": 0,
+  "server_closed": true,
+  "closed_port": "ECONNREFUSED",
+  "parent_browser_ownership_returned": true,
+  "server_process_absent": true,
+  "own_profile_processes": [],
+  "own_profile_remaining_count": 0,
+  "final_query_utc": "2026-11-12T15:30:05.5514929Z",
+  "prior_managed_profile_query": {
+    "detail": "Get-CimInstance could not access CIM resource. Its empty pipeline was not evidence of zero processes.",
+    "status": "INCONCLUSIVE_PERMISSION_RESTRICTION"
+  },
+  "own_profile_query_status": "OBSERVED"
+}

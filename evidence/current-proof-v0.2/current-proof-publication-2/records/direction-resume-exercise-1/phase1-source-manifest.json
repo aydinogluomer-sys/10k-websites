@@ -1,0 +1,89 @@
+{
+  "kind": "controlled-direction-and-resume-demonstration-phase1",
+  "createdUtc": "2026-11-12T08:49:11.371904+00:00",
+  "phase": 1,
+  "implementationStatus": "IMPLEMENTED",
+  "visitorActionStatus": "NOT_RUNTIME_VERIFIED",
+  "renderStatus": "NOT_RUN",
+  "directionSelection": null,
+  "acceptedCheckpoint": null,
+  "phase2": "NOT_STARTED",
+  "sourceRoot": "work/github-push/10k-websites",
+  "sourceAsset": {
+    "path": "examples/showcases/cinematic/rotor.svg",
+    "sha256": "52ce453683a92a28e06f62e4012642476e8b075331f9bdd3369c0edc1457efbe",
+    "bytes": 3007
+  },
+  "sourceMediaRecord": {
+    "path": "examples/showcases/cinematic/media-build.json",
+    "sha256": "2834ed14e32dcc42aa0b2208c3b885119ca811ac203c88f505a59243ed31003e",
+    "filmCopiedOrUsed": false
+  },
+  "files": [
+    {
+      "path": "brief.md",
+      "sha256": "3a2690f015ec56127c37254d8a7f2ef75cf9d50083fda3b48cba22f9e3ca6e1e",
+      "bytes": 7276
+    },
+    {
+      "path": "phase1-notes.md",
+      "sha256": "8b7e49c7999785c5ee9edacd3a6362794aa8646d249afe7c46b410efe48e9f89",
+      "bytes": 3665
+    },
+    {
+      "path": "proposals/A/app.js",
+      "sha256": "11a4e538a24175e5ad90759ac3ec728537f5e398854106edb309278759be0b78",
+      "bytes": 4511
+    },
+    {
+      "path": "proposals/A/assets/rotor.svg",
+      "sha256": "52ce453683a92a28e06f62e4012642476e8b075331f9bdd3369c0edc1457efbe",
+      "bytes": 3007
+    },
+    {
+      "path": "proposals/A/index.html",
+      "sha256": "cdac5214e850beff9d6b631eae26e7096a72f07e81f2ab8067b0d0f1659775a2",
+      "bytes": 5298
+    },
+    {
+      "path": "proposals/A/style.css",
+      "sha256": "da77c20de88e57e024f8d751d35a1e109fac350948781266a243f1191c11bc66",
+      "bytes": 8928
+    },
+    {
+      "path": "proposals/B/app.js",
+      "sha256": "11a4e538a24175e5ad90759ac3ec728537f5e398854106edb309278759be0b78",
+      "bytes": 4511
+    },
+    {
+      "path": "proposals/B/assets/rotor.svg",
+      "sha256": "52ce453683a92a28e06f62e4012642476e8b075331f9bdd3369c0edc1457efbe",
+      "bytes": 3007
+    },
+    {
+      "path": "proposals/B/index.html",
+      "sha256": "332a5bc3c9c89974d009831718c2803270ff0ce88325a6badf6ebbb9b3672416",
+      "bytes": 5240
+    },
+    {
+      "path": "proposals/B/style.css",
+      "sha256": "e3f78700ee798d677f72582be8e1f5d1cb6485fb3b8ceafba59f103a7be2347f",
+      "bytes": 11166
+    },
+    {
+      "path": "proposals.md",
+      "sha256": "aa0f6a6249817d86e7175fa67cb39cd91e2cede376d3be7b4db288f5efc64467",
+      "bytes": 5792
+    },
+    {
+      "path": "verify-offline.py",
+      "sha256": "782a88d151d30afbbc13b7b962eeaa1cc0ece6dc3699f7544da2bd741a84eabb",
+      "bytes": 6836
+    }
+  ],
+  "limits": [
+    "No browser, server, rendering, provider, package install or network execution.",
+    "No accepted working slice or full-site completion is claimed.",
+    "Hashes attest current bytes, not visual or runtime quality."
+  ]
+}

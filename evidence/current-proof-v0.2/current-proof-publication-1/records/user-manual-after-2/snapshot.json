@@ -1,0 +1,94 @@
+{
+  "origin": "work/github-push/10k-websites",
+  "timing": "Before launch, served frozen copies",
+  "files": [
+    {
+      "path": "examples/showcases/behavior-manifest.json",
+      "sha256": "4a9e89e1f7bb1b5e2913d07556075f955f6b6a0d1e8977431b21608aa92a43d0"
+    },
+    {
+      "path": "examples/showcases/BRIEF.md",
+      "sha256": "f03513f1d2c6ad0d9030444c1e32f5e41cab7a9b8e89011ca67f40b328aacf67"
+    },
+    {
+      "path": "examples/showcases/cinematic/app.mjs",
+      "sha256": "dee098bd0622af98a385b4912a5ffb4cafebcd0d7c9afc19c44541c3d5ac902b"
+    },
+    {
+      "path": "examples/showcases/cinematic/index.html",
+      "sha256": "0105d3111b487191f9647b0c81c55f2279b75ed5403dad522459106860874d6f"
+    },
+    {
+      "path": "examples/showcases/cinematic/media-build.json",
+      "sha256": "2834ed14e32dcc42aa0b2208c3b885119ca811ac203c88f505a59243ed31003e"
+    },
+    {
+      "path": "examples/showcases/cinematic/rotor.mp4",
+      "sha256": "6f52513f7c78fe8c68967ccdbd8a96ed1cb18d0d0ebe501731323df3bf7d3f9c"
+    },
+    {
+      "path": "examples/showcases/cinematic/rotor.svg",
+      "sha256": "52ce453683a92a28e06f62e4012642476e8b075331f9bdd3369c0edc1457efbe"
+    },
+    {
+      "path": "examples/showcases/cinematic/style.css",
+      "sha256": "e85dcaa5d6abfcca034f4542313be35022c6f93ff4cf7c0ed115322b5922ef32"
+    },
+    {
+      "path": "examples/showcases/dashboard/app.mjs",
+      "sha256": "1d0819bd80068e3de8e1fccd95883a8630c4595e9e3e4aacc78ae5b786e7eb13"
+    },
+    {
+      "path": "examples/showcases/dashboard/index.html",
+      "sha256": "02deb708eaa00a789f19ff1a08fe30377abf1d11882a76a13012e2e44b8d170c"
+    },
+    {
+      "path": "examples/showcases/dashboard/style.css",
+      "sha256": "68dbc59a8038492027843b5c2480f083ff5354655814d15f464ff72eba4612aa"
+    },
+    {
+      "path": "examples/showcases/dashboard/tasks.json",
+      "sha256": "1fbac767dce9500cc320fec52929645e8bf94f2d436cfb0baca4c6ade47060f0"
+    },
+    {
+      "path": "examples/showcases/editorial/app.mjs",
+      "sha256": "b95f5f24c9cdfd4ca7d94f7b59341ff9f9ea96b9e400ddda15043784c05b3289"
+    },
+    {
+      "path": "examples/showcases/editorial/articles.json",
+      "sha256": "e9de7a7ad341bd2c958f1723b129c1220df4a24386e76f464d3a6ad4815b4cfc"
+    },
+    {
+      "path": "examples/showcases/editorial/index.html",
+      "sha256": "0cb91e2dda89c1f21c2ecfb2816666c45bfc26b3b25752ad5dab800f0679af25"
+    },
+    {
+      "path": "examples/showcases/editorial/style.css",
+      "sha256": "24117b3aa62c55bae32e6f118f759bc4f0239dc76744e9b71d51100ee304bc31"
+    },
+    {
+      "path": "examples/showcases/index.html",
+      "sha256": "d3952f9d4f1c2bef0af608a09bda26554725cd0ee5496d950033a00abb892cfc"
+    },
+    {
+      "path": "assets/runtime/media-provider.mjs",
+      "sha256": "21c2fcfe77b3b4f47604f69ecbb8f63d7c62941c84cb0873b7ac460c85c28226"
+    },
+    {
+      "path": "assets/runtime/scroll-video.mjs",
+      "sha256": "eaf407bc8eb6ed0639ac23d6acf1a72926fc8b5e94b19160432017d12da7ae7d"
+    }
+  ],
+  "_publication_view": {
+    "kind": "PORTABLE_PRIVACY_DERIVED_VIEW",
+    "original_project_path": "work/audit-remediation/user-manual-after-2/snapshot.json",
+    "original_sha256": "18923e0a80202edd615b969bc600f2116ebcc7a7278b6cbcf66f0406ac9dd1ff",
+    "original_bytes": 3044,
+    "transformation": {
+      "id": "current-proof-publication-paths-v1",
+      "description": "Normalize host-absolute workspace paths to original-project-relative paths and host installation/cache paths to declared external-runtime placeholders; append explicit publication metadata to derived JSON views. Preserve all outcomes, numbers, dates, errors, unknowns, source hashes and user answers. UTF-8 JSON uses two spaces and LF; originals are never rewritten.",
+      "path_reference_basis": "Project-relative references resolve from the original authoring project root, not the staging directory. source-index.json maps included copies and aliases. External runtime placeholders declare omitted host installations, not bundled/replayed tools."
+    },
+    "historical_facts": "Original observation time and scope govern every status; derived path spellings confer no new authorization, current phase acceptance or release authority."
+  }
+}

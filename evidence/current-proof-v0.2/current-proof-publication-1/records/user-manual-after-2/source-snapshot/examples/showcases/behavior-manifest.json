@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "kind": "authored-reference-task-inventory",
+  "runner": "tests/showcases/run.mjs",
+  "base": "/examples/showcases/",
+  "widths": [320, 390, 768, 1024, 1440, 1920],
+  "height": 900,
+  "nojs_widths": [390, 1440],
+  "projects": [
+    {"id":"cinematic","path":"cinematic/","required_states":["media-loading","selection","validation-error","preparing-disabled","download-success"],"primary_action":"Choose material/finish and download a matching real local work file","critical_locks":["six connection points and one aperture","selection preserved into caption/form/file","static semantic content survives media loss"]},
+    {"id":"editorial","path":"editorial/","required_states":["loading-disabled","one-result","zero-result","reading","saved","removed-focus","fetch-error","retry-success"],"primary_action":"Filter, read the selected original article, save and remove it","critical_locks":["single result uses available archive width","selected card opens its own title/content","cover essay remains semantic HTML"]},
+    {"id":"dashboard","path":"dashboard/","required_states":["loading-disabled","normal-refresh-focus","selection-focus","acknowledged-next-focus","completed-disabled","dialog-validation","dialog-escape-restore","created-success","preserved-refresh","fetch-error","retry-focus","all-complete-empty"],"primary_action":"Select, inspect, complete and create a task while preserving focus and refresh state","critical_locks":["default 1440/1920 x 900 overview fits one screen","completion never drops focus to BODY","new tasks survive local data refresh"]}
+  ],
+  "cross_checks":["cinematic-media-failure-retry-scrub","cinematic-file-failure-retry","cinematic-calibration-and-dials","editorial-calibration-and-dials","dashboard-calibration-and-dials","cinematic-text-reflow","editorial-text-reflow","dashboard-text-reflow"],
+  "evidence_limits":["CSS viewport tests, not physical devices","DOM keyboard assertions, not screen-reader certification","CSS text enlargement, not browser chrome zoom","authored examples, not a repeated model benchmark","local static web stack only"]
+}

@@ -1,0 +1,11 @@
+{
+  "status": "EXTRACTED_NOT_YET_VISUALLY_REVIEWED",
+  "source_sha256": "6f52513f7c78fe8c68967ccdbd8a96ed1cb18d0d0ebe501731323df3bf7d3f9c",
+  "frames": 49,
+  "all_keyframes": true,
+  "time_base_observation": "0..4seconds at12fps",
+  "contact_sheet": "all49-row-major.png",
+  "sheet_sha256": "346a347b1106088fdbf8d75ce4ee7cae107d7cc0b4444a5f6da290afce8a42ee",
+  "order": "Row-major7columns by7rows, frames0..48",
+  "scope": "Every decoded frame from the original4.083s authored-vector video; not realtime playback or physical hardware proof"
+}

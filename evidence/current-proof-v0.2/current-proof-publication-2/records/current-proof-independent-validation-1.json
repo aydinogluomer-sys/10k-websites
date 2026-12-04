@@ -1,0 +1,26 @@
+{
+  "status": "PASS",
+  "at_utc": "2026-11-12T08:09:56.874933+00:00",
+  "scope": "Controller independent publication validation only, not new underlying test execution or release acceptance",
+  "selected_original_files": 526,
+  "exact_original_payloads": 506,
+  "explicit_derived_views": 20,
+  "changed_json_string_leaves": 225,
+  "all_other_json_types_lengths_values_preserved": true,
+  "exact_source_aliases_checked": 50,
+  "text_files_scanned": 279,
+  "host_absolute_path_flags": [],
+  "source_index_sha256": "dff5dec833ee05ab11a7edef06e8fba292e2c3b2fee9071c7db88ab4bc50a9b5",
+  "validator_sha256": "11b8913ba764403639bd50000467039b01752168e4c6ff72a4955876ab2b0483",
+  "limitations": [
+    "Intentional omissions remain hash-bound pointers in exclusions.json",
+    "Source82 contains the frozen candidate progress view, not a new release status",
+    "Original reports use original input/hash references; source-index maps any derived counterpart",
+    "Physical devices/AT unavailable, hosted CI not run, evaluation not claimed by this assembly"
+  ],
+  "final_manifest_sha256": "5cce1c000bbb33033ae4a59aa5329e5b2b2549977aa01f52fd2b321bcf38290a",
+  "payload_files": 533,
+  "total_payload_bytes": 41091528,
+  "originals_unchanged": true,
+  "repository_addition_performed": false
+}

@@ -1,0 +1,3 @@
+# Maintainer verification only. Runtime scripts use Python's standard library.
+Pillow==12.3.0
+jsonschema==4.25.1

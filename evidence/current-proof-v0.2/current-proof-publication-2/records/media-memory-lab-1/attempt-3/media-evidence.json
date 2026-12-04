@@ -1,0 +1,500 @@
+{
+  "frames": [
+    {
+      "at": 786.7999999970198,
+      "type": "frame",
+      "sourceLabel": "rotor",
+      "mediaTime": 0,
+      "progress": 0,
+      "source": "presented-frame",
+      "presentedFrames": 1,
+      "expectedDisplayTime": 318.4
+    },
+    {
+      "at": 5694.20000000298,
+      "type": "frame",
+      "sourceLabel": "rotor",
+      "mediaTime": 0.583333,
+      "progress": 0.14289206686470704,
+      "source": "presented-frame",
+      "presentedFrames": 2,
+      "expectedDisplayTime": 5691.5
+    },
+    {
+      "at": 6693.70000000298,
+      "type": "frame",
+      "sourceLabel": "rotor",
+      "mediaTime": 1.416667,
+      "progress": 0.3470238709091101,
+      "source": "presented-frame",
+      "presentedFrames": 3,
+      "expectedDisplayTime": 6689.4
+    },
+    {
+      "at": 7693.10000000149,
+      "type": "frame",
+      "sourceLabel": "rotor",
+      "mediaTime": 2.583333,
+      "progress": 0.6328080046385243,
+      "source": "presented-frame",
+      "presentedFrames": 4,
+      "expectedDisplayTime": 7689.2
+    },
+    {
+      "at": 8691.60000000149,
+      "type": "frame",
+      "sourceLabel": "rotor",
+      "mediaTime": 3.666667,
+      "progress": 0.8981793009046544,
+      "source": "presented-frame",
+      "presentedFrames": 5,
+      "expectedDisplayTime": 8683.4
+    },
+    {
+      "at": 9691.20000000298,
+      "type": "frame",
+      "sourceLabel": "rotor",
+      "mediaTime": 2.833333,
+      "progress": 0.6940474968602514,
+      "source": "presented-frame",
+      "presentedFrames": 6,
+      "expectedDisplayTime": 9682.9
+    },
+    {
+      "at": 10691.20000000298,
+      "type": "frame",
+      "sourceLabel": "rotor",
+      "mediaTime": 1.166667,
+      "progress": 0.28578437868738293,
+      "source": "presented-frame",
+      "presentedFrames": 7,
+      "expectedDisplayTime": 10679.9
+    },
+    {
+      "at": 11674.5,
+      "type": "frame",
+      "sourceLabel": "rotor",
+      "mediaTime": 0.75,
+      "progress": 0.18371847666518143,
+      "source": "presented-frame",
+      "presentedFrames": 8,
+      "expectedDisplayTime": 11664.7
+    },
+    {
+      "at": 12660,
+      "type": "frame",
+      "sourceLabel": "rotor",
+      "mediaTime": 1.583333,
+      "progress": 0.38785003575161564,
+      "source": "presented-frame",
+      "presentedFrames": 9,
+      "expectedDisplayTime": 12657.2
+    },
+    {
+      "at": 13824.39999999851,
+      "type": "frame",
+      "sourceLabel": "delivery",
+      "mediaTime": 2,
+      "progress": 0.48991593777381715,
+      "source": "presented-frame",
+      "presentedFrames": 1,
+      "expectedDisplayTime": 13815.2
+    },
+    {
+      "at": 15827.20000000298,
+      "type": "frame",
+      "sourceLabel": "delivery",
+      "mediaTime": 0.75,
+      "progress": 0.18371847666518143,
+      "source": "presented-frame",
+      "presentedFrames": 2,
+      "expectedDisplayTime": 15826.4
+    }
+  ],
+  "states": [
+    {
+      "at": 304.3999999985099,
+      "type": "state",
+      "sourceLabel": "rotor",
+      "mode": "fallback",
+      "reason": "media-loading"
+    },
+    {
+      "at": 319,
+      "type": "state",
+      "sourceLabel": "rotor",
+      "mode": "active",
+      "reason": "frame-callback"
+    },
+    {
+      "at": 13767.60000000149,
+      "type": "state",
+      "sourceLabel": "delivery",
+      "mode": "fallback",
+      "reason": "media-loading"
+    },
+    {
+      "at": 13767.89999999851,
+      "type": "state",
+      "sourceLabel": "delivery",
+      "mode": "fallback",
+      "reason": "metadata-unavailable"
+    },
+    {
+      "at": 13769,
+      "type": "state",
+      "sourceLabel": "delivery",
+      "mode": "fallback",
+      "reason": "media-loading"
+    },
+    {
+      "at": 13816.10000000149,
+      "type": "state",
+      "sourceLabel": "delivery",
+      "mode": "active",
+      "reason": "frame-callback"
+    }
+  ],
+  "events": [
+    {
+      "at": 318.79999999701977,
+      "type": "loadeddata",
+      "sourceLabel": "rotor",
+      "readyState": 4,
+      "seeking": false,
+      "currentTime": 0,
+      "errorCode": null
+    },
+    {
+      "at": 5690.79999999702,
+      "type": "seeking",
+      "sourceLabel": "rotor",
+      "readyState": 1,
+      "seeking": true,
+      "currentTime": 0.612349,
+      "errorCode": null
+    },
+    {
+      "at": 5695.60000000149,
+      "type": "seeked",
+      "sourceLabel": "rotor",
+      "readyState": 4,
+      "seeking": false,
+      "currentTime": 0.612349,
+      "errorCode": null
+    },
+    {
+      "at": 6689.20000000298,
+      "type": "seeking",
+      "sourceLabel": "rotor",
+      "readyState": 1,
+      "seeking": true,
+      "currentTime": 1.428816,
+      "errorCode": null
+    },
+    {
+      "at": 6696.29999999702,
+      "type": "seeked",
+      "sourceLabel": "rotor",
+      "readyState": 4,
+      "seeking": false,
+      "currentTime": 1.428816,
+      "errorCode": null
+    },
+    {
+      "at": 7688.89999999851,
+      "type": "seeking",
+      "sourceLabel": "rotor",
+      "readyState": 1,
+      "seeking": true,
+      "currentTime": 2.653516,
+      "errorCode": null
+    },
+    {
+      "at": 7692.39999999851,
+      "type": "seeked",
+      "sourceLabel": "rotor",
+      "readyState": 4,
+      "seeking": false,
+      "currentTime": 2.653516,
+      "errorCode": null
+    },
+    {
+      "at": 8683.39999999851,
+      "type": "seeking",
+      "sourceLabel": "rotor",
+      "readyState": 1,
+      "seeking": true,
+      "currentTime": 3.674099,
+      "errorCode": null
+    },
+    {
+      "at": 8684.79999999702,
+      "type": "seeked",
+      "sourceLabel": "rotor",
+      "readyState": 4,
+      "seeking": false,
+      "currentTime": 3.674099,
+      "errorCode": null
+    },
+    {
+      "at": 9682.60000000149,
+      "type": "seeking",
+      "sourceLabel": "rotor",
+      "readyState": 1,
+      "seeking": true,
+      "currentTime": 2.857633,
+      "errorCode": null
+    },
+    {
+      "at": 9685.10000000149,
+      "type": "seeked",
+      "sourceLabel": "rotor",
+      "readyState": 4,
+      "seeking": false,
+      "currentTime": 2.857633,
+      "errorCode": null
+    },
+    {
+      "at": 10679.5,
+      "type": "seeking",
+      "sourceLabel": "rotor",
+      "readyState": 1,
+      "seeking": true,
+      "currentTime": 1.224699,
+      "errorCode": null
+    },
+    {
+      "at": 10682.20000000298,
+      "type": "seeked",
+      "sourceLabel": "rotor",
+      "readyState": 4,
+      "seeking": false,
+      "currentTime": 1.224699,
+      "errorCode": null
+    },
+    {
+      "at": 11664.20000000298,
+      "type": "seeking",
+      "sourceLabel": "rotor",
+      "readyState": 1,
+      "seeking": true,
+      "currentTime": 0.816466,
+      "errorCode": null
+    },
+    {
+      "at": 11666.79999999702,
+      "type": "seeked",
+      "sourceLabel": "rotor",
+      "readyState": 4,
+      "seeking": false,
+      "currentTime": 0.816466,
+      "errorCode": null
+    },
+    {
+      "at": 12657.10000000149,
+      "type": "seeking",
+      "sourceLabel": "rotor",
+      "readyState": 1,
+      "seeking": true,
+      "currentTime": 1.632933,
+      "errorCode": null
+    },
+    {
+      "at": 12658.29999999702,
+      "type": "seeked",
+      "sourceLabel": "rotor",
+      "readyState": 4,
+      "seeking": false,
+      "currentTime": 1.632933,
+      "errorCode": null
+    },
+    {
+      "at": 13768.89999999851,
+      "type": "emptied",
+      "sourceLabel": "delivery",
+      "readyState": 0,
+      "seeking": false,
+      "currentTime": 0,
+      "errorCode": null
+    },
+    {
+      "at": 13789.60000000149,
+      "type": "loadedmetadata",
+      "sourceLabel": "delivery",
+      "readyState": 1,
+      "seeking": false,
+      "currentTime": 0,
+      "errorCode": null
+    },
+    {
+      "at": 13791.60000000149,
+      "type": "seeking",
+      "sourceLabel": "delivery",
+      "readyState": 1,
+      "seeking": true,
+      "currentTime": 2.041166,
+      "errorCode": null
+    },
+    {
+      "at": 13816.10000000149,
+      "type": "seeked",
+      "sourceLabel": "delivery",
+      "readyState": 4,
+      "seeking": false,
+      "currentTime": 2.041166,
+      "errorCode": null
+    },
+    {
+      "at": 13816.10000000149,
+      "type": "loadeddata",
+      "sourceLabel": "delivery",
+      "readyState": 4,
+      "seeking": false,
+      "currentTime": 2.041166,
+      "errorCode": null
+    },
+    {
+      "at": 15819.29999999702,
+      "type": "seeking",
+      "sourceLabel": "delivery",
+      "readyState": 1,
+      "seeking": true,
+      "currentTime": 0.816466,
+      "errorCode": null
+    },
+    {
+      "at": 15826.79999999702,
+      "type": "seeked",
+      "sourceLabel": "delivery",
+      "readyState": 4,
+      "seeking": false,
+      "currentTime": 0.816466,
+      "errorCode": null
+    }
+  ],
+  "beforeDispose": {
+    "sourceLabel": "delivery",
+    "controller": {
+      "mode": "active",
+      "disposed": false,
+      "desiredProgress": 0.2,
+      "inFlight": false,
+      "reduced": false,
+      "failed": false,
+      "pendingFrame": true
+    },
+    "media": {
+      "connected": true,
+      "currentSrc": "http://127.0.0.1:62089/delivery.mp4",
+      "readyState": 4,
+      "seeking": false,
+      "paused": true,
+      "currentTime": 0.816466,
+      "duration": 4.083333,
+      "videoWidth": 640,
+      "videoHeight": 480,
+      "displayedWidth": 960,
+      "displayedHeight": 720,
+      "hidden": false,
+      "errorCode": null
+    },
+    "fallback": {
+      "connected": true,
+      "hidden": true,
+      "complete": true,
+      "naturalWidth": 960,
+      "alt": "Exploded mechanical rotor assembly with concentric circular components"
+    },
+    "controls": {
+      "connected": true,
+      "value": "20",
+      "disabled": false,
+      "caption": "Rotor assembly: the same owned subject is available as a complete still illustration when motion is unavailable."
+    },
+    "counts": {
+      "frames": 11,
+      "states": 6,
+      "events": 24
+    },
+    "lastFrame": {
+      "at": 15827.20000000298,
+      "type": "frame",
+      "sourceLabel": "delivery",
+      "mediaTime": 0.75,
+      "progress": 0.18371847666518143,
+      "source": "presented-frame",
+      "presentedFrames": 2,
+      "expectedDisplayTime": 15826.4
+    },
+    "lastState": {
+      "at": 13816.10000000149,
+      "type": "state",
+      "sourceLabel": "delivery",
+      "mode": "active",
+      "reason": "frame-callback"
+    }
+  },
+  "afterDispose": {
+    "sourceLabel": "delivery",
+    "controller": {
+      "mode": "active",
+      "disposed": true,
+      "desiredProgress": 0.2,
+      "inFlight": false,
+      "reduced": false,
+      "failed": false,
+      "pendingFrame": false
+    },
+    "media": {
+      "connected": false,
+      "currentSrc": "http://127.0.0.1:62089/delivery.mp4",
+      "readyState": 0,
+      "seeking": false,
+      "paused": true,
+      "currentTime": 0,
+      "duration": null,
+      "videoWidth": 0,
+      "videoHeight": 0,
+      "displayedWidth": 0,
+      "displayedHeight": 0,
+      "hidden": true,
+      "errorCode": null
+    },
+    "fallback": {
+      "connected": true,
+      "hidden": false,
+      "complete": true,
+      "naturalWidth": 960,
+      "alt": "Exploded mechanical rotor assembly with concentric circular components"
+    },
+    "controls": {
+      "connected": true,
+      "value": "20",
+      "disabled": false,
+      "caption": "Rotor assembly: the same owned subject is available as a complete still illustration when motion is unavailable."
+    },
+    "counts": {
+      "frames": 11,
+      "states": 6,
+      "events": 25
+    },
+    "lastFrame": {
+      "at": 15827.20000000298,
+      "type": "frame",
+      "sourceLabel": "delivery",
+      "mediaTime": 0.75,
+      "progress": 0.18371847666518143,
+      "source": "presented-frame",
+      "presentedFrames": 2,
+      "expectedDisplayTime": 15826.4
+    },
+    "lastState": {
+      "at": 13816.10000000149,
+      "type": "state",
+      "sourceLabel": "delivery",
+      "mode": "active",
+      "reason": "frame-callback"
+    }
+  }
+}

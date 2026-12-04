@@ -1,0 +1,42 @@
+{
+  "runtime": {
+    "path": "work/github-push/10k-websites/assets/runtime/scroll-video.mjs",
+    "bytes": 10324,
+    "sha256": "eaf407bc8eb6ed0639ac23d6acf1a72926fc8b5e94b19160432017d12da7ae7d"
+  },
+  "runtimeApi": {
+    "path": "work/github-push/10k-websites/references/runtime-api.md",
+    "bytes": 12327,
+    "sha256": "abb76c9b0a39b7d0707102bbe9e921a2eed85a2dc724a229f71ee4812104265d"
+  },
+  "motion": {
+    "path": "work/github-push/10k-websites/references/motion.md",
+    "bytes": 3205,
+    "sha256": "850d4b9a2190bb36e1f17f26590eee29ed58a6abc9e8e4d1eab7d92b4352d9cd"
+  },
+  "rotor": {
+    "path": "work/github-push/10k-websites/examples/showcases/cinematic/rotor.mp4",
+    "bytes": 812712,
+    "sha256": "6f52513f7c78fe8c68967ccdbd8a96ed1cb18d0d0ebe501731323df3bf7d3f9c"
+  },
+  "fallback": {
+    "path": "work/github-push/10k-websites/examples/showcases/cinematic/rotor.svg",
+    "bytes": 3007,
+    "sha256": "52ce453683a92a28e06f62e4012642476e8b075331f9bdd3369c0edc1457efbe"
+  },
+  "delivery": {
+    "path": "work/audit-remediation/existing-media-1/delivery.mp4",
+    "bytes": 150307,
+    "sha256": "d83e6098dec261fdd0e10aab4e435cc2c23231d54bfa1998c2f184c689a35671"
+  },
+  "operation": {
+    "path": "work/audit-remediation/existing-media-1/operation.json",
+    "bytes": 4630,
+    "sha256": "53ca24624f4fc3e3c29eeb6999cfc52527e05f36a78e84603d37e2095e0a4b0d"
+  },
+  "registry": {
+    "path": "work/audit-remediation/existing-media-1/assets.json",
+    "bytes": 1163,
+    "sha256": "d65f685872aece0233f741d70c2c0747e1db831cd7d05efe95c3311d429f005b"
+  }
+}

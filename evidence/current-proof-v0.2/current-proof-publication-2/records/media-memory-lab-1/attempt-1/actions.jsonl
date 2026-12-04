@@ -1,0 +1,3 @@
+{"atUtc":"2026-11-12T09:14:39.354Z","monotonicMs":863.0114,"name":"browser-launch-request","executable":"<external-runtime:chrome>/chrome.exe","headless":true}
+{"atUtc":"2026-11-12T09:14:39.901Z","monotonicMs":1409.6182,"name":"attempt-error","error":"Error: cdpSession.send: Protocol error (Browser.getBrowserCommandLine): Command line not returned because --enable-automation not set.","stack":"cdpSession.send: Protocol error (Browser.getBrowserCommandLine): Command line not returned because --enable-automation not set.\n    at work/audit-remediation/media-memory-lab-1/run.mjs:71:129"}
+{"atUtc":"2026-11-12T09:14:40.036Z","monotonicMs":1543.9372,"name":"cleanup-browser-close-returned"}

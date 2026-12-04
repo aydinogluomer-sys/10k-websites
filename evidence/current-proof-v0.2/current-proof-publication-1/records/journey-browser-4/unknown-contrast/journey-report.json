@@ -1,0 +1,112 @@
+{
+  "schema_version": 1,
+  "status": "INCONCLUSIVE",
+  "kind": "task-coverage",
+  "contract_sha256": "013ed5c22a91f5771ed35d5e2838be6090eda78df3a93b8677897a06d4cf8f5e",
+  "verifier_sha256": "f0e4803eb0c8867097f498d2e41e0611d2eb5822b450d196dd1b46019dd9b8e7",
+  "observations": {
+    "routes": {
+      "dashboard": {
+        "status": "PASS",
+        "url": "http://127.0.0.1:54076/"
+      }
+    },
+    "states": {
+      "dashboard/acknowledged": {
+        "status": "INCONCLUSIVE"
+      }
+    },
+    "locks": {
+      "title": {
+        "status": "PASS",
+        "actual": "Kaynak doğrusu",
+        "expected": "Kaynak doğrusu"
+      }
+    },
+    "assets": {
+      "part": {
+        "status": "PASS",
+        "sha256": "1a994fd8a882743e73d49dd56e620d54599e310bb52fb4a71065645cd9afac80",
+        "decoded": true
+      }
+    }
+  },
+  "coverage": {
+    "status": "INCONCLUSIVE",
+    "required": {
+      "routes": [
+        "dashboard"
+      ],
+      "states": [
+        "dashboard/acknowledged"
+      ],
+      "locks": [
+        "title"
+      ],
+      "assets": [
+        "part"
+      ]
+    },
+    "missing": {
+      "routes": [],
+      "states": [],
+      "locks": [],
+      "assets": []
+    },
+    "failed": {
+      "routes": [],
+      "states": [],
+      "locks": [],
+      "assets": []
+    },
+    "inconclusive": {
+      "routes": [],
+      "states": [
+        "dashboard/acknowledged"
+      ],
+      "locks": [],
+      "assets": []
+    },
+    "meaning": "Only declared task coverage; not baseline approval, artistic quality or full accessibility conformance"
+  },
+  "results": [
+    {
+      "id": "dashboard/acknowledged",
+      "status": "INCONCLUSIVE",
+      "steps": [
+        {
+          "id": "act",
+          "status": "PASS"
+        },
+        {
+          "id": "status",
+          "status": "PASS"
+        },
+        {
+          "id": "next",
+          "status": "PASS"
+        }
+      ],
+      "contrast": [
+        {
+          "selector": ".gradient",
+          "status": "INCONCLUSIVE",
+          "reason": "Image/gradient/opacity/filter/blending needs pixel or manual review"
+        }
+      ],
+      "screenshot": {
+        "path": "dashboard-acknowledged.png",
+        "sha256": "3f157d2731f59e1b54b12f554d42d88edaf81302373c0dbef30fa2ab44461cac"
+      },
+      "focus": {
+        "tag": "BUTTON",
+        "id": "next"
+      }
+    }
+  ],
+  "limitations": [
+    "Configured Chromium desktop/touch emulation only; not physical iOS/Android or screen-reader proof",
+    "Solid computed-layer contrast is partial; INCONCLUSIVE backgrounds require separate review",
+    "Viewport resizing does not substitute for manual browser zoom/assistive-technology tasks"
+  ]
+}

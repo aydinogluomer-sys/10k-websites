@@ -1,0 +1,7 @@
+{
+  "at_utc": "2026-11-12T15:13:54.802Z",
+  "url": "http://127.0.0.1:51083",
+  "measurement": "Own prior loopback port connection attempt after server.close",
+  "pass": false,
+  "result": "EACCES"
+}

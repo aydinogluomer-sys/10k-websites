@@ -15,7 +15,9 @@ from unittest import mock
 
 from common import (GateError, approval_gate, body_read_observations, checked_copy,
                     clean_env, configured_identity, decision_from_message, digest,
-                    dump, inventory, load, parse_trace, quota_observed, run_native)
+                    dump, inventory, load, parse_trace, quota_evidence,
+                    quota_observed, run_native, trace_terminal_failure)
+from native_owner import OwnedJob
 from campaign import (HERE, ROUTING, plan_authoring, plan_routing,
                       execute, prepare, preservation_locks, protected_inventory,
                       routing_prompt, verify_frozen)
@@ -28,6 +30,12 @@ def temporary_directory():
     # Windows AppContainer's redirected TEMP is not reliably writable to child
     # processes. Keep ephemeral test data in the explicitly writable workspace.
     return tempfile.TemporaryDirectory(dir=TEST_TMP)
+
+
+ANALYTICS_WARNING = ('2026-11-13T01:00:00Z WARN analytics::client: HTTP 400 '
+    'invalid_request_error union_tag_invalid; expected tags: '
+    '["codex_usage_limit_banner_shown", "codex_usage_limit_banner_cta_clicked", '
+    '"arbitrary_rate_limit_exceeded_identifier"]')
 
 
 class OfflineHarnessTests(unittest.TestCase):
@@ -192,13 +200,157 @@ class OfflineHarnessTests(unittest.TestCase):
     def test_timeout_retains_partial_raw_without_quality_retry(self):
         with temporary_directory() as directory:
             root=Path(directory)
-            code='import time;print("partial-owned-fixture",flush=True);time.sleep(10)'
+            code='import time,json;print(json.dumps({"type":"item.started","item":{"type":"command_execution"}}),flush=True);time.sleep(10)'
             result,_=run_native([sys.executable,'-c',code],'fixture',root,root/'raw',2)
             self.assertTrue(result['timed_out'])
             self.assertFalse(result['normal_exit'])
             self.assertIsNone(result['termination_error'])
+            self.assertIsNone(result['transport_error'])
             self.assertEqual(result['process_cleanup']['status'],'VERIFIED_EMPTY')
-            self.assertIn('partial-owned-fixture',(root/'raw/stdout.jsonl').read_text())
+            self.assertIn('item.started',(root/'raw/stdout.jsonl').read_text())
+
+    def test_quota_provenance_rejects_incidental_references(self):
+        diagnostics = [ANALYTICS_WARNING,
+            'DEBUG validator: expected code: rate_limit_exceeded; observed invalid_request_error',
+            'WARN schema: enum ["usage_limit_reached", "429 Too Many Requests"]',
+            'Example: status: 429 Too Many Requests',
+            'The documentation quotes "rate_limit_exceeded".',
+            'WARN validator: {"error":{"code":"rate_limit_exceeded"}}',
+            'validation dump:\n{"error":{"code":"rate_limit_exceeded"}}\nend dump',
+        ]
+        for diagnostic in diagnostics:
+            with self.subTest(diagnostic=diagnostic):
+                self.assertEqual(quota_evidence('', diagnostic), [])
+        for event in [
+            {'type':'error','code':'invalid_request_error',
+             'message':'{"error":{"code":"rate_limit_exceeded"}} is a schema example, not a provider denial'},
+            {'type':'error','message':'Example: status: 429 Too Many Requests',
+             'metadata':{'code':'usage_limit_reached','status':429}},
+            {'type':'turn.failed','error':{'code':'invalid_request_error',
+             'message':'Expected enum ["rate_limit_exceeded", "usage_limit_reached"]',
+             'details':{'status_code':429}}},
+            {'type':'item.completed','item':{'type':'command_execution',
+             'aggregated_output':'Error: {"error":{"code":"rate_limit_exceeded"}}'}},
+            {'type':'item.completed','item':{'type':'agent_message','text':'You have hit your usage limit'}},
+        ]:
+            with self.subTest(event=event):
+                self.assertFalse(quota_observed(json.dumps(event), ''))
+        self.assertFalse(quota_observed('',
+            'Error: {"error":{"code":"rate_limit_exceeded"}} is a schema example, not a provider denial'))
+
+    def test_quota_provenance_preserves_real_provider_forms_and_mixed_diagnostics(self):
+        events = [
+            {'type':'error','message':'usage_limit_reached'},
+            {'type':'turn.failed','error':{'code':'rate_limit_exceeded'}},
+            {'type':'error','error':{'type':'insufficient_quota'}},
+            {'type':'error','status':429},
+            {'type':'turn.failed','error':{'status_code':'429'}},
+            {'type':'error','message':"You've hit your usage limit. Try again later."},
+            {'type':'error','message':'Reconnecting... 1/5: stream disconnected before completion: rate_limit_exceeded'},
+            {'type':'error','message':'Reconnecting... 2/5 (stream disconnected before completion: usage_limit_reached)'},
+            {'type':'error','message':'Reconnecting... 2/5 (stream disconnected before completion: You have hit your usage limit. Try again later.)'},
+        ]
+        for event in events:
+            with self.subTest(event=event):
+                found=quota_evidence(json.dumps(event), ANALYTICS_WARNING)
+                self.assertTrue(found)
+                self.assertTrue(all(item['source']=='stdout_provider_error' for item in found))
+        stderr_forms = ['rate_limit_exceeded', 'status: 429 Too Many Requests',
+            'Error: {"error":{"code":"usage_limit_reached"}}',
+            'Error: {\n  "error": {"status": 429}\n}',
+            '{"error":{"code":"insufficient_quota"}}',
+            'Reconnecting... 2/5: stream disconnected before completion: You have reached your usage limit.',
+            'Reconnecting... 2/5 (stream disconnected before completion: usage_limit_reached)',
+            '2026-11-13T01:00:00Z WARN transport::client: Error: HTTP 429 Too Many Requests']
+        for diagnostic in stderr_forms:
+            with self.subTest(diagnostic=diagnostic):
+                self.assertTrue(quota_evidence('',diagnostic))
+                # A multiline whole error envelope remains a causal envelope
+                # only when whole; prefixed Error bodies retain that provenance.
+                if not diagnostic.startswith('{'):
+                    self.assertTrue(quota_evidence('',ANALYTICS_WARNING+'\n'+diagnostic))
+
+    def test_terminal_error_precedence_and_incomplete_timeout_tail(self):
+        for stream in [json.dumps({'type':'error','message':'model_not_found'}),
+                       json.dumps({'type':'turn.failed','error':{'code':'rate_limit_exceeded'}}),
+                       'invalid json\n', '[]\n', '{"type":"item.completed","item":null}\n']:
+            with self.subTest(stream=stream):
+                self.assertTrue(trace_terminal_failure(parse_trace(stream),True,1))
+        for stream in ['', '{"type":"item.started"}\n', '{"type":"error",']:
+            with self.subTest(stream=stream):
+                self.assertFalse(trace_terminal_failure(parse_trace(stream),True,1))
+                self.assertTrue(trace_terminal_failure(parse_trace(stream),False,0))
+
+    def test_incidental_warning_does_not_drain_before_normal_completion(self):
+        with temporary_directory() as directory:
+            root=Path(directory)
+            code=('import json,sys,time;print('+repr(ANALYTICS_WARNING)+',file=sys.stderr,flush=True);'
+                  'time.sleep(.7);print(json.dumps({"type":"turn.completed","usage":{}}),flush=True)')
+            result,_=run_native([sys.executable,'-c',code],'synthetic fixture',root,root/'raw',10)
+            self.assertTrue(result['normal_exit']);self.assertFalse(result['quota_rejected'])
+            self.assertEqual(result['termination_trigger']['reason'],'PROCESS_EXIT')
+            self.assertTrue(result['termination_trigger_recorded'])
+            self.assertEqual(result['termination_trigger_sha256'],digest(root/'raw/termination-trigger.json'))
+            self.assertEqual(result['process_cleanup']['status'],'VERIFIED_EMPTY')
+
+    def test_genuine_quota_break_records_provenance_before_owned_drain(self):
+        with temporary_directory() as directory:
+            root=Path(directory)
+            code=('import json,time;print(json.dumps({"type":"error","error":{"code":"rate_limit_exceeded"}}),flush=True);time.sleep(10)')
+            original_drain=OwnedJob.drain
+            def observed_drain(job):
+                trigger=load(root/'raw/termination-trigger.json')
+                self.assertEqual(trigger['reason'],'QUOTA_EVIDENCE')
+                self.assertTrue(trigger['quota_evidence'])
+                return original_drain(job)
+            with mock.patch.object(OwnedJob,'drain',observed_drain):
+                result,_=run_native([sys.executable,'-c',code],'synthetic fixture',root,root/'raw',8)
+            self.assertTrue(result['quota_rejected']);self.assertFalse(result['timed_out'])
+            self.assertFalse(result['normal_exit']);self.assertTrue(result['transport_error'])
+            self.assertEqual(result['process_cleanup']['status'],'VERIFIED_EMPTY')
+
+    def test_complete_provider_error_at_deadline_drain_boundary_still_fails(self):
+        for message,quota in [('model_not_found',False),('usage_limit_reached',True)]:
+            with self.subTest(message=message),temporary_directory() as directory:
+                root=Path(directory);original_drain=OwnedJob.drain
+                def boundary_error(job):
+                    # Deterministically deliver the last complete record after
+                    # trigger capture, before draining the synthetic process.
+                    self.assertEqual(load(root/'raw/termination-trigger.json')['reason'],'TIME_BUDGET_EXPIRED')
+                    with (root/'raw/stdout.jsonl').open('ab') as stream:
+                        stream.write((json.dumps({'type':'error','message':message})+'\n').encode())
+                    return original_drain(job)
+                with mock.patch.object(OwnedJob,'drain',boundary_error):
+                    result,_=run_native([sys.executable,'-c','import time;time.sleep(10)'],
+                                        'synthetic fixture',root,root/'raw',.6)
+                self.assertTrue(result['timed_out']);self.assertTrue(result['transport_error'])
+                self.assertEqual(result['quota_rejected'],quota)
+                self.assertEqual(result['termination_trigger']['reason'],'TIME_BUDGET_EXPIRED')
+                self.assertEqual(result['process_cleanup']['status'],'VERIFIED_EMPTY')
+
+    def test_parenthesized_stderr_quota_stops_owned_process(self):
+        with temporary_directory() as directory:
+            root=Path(directory)
+            message='Reconnecting... 2/5 (stream disconnected before completion: usage_limit_reached)'
+            code='import sys,time;print('+repr(message)+',file=sys.stderr,flush=True);time.sleep(10)'
+            result,_=run_native([sys.executable,'-c',code],'synthetic fixture',root,root/'raw',8)
+            self.assertTrue(result['quota_rejected']);self.assertFalse(result['timed_out'])
+            self.assertEqual(result['termination_trigger']['reason'],'QUOTA_EVIDENCE')
+            self.assertEqual(result['quota_evidence'][0]['source'],'stderr_asserted_message')
+            self.assertTrue(result['termination_trigger_recorded'])
+            self.assertEqual(result['process_cleanup']['status'],'VERIFIED_EMPTY')
+
+    def test_trigger_write_failure_cannot_prevent_cleanup_or_allow_continuation(self):
+        with temporary_directory() as directory:
+            root=Path(directory);original_dump=dump
+            def fail_trigger(path,value,**kwargs):
+                if Path(path).name=='termination-trigger.json':raise OSError('synthetic observation failure')
+                return original_dump(path,value,**kwargs)
+            with mock.patch('common.dump',side_effect=fail_trigger):
+                result,_=run_native([sys.executable,'-c','import time;time.sleep(10)'],
+                                    'synthetic fixture',root,root/'raw',.6)
+            self.assertTrue(result['transport_error']);self.assertFalse(result['termination_trigger_recorded'])
+            self.assertEqual(result['process_cleanup']['status'],'VERIFIED_EMPTY')
 
     def test_provider_failed_turn_nonzero_or_malformed_trace_stops_admission(self):
         cases = [
@@ -228,6 +380,13 @@ class OfflineHarnessTests(unittest.TestCase):
             self.assertFalse(marker.exists())
 
     def test_provider_error_never_launches_second_mocked_campaign_label(self):
+        self.assert_campaign_stops_after_first_error(timed_out=False)
+
+    def test_timeout_with_provider_or_trace_error_never_launches_second_label(self):
+        self.assert_campaign_stops_after_first_error(timed_out=True)
+        self.assert_campaign_stops_after_first_error(timed_out=True, malformed=1)
+
+    def assert_campaign_stops_after_first_error(self, *, timed_out, malformed=0):
         with temporary_directory() as directory:
             root=Path(directory);dump(root/'freeze.private.json',{'frozen_cli':'SYNTHETIC-NOT-A-CLI','global_disabled_skill_paths':[]})
             runs=[{'label':name,'task':'framework','repetition':1} for name in ('A01','A02')]
@@ -245,8 +404,9 @@ class OfflineHarnessTests(unittest.TestCase):
                 self.assertEqual(disabled,['multi_agent','multi_agent_v2'])
                 self.assertNotIn('--model',args);self.assertNotIn('-m',args)
                 launches.append(Path(cwd).name);Path(raw).mkdir(parents=True)
-                return {'timed_out':False,'quota_rejected':False,'transport_error':None,'termination_error':None,
-                        'normal_exit':False,'errors':[{'type':'turn.failed'}],'malformed_trace_lines':0},{'commands':[],'final_message':None}
+                return {'timed_out':timed_out,'quota_rejected':False,'transport_error':None,'termination_error':None,
+                        'normal_exit':False,'errors':[] if malformed else [{'type':'turn.failed'}],
+                        'malformed_trace_lines':malformed,'complete_malformed_trace_lines':malformed},{'commands':[],'final_message':None}
             with mock.patch('campaign.approval_gate'),mock.patch('campaign.verify_frozen'),mock.patch('campaign.run_native',side_effect=failed),\
                  mock.patch('campaign.subprocess.run',return_value=subprocess.CompletedProcess([],0,b'Logged in using ChatGPT',b'')),\
                  contextlib.redirect_stdout(io.StringIO()):
@@ -265,6 +425,82 @@ class OfflineHarnessTests(unittest.TestCase):
             with mock.patch('campaign.approval_gate'),mock.patch('campaign.verify_frozen',side_effect=AssertionError('Stopped before re-admission')):
                 with self.assertRaisesRegex(GateError,'Campaign stopped'):execute(root,'routing',root/'NO-APPROVAL')
             self.assertEqual(digest(root/'STOP.json'),before)
+
+    def test_clean_timeout_stops_authoring_and_routing_after_persisting_result(self):
+        for kind in ('authoring','routing'):
+            with self.subTest(campaign=kind):
+                self.assert_prospective_timeout_policy(kind)
+
+    def test_normal_non_timeout_continues_authoring_and_routing(self):
+        for kind in ('authoring','routing'):
+            with self.subTest(campaign=kind):
+                self.assert_prospective_timeout_policy(kind,timed_out=False,normal=True,reason=None)
+
+    def test_timeout_retains_existing_failure_reason_priorities(self):
+        cases=[({'quota':True,'provider_error':True},'QUOTA_REJECTION'),
+               ({'violate':True,'provider_error':True},'PROTECTED_INPUT_CHANGED'),
+               ({'termination':'synthetic unverified cleanup','provider_error':True},'TREE_TERMINATION_UNCONFIRMED'),
+               ({'provider_error':True},'PROVIDER_OR_TRACE_TERMINAL_FAILURE'),
+               ({'malformed':1},'PROVIDER_OR_TRACE_TERMINAL_FAILURE'),
+               ({'transport':'synthetic transport error'},'PROVIDER_OR_TRACE_TERMINAL_FAILURE')]
+        for options,reason in cases:
+            with self.subTest(reason=reason,options=options):
+                self.assert_prospective_timeout_policy('authoring',reason=reason,**options)
+
+    def assert_prospective_timeout_policy(self,kind,*,timed_out=True,normal=False,quota=False,
+                                         provider_error=False,malformed=0,transport=None,
+                                         termination=None,violate=False,reason='TIME_BUDGET_EXPIRED'):
+        with temporary_directory() as directory:
+            root=Path(directory)
+            dump(root/'freeze.private.json',{'frozen_cli':'SYNTHETIC-NOT-A-CLI','global_disabled_skill_paths':[]})
+            labels=['A01','A02'] if kind=='authoring' else ['R01','R02']
+            runs=[{'label':label,'task':'framework','repetition':1,'case_id':'H01'} for label in labels]
+            dump(root/'registration.private.json',{kind:runs})
+            from campaign import project_inventory
+            for row in runs:
+                project=root/'projects'/kind/row['label'];(project/'.evaluation').mkdir(parents=True)
+                (project/'.evaluation/prompt.txt').write_text('synthetic fixture')
+                (project/'.evaluation/BRIEF.md').write_text('protected synthetic brief')
+                (project/'index.html').write_text('<p>unchanged synthetic starter</p>')
+                skill=project/'.agents/skills/10k-websites/SKILL.md';skill.parent.mkdir(parents=True)
+                skill.write_text('# Synthetic fixture\nNo actual specialist or model is invoked.\n')
+            dump(root/'prepared-private.json',{'freeze_sha256':digest(root/'freeze.private.json'),
+                'project_starting_hashes':{kind:{row['label']:project_inventory(root/'projects'/kind/row['label']) for row in runs}}})
+            launches=[]
+            errors=[{'type':'error','message':'synthetic provider failure'}] if provider_error else []
+            def observed(args,prompt,cwd,raw,ceiling):
+                self.assertEqual(ceiling,900 if kind=='authoring' else 150)
+                self.assertNotIn('--model',args);self.assertNotIn('-m',args)
+                launches.append(Path(cwd).name);Path(raw).mkdir(parents=True)
+                if violate:(Path(cwd)/'.evaluation/BRIEF.md').write_text('synthetic forbidden change')
+                return {'timed_out':timed_out,'normal_exit':normal,'quota_rejected':quota,
+                    'transport_error':transport,'termination_error':termination,'errors':errors,
+                    'malformed_trace_lines':malformed,'complete_malformed_trace_lines':malformed}, {'commands':[],'final_message':None}
+            with mock.patch('campaign.approval_gate'),mock.patch('campaign.verify_frozen'),\
+                 mock.patch('campaign.run_native',side_effect=observed),\
+                 mock.patch('campaign.subprocess.run',return_value=subprocess.CompletedProcess([],0,b'Logged in using ChatGPT',b'')),\
+                 contextlib.redirect_stdout(io.StringIO()):
+                execute(root,kind,root/'NO-ACTUAL-APPROVAL')
+            result_path=root/'raw'/kind/labels[0]/'result.private.json'
+            self.assertTrue(result_path.is_file())
+            result=load(result_path)
+            self.assertEqual(result['timed_out'],timed_out);self.assertEqual(result['errors'],errors)
+            self.assertEqual(result['transport_error'],transport)
+            self.assertEqual(result['termination_error'],termination)
+            self.assertEqual(result['quota_rejected'],quota)
+            if reason is None:
+                self.assertEqual(launches,labels);self.assertFalse((root/'STOP.json').exists())
+                self.assertTrue((root/'raw'/kind/labels[1]/'result.private.json').is_file())
+            else:
+                self.assertEqual(launches,labels[:1]);self.assertEqual(load(root/'STOP.json')['reason'],reason)
+                self.assertFalse((root/'raw'/kind/labels[1]).exists())
+                before={path:digest(path) for path in [root/'STOP.json',result_path]}
+                with mock.patch('campaign.approval_gate'),\
+                     mock.patch('campaign.verify_frozen',side_effect=AssertionError('Stopped before re-admission')),\
+                     mock.patch('campaign.run_native',side_effect=AssertionError('Stopped before any retry')):
+                    with self.assertRaisesRegex(GateError,'Campaign stopped'):
+                        execute(root,kind,root/'NO-ACTUAL-APPROVAL')
+                self.assertEqual(before,{path:digest(path) for path in before})
 
     def test_offline_routing_analysis_keeps_missingness_and_asymmetric_reads_separate(self):
         spec=importlib.util.spec_from_file_location('routing_analysis',ROUTING/'analyze.py')

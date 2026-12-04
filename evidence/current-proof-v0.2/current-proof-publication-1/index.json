@@ -1,0 +1,126 @@
+{
+  "schema_version": 1,
+  "kind": "SUPPORTING_LOCAL_EVIDENCE_INDEX",
+  "assembled_at_utc": "2026-11-11T20:24:41.171370+00:00",
+  "authority": "Review staging only. Requires orchestrator independent review before any repository addition. No phase/release acceptance, publication, push, deployment or new action approval.",
+  "candidate_reference": {
+    "local_commit": "1203d8cb517dd066587de84d6c74693331f7383c",
+    "selected_source_files": 82,
+    "fresh_clone_source_manifest_sha256": "fd1b5af9237007f882a6699d723e379ae4618abd0b36be97969d56c3995e73ee",
+    "final_experiment_freeze_status": "NOT_ASSERTED_BY_THIS_ASSEMBLY"
+  },
+  "evidence": [
+    {
+      "id": "showcases-9",
+      "report": "records/showcases-9/report.json",
+      "observed": "50/50 groups; 168 exact PNGs; 24 exact pre-launch source files; 50 required/50 observed, no missing cases/states.",
+      "source": "records/showcases-9/source-snapshot/snapshot.json"
+    },
+    {
+      "id": "manual-after-2",
+      "report": "records/user-manual-after-2/report.json",
+      "observed": "14/14 targeted desktop/CSS-viewport groups on an EARLIER 19-input snapshot; not source-identical to full9.",
+      "source": "records/user-manual-after-2/snapshot.json",
+      "three_changed_inputs_to_later_full9": [
+        {
+          "path": "examples/showcases/BRIEF.md",
+          "earlier_manual_sha256": "f03513f1d2c6ad0d9030444c1e32f5e41cab7a9b8e89011ca67f40b328aacf67",
+          "later_full9_sha256": "e63652f5c23cd5194696ef6a2b7c1c0808ea2525de9610ec30d982b3589e6d5e"
+        },
+        {
+          "path": "examples/showcases/dashboard/app.mjs",
+          "earlier_manual_sha256": "1d0819bd80068e3de8e1fccd95883a8630c4595e9e3e4aacc78ae5b786e7eb13",
+          "later_full9_sha256": "30068243788ebf2e2b7f1eb6af307b7914bc1efb1f69c1c04b2e34ad3a01b64a"
+        },
+        {
+          "path": "examples/showcases/dashboard/index.html",
+          "earlier_manual_sha256": "02deb708eaa00a789f19ff1a08fe30377abf1d11882a76a13012e2e44b8d170c",
+          "later_full9_sha256": "2f54c82c1ddf9ee55dfa2789acf3cd3f3fde0ef9d8fb2b4a843fe99de9cf4193"
+        }
+      ]
+    },
+    {
+      "id": "offline-session-after-1",
+      "report": "records/offline-session-after-1/report.json",
+      "observed": "6/6 affected lifecycle groups; source snapshot aliases match later full9 exactly."
+    },
+    {
+      "id": "independent-user-review-2",
+      "report": "records/independent-user-review-2/report.json",
+      "acceptance": "records/independent-user-review-2/acceptance.md",
+      "observed": "4/4 independent affected-flow groups; UQA-1 VERIFIED_FIXED for bound source only; earlier failure remains immutable and hash-indexed in exclusions."
+    },
+    {
+      "id": "rd03-independent-reacceptance-1",
+      "report": "records/rd03-independent-reacceptance-1/receipt.json",
+      "review": "records/rd03-independent-reacceptance-1/review.md",
+      "observed": "Independent existing-evidence RD03-only VERIFIED_FIXED judgment; eight actual image identities, current9 source24/24, original full6/full7 before/after bindings and explicit later-CSS identity bridge. No new browser or whole-design acceptance."
+    },
+    {
+      "id": "manual-user-retest-2",
+      "report": "records/manual-user-retest-2.json",
+      "classification": "USER_REPORTED",
+      "raw_answer": "geçt",
+      "observed": "User-reported pass of requested YER/FIELD flows; no independent source hash or browser/OS/zoom version supplied; no device/AT certification or release waiver."
+    },
+    {
+      "id": "matrix4",
+      "report": "records/local-matrix-attempt-4.json",
+      "observed": "Six actual local Windows cells: Python3.12.14/3.14.6 × Node22.23.4/24.22.1/26.3.0, all PASS.",
+      "later_doc_only_delta": "records/precommit-doc-only-delta.json",
+      "lineage": "Matrix input82 matches included clean-clone source82 except docs/current-status.md; exact before/after hashes retained. No runtime/code/test/fixture delta inferred."
+    },
+    {
+      "id": "fresh-clone-1",
+      "report": "records/fresh-clone-1/receipt.json",
+      "observed": "PASS for local clone of unpublished1203 candidate, source82 equivalence, core/media/archive, seven portable probes and local SPA/range/path test. Hosted CI not run."
+    },
+    {
+      "id": "install-firstuse-2",
+      "report": "records/install-firstuse-2/receipt.json",
+      "independent_delta": "records/installer-independent-review-postfix-2/addendum.md",
+      "observed": "Task-local lean install/conflict/replacement/restore integration PASS; final installer boundary addendum is bounded independently accepted evidence."
+    },
+    {
+      "id": "verification-browser-4",
+      "report": "records/verification-browser-4/verification.json",
+      "suite": "records/verification-browser-4/browser/test-summary.json",
+      "observed": "Scoped local synthetic-fixture browser checks; 11 result groups/108 contexts. Consolidated diagnostics and eight selected exact renders included; omitted per-capture detail hashes retained."
+    },
+    {
+      "id": "react-browser-4",
+      "report": "records/react-browser-4/results.json",
+      "observed": "15 local Chromium/SSR/StrictMode checks PASS; input95 manifests bind dependencies, which are not copied; two exact PNGs included."
+    },
+    {
+      "id": "journey-browser-4",
+      "report": "records/journey-browser-4/summary.json",
+      "observed": "Six actual browser groups including five negative controls; raw expected failure/unknown outcomes remain in each report."
+    },
+    {
+      "id": "parent-media-review-1",
+      "report": "records/parent-media-review-1.json",
+      "raw_measurement": "records/media-budget-lab/attempt-2/report.json",
+      "sheet": "records/media-all-frames-1/all49-row-major.png",
+      "observed": "Controller/parent review, not a separate independent reviewer: accepted within declared desktop laboratory scope; 30 samples, p95 31.100000001490116ms, max44.80000000447035ms. Every49 decoded-frame cell inspected; extraction receipt remains EXTRACTED_NOT_YET_VISUALLY_REVIEWED because later parent judgment is separate."
+    },
+    {
+      "id": "harness-prospective-final",
+      "report": "records/experiment-harness-review/prospective-delta-2026-11-11/receipt.json",
+      "review": "records/experiment-harness-review/prospective-delta-2026-11-11/review.md",
+      "observed": "Prospective common single-context delta independently accepted;18 offline tests. Not live trial results or launch authority."
+    },
+    {
+      "id": "harness-python312-earlier",
+      "report": "records/harness-python312-1/receipt.json",
+      "observed": "18 earlier WindowsPython3.12 offline tests on the source hashes in that receipt; distinct from later prospective harness hashes, not retroactively current."
+    }
+  ],
+  "limitations": {
+    "physical_devices": "UNAVAILABLE",
+    "assistive_technology": "UNAVAILABLE; no listening certification or waiver",
+    "hosted_ci": "NOT_RUN",
+    "release": "NOT_ASSERTED; no release/push by this assembly",
+    "evaluation": "Orchestrator reported ZERO trials at assignment. No evaluation trial/result or private evaluation material is included; later progress is not asserted."
+  }
+}

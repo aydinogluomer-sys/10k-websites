@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "checked_at_utc": "2026-11-11T15:50:18.667495+00:00",
+  "historical_binding_sha256": "5f1a6baaffc978158c9e100db3d37fe771b18496a60a5961bb5be353c1e92f98",
+  "baseline_files": 479,
+  "core_files": 19,
+  "exact_current_bytes_and_inventory_match": true,
+  "scope": "Current copies match per-file pinnedGitblob/originalcore evidence; no globalfiles changed"
+}

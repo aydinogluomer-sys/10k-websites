@@ -1,0 +1,978 @@
+{
+  "review_started_utc": "2026-11-12T08:22:37.8373754Z",
+  "original_audit_sha256": "fa0ae3ccdd5224fc8d98f7608ace198b7591af77db97d39e7794b5cc77d16049",
+  "source_checks": [
+    {
+      "path": "examples/showcases/behavior-manifest.json",
+      "expected": "4a9e89e1f7bb1b5e2913d07556075f955f6b6a0d1e8977431b21608aa92a43d0",
+      "current": "4a9e89e1f7bb1b5e2913d07556075f955f6b6a0d1e8977431b21608aa92a43d0",
+      "frozen": "4a9e89e1f7bb1b5e2913d07556075f955f6b6a0d1e8977431b21608aa92a43d0",
+      "match": true
+    },
+    {
+      "path": "examples/showcases/BRIEF.md",
+      "expected": "e63652f5c23cd5194696ef6a2b7c1c0808ea2525de9610ec30d982b3589e6d5e",
+      "current": "e63652f5c23cd5194696ef6a2b7c1c0808ea2525de9610ec30d982b3589e6d5e",
+      "frozen": "e63652f5c23cd5194696ef6a2b7c1c0808ea2525de9610ec30d982b3589e6d5e",
+      "match": true
+    },
+    {
+      "path": "examples/showcases/cinematic/app.mjs",
+      "expected": "dee098bd0622af98a385b4912a5ffb4cafebcd0d7c9afc19c44541c3d5ac902b",
+      "current": "dee098bd0622af98a385b4912a5ffb4cafebcd0d7c9afc19c44541c3d5ac902b",
+      "frozen": "dee098bd0622af98a385b4912a5ffb4cafebcd0d7c9afc19c44541c3d5ac902b",
+      "match": true
+    },
+    {
+      "path": "examples/showcases/cinematic/index.html",
+      "expected": "0105d3111b487191f9647b0c81c55f2279b75ed5403dad522459106860874d6f",
+      "current": "0105d3111b487191f9647b0c81c55f2279b75ed5403dad522459106860874d6f",
+      "frozen": "0105d3111b487191f9647b0c81c55f2279b75ed5403dad522459106860874d6f",
+      "match": true
+    },
+    {
+      "path": "examples/showcases/cinematic/media-build.json",
+      "expected": "2834ed14e32dcc42aa0b2208c3b885119ca811ac203c88f505a59243ed31003e",
+      "current": "2834ed14e32dcc42aa0b2208c3b885119ca811ac203c88f505a59243ed31003e",
+      "frozen": "2834ed14e32dcc42aa0b2208c3b885119ca811ac203c88f505a59243ed31003e",
+      "match": true
+    },
+    {
+      "path": "examples/showcases/cinematic/rotor.mp4",
+      "expected": "6f52513f7c78fe8c68967ccdbd8a96ed1cb18d0d0ebe501731323df3bf7d3f9c",
+      "current": "6f52513f7c78fe8c68967ccdbd8a96ed1cb18d0d0ebe501731323df3bf7d3f9c",
+      "frozen": "6f52513f7c78fe8c68967ccdbd8a96ed1cb18d0d0ebe501731323df3bf7d3f9c",
+      "match": true
+    },
+    {
+      "path": "examples/showcases/cinematic/rotor.svg",
+      "expected": "52ce453683a92a28e06f62e4012642476e8b075331f9bdd3369c0edc1457efbe",
+      "current": "52ce453683a92a28e06f62e4012642476e8b075331f9bdd3369c0edc1457efbe",
+      "frozen": "52ce453683a92a28e06f62e4012642476e8b075331f9bdd3369c0edc1457efbe",
+      "match": true
+    },
+    {
+      "path": "examples/showcases/cinematic/style.css",
+      "expected": "e85dcaa5d6abfcca034f4542313be35022c6f93ff4cf7c0ed115322b5922ef32",
+      "current": "e85dcaa5d6abfcca034f4542313be35022c6f93ff4cf7c0ed115322b5922ef32",
+      "frozen": "e85dcaa5d6abfcca034f4542313be35022c6f93ff4cf7c0ed115322b5922ef32",
+      "match": true
+    },
+    {
+      "path": "examples/showcases/dashboard/app.mjs",
+      "expected": "30068243788ebf2e2b7f1eb6af307b7914bc1efb1f69c1c04b2e34ad3a01b64a",
+      "current": "30068243788ebf2e2b7f1eb6af307b7914bc1efb1f69c1c04b2e34ad3a01b64a",
+      "frozen": "30068243788ebf2e2b7f1eb6af307b7914bc1efb1f69c1c04b2e34ad3a01b64a",
+      "match": true
+    },
+    {
+      "path": "examples/showcases/dashboard/index.html",
+      "expected": "2f54c82c1ddf9ee55dfa2789acf3cd3f3fde0ef9d8fb2b4a843fe99de9cf4193",
+      "current": "2f54c82c1ddf9ee55dfa2789acf3cd3f3fde0ef9d8fb2b4a843fe99de9cf4193",
+      "frozen": "2f54c82c1ddf9ee55dfa2789acf3cd3f3fde0ef9d8fb2b4a843fe99de9cf4193",
+      "match": true
+    },
+    {
+      "path": "examples/showcases/dashboard/style.css",
+      "expected": "68dbc59a8038492027843b5c2480f083ff5354655814d15f464ff72eba4612aa",
+      "current": "68dbc59a8038492027843b5c2480f083ff5354655814d15f464ff72eba4612aa",
+      "frozen": "68dbc59a8038492027843b5c2480f083ff5354655814d15f464ff72eba4612aa",
+      "match": true
+    },
+    {
+      "path": "examples/showcases/dashboard/tasks.json",
+      "expected": "1fbac767dce9500cc320fec52929645e8bf94f2d436cfb0baca4c6ade47060f0",
+      "current": "1fbac767dce9500cc320fec52929645e8bf94f2d436cfb0baca4c6ade47060f0",
+      "frozen": "1fbac767dce9500cc320fec52929645e8bf94f2d436cfb0baca4c6ade47060f0",
+      "match": true
+    },
+    {
+      "path": "examples/showcases/editorial/app.mjs",
+      "expected": "b95f5f24c9cdfd4ca7d94f7b59341ff9f9ea96b9e400ddda15043784c05b3289",
+      "current": "b95f5f24c9cdfd4ca7d94f7b59341ff9f9ea96b9e400ddda15043784c05b3289",
+      "frozen": "b95f5f24c9cdfd4ca7d94f7b59341ff9f9ea96b9e400ddda15043784c05b3289",
+      "match": true
+    },
+    {
+      "path": "examples/showcases/editorial/articles.json",
+      "expected": "e9de7a7ad341bd2c958f1723b129c1220df4a24386e76f464d3a6ad4815b4cfc",
+      "current": "e9de7a7ad341bd2c958f1723b129c1220df4a24386e76f464d3a6ad4815b4cfc",
+      "frozen": "e9de7a7ad341bd2c958f1723b129c1220df4a24386e76f464d3a6ad4815b4cfc",
+      "match": true
+    },
+    {
+      "path": "examples/showcases/editorial/index.html",
+      "expected": "0cb91e2dda89c1f21c2ecfb2816666c45bfc26b3b25752ad5dab800f0679af25",
+      "current": "0cb91e2dda89c1f21c2ecfb2816666c45bfc26b3b25752ad5dab800f0679af25",
+      "frozen": "0cb91e2dda89c1f21c2ecfb2816666c45bfc26b3b25752ad5dab800f0679af25",
+      "match": true
+    },
+    {
+      "path": "examples/showcases/editorial/style.css",
+      "expected": "24117b3aa62c55bae32e6f118f759bc4f0239dc76744e9b71d51100ee304bc31",
+      "current": "24117b3aa62c55bae32e6f118f759bc4f0239dc76744e9b71d51100ee304bc31",
+      "frozen": "24117b3aa62c55bae32e6f118f759bc4f0239dc76744e9b71d51100ee304bc31",
+      "match": true
+    },
+    {
+      "path": "examples/showcases/index.html",
+      "expected": "d3952f9d4f1c2bef0af608a09bda26554725cd0ee5496d950033a00abb892cfc",
+      "current": "d3952f9d4f1c2bef0af608a09bda26554725cd0ee5496d950033a00abb892cfc",
+      "frozen": "d3952f9d4f1c2bef0af608a09bda26554725cd0ee5496d950033a00abb892cfc",
+      "match": true
+    },
+    {
+      "path": "tests/showcases/build-media.mjs",
+      "expected": "af62630d3f915c95b7226323491037a9755d761c0c3f2672b0f170e3fe574508",
+      "current": "af62630d3f915c95b7226323491037a9755d761c0c3f2672b0f170e3fe574508",
+      "frozen": "af62630d3f915c95b7226323491037a9755d761c0c3f2672b0f170e3fe574508",
+      "match": true
+    },
+    {
+      "path": "tests/showcases/focus-review.mjs",
+      "expected": "e3dd801e23d07483d163e7b8b0597b5d5e6f6b811993d4c95d644a2e6d989391",
+      "current": "e3dd801e23d07483d163e7b8b0597b5d5e6f6b811993d4c95d644a2e6d989391",
+      "frozen": "e3dd801e23d07483d163e7b8b0597b5d5e6f6b811993d4c95d644a2e6d989391",
+      "match": true
+    },
+    {
+      "path": "tests/showcases/offline-session.mjs",
+      "expected": "b53476b9a63833d2610145dcc15b5a6decd50d1b796e28001467aee7196542ff",
+      "current": "b53476b9a63833d2610145dcc15b5a6decd50d1b796e28001467aee7196542ff",
+      "frozen": "b53476b9a63833d2610145dcc15b5a6decd50d1b796e28001467aee7196542ff",
+      "match": true
+    },
+    {
+      "path": "tests/showcases/run.mjs",
+      "expected": "1604ab4c32891543a55d3e37c7bbb05bea4ff96f717556ff0265555c9703333c",
+      "current": "1604ab4c32891543a55d3e37c7bbb05bea4ff96f717556ff0265555c9703333c",
+      "frozen": "1604ab4c32891543a55d3e37c7bbb05bea4ff96f717556ff0265555c9703333c",
+      "match": true
+    },
+    {
+      "path": "tests/showcases/user-manual.mjs",
+      "expected": "5d4d0b2ff3325f288fee7ff784514b6e999713fa80c7636f71956b3f208643ab",
+      "current": "5d4d0b2ff3325f288fee7ff784514b6e999713fa80c7636f71956b3f208643ab",
+      "frozen": "5d4d0b2ff3325f288fee7ff784514b6e999713fa80c7636f71956b3f208643ab",
+      "match": true
+    },
+    {
+      "path": "assets/runtime/media-provider.mjs",
+      "expected": "21c2fcfe77b3b4f47604f69ecbb8f63d7c62941c84cb0873b7ac460c85c28226",
+      "current": "21c2fcfe77b3b4f47604f69ecbb8f63d7c62941c84cb0873b7ac460c85c28226",
+      "frozen": "21c2fcfe77b3b4f47604f69ecbb8f63d7c62941c84cb0873b7ac460c85c28226",
+      "match": true
+    },
+    {
+      "path": "assets/runtime/scroll-video.mjs",
+      "expected": "eaf407bc8eb6ed0639ac23d6acf1a72926fc8b5e94b19160432017d12da7ae7d",
+      "current": "eaf407bc8eb6ed0639ac23d6acf1a72926fc8b5e94b19160432017d12da7ae7d",
+      "frozen": "eaf407bc8eb6ed0639ac23d6acf1a72926fc8b5e94b19160432017d12da7ae7d",
+      "match": true
+    }
+  ],
+  "source_summary": {
+    "matched": 24,
+    "total": 24
+  },
+  "inspected_images": [
+    {
+      "path": "showcases-9/cinematic-1440-initial.png",
+      "purpose": "AXIS full narrative, lower sections and local CTA",
+      "sha256": "6c1123b9e1267cdbb5547c7df54bb4992aa0595d5f3bef9366eeb3c60c578f64",
+      "width": 1440,
+      "height": 5139,
+      "viewed_with": "tools.view_image",
+      "judgment": "Actual PNG visually inspected, not inferred from dimensions/metrics"
+    },
+    {
+      "path": "showcases-9/editorial-1440-initial.png",
+      "purpose": "YER full publication hierarchy and lower sections",
+      "sha256": "980e482949260397640440d9f58d2f294c3934d825874b996a4024910f172c19",
+      "width": 1440,
+      "height": 4291,
+      "viewed_with": "tools.view_image",
+      "judgment": "Actual PNG visually inspected, not inferred from dimensions/metrics"
+    },
+    {
+      "path": "showcases-9/dashboard-1440-initial.png",
+      "purpose": "FIELD default complete 900px overview",
+      "sha256": "aad2eb5f9568b27cca025eb892c8770a796453a4fbab5e8045fa39cea2f134fd",
+      "width": 1440,
+      "height": 900,
+      "viewed_with": "tools.view_image",
+      "judgment": "Actual PNG visually inspected, not inferred from dimensions/metrics"
+    },
+    {
+      "path": "showcases-9/cinematic-390-success.png",
+      "purpose": "Phone confirmation preserves steel/graphite and project name",
+      "sha256": "9f373445f3bb8e9e6b75df90a7bc50f50dbf1a8f29179fd352b26ef1de88a9b3",
+      "width": 390,
+      "height": 986,
+      "viewed_with": "tools.view_image",
+      "judgment": "Actual PNG visually inspected, not inferred from dimensions/metrics"
+    },
+    {
+      "path": "showcases-9/editorial-390-reading.png",
+      "purpose": "Phone own article body and explicit saved/remove state",
+      "sha256": "310b4f802dce02c16ae1184730ef48701ad514f0a9d9f65c82e846bfe4f816e6",
+      "width": 344,
+      "height": 899,
+      "viewed_with": "tools.view_image",
+      "judgment": "Actual PNG visually inspected, not inferred from dimensions/metrics"
+    },
+    {
+      "path": "showcases-9/dashboard-320-created.png",
+      "purpose": "Current full phone long-title reflow",
+      "sha256": "cf2c72c2cc86d4d03cca78ac3f0c6592226dc846cfebc3f7de67e4725b711764",
+      "width": 320,
+      "height": 2323,
+      "viewed_with": "tools.view_image",
+      "judgment": "Actual PNG visually inspected, not inferred from dimensions/metrics"
+    },
+    {
+      "path": "showcases-9/dashboard-390-created.png",
+      "purpose": "Current phone long-title reflow and detail/action order",
+      "sha256": "9dcd174d8533b64e95b7f9bdbbb86cd74c40cd22acbb184885a50c8dbab57340",
+      "width": 390,
+      "height": 2233,
+      "viewed_with": "tools.view_image",
+      "judgment": "Actual PNG visually inspected, not inferred from dimensions/metrics"
+    },
+    {
+      "path": "rd03-before-1/dashboard-320-created-queue.png",
+      "purpose": "Actual pre-fix narrow title reading strip",
+      "sha256": "fbfca60ab11500cc26d4f980a8132b6db11945d34cf446ea622fa73d1d40f90e",
+      "width": 282,
+      "height": 929,
+      "viewed_with": "tools.view_image",
+      "judgment": "Actual PNG visually inspected, not inferred from dimensions/metrics"
+    },
+    {
+      "path": "rd03-after-1/dashboard-320-created-queue.png",
+      "purpose": "Actual post-fix broad title/owner row",
+      "sha256": "4114046be07356e20eb79ddb1116cef0981062442378f060efeceebd2201100a",
+      "width": 282,
+      "height": 876,
+      "viewed_with": "tools.view_image",
+      "judgment": "Actual PNG visually inspected, not inferred from dimensions/metrics"
+    },
+    {
+      "path": "showcases-9/editorial-calibration-before.png",
+      "purpose": "Educational one-result narrow card example",
+      "sha256": "7f239806ce34c043326dd3fa024ad37f9a54c2a149ee3298657058f9f31a5832",
+      "width": 1440,
+      "height": 892,
+      "viewed_with": "tools.view_image",
+      "judgment": "Actual PNG visually inspected, not inferred from dimensions/metrics"
+    },
+    {
+      "path": "showcases-9/editorial-calibration-after.png",
+      "purpose": "Educational corrected full-width image/text spread",
+      "sha256": "d064c5b41d67428168318c77b4d0e591521b52b29ad8183ccefd68ebeaaea4c1",
+      "width": 1440,
+      "height": 880,
+      "viewed_with": "tools.view_image",
+      "judgment": "Actual PNG visually inspected, not inferred from dimensions/metrics"
+    },
+    {
+      "path": "independent-user-review-2/restored-1440-503.png",
+      "purpose": "Current restored selectable work, accurate local metrics and catalog failure",
+      "sha256": "962a4168793d8d395f9a0a144fea8918119598839c33fd52dca99b50f72289ff",
+      "width": 1440,
+      "height": 900,
+      "viewed_with": "tools.view_image",
+      "judgment": "Actual PNG visually inspected, not inferred from dimensions/metrics"
+    },
+    {
+      "path": "independent-user-review-2/no-cache-390-503.png",
+      "purpose": "Current no-cache failure, unknown catalog truth and useful empty/detail",
+      "sha256": "e8deab57cc4832cf66eaf0c94b950ad3f4a9363492b17217619bcc726a26be5d",
+      "width": 390,
+      "height": 1717,
+      "viewed_with": "tools.view_image",
+      "judgment": "Actual PNG visually inspected, not inferred from dimensions/metrics"
+    },
+    {
+      "path": "showcases-9/editorial-density-low.png",
+      "purpose": "Same brief two broad columns and larger titles",
+      "sha256": "2517fc3d44f2f99137c231a41b82f5d6737113352fad556ec30473b7ff03e503",
+      "width": 1440,
+      "height": 2025,
+      "viewed_with": "tools.view_image",
+      "judgment": "Actual PNG visually inspected, not inferred from dimensions/metrics"
+    },
+    {
+      "path": "showcases-9/editorial-density-high.png",
+      "purpose": "Same brief three compact columns and smaller titles",
+      "sha256": "bdd6a4a3cea0ef7464dd2d9b9de8426eb07d5b055797ace3ec733b2e2f95b869",
+      "width": 1440,
+      "height": 1260,
+      "viewed_with": "tools.view_image",
+      "judgment": "Actual PNG visually inspected, not inferred from dimensions/metrics"
+    },
+    {
+      "path": "showcases-9/cinematic-experimentation-low.png",
+      "purpose": "Same brief restrained hero composition",
+      "sha256": "0aa720a523d8c4330a91b8e1107f60c70ce79c3d6895b478ae18d38b8a98c9f4",
+      "width": 1440,
+      "height": 847,
+      "viewed_with": "tools.view_image",
+      "judgment": "Actual PNG visually inspected, not inferred from dimensions/metrics"
+    },
+    {
+      "path": "showcases-9/cinematic-experimentation-high.png",
+      "purpose": "Same brief rotated object/olive countervoice without extra motion",
+      "sha256": "783988beaa05de3a7dd0f57d86a64c2e6b4a9ec32109b01f693821f7efa3c124",
+      "width": 1440,
+      "height": 847,
+      "viewed_with": "tools.view_image",
+      "judgment": "Actual PNG visually inspected, not inferred from dimensions/metrics"
+    },
+    {
+      "path": "showcases-9/cinematic-missing-media.png",
+      "purpose": "Failed movie retains poster/content and retry",
+      "sha256": "0fd7883d870624be4205ab5f441f67a64d12b8bbfd6c55d230af7c12e6827ebf",
+      "width": 1440,
+      "height": 1317,
+      "viewed_with": "tools.view_image",
+      "judgment": "Actual PNG visually inspected, not inferred from dimensions/metrics"
+    },
+    {
+      "path": "showcases-9/cinematic-390-reduced.png",
+      "purpose": "Complete phone static/reduced scene and onward journey",
+      "sha256": "66a253ad36198863ca6e4d12e76b3e37fff4e93f8ac2af11efcd58d82a1a274f",
+      "width": 391,
+      "height": 4820,
+      "viewed_with": "tools.view_image",
+      "judgment": "Actual PNG visually inspected, not inferred from dimensions/metrics"
+    },
+    {
+      "path": "showcases-9/editorial-768-initial.png",
+      "purpose": "Intermediate width typography, archive and full lower sections",
+      "sha256": "7935bf42176e43b35b77e832b1165c28c3933b8cb710fcaa08ba74f1ff4a9baf",
+      "width": 768,
+      "height": 4352,
+      "viewed_with": "tools.view_image",
+      "judgment": "Actual PNG visually inspected, not inferred from dimensions/metrics"
+    },
+    {
+      "path": "showcases-9/cinematic-1024-selection.png",
+      "purpose": "Intermediate width adjacent preview/control/selected-caption",
+      "sha256": "3e1df3ee5c4a77eec9810ccdeb1814e08fea48f44cbc8c1292723715a5af52e5",
+      "width": 1024,
+      "height": 914,
+      "viewed_with": "tools.view_image",
+      "judgment": "Actual PNG visually inspected, not inferred from dimensions/metrics"
+    },
+    {
+      "path": "showcases-9/dashboard-390-dialog-error.png",
+      "purpose": "Phone native dialog validation and visible input focus",
+      "sha256": "881c5023967a81f61f01e54c58748fc4abdfa6419dc0bebc0160123ec0046bf4",
+      "width": 390,
+      "height": 1913,
+      "viewed_with": "tools.view_image",
+      "judgment": "Actual PNG visually inspected, not inferred from dimensions/metrics"
+    }
+  ],
+  "reviewer_executed_browser": false,
+  "reviewer_executed_tests": false,
+  "candidate_or_test_edits": false,
+  "prohibited_evaluation_material_inspected": false,
+  "limits": [
+    "Existing Chrome CSS viewport evidence, not real devices or actual screen-reader listening.",
+    "No fresh benchmark or release verdict."
+  ],
+  "independent_user2_source_checks": [
+    {
+      "path": "assets/runtime/media-provider.mjs",
+      "expected": "21c2fcfe77b3b4f47604f69ecbb8f63d7c62941c84cb0873b7ac460c85c28226",
+      "current": "21c2fcfe77b3b4f47604f69ecbb8f63d7c62941c84cb0873b7ac460c85c28226",
+      "archived": "21c2fcfe77b3b4f47604f69ecbb8f63d7c62941c84cb0873b7ac460c85c28226",
+      "match": true
+    },
+    {
+      "path": "assets/runtime/scroll-video.mjs",
+      "expected": "eaf407bc8eb6ed0639ac23d6acf1a72926fc8b5e94b19160432017d12da7ae7d",
+      "current": "eaf407bc8eb6ed0639ac23d6acf1a72926fc8b5e94b19160432017d12da7ae7d",
+      "archived": "eaf407bc8eb6ed0639ac23d6acf1a72926fc8b5e94b19160432017d12da7ae7d",
+      "match": true
+    },
+    {
+      "path": "examples/showcases/behavior-manifest.json",
+      "expected": "4a9e89e1f7bb1b5e2913d07556075f955f6b6a0d1e8977431b21608aa92a43d0",
+      "current": "4a9e89e1f7bb1b5e2913d07556075f955f6b6a0d1e8977431b21608aa92a43d0",
+      "archived": "4a9e89e1f7bb1b5e2913d07556075f955f6b6a0d1e8977431b21608aa92a43d0",
+      "match": true
+    },
+    {
+      "path": "examples/showcases/BRIEF.md",
+      "expected": "e63652f5c23cd5194696ef6a2b7c1c0808ea2525de9610ec30d982b3589e6d5e",
+      "current": "e63652f5c23cd5194696ef6a2b7c1c0808ea2525de9610ec30d982b3589e6d5e",
+      "archived": "e63652f5c23cd5194696ef6a2b7c1c0808ea2525de9610ec30d982b3589e6d5e",
+      "match": true
+    },
+    {
+      "path": "examples/showcases/cinematic/app.mjs",
+      "expected": "dee098bd0622af98a385b4912a5ffb4cafebcd0d7c9afc19c44541c3d5ac902b",
+      "current": "dee098bd0622af98a385b4912a5ffb4cafebcd0d7c9afc19c44541c3d5ac902b",
+      "archived": "dee098bd0622af98a385b4912a5ffb4cafebcd0d7c9afc19c44541c3d5ac902b",
+      "match": true
+    },
+    {
+      "path": "examples/showcases/cinematic/index.html",
+      "expected": "0105d3111b487191f9647b0c81c55f2279b75ed5403dad522459106860874d6f",
+      "current": "0105d3111b487191f9647b0c81c55f2279b75ed5403dad522459106860874d6f",
+      "archived": "0105d3111b487191f9647b0c81c55f2279b75ed5403dad522459106860874d6f",
+      "match": true
+    },
+    {
+      "path": "examples/showcases/cinematic/media-build.json",
+      "expected": "2834ed14e32dcc42aa0b2208c3b885119ca811ac203c88f505a59243ed31003e",
+      "current": "2834ed14e32dcc42aa0b2208c3b885119ca811ac203c88f505a59243ed31003e",
+      "archived": "2834ed14e32dcc42aa0b2208c3b885119ca811ac203c88f505a59243ed31003e",
+      "match": true
+    },
+    {
+      "path": "examples/showcases/cinematic/rotor.mp4",
+      "expected": "6f52513f7c78fe8c68967ccdbd8a96ed1cb18d0d0ebe501731323df3bf7d3f9c",
+      "current": "6f52513f7c78fe8c68967ccdbd8a96ed1cb18d0d0ebe501731323df3bf7d3f9c",
+      "archived": "6f52513f7c78fe8c68967ccdbd8a96ed1cb18d0d0ebe501731323df3bf7d3f9c",
+      "match": true
+    },
+    {
+      "path": "examples/showcases/cinematic/rotor.svg",
+      "expected": "52ce453683a92a28e06f62e4012642476e8b075331f9bdd3369c0edc1457efbe",
+      "current": "52ce453683a92a28e06f62e4012642476e8b075331f9bdd3369c0edc1457efbe",
+      "archived": "52ce453683a92a28e06f62e4012642476e8b075331f9bdd3369c0edc1457efbe",
+      "match": true
+    },
+    {
+      "path": "examples/showcases/cinematic/style.css",
+      "expected": "e85dcaa5d6abfcca034f4542313be35022c6f93ff4cf7c0ed115322b5922ef32",
+      "current": "e85dcaa5d6abfcca034f4542313be35022c6f93ff4cf7c0ed115322b5922ef32",
+      "archived": "e85dcaa5d6abfcca034f4542313be35022c6f93ff4cf7c0ed115322b5922ef32",
+      "match": true
+    },
+    {
+      "path": "examples/showcases/dashboard/app.mjs",
+      "expected": "30068243788ebf2e2b7f1eb6af307b7914bc1efb1f69c1c04b2e34ad3a01b64a",
+      "current": "30068243788ebf2e2b7f1eb6af307b7914bc1efb1f69c1c04b2e34ad3a01b64a",
+      "archived": "30068243788ebf2e2b7f1eb6af307b7914bc1efb1f69c1c04b2e34ad3a01b64a",
+      "match": true
+    },
+    {
+      "path": "examples/showcases/dashboard/index.html",
+      "expected": "2f54c82c1ddf9ee55dfa2789acf3cd3f3fde0ef9d8fb2b4a843fe99de9cf4193",
+      "current": "2f54c82c1ddf9ee55dfa2789acf3cd3f3fde0ef9d8fb2b4a843fe99de9cf4193",
+      "archived": "2f54c82c1ddf9ee55dfa2789acf3cd3f3fde0ef9d8fb2b4a843fe99de9cf4193",
+      "match": true
+    },
+    {
+      "path": "examples/showcases/dashboard/style.css",
+      "expected": "68dbc59a8038492027843b5c2480f083ff5354655814d15f464ff72eba4612aa",
+      "current": "68dbc59a8038492027843b5c2480f083ff5354655814d15f464ff72eba4612aa",
+      "archived": "68dbc59a8038492027843b5c2480f083ff5354655814d15f464ff72eba4612aa",
+      "match": true
+    },
+    {
+      "path": "examples/showcases/dashboard/tasks.json",
+      "expected": "1fbac767dce9500cc320fec52929645e8bf94f2d436cfb0baca4c6ade47060f0",
+      "current": "1fbac767dce9500cc320fec52929645e8bf94f2d436cfb0baca4c6ade47060f0",
+      "archived": "1fbac767dce9500cc320fec52929645e8bf94f2d436cfb0baca4c6ade47060f0",
+      "match": true
+    },
+    {
+      "path": "examples/showcases/editorial/app.mjs",
+      "expected": "b95f5f24c9cdfd4ca7d94f7b59341ff9f9ea96b9e400ddda15043784c05b3289",
+      "current": "b95f5f24c9cdfd4ca7d94f7b59341ff9f9ea96b9e400ddda15043784c05b3289",
+      "archived": "b95f5f24c9cdfd4ca7d94f7b59341ff9f9ea96b9e400ddda15043784c05b3289",
+      "match": true
+    },
+    {
+      "path": "examples/showcases/editorial/articles.json",
+      "expected": "e9de7a7ad341bd2c958f1723b129c1220df4a24386e76f464d3a6ad4815b4cfc",
+      "current": "e9de7a7ad341bd2c958f1723b129c1220df4a24386e76f464d3a6ad4815b4cfc",
+      "archived": "e9de7a7ad341bd2c958f1723b129c1220df4a24386e76f464d3a6ad4815b4cfc",
+      "match": true
+    },
+    {
+      "path": "examples/showcases/editorial/index.html",
+      "expected": "0cb91e2dda89c1f21c2ecfb2816666c45bfc26b3b25752ad5dab800f0679af25",
+      "current": "0cb91e2dda89c1f21c2ecfb2816666c45bfc26b3b25752ad5dab800f0679af25",
+      "archived": "0cb91e2dda89c1f21c2ecfb2816666c45bfc26b3b25752ad5dab800f0679af25",
+      "match": true
+    },
+    {
+      "path": "examples/showcases/editorial/style.css",
+      "expected": "24117b3aa62c55bae32e6f118f759bc4f0239dc76744e9b71d51100ee304bc31",
+      "current": "24117b3aa62c55bae32e6f118f759bc4f0239dc76744e9b71d51100ee304bc31",
+      "archived": "24117b3aa62c55bae32e6f118f759bc4f0239dc76744e9b71d51100ee304bc31",
+      "match": true
+    },
+    {
+      "path": "examples/showcases/index.html",
+      "expected": "d3952f9d4f1c2bef0af608a09bda26554725cd0ee5496d950033a00abb892cfc",
+      "current": "d3952f9d4f1c2bef0af608a09bda26554725cd0ee5496d950033a00abb892cfc",
+      "archived": "d3952f9d4f1c2bef0af608a09bda26554725cd0ee5496d950033a00abb892cfc",
+      "match": true
+    },
+    {
+      "path": "tests/showcases/build-media.mjs",
+      "expected": "af62630d3f915c95b7226323491037a9755d761c0c3f2672b0f170e3fe574508",
+      "current": "af62630d3f915c95b7226323491037a9755d761c0c3f2672b0f170e3fe574508",
+      "archived": "af62630d3f915c95b7226323491037a9755d761c0c3f2672b0f170e3fe574508",
+      "match": true
+    },
+    {
+      "path": "tests/showcases/focus-review.mjs",
+      "expected": "e3dd801e23d07483d163e7b8b0597b5d5e6f6b811993d4c95d644a2e6d989391",
+      "current": "e3dd801e23d07483d163e7b8b0597b5d5e6f6b811993d4c95d644a2e6d989391",
+      "archived": "e3dd801e23d07483d163e7b8b0597b5d5e6f6b811993d4c95d644a2e6d989391",
+      "match": true
+    },
+    {
+      "path": "tests/showcases/offline-session.mjs",
+      "expected": "b53476b9a63833d2610145dcc15b5a6decd50d1b796e28001467aee7196542ff",
+      "current": "b53476b9a63833d2610145dcc15b5a6decd50d1b796e28001467aee7196542ff",
+      "archived": "b53476b9a63833d2610145dcc15b5a6decd50d1b796e28001467aee7196542ff",
+      "match": true
+    },
+    {
+      "path": "tests/showcases/run.mjs",
+      "expected": "1604ab4c32891543a55d3e37c7bbb05bea4ff96f717556ff0265555c9703333c",
+      "current": "1604ab4c32891543a55d3e37c7bbb05bea4ff96f717556ff0265555c9703333c",
+      "archived": "1604ab4c32891543a55d3e37c7bbb05bea4ff96f717556ff0265555c9703333c",
+      "match": true
+    },
+    {
+      "path": "tests/showcases/user-manual.mjs",
+      "expected": "5d4d0b2ff3325f288fee7ff784514b6e999713fa80c7636f71956b3f208643ab",
+      "current": "5d4d0b2ff3325f288fee7ff784514b6e999713fa80c7636f71956b3f208643ab",
+      "archived": "5d4d0b2ff3325f288fee7ff784514b6e999713fa80c7636f71956b3f208643ab",
+      "match": true
+    }
+  ],
+  "manual_after2_historical_sources": [
+    {
+      "path": "assets/runtime/media-provider.mjs",
+      "old_sha256": "21c2fcfe77b3b4f47604f69ecbb8f63d7c62941c84cb0873b7ac460c85c28226",
+      "current_sha256": "21c2fcfe77b3b4f47604f69ecbb8f63d7c62941c84cb0873b7ac460c85c28226",
+      "match": true
+    },
+    {
+      "path": "assets/runtime/scroll-video.mjs",
+      "old_sha256": "eaf407bc8eb6ed0639ac23d6acf1a72926fc8b5e94b19160432017d12da7ae7d",
+      "current_sha256": "eaf407bc8eb6ed0639ac23d6acf1a72926fc8b5e94b19160432017d12da7ae7d",
+      "match": true
+    },
+    {
+      "path": "examples/showcases/behavior-manifest.json",
+      "old_sha256": "4a9e89e1f7bb1b5e2913d07556075f955f6b6a0d1e8977431b21608aa92a43d0",
+      "current_sha256": "4a9e89e1f7bb1b5e2913d07556075f955f6b6a0d1e8977431b21608aa92a43d0",
+      "match": true
+    },
+    {
+      "path": "examples/showcases/BRIEF.md",
+      "old_sha256": "f03513f1d2c6ad0d9030444c1e32f5e41cab7a9b8e89011ca67f40b328aacf67",
+      "current_sha256": "e63652f5c23cd5194696ef6a2b7c1c0808ea2525de9610ec30d982b3589e6d5e",
+      "match": false
+    },
+    {
+      "path": "examples/showcases/index.html",
+      "old_sha256": "d3952f9d4f1c2bef0af608a09bda26554725cd0ee5496d950033a00abb892cfc",
+      "current_sha256": "d3952f9d4f1c2bef0af608a09bda26554725cd0ee5496d950033a00abb892cfc",
+      "match": true
+    },
+    {
+      "path": "examples/showcases/cinematic/app.mjs",
+      "old_sha256": "dee098bd0622af98a385b4912a5ffb4cafebcd0d7c9afc19c44541c3d5ac902b",
+      "current_sha256": "dee098bd0622af98a385b4912a5ffb4cafebcd0d7c9afc19c44541c3d5ac902b",
+      "match": true
+    },
+    {
+      "path": "examples/showcases/cinematic/index.html",
+      "old_sha256": "0105d3111b487191f9647b0c81c55f2279b75ed5403dad522459106860874d6f",
+      "current_sha256": "0105d3111b487191f9647b0c81c55f2279b75ed5403dad522459106860874d6f",
+      "match": true
+    },
+    {
+      "path": "examples/showcases/cinematic/media-build.json",
+      "old_sha256": "2834ed14e32dcc42aa0b2208c3b885119ca811ac203c88f505a59243ed31003e",
+      "current_sha256": "2834ed14e32dcc42aa0b2208c3b885119ca811ac203c88f505a59243ed31003e",
+      "match": true
+    },
+    {
+      "path": "examples/showcases/cinematic/rotor.mp4",
+      "old_sha256": "6f52513f7c78fe8c68967ccdbd8a96ed1cb18d0d0ebe501731323df3bf7d3f9c",
+      "current_sha256": "6f52513f7c78fe8c68967ccdbd8a96ed1cb18d0d0ebe501731323df3bf7d3f9c",
+      "match": true
+    },
+    {
+      "path": "examples/showcases/cinematic/rotor.svg",
+      "old_sha256": "52ce453683a92a28e06f62e4012642476e8b075331f9bdd3369c0edc1457efbe",
+      "current_sha256": "52ce453683a92a28e06f62e4012642476e8b075331f9bdd3369c0edc1457efbe",
+      "match": true
+    },
+    {
+      "path": "examples/showcases/cinematic/style.css",
+      "old_sha256": "e85dcaa5d6abfcca034f4542313be35022c6f93ff4cf7c0ed115322b5922ef32",
+      "current_sha256": "e85dcaa5d6abfcca034f4542313be35022c6f93ff4cf7c0ed115322b5922ef32",
+      "match": true
+    },
+    {
+      "path": "examples/showcases/dashboard/app.mjs",
+      "old_sha256": "1d0819bd80068e3de8e1fccd95883a8630c4595e9e3e4aacc78ae5b786e7eb13",
+      "current_sha256": "30068243788ebf2e2b7f1eb6af307b7914bc1efb1f69c1c04b2e34ad3a01b64a",
+      "match": false
+    },
+    {
+      "path": "examples/showcases/dashboard/index.html",
+      "old_sha256": "02deb708eaa00a789f19ff1a08fe30377abf1d11882a76a13012e2e44b8d170c",
+      "current_sha256": "2f54c82c1ddf9ee55dfa2789acf3cd3f3fde0ef9d8fb2b4a843fe99de9cf4193",
+      "match": false
+    },
+    {
+      "path": "examples/showcases/dashboard/style.css",
+      "old_sha256": "68dbc59a8038492027843b5c2480f083ff5354655814d15f464ff72eba4612aa",
+      "current_sha256": "68dbc59a8038492027843b5c2480f083ff5354655814d15f464ff72eba4612aa",
+      "match": true
+    },
+    {
+      "path": "examples/showcases/dashboard/tasks.json",
+      "old_sha256": "1fbac767dce9500cc320fec52929645e8bf94f2d436cfb0baca4c6ade47060f0",
+      "current_sha256": "1fbac767dce9500cc320fec52929645e8bf94f2d436cfb0baca4c6ade47060f0",
+      "match": true
+    },
+    {
+      "path": "examples/showcases/editorial/app.mjs",
+      "old_sha256": "b95f5f24c9cdfd4ca7d94f7b59341ff9f9ea96b9e400ddda15043784c05b3289",
+      "current_sha256": "b95f5f24c9cdfd4ca7d94f7b59341ff9f9ea96b9e400ddda15043784c05b3289",
+      "match": true
+    },
+    {
+      "path": "examples/showcases/editorial/articles.json",
+      "old_sha256": "e9de7a7ad341bd2c958f1723b129c1220df4a24386e76f464d3a6ad4815b4cfc",
+      "current_sha256": "e9de7a7ad341bd2c958f1723b129c1220df4a24386e76f464d3a6ad4815b4cfc",
+      "match": true
+    },
+    {
+      "path": "examples/showcases/editorial/index.html",
+      "old_sha256": "0cb91e2dda89c1f21c2ecfb2816666c45bfc26b3b25752ad5dab800f0679af25",
+      "current_sha256": "0cb91e2dda89c1f21c2ecfb2816666c45bfc26b3b25752ad5dab800f0679af25",
+      "match": true
+    },
+    {
+      "path": "examples/showcases/editorial/style.css",
+      "old_sha256": "24117b3aa62c55bae32e6f118f759bc4f0239dc76744e9b71d51100ee304bc31",
+      "current_sha256": "24117b3aa62c55bae32e6f118f759bc4f0239dc76744e9b71d51100ee304bc31",
+      "match": true
+    }
+  ],
+  "evidence_documents": [
+    {
+      "path": "original-audit.md",
+      "sha256": "fa0ae3ccdd5224fc8d98f7608ace198b7591af77db97d39e7794b5cc77d16049"
+    },
+    {
+      "path": "showcases-9/report.json",
+      "sha256": "b40e4d5aeeaba46001d32063c397f96c9539209d1b2ca826a040375b7206bbee"
+    },
+    {
+      "path": "showcases-9/cinematic-telemetry.json",
+      "sha256": "5565a9c44b29c7060b03bad628832b9ebe76d958b3f734c656cfe351edf716e0"
+    },
+    {
+      "path": "reference-design-review/report.md",
+      "sha256": "a421fd378ac60005da8d5baeeb69510c67ad2855d19208dae2cef116029d7514"
+    },
+    {
+      "path": "reference-ux-review/review.md",
+      "sha256": "ba504b44db794597cdcc4d34353f54073c50b294a277275229e23fc1cc306dc0"
+    },
+    {
+      "path": "reference-ux-review/reacceptance-1/addendum.md",
+      "sha256": "a319f8021e84600c3bd4083ee8c238a562c425bdacb6c39efea265541be801d3"
+    },
+    {
+      "path": "reference-ux-review/reacceptance-1/report.json",
+      "sha256": "9d24b88c0199fa04deb439cfe95c31e9e8d9efc4655237cfeb822bae929e0376"
+    },
+    {
+      "path": "rd03-independent-reacceptance-1/receipt.json",
+      "sha256": "245debcfbd80b61c7fb1993e38bf304d7cbcdf35e07014727d2e27ffb143c1b3"
+    },
+    {
+      "path": "rd03-independent-reacceptance-1/review.md",
+      "sha256": "09c02f96e112a2395a3b0e26408ab22b507cb6f443eb4886172fa7a3174c4782"
+    },
+    {
+      "path": "independent-user-review-2/acceptance.md",
+      "sha256": "e3a1bfe69f18a613609a21cacc62be40c6747204937672d9b384f42f3a7ccd35"
+    },
+    {
+      "path": "independent-user-review-2/report.json",
+      "sha256": "632d03e90940ebdaa1d566c40d1e282f9558c670946f952b8886809e36eab564"
+    },
+    {
+      "path": "independent-user-review-2/source-identity.json",
+      "sha256": "343295bac5439ef1859e14d4561319d913c1169e4a59cb93a8cbca86642a0550"
+    },
+    {
+      "path": "offline-session-after-1/report.json",
+      "sha256": "24a3300dc62356dcfc4124646140b420cf51917ac3c705d1bf87999e437063b3"
+    },
+    {
+      "path": "manual-user-report-1.md",
+      "sha256": "3801468cf7cc17bb22d05683a32c57fc6eb9ca3aed3e1abd3f6d968d173636e4"
+    },
+    {
+      "path": "manual-user-retest-2.json",
+      "sha256": "8a5072d2339a1beb484ced6541d9a6faca9654c56fb4f9e233a24b05cb1ae021"
+    },
+    {
+      "path": "user-manual-after-2/report.json",
+      "sha256": "093200beea180b81a92c09ab86e3a730d1bf3ddb3c7fa2ad8a1ba0786697f311"
+    },
+    {
+      "path": "journey-browser-4-guard.json",
+      "sha256": "5a9c0203cea3728590767a1dd7c30059bda0165ad47463a2775970e88124c106"
+    },
+    {
+      "path": "journey-browser-4/summary.json",
+      "sha256": "8015382163eaa6dca0552b0142ac2a185fbe83a32f754edf227e1ecbba8e5243"
+    },
+    {
+      "path": "journey-browser-4/positive/journey-report.json",
+      "sha256": "cb707402bf40295cd6a0c584678cbf2dfac78214ccfb9e7a11d682987d220b60"
+    },
+    {
+      "path": "journey-browser-4/missing-contrast/journey-report.json",
+      "sha256": "685201bcb91525f1eb7f2b4df24db5daffadc873a2f704ce3a3289bf732fb5b5"
+    },
+    {
+      "path": "journey-browser-4/unknown-contrast/journey-report.json",
+      "sha256": "8f24b498040f573b7300479005cced05514c54857af9bbf7fe27ab0bced655d3"
+    },
+    {
+      "path": "journey-browser-4/wrong-text-fill/journey-report.json",
+      "sha256": "e57be02ab37b7cd6da22ebd0b8183255217ef107103b20bf24e45185db063051"
+    },
+    {
+      "path": "journey-browser-4/lost-focus/journey-report.json",
+      "sha256": "43756bf6d0fcf8d39f2b010e6abb49aba23fd973e9a510399d586a2b64fa75d7"
+    },
+    {
+      "path": "journey-browser-4/wrong-asset/journey-report.json",
+      "sha256": "32bc6d9cc854f503fb1f6b1d542ef7915fa6b69c51c9b5f9506a9e1130888b39"
+    },
+    {
+      "path": "independent-code-review/postfix-addendum.md",
+      "sha256": "a733b2119495f26475a847144e2e1a19f692ca7e9c7f78f74694351d881a6452"
+    },
+    {
+      "path": "local-phase-coverage-1/receipt.json",
+      "sha256": "05d6ec3f4fb8b60dbb2b1dfa1ade6c01d7234f366913e5853d6f47f217825ddd"
+    }
+  ],
+  "additional_current_source_hashes": [
+    {
+      "path": "SKILL.md",
+      "sha256": "3372edb4d45db7f234a8bf6ef11f566b9bbd17f673f83d47288aab9c075febcd"
+    },
+    {
+      "path": "references/creative-direction.md",
+      "sha256": "c6eb6ea9a49a23c2f8aa9114695a9de4df9bf08033ddf72b26fc98e9c08dbaa8"
+    },
+    {
+      "path": "references/case-calibration.md",
+      "sha256": "065c8a90589443dd9b5fbb6c7cb29a6142d972a1de86076de891e321fc00fa3f"
+    },
+    {
+      "path": "references/quality.md",
+      "sha256": "ebe3bd5697bd573a6c9fa7614a08379d4c364a95ed15fabc2b2bd064e2c90e53"
+    },
+    {
+      "path": "references/implementation.md",
+      "sha256": "9c0f2ad1e04109a11874153246df9002a3d13e426eac867a00b567d259451446"
+    },
+    {
+      "path": "scripts/journey_check.mjs",
+      "sha256": "f0e4803eb0c8867097f498d2e41e0611d2eb5822b450d196dd1b46019dd9b8e7"
+    },
+    {
+      "path": "scripts/check_evidence.py",
+      "sha256": "b5c3d9ce80770f7fc2b6eb6775c168c135065b526a8a47ecd883c6123866574e"
+    },
+    {
+      "path": "tests/test_evidence.py",
+      "sha256": "fc3ca8d57a13834bb5ba0bd748e46a661bce30bf89c33a8b1f744bddad1d339c"
+    }
+  ],
+  "final_current_source_recheck": [
+    {
+      "path": "examples/showcases/behavior-manifest.json",
+      "expected": "4a9e89e1f7bb1b5e2913d07556075f955f6b6a0d1e8977431b21608aa92a43d0",
+      "actual": "4a9e89e1f7bb1b5e2913d07556075f955f6b6a0d1e8977431b21608aa92a43d0",
+      "match": true
+    },
+    {
+      "path": "examples/showcases/BRIEF.md",
+      "expected": "e63652f5c23cd5194696ef6a2b7c1c0808ea2525de9610ec30d982b3589e6d5e",
+      "actual": "e63652f5c23cd5194696ef6a2b7c1c0808ea2525de9610ec30d982b3589e6d5e",
+      "match": true
+    },
+    {
+      "path": "examples/showcases/cinematic/app.mjs",
+      "expected": "dee098bd0622af98a385b4912a5ffb4cafebcd0d7c9afc19c44541c3d5ac902b",
+      "actual": "dee098bd0622af98a385b4912a5ffb4cafebcd0d7c9afc19c44541c3d5ac902b",
+      "match": true
+    },
+    {
+      "path": "examples/showcases/cinematic/index.html",
+      "expected": "0105d3111b487191f9647b0c81c55f2279b75ed5403dad522459106860874d6f",
+      "actual": "0105d3111b487191f9647b0c81c55f2279b75ed5403dad522459106860874d6f",
+      "match": true
+    },
+    {
+      "path": "examples/showcases/cinematic/media-build.json",
+      "expected": "2834ed14e32dcc42aa0b2208c3b885119ca811ac203c88f505a59243ed31003e",
+      "actual": "2834ed14e32dcc42aa0b2208c3b885119ca811ac203c88f505a59243ed31003e",
+      "match": true
+    },
+    {
+      "path": "examples/showcases/cinematic/rotor.mp4",
+      "expected": "6f52513f7c78fe8c68967ccdbd8a96ed1cb18d0d0ebe501731323df3bf7d3f9c",
+      "actual": "6f52513f7c78fe8c68967ccdbd8a96ed1cb18d0d0ebe501731323df3bf7d3f9c",
+      "match": true
+    },
+    {
+      "path": "examples/showcases/cinematic/rotor.svg",
+      "expected": "52ce453683a92a28e06f62e4012642476e8b075331f9bdd3369c0edc1457efbe",
+      "actual": "52ce453683a92a28e06f62e4012642476e8b075331f9bdd3369c0edc1457efbe",
+      "match": true
+    },
+    {
+      "path": "examples/showcases/cinematic/style.css",
+      "expected": "e85dcaa5d6abfcca034f4542313be35022c6f93ff4cf7c0ed115322b5922ef32",
+      "actual": "e85dcaa5d6abfcca034f4542313be35022c6f93ff4cf7c0ed115322b5922ef32",
+      "match": true
+    },
+    {
+      "path": "examples/showcases/dashboard/app.mjs",
+      "expected": "30068243788ebf2e2b7f1eb6af307b7914bc1efb1f69c1c04b2e34ad3a01b64a",
+      "actual": "30068243788ebf2e2b7f1eb6af307b7914bc1efb1f69c1c04b2e34ad3a01b64a",
+      "match": true
+    },
+    {
+      "path": "examples/showcases/dashboard/index.html",
+      "expected": "2f54c82c1ddf9ee55dfa2789acf3cd3f3fde0ef9d8fb2b4a843fe99de9cf4193",
+      "actual": "2f54c82c1ddf9ee55dfa2789acf3cd3f3fde0ef9d8fb2b4a843fe99de9cf4193",
+      "match": true
+    },
+    {
+      "path": "examples/showcases/dashboard/style.css",
+      "expected": "68dbc59a8038492027843b5c2480f083ff5354655814d15f464ff72eba4612aa",
+      "actual": "68dbc59a8038492027843b5c2480f083ff5354655814d15f464ff72eba4612aa",
+      "match": true
+    },
+    {
+      "path": "examples/showcases/dashboard/tasks.json",
+      "expected": "1fbac767dce9500cc320fec52929645e8bf94f2d436cfb0baca4c6ade47060f0",
+      "actual": "1fbac767dce9500cc320fec52929645e8bf94f2d436cfb0baca4c6ade47060f0",
+      "match": true
+    },
+    {
+      "path": "examples/showcases/editorial/app.mjs",
+      "expected": "b95f5f24c9cdfd4ca7d94f7b59341ff9f9ea96b9e400ddda15043784c05b3289",
+      "actual": "b95f5f24c9cdfd4ca7d94f7b59341ff9f9ea96b9e400ddda15043784c05b3289",
+      "match": true
+    },
+    {
+      "path": "examples/showcases/editorial/articles.json",
+      "expected": "e9de7a7ad341bd2c958f1723b129c1220df4a24386e76f464d3a6ad4815b4cfc",
+      "actual": "e9de7a7ad341bd2c958f1723b129c1220df4a24386e76f464d3a6ad4815b4cfc",
+      "match": true
+    },
+    {
+      "path": "examples/showcases/editorial/index.html",
+      "expected": "0cb91e2dda89c1f21c2ecfb2816666c45bfc26b3b25752ad5dab800f0679af25",
+      "actual": "0cb91e2dda89c1f21c2ecfb2816666c45bfc26b3b25752ad5dab800f0679af25",
+      "match": true
+    },
+    {
+      "path": "examples/showcases/editorial/style.css",
+      "expected": "24117b3aa62c55bae32e6f118f759bc4f0239dc76744e9b71d51100ee304bc31",
+      "actual": "24117b3aa62c55bae32e6f118f759bc4f0239dc76744e9b71d51100ee304bc31",
+      "match": true
+    },
+    {
+      "path": "examples/showcases/index.html",
+      "expected": "d3952f9d4f1c2bef0af608a09bda26554725cd0ee5496d950033a00abb892cfc",
+      "actual": "d3952f9d4f1c2bef0af608a09bda26554725cd0ee5496d950033a00abb892cfc",
+      "match": true
+    },
+    {
+      "path": "tests/showcases/build-media.mjs",
+      "expected": "af62630d3f915c95b7226323491037a9755d761c0c3f2672b0f170e3fe574508",
+      "actual": "af62630d3f915c95b7226323491037a9755d761c0c3f2672b0f170e3fe574508",
+      "match": true
+    },
+    {
+      "path": "tests/showcases/focus-review.mjs",
+      "expected": "e3dd801e23d07483d163e7b8b0597b5d5e6f6b811993d4c95d644a2e6d989391",
+      "actual": "e3dd801e23d07483d163e7b8b0597b5d5e6f6b811993d4c95d644a2e6d989391",
+      "match": true
+    },
+    {
+      "path": "tests/showcases/offline-session.mjs",
+      "expected": "b53476b9a63833d2610145dcc15b5a6decd50d1b796e28001467aee7196542ff",
+      "actual": "b53476b9a63833d2610145dcc15b5a6decd50d1b796e28001467aee7196542ff",
+      "match": true
+    },
+    {
+      "path": "tests/showcases/run.mjs",
+      "expected": "1604ab4c32891543a55d3e37c7bbb05bea4ff96f717556ff0265555c9703333c",
+      "actual": "1604ab4c32891543a55d3e37c7bbb05bea4ff96f717556ff0265555c9703333c",
+      "match": true
+    },
+    {
+      "path": "tests/showcases/user-manual.mjs",
+      "expected": "5d4d0b2ff3325f288fee7ff784514b6e999713fa80c7636f71956b3f208643ab",
+      "actual": "5d4d0b2ff3325f288fee7ff784514b6e999713fa80c7636f71956b3f208643ab",
+      "match": true
+    },
+    {
+      "path": "assets/runtime/media-provider.mjs",
+      "expected": "21c2fcfe77b3b4f47604f69ecbb8f63d7c62941c84cb0873b7ac460c85c28226",
+      "actual": "21c2fcfe77b3b4f47604f69ecbb8f63d7c62941c84cb0873b7ac460c85c28226",
+      "match": true
+    },
+    {
+      "path": "assets/runtime/scroll-video.mjs",
+      "expected": "eaf407bc8eb6ed0639ac23d6acf1a72926fc8b5e94b19160432017d12da7ae7d",
+      "actual": "eaf407bc8eb6ed0639ac23d6acf1a72926fc8b5e94b19160432017d12da7ae7d",
+      "match": true
+    }
+  ],
+  "reviewed_at_utc": "2026-11-12T08:30:56.246407Z",
+  "recommended_counts": {
+    "VERIFIED": 9,
+    "NOT_VERIFIED": 3
+  },
+  "clarification": "Answered by parent: no additional authorized non-experiment working-slice/interrupted-resume runtime receipt exists; planned exercise cannot close current AUD-10/33 gaps.",
+  "review_output_hashes": [
+    {
+      "path": "coverage.json",
+      "sha256": "e55a1d45437366de9531cbb0ca1a721451fa66982d4394a02a4886b737f2003b"
+    },
+    {
+      "path": "review.md",
+      "sha256": "d1cc3a79e9600a4ed7550824cd60f013e51d1ef5a3b6b5c344ed8d73de028762"
+    },
+    {
+      "path": "progress.json",
+      "sha256": "cf7f962d23cdc9d188259e3be0591d18a34bc5146c6143bb31b2d6c5c308b0a0"
+    }
+  ]
+}

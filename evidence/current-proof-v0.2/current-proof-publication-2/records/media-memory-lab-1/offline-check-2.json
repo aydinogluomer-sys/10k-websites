@@ -1,0 +1,311 @@
+{
+  "status": "PASS",
+  "kind": "REAL_OWN_NODE_PROCESS_COLLECTOR_CHECK_NOT_CHROME",
+  "atUtc": "2026-11-12T09:04:19.290Z",
+  "syntax": "PowerShell parser PASS",
+  "rootPid": 29568,
+  "childPid": 7704,
+  "samples": [
+    {
+      "currentOwnedPids": [
+        7704,
+        27660,
+        28220,
+        29568,
+        31688
+      ],
+      "id": 1,
+      "enumerationSucceeded": true,
+      "finishedAtUtc": "2026-11-12T09:04:18.6726583Z",
+      "startedAtUtc": "2026-11-12T09:04:18.1559153Z",
+      "phase": "controlled-own-node-tree",
+      "enumerationMethod": "Local Win32_Process CIM PID/parent/name/creation only",
+      "rows": [
+        {
+          "pid": 7704,
+          "startUtc": "2026-11-12T09:04:16.7540675Z",
+          "identity": "7704@2026-11-12T09:04:16.7540675Z",
+          "parentPid": 29568,
+          "name": "node.exe",
+          "creationTimeUtc": "2026-11-12T09:04:16.7540670Z",
+          "ownership": [
+            "owned-descendant"
+          ],
+          "status": "alive",
+          "privateBytes": 15896576,
+          "workingSetBytes": 32301056,
+          "sampledAtUtc": "2026-11-12T09:04:18.6166472Z",
+          "errorType": null
+        },
+        {
+          "pid": 27660,
+          "startUtc": "2026-11-12T09:04:16.7606407Z",
+          "identity": "27660@2026-11-12T09:04:16.7606407Z",
+          "parentPid": 29568,
+          "name": "powershell.exe",
+          "creationTimeUtc": "2026-11-12T09:04:16.7606400Z",
+          "ownership": [
+            "owned-descendant"
+          ],
+          "status": "alive",
+          "privateBytes": 75374592,
+          "workingSetBytes": 101142528,
+          "sampledAtUtc": "2026-11-12T09:04:18.6556641Z",
+          "errorType": null
+        },
+        {
+          "pid": 28220,
+          "startUtc": "2026-11-12T09:04:16.7764459Z",
+          "identity": "28220@2026-11-12T09:04:16.7764459Z",
+          "parentPid": 27660,
+          "name": "conhost.exe",
+          "creationTimeUtc": "2026-11-12T09:04:16.7764450Z",
+          "ownership": [
+            "owned-descendant"
+          ],
+          "status": "alive",
+          "privateBytes": 1236992,
+          "workingSetBytes": 8134656,
+          "sampledAtUtc": "2026-11-12T09:04:18.6626573Z",
+          "errorType": null
+        },
+        {
+          "pid": 29568,
+          "startUtc": "2026-11-12T09:04:15.6455276Z",
+          "identity": "29568@2026-11-12T09:04:15.6455276Z",
+          "parentPid": 29896,
+          "name": "node.exe",
+          "creationTimeUtc": "2026-11-12T09:04:15.6455270Z",
+          "ownership": [
+            "root"
+          ],
+          "status": "alive",
+          "privateBytes": 18690048,
+          "workingSetBytes": 35819520,
+          "sampledAtUtc": "2026-11-12T09:04:18.6656892Z",
+          "errorType": null
+        },
+        {
+          "pid": 31688,
+          "startUtc": "2026-11-12T09:04:16.7611949Z",
+          "identity": "31688@2026-11-12T09:04:16.7611949Z",
+          "parentPid": 7704,
+          "name": "conhost.exe",
+          "creationTimeUtc": "2026-11-12T09:04:16.7611940Z",
+          "ownership": [
+            "owned-descendant"
+          ],
+          "status": "alive",
+          "privateBytes": 1277952,
+          "workingSetBytes": 8167424,
+          "sampledAtUtc": "2026-11-12T09:04:18.6686902Z",
+          "errorType": null
+        }
+      ],
+      "status": "sample",
+      "enumerationError": null
+    },
+    {
+      "currentOwnedPids": [
+        7704,
+        27660,
+        28220,
+        29568,
+        31688
+      ],
+      "id": 2,
+      "enumerationSucceeded": true,
+      "finishedAtUtc": "2026-11-12T09:04:19.0996211Z",
+      "startedAtUtc": "2026-11-12T09:04:18.8834552Z",
+      "phase": "controlled-own-node-tree",
+      "enumerationMethod": "Local Win32_Process CIM PID/parent/name/creation only",
+      "rows": [
+        {
+          "pid": 7704,
+          "startUtc": "2026-11-12T09:04:16.7540675Z",
+          "identity": "7704@2026-11-12T09:04:16.7540675Z",
+          "parentPid": 29568,
+          "name": "node.exe",
+          "creationTimeUtc": "2026-11-12T09:04:16.7540670Z",
+          "ownership": [
+            "previous-owned-identity"
+          ],
+          "status": "alive",
+          "privateBytes": 15896576,
+          "workingSetBytes": 32301056,
+          "sampledAtUtc": "2026-11-12T09:04:19.0841052Z",
+          "errorType": null
+        },
+        {
+          "pid": 27660,
+          "startUtc": "2026-11-12T09:04:16.7606407Z",
+          "identity": "27660@2026-11-12T09:04:16.7606407Z",
+          "parentPid": 29568,
+          "name": "powershell.exe",
+          "creationTimeUtc": "2026-11-12T09:04:16.7606400Z",
+          "ownership": [
+            "previous-owned-identity"
+          ],
+          "status": "alive",
+          "privateBytes": 90660864,
+          "workingSetBytes": 116527104,
+          "sampledAtUtc": "2026-11-12T09:04:19.0871073Z",
+          "errorType": null
+        },
+        {
+          "pid": 28220,
+          "startUtc": "2026-11-12T09:04:16.7764459Z",
+          "identity": "28220@2026-11-12T09:04:16.7764459Z",
+          "parentPid": 27660,
+          "name": "conhost.exe",
+          "creationTimeUtc": "2026-11-12T09:04:16.7764450Z",
+          "ownership": [
+            "previous-owned-identity"
+          ],
+          "status": "alive",
+          "privateBytes": 1236992,
+          "workingSetBytes": 8134656,
+          "sampledAtUtc": "2026-11-12T09:04:19.0901066Z",
+          "errorType": null
+        },
+        {
+          "pid": 29568,
+          "startUtc": "2026-11-12T09:04:15.6455276Z",
+          "identity": "29568@2026-11-12T09:04:15.6455276Z",
+          "parentPid": 29896,
+          "name": "node.exe",
+          "creationTimeUtc": "2026-11-12T09:04:15.6455270Z",
+          "ownership": [
+            "previous-owned-identity",
+            "root"
+          ],
+          "status": "alive",
+          "privateBytes": 18690048,
+          "workingSetBytes": 35901440,
+          "sampledAtUtc": "2026-11-12T09:04:19.0931068Z",
+          "errorType": null
+        },
+        {
+          "pid": 31688,
+          "startUtc": "2026-11-12T09:04:16.7611949Z",
+          "identity": "31688@2026-11-12T09:04:16.7611949Z",
+          "parentPid": 7704,
+          "name": "conhost.exe",
+          "creationTimeUtc": "2026-11-12T09:04:16.7611940Z",
+          "ownership": [
+            "previous-owned-identity"
+          ],
+          "status": "alive",
+          "privateBytes": 1277952,
+          "workingSetBytes": 8167424,
+          "sampledAtUtc": "2026-11-12T09:04:19.0951075Z",
+          "errorType": null
+        }
+      ],
+      "status": "sample",
+      "enumerationError": null
+    },
+    {
+      "currentOwnedPids": [
+        27660,
+        28220,
+        29568
+      ],
+      "id": 3,
+      "enumerationSucceeded": true,
+      "finishedAtUtc": "2026-11-12T09:04:19.2882672Z",
+      "startedAtUtc": "2026-11-12T09:04:19.1067881Z",
+      "phase": "controlled-child-terminated",
+      "enumerationMethod": "Local Win32_Process CIM PID/parent/name/creation only",
+      "rows": [
+        {
+          "pid": 27660,
+          "startUtc": "2026-11-12T09:04:16.7606407Z",
+          "identity": "27660@2026-11-12T09:04:16.7606407Z",
+          "parentPid": 29568,
+          "name": "powershell.exe",
+          "creationTimeUtc": "2026-11-12T09:04:16.7606400Z",
+          "ownership": [
+            "previous-owned-identity"
+          ],
+          "status": "alive",
+          "privateBytes": 100921344,
+          "workingSetBytes": 126967808,
+          "sampledAtUtc": "2026-11-12T09:04:19.2706780Z",
+          "errorType": null
+        },
+        {
+          "pid": 28220,
+          "startUtc": "2026-11-12T09:04:16.7764459Z",
+          "identity": "28220@2026-11-12T09:04:16.7764459Z",
+          "parentPid": 27660,
+          "name": "conhost.exe",
+          "creationTimeUtc": "2026-11-12T09:04:16.7764450Z",
+          "ownership": [
+            "previous-owned-identity"
+          ],
+          "status": "alive",
+          "privateBytes": 1236992,
+          "workingSetBytes": 8134656,
+          "sampledAtUtc": "2026-11-12T09:04:19.2726968Z",
+          "errorType": null
+        },
+        {
+          "pid": 29568,
+          "startUtc": "2026-11-12T09:04:15.6455276Z",
+          "identity": "29568@2026-11-12T09:04:15.6455276Z",
+          "parentPid": 29896,
+          "name": "node.exe",
+          "creationTimeUtc": "2026-11-12T09:04:15.6455270Z",
+          "ownership": [
+            "previous-owned-identity",
+            "root"
+          ],
+          "status": "alive",
+          "privateBytes": 18690048,
+          "workingSetBytes": 35975168,
+          "sampledAtUtc": "2026-11-12T09:04:19.2759320Z",
+          "errorType": null
+        },
+        {
+          "pid": 7704,
+          "startUtc": "2026-11-12T09:04:16.7540675Z",
+          "identity": "7704@2026-11-12T09:04:16.7540675Z",
+          "parentPid": null,
+          "name": null,
+          "creationTimeUtc": null,
+          "ownership": [
+            "previous-owned-identity"
+          ],
+          "status": "missing",
+          "privateBytes": null,
+          "workingSetBytes": null,
+          "sampledAtUtc": "2026-11-12T09:04:19.2847965Z",
+          "errorType": null
+        },
+        {
+          "pid": 31688,
+          "startUtc": "2026-11-12T09:04:16.7611949Z",
+          "identity": "31688@2026-11-12T09:04:16.7611949Z",
+          "parentPid": null,
+          "name": null,
+          "creationTimeUtc": null,
+          "ownership": [
+            "previous-owned-identity"
+          ],
+          "status": "missing",
+          "privateBytes": null,
+          "workingSetBytes": null,
+          "sampledAtUtc": "2026-11-12T09:04:19.2882672Z",
+          "errorType": null
+        }
+      ],
+      "status": "sample",
+      "enumerationError": null
+    }
+  ],
+  "limitations": [
+    "No browser/server was started.",
+    "Controlled check root includes its owned PowerShell bridge, which is excluded from later Chrome-tree measurements by ownership."
+  ]
+}

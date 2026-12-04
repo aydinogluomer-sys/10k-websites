@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "actual_browser_groups": 6,
+  "negative_controls": [
+    "unknown-contrast",
+    "missing-contrast",
+    "wrong-text-fill",
+    "lost-focus",
+    "wrong-asset"
+  ]
+}

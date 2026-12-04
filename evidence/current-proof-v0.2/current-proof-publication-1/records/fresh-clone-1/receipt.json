@@ -1,0 +1,32 @@
+{
+  "status": "PASS",
+  "at_utc": "2026-11-11T16:16:29.908488+00:00",
+  "commit": "1203d8cb517dd066587de84d6c74693331f7383c",
+  "scope": "Actual clean local Git pack clone, selected clone/export equivalence, core+media/archive, seven portable probes and local SPA/range/path test",
+  "selected_files": 82,
+  "source_manifest_sha256": "fd1b5af9237007f882a6699d723e379ae4618abd0b36be97969d56c3995e73ee",
+  "checks": [
+    {
+      "name": "verify",
+      "exit_code": 0,
+      "log_sha256": "2cb2f0b9f0721a8236231f6107ca28e3718fc65831a594ac8d40dacc71a960f6"
+    },
+    {
+      "name": "seven-probes",
+      "exit_code": 0,
+      "log_sha256": "590d67ea3381d8b876ba1e6b2bf50446418b3307ba20411ac2dfe1b9187c4342"
+    },
+    {
+      "name": "transport",
+      "exit_code": 0,
+      "log_sha256": "6bcb1fa40c91eb145119ad9b404bfc7d1a3eb2e1ec44b220a7cfac016c18ed75"
+    }
+  ],
+  "working_tree_clean": true,
+  "source_unchanged": true,
+  "remote_push": false,
+  "limits": [
+    "Local clone of an unpublished candidate, not GitHub hosted CI",
+    "Optional browser already checked separately; physical devices/AT unavailable"
+  ]
+}

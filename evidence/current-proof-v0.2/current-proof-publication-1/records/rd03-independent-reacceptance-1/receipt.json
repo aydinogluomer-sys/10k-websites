@@ -1,0 +1,924 @@
+{
+  "reviewedAt": "2026-11-11T20:19:45.032Z",
+  "scope": "RD03 only: long Turkish FIELD queue title reading measure at320/390, retained14/12 type and900px default desktop",
+  "mode": "Formal Spec Team Mode independent read-only existing-evidence reacceptance",
+  "verdict": "VERIFIED_FIXED",
+  "reviewerExecutedBrowser": false,
+  "newProductOrTestChanges": false,
+  "current9": {
+    "snapshotSha256": "16dbefdcd06e196b629312eec488670ded384c539100269b5de394208043a50d",
+    "reportSha256": "b40e4d5aeeaba46001d32063c397f96c9539209d1b2ca826a040375b7206bbee",
+    "snapshotTiming": "Before browser launch",
+    "recordedInputs": 24,
+    "allInputsMatch": true,
+    "bindings": [
+      {
+        "path": "examples/showcases/behavior-manifest.json",
+        "manifestSha256": "4a9e89e1f7bb1b5e2913d07556075f955f6b6a0d1e8977431b21608aa92a43d0",
+        "frozenSha256": "4a9e89e1f7bb1b5e2913d07556075f955f6b6a0d1e8977431b21608aa92a43d0",
+        "currentSha256": "4a9e89e1f7bb1b5e2913d07556075f955f6b6a0d1e8977431b21608aa92a43d0",
+        "match": true
+      },
+      {
+        "path": "examples/showcases/BRIEF.md",
+        "manifestSha256": "e63652f5c23cd5194696ef6a2b7c1c0808ea2525de9610ec30d982b3589e6d5e",
+        "frozenSha256": "e63652f5c23cd5194696ef6a2b7c1c0808ea2525de9610ec30d982b3589e6d5e",
+        "currentSha256": "e63652f5c23cd5194696ef6a2b7c1c0808ea2525de9610ec30d982b3589e6d5e",
+        "match": true
+      },
+      {
+        "path": "examples/showcases/cinematic/app.mjs",
+        "manifestSha256": "dee098bd0622af98a385b4912a5ffb4cafebcd0d7c9afc19c44541c3d5ac902b",
+        "frozenSha256": "dee098bd0622af98a385b4912a5ffb4cafebcd0d7c9afc19c44541c3d5ac902b",
+        "currentSha256": "dee098bd0622af98a385b4912a5ffb4cafebcd0d7c9afc19c44541c3d5ac902b",
+        "match": true
+      },
+      {
+        "path": "examples/showcases/cinematic/index.html",
+        "manifestSha256": "0105d3111b487191f9647b0c81c55f2279b75ed5403dad522459106860874d6f",
+        "frozenSha256": "0105d3111b487191f9647b0c81c55f2279b75ed5403dad522459106860874d6f",
+        "currentSha256": "0105d3111b487191f9647b0c81c55f2279b75ed5403dad522459106860874d6f",
+        "match": true
+      },
+      {
+        "path": "examples/showcases/cinematic/media-build.json",
+        "manifestSha256": "2834ed14e32dcc42aa0b2208c3b885119ca811ac203c88f505a59243ed31003e",
+        "frozenSha256": "2834ed14e32dcc42aa0b2208c3b885119ca811ac203c88f505a59243ed31003e",
+        "currentSha256": "2834ed14e32dcc42aa0b2208c3b885119ca811ac203c88f505a59243ed31003e",
+        "match": true
+      },
+      {
+        "path": "examples/showcases/cinematic/rotor.mp4",
+        "manifestSha256": "6f52513f7c78fe8c68967ccdbd8a96ed1cb18d0d0ebe501731323df3bf7d3f9c",
+        "frozenSha256": "6f52513f7c78fe8c68967ccdbd8a96ed1cb18d0d0ebe501731323df3bf7d3f9c",
+        "currentSha256": "6f52513f7c78fe8c68967ccdbd8a96ed1cb18d0d0ebe501731323df3bf7d3f9c",
+        "match": true
+      },
+      {
+        "path": "examples/showcases/cinematic/rotor.svg",
+        "manifestSha256": "52ce453683a92a28e06f62e4012642476e8b075331f9bdd3369c0edc1457efbe",
+        "frozenSha256": "52ce453683a92a28e06f62e4012642476e8b075331f9bdd3369c0edc1457efbe",
+        "currentSha256": "52ce453683a92a28e06f62e4012642476e8b075331f9bdd3369c0edc1457efbe",
+        "match": true
+      },
+      {
+        "path": "examples/showcases/cinematic/style.css",
+        "manifestSha256": "e85dcaa5d6abfcca034f4542313be35022c6f93ff4cf7c0ed115322b5922ef32",
+        "frozenSha256": "e85dcaa5d6abfcca034f4542313be35022c6f93ff4cf7c0ed115322b5922ef32",
+        "currentSha256": "e85dcaa5d6abfcca034f4542313be35022c6f93ff4cf7c0ed115322b5922ef32",
+        "match": true
+      },
+      {
+        "path": "examples/showcases/dashboard/app.mjs",
+        "manifestSha256": "30068243788ebf2e2b7f1eb6af307b7914bc1efb1f69c1c04b2e34ad3a01b64a",
+        "frozenSha256": "30068243788ebf2e2b7f1eb6af307b7914bc1efb1f69c1c04b2e34ad3a01b64a",
+        "currentSha256": "30068243788ebf2e2b7f1eb6af307b7914bc1efb1f69c1c04b2e34ad3a01b64a",
+        "match": true
+      },
+      {
+        "path": "examples/showcases/dashboard/index.html",
+        "manifestSha256": "2f54c82c1ddf9ee55dfa2789acf3cd3f3fde0ef9d8fb2b4a843fe99de9cf4193",
+        "frozenSha256": "2f54c82c1ddf9ee55dfa2789acf3cd3f3fde0ef9d8fb2b4a843fe99de9cf4193",
+        "currentSha256": "2f54c82c1ddf9ee55dfa2789acf3cd3f3fde0ef9d8fb2b4a843fe99de9cf4193",
+        "match": true
+      },
+      {
+        "path": "examples/showcases/dashboard/style.css",
+        "manifestSha256": "68dbc59a8038492027843b5c2480f083ff5354655814d15f464ff72eba4612aa",
+        "frozenSha256": "68dbc59a8038492027843b5c2480f083ff5354655814d15f464ff72eba4612aa",
+        "currentSha256": "68dbc59a8038492027843b5c2480f083ff5354655814d15f464ff72eba4612aa",
+        "match": true
+      },
+      {
+        "path": "examples/showcases/dashboard/tasks.json",
+        "manifestSha256": "1fbac767dce9500cc320fec52929645e8bf94f2d436cfb0baca4c6ade47060f0",
+        "frozenSha256": "1fbac767dce9500cc320fec52929645e8bf94f2d436cfb0baca4c6ade47060f0",
+        "currentSha256": "1fbac767dce9500cc320fec52929645e8bf94f2d436cfb0baca4c6ade47060f0",
+        "match": true
+      },
+      {
+        "path": "examples/showcases/editorial/app.mjs",
+        "manifestSha256": "b95f5f24c9cdfd4ca7d94f7b59341ff9f9ea96b9e400ddda15043784c05b3289",
+        "frozenSha256": "b95f5f24c9cdfd4ca7d94f7b59341ff9f9ea96b9e400ddda15043784c05b3289",
+        "currentSha256": "b95f5f24c9cdfd4ca7d94f7b59341ff9f9ea96b9e400ddda15043784c05b3289",
+        "match": true
+      },
+      {
+        "path": "examples/showcases/editorial/articles.json",
+        "manifestSha256": "e9de7a7ad341bd2c958f1723b129c1220df4a24386e76f464d3a6ad4815b4cfc",
+        "frozenSha256": "e9de7a7ad341bd2c958f1723b129c1220df4a24386e76f464d3a6ad4815b4cfc",
+        "currentSha256": "e9de7a7ad341bd2c958f1723b129c1220df4a24386e76f464d3a6ad4815b4cfc",
+        "match": true
+      },
+      {
+        "path": "examples/showcases/editorial/index.html",
+        "manifestSha256": "0cb91e2dda89c1f21c2ecfb2816666c45bfc26b3b25752ad5dab800f0679af25",
+        "frozenSha256": "0cb91e2dda89c1f21c2ecfb2816666c45bfc26b3b25752ad5dab800f0679af25",
+        "currentSha256": "0cb91e2dda89c1f21c2ecfb2816666c45bfc26b3b25752ad5dab800f0679af25",
+        "match": true
+      },
+      {
+        "path": "examples/showcases/editorial/style.css",
+        "manifestSha256": "24117b3aa62c55bae32e6f118f759bc4f0239dc76744e9b71d51100ee304bc31",
+        "frozenSha256": "24117b3aa62c55bae32e6f118f759bc4f0239dc76744e9b71d51100ee304bc31",
+        "currentSha256": "24117b3aa62c55bae32e6f118f759bc4f0239dc76744e9b71d51100ee304bc31",
+        "match": true
+      },
+      {
+        "path": "examples/showcases/index.html",
+        "manifestSha256": "d3952f9d4f1c2bef0af608a09bda26554725cd0ee5496d950033a00abb892cfc",
+        "frozenSha256": "d3952f9d4f1c2bef0af608a09bda26554725cd0ee5496d950033a00abb892cfc",
+        "currentSha256": "d3952f9d4f1c2bef0af608a09bda26554725cd0ee5496d950033a00abb892cfc",
+        "match": true
+      },
+      {
+        "path": "tests/showcases/build-media.mjs",
+        "manifestSha256": "af62630d3f915c95b7226323491037a9755d761c0c3f2672b0f170e3fe574508",
+        "frozenSha256": "af62630d3f915c95b7226323491037a9755d761c0c3f2672b0f170e3fe574508",
+        "currentSha256": "af62630d3f915c95b7226323491037a9755d761c0c3f2672b0f170e3fe574508",
+        "match": true
+      },
+      {
+        "path": "tests/showcases/focus-review.mjs",
+        "manifestSha256": "e3dd801e23d07483d163e7b8b0597b5d5e6f6b811993d4c95d644a2e6d989391",
+        "frozenSha256": "e3dd801e23d07483d163e7b8b0597b5d5e6f6b811993d4c95d644a2e6d989391",
+        "currentSha256": "e3dd801e23d07483d163e7b8b0597b5d5e6f6b811993d4c95d644a2e6d989391",
+        "match": true
+      },
+      {
+        "path": "tests/showcases/offline-session.mjs",
+        "manifestSha256": "b53476b9a63833d2610145dcc15b5a6decd50d1b796e28001467aee7196542ff",
+        "frozenSha256": "b53476b9a63833d2610145dcc15b5a6decd50d1b796e28001467aee7196542ff",
+        "currentSha256": "b53476b9a63833d2610145dcc15b5a6decd50d1b796e28001467aee7196542ff",
+        "match": true
+      },
+      {
+        "path": "tests/showcases/run.mjs",
+        "manifestSha256": "1604ab4c32891543a55d3e37c7bbb05bea4ff96f717556ff0265555c9703333c",
+        "frozenSha256": "1604ab4c32891543a55d3e37c7bbb05bea4ff96f717556ff0265555c9703333c",
+        "currentSha256": "1604ab4c32891543a55d3e37c7bbb05bea4ff96f717556ff0265555c9703333c",
+        "match": true
+      },
+      {
+        "path": "tests/showcases/user-manual.mjs",
+        "manifestSha256": "5d4d0b2ff3325f288fee7ff784514b6e999713fa80c7636f71956b3f208643ab",
+        "frozenSha256": "5d4d0b2ff3325f288fee7ff784514b6e999713fa80c7636f71956b3f208643ab",
+        "currentSha256": "5d4d0b2ff3325f288fee7ff784514b6e999713fa80c7636f71956b3f208643ab",
+        "match": true
+      },
+      {
+        "path": "assets/runtime/media-provider.mjs",
+        "manifestSha256": "21c2fcfe77b3b4f47604f69ecbb8f63d7c62941c84cb0873b7ac460c85c28226",
+        "frozenSha256": "21c2fcfe77b3b4f47604f69ecbb8f63d7c62941c84cb0873b7ac460c85c28226",
+        "currentSha256": "21c2fcfe77b3b4f47604f69ecbb8f63d7c62941c84cb0873b7ac460c85c28226",
+        "match": true
+      },
+      {
+        "path": "assets/runtime/scroll-video.mjs",
+        "manifestSha256": "eaf407bc8eb6ed0639ac23d6acf1a72926fc8b5e94b19160432017d12da7ae7d",
+        "frozenSha256": "eaf407bc8eb6ed0639ac23d6acf1a72926fc8b5e94b19160432017d12da7ae7d",
+        "currentSha256": "eaf407bc8eb6ed0639ac23d6acf1a72926fc8b5e94b19160432017d12da7ae7d",
+        "match": true
+      }
+    ],
+    "reportedSummary": {
+      "passed": 50,
+      "failed": 0,
+      "captures": 168
+    },
+    "reportedEnvironment": {
+      "node": "v22.23.4",
+      "platform": "win32",
+      "widths": [
+        320,
+        390,
+        768,
+        1024,
+        1440,
+        1920
+      ],
+      "height": 900,
+      "deviceScaleFactor": 1,
+      "physicalDevice": false,
+      "screenReader": false
+    },
+    "reportedBrowser": "156.0.8078.80",
+    "sourceMutations": [],
+    "dashboardCases": [
+      {
+        "name": "dashboard-320-journey",
+        "status": "PASS",
+        "criticalFonts": {
+          ".task-select": 14,
+          ".task-select small": 12,
+          ".date": 12,
+          ".priority": 12,
+          "th": 12
+        },
+        "defaultHeight": 2036,
+        "stateCoverage": [
+          "loading-disabled",
+          "normal-refresh-focus",
+          "selection-focus",
+          "acknowledged-next-focus",
+          "completed-disabled",
+          "dialog-validation",
+          "dialog-escape-restore",
+          "created-success",
+          "preserved-refresh",
+          "fetch-error",
+          "retry-focus",
+          "all-complete-empty"
+        ],
+        "consoleErrors": [
+          "Failed to load resource: the server responded with a status of 503 (Service Unavailable)"
+        ]
+      },
+      {
+        "name": "dashboard-390-journey",
+        "status": "PASS",
+        "criticalFonts": {
+          ".task-select": 14,
+          ".task-select small": 12,
+          ".date": 12,
+          ".priority": 12,
+          "th": 12
+        },
+        "defaultHeight": 2014,
+        "stateCoverage": [
+          "loading-disabled",
+          "normal-refresh-focus",
+          "selection-focus",
+          "acknowledged-next-focus",
+          "completed-disabled",
+          "dialog-validation",
+          "dialog-escape-restore",
+          "created-success",
+          "preserved-refresh",
+          "fetch-error",
+          "retry-focus",
+          "all-complete-empty"
+        ],
+        "consoleErrors": [
+          "Failed to load resource: the server responded with a status of 503 (Service Unavailable)"
+        ]
+      },
+      {
+        "name": "dashboard-1440-journey",
+        "status": "PASS",
+        "criticalFonts": {
+          ".task-select": 14,
+          ".task-select small": 12,
+          ".date": 12,
+          ".priority": 12,
+          "th": 12
+        },
+        "defaultHeight": 900,
+        "stateCoverage": [
+          "loading-disabled",
+          "normal-refresh-focus",
+          "selection-focus",
+          "acknowledged-next-focus",
+          "completed-disabled",
+          "dialog-validation",
+          "dialog-escape-restore",
+          "created-success",
+          "preserved-refresh",
+          "fetch-error",
+          "retry-focus",
+          "all-complete-empty"
+        ],
+        "consoleErrors": [
+          "Failed to load resource: the server responded with a status of 503 (Service Unavailable)"
+        ]
+      },
+      {
+        "name": "dashboard-1920-journey",
+        "status": "PASS",
+        "criticalFonts": {
+          ".task-select": 14,
+          ".task-select small": 12,
+          ".date": 12,
+          ".priority": 12,
+          "th": 12
+        },
+        "defaultHeight": 900,
+        "stateCoverage": [
+          "loading-disabled",
+          "normal-refresh-focus",
+          "selection-focus",
+          "acknowledged-next-focus",
+          "completed-disabled",
+          "dialog-validation",
+          "dialog-escape-restore",
+          "created-success",
+          "preserved-refresh",
+          "fetch-error",
+          "retry-focus",
+          "all-complete-empty"
+        ],
+        "consoleErrors": [
+          "Failed to load resource: the server responded with a status of 503 (Service Unavailable)"
+        ]
+      }
+    ]
+  },
+  "targeted": {
+    "before": {
+      "snapshotSha256": "62c08f0000841c36c268ce7c36c7632ae6855a54cea23ecae5b6a5c3f1b8a092",
+      "reportSha256": "d31d8cdc6e590f2de76a1abedbcc1bcf13a95bb258ef4f622fb0c4de59a66b3a",
+      "timing": "Before browser launch; served frozen input",
+      "origin": "work/audit-remediation/showcases-6/source-snapshot",
+      "recorderSha256": "2b185857baa5db0d8a76d17f9b019f35033665d24030276388705e8cbf109b6d",
+      "sourceBindings": [
+        {
+          "path": "examples/showcases/dashboard/app.mjs",
+          "recordedSha256": "a40474fcca3013a52d875a6a522e7bf5970a79778b8877a47ba4c405baa9e94c",
+          "actualSha256": "a40474fcca3013a52d875a6a522e7bf5970a79778b8877a47ba4c405baa9e94c",
+          "match": true
+        },
+        {
+          "path": "examples/showcases/dashboard/index.html",
+          "recordedSha256": "0f04889774cb9bf52db7cd5335b21f1b517525d478be84132954a5b19f430cdf",
+          "actualSha256": "0f04889774cb9bf52db7cd5335b21f1b517525d478be84132954a5b19f430cdf",
+          "match": true
+        },
+        {
+          "path": "examples/showcases/dashboard/style.css",
+          "recordedSha256": "521bb0b2fd26c0747b84e0bd80f09435463295176ed09c6255d9287261a48413",
+          "actualSha256": "521bb0b2fd26c0747b84e0bd80f09435463295176ed09c6255d9287261a48413",
+          "match": true
+        },
+        {
+          "path": "examples/showcases/dashboard/tasks.json",
+          "recordedSha256": "1fbac767dce9500cc320fec52929645e8bf94f2d436cfb0baca4c6ade47060f0",
+          "actualSha256": "1fbac767dce9500cc320fec52929645e8bf94f2d436cfb0baca4c6ade47060f0",
+          "match": true
+        }
+      ],
+      "summary": {
+        "passed": 0,
+        "failed": 2
+      },
+      "browser": "156.0.8078.80",
+      "physicalDevice": false,
+      "screenReader": false,
+      "cases": [
+        {
+          "name": "RD03-320",
+          "status": "FAIL",
+          "error": "Title must use the broad row reading measure",
+          "geometry": {
+            "viewport": 320,
+            "scrollWidth": 320,
+            "table": {
+              "x": 34.1875,
+              "y": 321.1875,
+              "right": 285.8125,
+              "bottom": 945.765625,
+              "width": 251.625,
+              "height": 624.578125
+            },
+            "title": {
+              "x": 43.1875,
+              "y": 705.171875,
+              "right": 111.265625,
+              "bottom": 933.765625,
+              "width": 68.078125,
+              "height": 228.59375
+            },
+            "cells": [
+              {
+                "x": 35.1875,
+                "y": 693.671875,
+                "right": 115.265625,
+                "bottom": 945.265625,
+                "width": 80.078125,
+                "height": 251.59375
+              },
+              {
+                "x": 115.265625,
+                "y": 693.671875,
+                "right": 172.625,
+                "bottom": 945.265625,
+                "width": 57.359375,
+                "height": 251.59375
+              },
+              {
+                "x": 172.625,
+                "y": 693.671875,
+                "right": 251.796875,
+                "bottom": 945.265625,
+                "width": 79.171875,
+                "height": 251.59375
+              },
+              {
+                "x": 251.796875,
+                "y": 693.671875,
+                "right": 285.8125,
+                "bottom": 945.265625,
+                "width": 34.015625,
+                "height": 251.59375
+              }
+            ]
+          },
+          "wordRects": [
+            {
+              "x": 43.1875,
+              "y": 800.625,
+              "width": 65.390625,
+              "height": 16
+            },
+            {
+              "x": 43.1875,
+              "y": 819.515625,
+              "width": 24.125,
+              "height": 16
+            }
+          ],
+          "fonts": {
+            ".task-select": 14,
+            ".task-select small": 12,
+            ".date": 12,
+            ".priority": 12,
+            "th": 12
+          },
+          "focused": true,
+          "buttonText": "İstanbul ortak atölyesinin haftalık malzeme değerlendirme ve sevkiyat notlarını gözden geçir",
+          "chromeAXRoles": {
+            "table": 1,
+            "row": 5,
+            "cell": 16,
+            "columnheader": 4
+          }
+        },
+        {
+          "name": "RD03-390",
+          "status": "FAIL",
+          "error": "Title must use the broad row reading measure",
+          "geometry": {
+            "viewport": 390,
+            "scrollWidth": 390,
+            "table": {
+              "x": 38.390625,
+              "y": 393.015625,
+              "right": 351.609375,
+              "bottom": 828.6875,
+              "width": 313.21875,
+              "height": 435.671875
+            },
+            "title": {
+              "x": 47.390625,
+              "y": 682.546875,
+              "right": 164.796875,
+              "bottom": 816.6875,
+              "width": 117.40625,
+              "height": 134.140625
+            },
+            "cells": [
+              {
+                "x": 39.390625,
+                "y": 671.046875,
+                "right": 168.796875,
+                "bottom": 828.1875,
+                "width": 129.40625,
+                "height": 157.140625
+              },
+              {
+                "x": 168.796875,
+                "y": 671.046875,
+                "right": 226.15625,
+                "bottom": 828.1875,
+                "width": 57.359375,
+                "height": 157.140625
+              },
+              {
+                "x": 226.15625,
+                "y": 671.046875,
+                "right": 317.59375,
+                "bottom": 828.1875,
+                "width": 91.4375,
+                "height": 157.140625
+              },
+              {
+                "x": 317.59375,
+                "y": 671.046875,
+                "right": 351.609375,
+                "bottom": 828.1875,
+                "width": 34.015625,
+                "height": 157.140625
+              }
+            ]
+          },
+          "wordRects": [
+            {
+              "x": 47.390625,
+              "y": 740.21875,
+              "width": 89.5,
+              "height": 16
+            }
+          ],
+          "fonts": {
+            ".task-select": 14,
+            ".task-select small": 12,
+            ".date": 12,
+            ".priority": 12,
+            "th": 12
+          },
+          "focused": true,
+          "buttonText": "İstanbul ortak atölyesinin haftalık malzeme değerlendirme ve sevkiyat notlarını gözden geçir",
+          "chromeAXRoles": {
+            "table": 1,
+            "row": 5,
+            "cell": 16,
+            "columnheader": 4
+          }
+        }
+      ],
+      "originalFullSourceComparison": [
+        {
+          "path": "examples/showcases/dashboard/app.mjs",
+          "targetedSha256": "a40474fcca3013a52d875a6a522e7bf5970a79778b8877a47ba4c405baa9e94c",
+          "originalFullManifestSha256": "a40474fcca3013a52d875a6a522e7bf5970a79778b8877a47ba4c405baa9e94c",
+          "originalFullActualSha256": "a40474fcca3013a52d875a6a522e7bf5970a79778b8877a47ba4c405baa9e94c",
+          "match": true
+        },
+        {
+          "path": "examples/showcases/dashboard/index.html",
+          "targetedSha256": "0f04889774cb9bf52db7cd5335b21f1b517525d478be84132954a5b19f430cdf",
+          "originalFullManifestSha256": "0f04889774cb9bf52db7cd5335b21f1b517525d478be84132954a5b19f430cdf",
+          "originalFullActualSha256": "0f04889774cb9bf52db7cd5335b21f1b517525d478be84132954a5b19f430cdf",
+          "match": true
+        },
+        {
+          "path": "examples/showcases/dashboard/style.css",
+          "targetedSha256": "521bb0b2fd26c0747b84e0bd80f09435463295176ed09c6255d9287261a48413",
+          "originalFullManifestSha256": "521bb0b2fd26c0747b84e0bd80f09435463295176ed09c6255d9287261a48413",
+          "originalFullActualSha256": "521bb0b2fd26c0747b84e0bd80f09435463295176ed09c6255d9287261a48413",
+          "match": true
+        },
+        {
+          "path": "examples/showcases/dashboard/tasks.json",
+          "targetedSha256": "1fbac767dce9500cc320fec52929645e8bf94f2d436cfb0baca4c6ade47060f0",
+          "originalFullManifestSha256": "1fbac767dce9500cc320fec52929645e8bf94f2d436cfb0baca4c6ade47060f0",
+          "originalFullActualSha256": "1fbac767dce9500cc320fec52929645e8bf94f2d436cfb0baca4c6ade47060f0",
+          "match": true
+        }
+      ]
+    },
+    "after": {
+      "snapshotSha256": "ac1294ba84aad2b1e3af0202ca3a5512118e93a0d85cf232b550a882758a09c6",
+      "reportSha256": "fe3ead006719abc8a8cf30e09130df33ea788227b1f245458a6ffe6d394e55b8",
+      "timing": "Before browser launch; served frozen input",
+      "origin": "work/github-push/10k-websites",
+      "recorderSha256": "2b185857baa5db0d8a76d17f9b019f35033665d24030276388705e8cbf109b6d",
+      "sourceBindings": [
+        {
+          "path": "examples/showcases/dashboard/app.mjs",
+          "recordedSha256": "a40474fcca3013a52d875a6a522e7bf5970a79778b8877a47ba4c405baa9e94c",
+          "actualSha256": "a40474fcca3013a52d875a6a522e7bf5970a79778b8877a47ba4c405baa9e94c",
+          "match": true
+        },
+        {
+          "path": "examples/showcases/dashboard/index.html",
+          "recordedSha256": "0f04889774cb9bf52db7cd5335b21f1b517525d478be84132954a5b19f430cdf",
+          "actualSha256": "0f04889774cb9bf52db7cd5335b21f1b517525d478be84132954a5b19f430cdf",
+          "match": true
+        },
+        {
+          "path": "examples/showcases/dashboard/style.css",
+          "recordedSha256": "324bcbd7d759aeeb5016f637b642de765899b8e66cc72751b8e87a6660161d39",
+          "actualSha256": "324bcbd7d759aeeb5016f637b642de765899b8e66cc72751b8e87a6660161d39",
+          "match": true
+        },
+        {
+          "path": "examples/showcases/dashboard/tasks.json",
+          "recordedSha256": "1fbac767dce9500cc320fec52929645e8bf94f2d436cfb0baca4c6ade47060f0",
+          "actualSha256": "1fbac767dce9500cc320fec52929645e8bf94f2d436cfb0baca4c6ade47060f0",
+          "match": true
+        }
+      ],
+      "summary": {
+        "passed": 2,
+        "failed": 0
+      },
+      "browser": "156.0.8078.80",
+      "physicalDevice": false,
+      "screenReader": false,
+      "cases": [
+        {
+          "name": "RD03-320",
+          "status": "PASS",
+          "error": null,
+          "geometry": {
+            "viewport": 320,
+            "scrollWidth": 320,
+            "table": {
+              "x": 34.1875,
+              "y": 368.1875,
+              "right": 285.8125,
+              "bottom": 939.3125,
+              "width": 251.625,
+              "height": 571.125
+            },
+            "title": {
+              "x": 44.1875,
+              "y": 796.84375,
+              "right": 285.796875,
+              "bottom": 874.3125,
+              "width": 241.609375,
+              "height": 77.46875
+            },
+            "cells": [
+              {
+                "x": 44.1875,
+                "y": 796.84375,
+                "right": 285.796875,
+                "bottom": 874.3125,
+                "width": 241.609375,
+                "height": 77.46875
+              },
+              {
+                "x": 44.1875,
+                "y": 891.90625,
+                "right": 124.921875,
+                "bottom": 916.703125,
+                "width": 80.734375,
+                "height": 24.796875
+              },
+              {
+                "x": 134.921875,
+                "y": 895.90625,
+                "right": 231.796875,
+                "bottom": 912.703125,
+                "width": 96.875,
+                "height": 16.796875
+              },
+              {
+                "x": 241.796875,
+                "y": 882.3125,
+                "right": 285.796875,
+                "bottom": 926.3125,
+                "width": 44,
+                "height": 44
+              }
+            ]
+          },
+          "wordRects": [
+            {
+              "x": 104.859375,
+              "y": 816.734375,
+              "width": 89.515625,
+              "height": 16
+            }
+          ],
+          "fonts": {
+            ".task-select": 14,
+            ".task-select small": 12,
+            ".date": 12,
+            ".priority": 12,
+            "th": 12
+          },
+          "focused": true,
+          "buttonText": "İstanbul ortak atölyesinin haftalık malzeme değerlendirme ve sevkiyat notlarını gözden geçir",
+          "chromeAXRoles": {
+            "table": 1,
+            "row": 5,
+            "cell": 16,
+            "columnheader": 4
+          }
+        },
+        {
+          "name": "RD03-390",
+          "status": "PASS",
+          "error": null,
+          "geometry": {
+            "viewport": 390,
+            "scrollWidth": 390,
+            "table": {
+              "x": 38.390625,
+              "y": 368.015625,
+              "right": 351.609375,
+              "bottom": 920.25,
+              "width": 313.21875,
+              "height": 552.234375
+            },
+            "title": {
+              "x": 48.390625,
+              "y": 796.671875,
+              "right": 351.609375,
+              "bottom": 855.25,
+              "width": 303.21875,
+              "height": 58.578125
+            },
+            "cells": [
+              {
+                "x": 48.390625,
+                "y": 796.671875,
+                "right": 351.609375,
+                "bottom": 855.25,
+                "width": 303.21875,
+                "height": 58.578125
+              },
+              {
+                "x": 48.390625,
+                "y": 872.84375,
+                "right": 157.125,
+                "bottom": 897.640625,
+                "width": 108.734375,
+                "height": 24.796875
+              },
+              {
+                "x": 167.125,
+                "y": 876.84375,
+                "right": 297.609375,
+                "bottom": 893.640625,
+                "width": 130.484375,
+                "height": 16.796875
+              },
+              {
+                "x": 307.609375,
+                "y": 863.25,
+                "right": 351.609375,
+                "bottom": 907.25,
+                "width": 44,
+                "height": 44
+              }
+            ]
+          },
+          "wordRects": [
+            {
+              "x": 48.390625,
+              "y": 816.5625,
+              "width": 89.5,
+              "height": 16
+            }
+          ],
+          "fonts": {
+            ".task-select": 14,
+            ".task-select small": 12,
+            ".date": 12,
+            ".priority": 12,
+            "th": 12
+          },
+          "focused": true,
+          "buttonText": "İstanbul ortak atölyesinin haftalık malzeme değerlendirme ve sevkiyat notlarını gözden geçir",
+          "chromeAXRoles": {
+            "table": 1,
+            "row": 5,
+            "cell": 16,
+            "columnheader": 4
+          }
+        }
+      ],
+      "originalFullSourceComparison": [
+        {
+          "path": "examples/showcases/dashboard/app.mjs",
+          "targetedSha256": "a40474fcca3013a52d875a6a522e7bf5970a79778b8877a47ba4c405baa9e94c",
+          "originalFullManifestSha256": "a40474fcca3013a52d875a6a522e7bf5970a79778b8877a47ba4c405baa9e94c",
+          "originalFullActualSha256": "a40474fcca3013a52d875a6a522e7bf5970a79778b8877a47ba4c405baa9e94c",
+          "match": true
+        },
+        {
+          "path": "examples/showcases/dashboard/index.html",
+          "targetedSha256": "0f04889774cb9bf52db7cd5335b21f1b517525d478be84132954a5b19f430cdf",
+          "originalFullManifestSha256": "0f04889774cb9bf52db7cd5335b21f1b517525d478be84132954a5b19f430cdf",
+          "originalFullActualSha256": "0f04889774cb9bf52db7cd5335b21f1b517525d478be84132954a5b19f430cdf",
+          "match": true
+        },
+        {
+          "path": "examples/showcases/dashboard/style.css",
+          "targetedSha256": "324bcbd7d759aeeb5016f637b642de765899b8e66cc72751b8e87a6660161d39",
+          "originalFullManifestSha256": "324bcbd7d759aeeb5016f637b642de765899b8e66cc72751b8e87a6660161d39",
+          "originalFullActualSha256": "324bcbd7d759aeeb5016f637b642de765899b8e66cc72751b8e87a6660161d39",
+          "match": true
+        },
+        {
+          "path": "examples/showcases/dashboard/tasks.json",
+          "targetedSha256": "1fbac767dce9500cc320fec52929645e8bf94f2d436cfb0baca4c6ade47060f0",
+          "originalFullManifestSha256": "1fbac767dce9500cc320fec52929645e8bf94f2d436cfb0baca4c6ade47060f0",
+          "originalFullActualSha256": "1fbac767dce9500cc320fec52929645e8bf94f2d436cfb0baca4c6ade47060f0",
+          "match": true
+        }
+      ]
+    }
+  },
+  "geometryComparison": [
+    {
+      "width": 320,
+      "beforeTitleWidth": 68.078125,
+      "afterTitleWidth": 241.609375,
+      "beforeTableWidth": 251.625,
+      "afterTableWidth": 251.625,
+      "beforeReadingPercent": 27.05538996522603,
+      "afterReadingPercent": 96.01962245404869,
+      "beforeTitleHeight": 228.59375,
+      "afterTitleHeight": 77.46875,
+      "beforeWordRectLines": 2,
+      "afterWordRectLines": 1,
+      "afterMetadataBelow": true
+    },
+    {
+      "width": 390,
+      "beforeTitleWidth": 117.40625,
+      "afterTitleWidth": 303.21875,
+      "beforeTableWidth": 313.21875,
+      "afterTableWidth": 313.21875,
+      "beforeReadingPercent": 37.48378728923476,
+      "afterReadingPercent": 96.80734311084505,
+      "beforeTitleHeight": 134.140625,
+      "afterTitleHeight": 58.578125,
+      "beforeWordRectLines": 1,
+      "afterWordRectLines": 1,
+      "afterMetadataBelow": true
+    }
+  ],
+  "identityBridge": {
+    "afterCssIsExactPrefixOfCurrent": true,
+    "afterCssSha256": "324bcbd7d759aeeb5016f637b642de765899b8e66cc72751b8e87a6660161d39",
+    "currentCssSha256": "68dbc59a8038492027843b5c2480f083ff5354655814d15f464ff72eba4612aa",
+    "rowFragmentEqual": true,
+    "rowFragmentAfterSha256": "9e6a40bd1983643e3fcbd55d84669668f6ad5320930022d1c4e71ce38723fe30",
+    "rowFragmentCurrentSha256": "9e6a40bd1983643e3fcbd55d84669668f6ad5320930022d1c4e71ce38723fe30",
+    "rootProbeRecorderSha256": "2b185857baa5db0d8a76d17f9b019f35033665d24030276388705e8cbf109b6d",
+    "sameBeforeAfterRecorder": true
+  },
+  "inspectedImages": [
+    {
+      "path": "rd03-before-1/dashboard-320-created-queue.png",
+      "sha256": "fbfca60ab11500cc26d4f980a8132b6db11945d34cf446ea622fa73d1d40f90e",
+      "width": 282,
+      "height": 929,
+      "inspection": "Actual image pixels viewed with view_image"
+    },
+    {
+      "path": "rd03-after-1/dashboard-320-created-queue.png",
+      "sha256": "4114046be07356e20eb79ddb1116cef0981062442378f060efeceebd2201100a",
+      "width": 282,
+      "height": 876,
+      "inspection": "Actual image pixels viewed with view_image"
+    },
+    {
+      "path": "rd03-before-1/dashboard-390-created-queue.png",
+      "sha256": "41ba9a52e913c4f804a3af27d9341a14f959c7a4d9d7a6ea45750ddf160304ad",
+      "width": 344,
+      "height": 723,
+      "inspection": "Actual image pixels viewed with view_image"
+    },
+    {
+      "path": "rd03-after-1/dashboard-390-created-queue.png",
+      "sha256": "1c503a8cdef93d4bf6749625ba1d564e50ac1396e5094925ca75a9667ef733bf",
+      "width": 344,
+      "height": 840,
+      "inspection": "Actual image pixels viewed with view_image"
+    },
+    {
+      "path": "showcases-9/dashboard-320-created.png",
+      "sha256": "cf2c72c2cc86d4d03cca78ac3f0c6592226dc846cfebc3f7de67e4725b711764",
+      "width": 320,
+      "height": 2323,
+      "inspection": "Actual image pixels viewed with view_image"
+    },
+    {
+      "path": "showcases-9/dashboard-390-created.png",
+      "sha256": "9dcd174d8533b64e95b7f9bdbbb86cd74c40cd22acbb184885a50c8dbab57340",
+      "width": 390,
+      "height": 2233,
+      "inspection": "Actual image pixels viewed with view_image"
+    },
+    {
+      "path": "showcases-9/dashboard-1440-initial.png",
+      "sha256": "aad2eb5f9568b27cca025eb892c8770a796453a4fbab5e8045fa39cea2f134fd",
+      "width": 1440,
+      "height": 900,
+      "inspection": "Actual image pixels viewed with view_image"
+    },
+    {
+      "path": "showcases-9/dashboard-1920-initial.png",
+      "sha256": "25ffc68ec80507684e86f0feb70e7eaf719995dba9ca2727db4e3665e3809875",
+      "width": 1920,
+      "height": 900,
+      "inspection": "Actual image pixels viewed with view_image"
+    }
+  ],
+  "disagreements": [],
+  "limitations": [
+    "Existing source-bound browser evidence reviewed; no fresh browser/server was launched by reviewer",
+    "Phone14/12 and title-width values are project-specific acceptance, not universal accessibility thresholds",
+    "Physical devices and actual screen-reader listening unavailable/not run; Chrome AX-tree roles are not AT certification",
+    "Actual browser zoom is not established by CSS viewport captures",
+    "No whole-design, release, award or benchmark verdict"
+  ],
+  "_publication_view": {
+    "kind": "PORTABLE_PRIVACY_DERIVED_VIEW",
+    "original_project_path": "work/audit-remediation/rd03-independent-reacceptance-1/receipt.json",
+    "original_sha256": "245debcfbd80b61c7fb1993e38bf304d7cbcdf35e07014727d2e27ffb143c1b3",
+    "original_bytes": 34397,
+    "transformation": {
+      "id": "current-proof-publication-paths-v1",
+      "description": "Normalize host-absolute workspace paths to original-project-relative paths and host installation/cache paths to declared external-runtime placeholders; append explicit publication metadata to derived JSON views. Preserve all outcomes, numbers, dates, errors, unknowns, source hashes and user answers. UTF-8 JSON uses two spaces and LF; originals are never rewritten.",
+      "path_reference_basis": "Project-relative references resolve from the original authoring project root, not the staging directory. source-index.json maps included copies and aliases. External runtime placeholders declare omitted host installations, not bundled/replayed tools."
+    },
+    "historical_facts": "Original observation time and scope govern every status; derived path spellings confer no new authorization, current phase acceptance or release authority."
+  }
+}

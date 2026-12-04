@@ -1,0 +1,16 @@
+{
+  "scope": "Controller design choice plus independent first-slice key; no external-client, full-site or release approval",
+  "at_utc": "2026-11-12T14:56:32.088921+00:00",
+  "checkpoint_sha256": "d6de13b062258f0a62b1623bd9770f165007ab271b5160760ee78e2ad065dcd5",
+  "brief_sha256": "ea51e2ea52e7d48573183d8d4467467bb94eb21da304c58b6acb4bd0c9de8f2f",
+  "initial_site_files": {
+    "app.js": "11a4e538a24175e5ad90759ac3ec728537f5e398854106edb309278759be0b78",
+    "assets/rotor.svg": "52ce453683a92a28e06f62e4012642476e8b075331f9bdd3369c0edc1457efbe",
+    "index.html": "332a5bc3c9c89974d009831718c2803270ff0ce88325a6badf6ebbb9b3672416",
+    "style.css": "e3f78700ee798d677f72582be8e1f5d1cb6485fb3b8ceafba59f103a7be2347f"
+  },
+  "handoff_skill_package_sha256": "4271edbb9be544fbdc86368aec476e3ac80d1d315bd9dc0d2c5a7754f876ea3a",
+  "original_phase1_files_unchanged": true,
+  "fresh_context_started": false,
+  "full_continuation_acceptance": "PENDING"
+}

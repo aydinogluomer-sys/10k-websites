@@ -1,0 +1,440 @@
+{
+  "schema_version": 1,
+  "tool": "10k-websites/browser_check",
+  "verifier_sha256": "c3ee637859a34457471b87dc05d309992a3047ba588543a15aa731359205b97d",
+  "recipe_sha256": "2221cfd4a1107bfe7e2a5dd1d5f21220b9d82397f2dddb8fd808f8bdefc3f79b",
+  "node": "v22.23.4",
+  "playwright": "1.62.1",
+  "browser": "156.0.8078.80",
+  "url": "http://127.0.0.1:60167/?mode=industrial&lazy",
+  "created_at": "2026-11-11T15:33:03.438Z",
+  "status": "passed",
+  "cases": [
+    {
+      "name": "320-normal",
+      "viewport": {
+        "width": 320,
+        "height": 900
+      },
+      "reduced_motion": false,
+      "failures": [],
+      "console": [],
+      "pageerrors": [],
+      "requestfailures": [],
+      "http_errors": [],
+      "blocked_external": [],
+      "partial_responses": [],
+      "status": "passed",
+      "annotation_coverage": {
+        "sections": 5,
+        "text": 6,
+        "geometry": 5,
+        "assets": 2
+      },
+      "unverified_images": [
+        {
+          "src": "http://127.0.0.1:60167/lazy-plate.svg",
+          "verification": "unverified",
+          "reason": "deferred_lazy"
+        }
+      ],
+      "image_verification": "partial",
+      "screenshot": "320-normal.png",
+      "snapshot": "320-normal.json",
+      "screenshot_sha256": "0ef30de0a855475c02d21e63d20bb993698c6091590bb7d6102268718391059d",
+      "snapshot_sha256": "ccc9aa7f20a64b4aa55b88e042c3f6bdc86f7efc6b9b3705420cfabf3727d111",
+      "rendered_dom_sha256": "70e5b0b5c8fcf7e82d3a335e273fcf860144df1688cd1ed2435a486a2993f255"
+    },
+    {
+      "name": "320-reduce",
+      "viewport": {
+        "width": 320,
+        "height": 900
+      },
+      "reduced_motion": true,
+      "failures": [],
+      "console": [],
+      "pageerrors": [],
+      "requestfailures": [],
+      "http_errors": [],
+      "blocked_external": [],
+      "partial_responses": [],
+      "status": "passed",
+      "annotation_coverage": {
+        "sections": 5,
+        "text": 6,
+        "geometry": 5,
+        "assets": 2
+      },
+      "unverified_images": [
+        {
+          "src": "http://127.0.0.1:60167/lazy-plate.svg",
+          "verification": "unverified",
+          "reason": "deferred_lazy"
+        }
+      ],
+      "image_verification": "partial",
+      "screenshot": "320-reduce.png",
+      "snapshot": "320-reduce.json",
+      "screenshot_sha256": "0ef30de0a855475c02d21e63d20bb993698c6091590bb7d6102268718391059d",
+      "snapshot_sha256": "a5a49218ce0972c844171cc81bba4b5c7e1161efcf3933b0e309d38ac2bcc862",
+      "rendered_dom_sha256": "70e5b0b5c8fcf7e82d3a335e273fcf860144df1688cd1ed2435a486a2993f255"
+    },
+    {
+      "name": "390-normal",
+      "viewport": {
+        "width": 390,
+        "height": 900
+      },
+      "reduced_motion": false,
+      "failures": [],
+      "console": [],
+      "pageerrors": [],
+      "requestfailures": [],
+      "http_errors": [],
+      "blocked_external": [],
+      "partial_responses": [],
+      "status": "passed",
+      "annotation_coverage": {
+        "sections": 5,
+        "text": 6,
+        "geometry": 5,
+        "assets": 2
+      },
+      "unverified_images": [
+        {
+          "src": "http://127.0.0.1:60167/lazy-plate.svg",
+          "verification": "unverified",
+          "reason": "deferred_lazy"
+        }
+      ],
+      "image_verification": "partial",
+      "screenshot": "390-normal.png",
+      "snapshot": "390-normal.json",
+      "screenshot_sha256": "b8e6f9376f4cb7a4fd4bfe5bd8cc8922e2cd1ab11f96d1b4d96ca4e66601c2df",
+      "snapshot_sha256": "e9fb122b1868e86c491e5aa4f076078ccd62223fb9b89d212992c2094cc4325d",
+      "rendered_dom_sha256": "70e5b0b5c8fcf7e82d3a335e273fcf860144df1688cd1ed2435a486a2993f255"
+    },
+    {
+      "name": "390-reduce",
+      "viewport": {
+        "width": 390,
+        "height": 900
+      },
+      "reduced_motion": true,
+      "failures": [],
+      "console": [],
+      "pageerrors": [],
+      "requestfailures": [],
+      "http_errors": [],
+      "blocked_external": [],
+      "partial_responses": [],
+      "status": "passed",
+      "annotation_coverage": {
+        "sections": 5,
+        "text": 6,
+        "geometry": 5,
+        "assets": 2
+      },
+      "unverified_images": [
+        {
+          "src": "http://127.0.0.1:60167/lazy-plate.svg",
+          "verification": "unverified",
+          "reason": "deferred_lazy"
+        }
+      ],
+      "image_verification": "partial",
+      "screenshot": "390-reduce.png",
+      "snapshot": "390-reduce.json",
+      "screenshot_sha256": "b8e6f9376f4cb7a4fd4bfe5bd8cc8922e2cd1ab11f96d1b4d96ca4e66601c2df",
+      "snapshot_sha256": "508034f8987574e1b752a4fa13eed43ca3b4508528183fd100093c7e3cad0a63",
+      "rendered_dom_sha256": "70e5b0b5c8fcf7e82d3a335e273fcf860144df1688cd1ed2435a486a2993f255"
+    },
+    {
+      "name": "768-normal",
+      "viewport": {
+        "width": 768,
+        "height": 900
+      },
+      "reduced_motion": false,
+      "failures": [],
+      "console": [],
+      "pageerrors": [],
+      "requestfailures": [],
+      "http_errors": [],
+      "blocked_external": [],
+      "partial_responses": [],
+      "status": "passed",
+      "annotation_coverage": {
+        "sections": 5,
+        "text": 6,
+        "geometry": 5,
+        "assets": 2
+      },
+      "unverified_images": [
+        {
+          "src": "http://127.0.0.1:60167/lazy-plate.svg",
+          "verification": "unverified",
+          "reason": "deferred_lazy"
+        }
+      ],
+      "image_verification": "partial",
+      "screenshot": "768-normal.png",
+      "snapshot": "768-normal.json",
+      "screenshot_sha256": "ce4ff9278e406f6d168df84dbc6dfb01bce28fdc566a8355eb399041fe3c589e",
+      "snapshot_sha256": "6d09fbdad3a139fa3735160ef83c655c554bead7dc7594bbded2d437dca05044",
+      "rendered_dom_sha256": "70e5b0b5c8fcf7e82d3a335e273fcf860144df1688cd1ed2435a486a2993f255"
+    },
+    {
+      "name": "768-reduce",
+      "viewport": {
+        "width": 768,
+        "height": 900
+      },
+      "reduced_motion": true,
+      "failures": [],
+      "console": [],
+      "pageerrors": [],
+      "requestfailures": [],
+      "http_errors": [],
+      "blocked_external": [],
+      "partial_responses": [],
+      "status": "passed",
+      "annotation_coverage": {
+        "sections": 5,
+        "text": 6,
+        "geometry": 5,
+        "assets": 2
+      },
+      "unverified_images": [
+        {
+          "src": "http://127.0.0.1:60167/lazy-plate.svg",
+          "verification": "unverified",
+          "reason": "deferred_lazy"
+        }
+      ],
+      "image_verification": "partial",
+      "screenshot": "768-reduce.png",
+      "snapshot": "768-reduce.json",
+      "screenshot_sha256": "ce4ff9278e406f6d168df84dbc6dfb01bce28fdc566a8355eb399041fe3c589e",
+      "snapshot_sha256": "9d8824fcdcf6a350da0f26b6443a4a98c5cadc7eb100fb7ad76c665eaf461fbf",
+      "rendered_dom_sha256": "70e5b0b5c8fcf7e82d3a335e273fcf860144df1688cd1ed2435a486a2993f255"
+    },
+    {
+      "name": "1024-normal",
+      "viewport": {
+        "width": 1024,
+        "height": 900
+      },
+      "reduced_motion": false,
+      "failures": [],
+      "console": [],
+      "pageerrors": [],
+      "requestfailures": [],
+      "http_errors": [],
+      "blocked_external": [],
+      "partial_responses": [],
+      "status": "passed",
+      "annotation_coverage": {
+        "sections": 5,
+        "text": 6,
+        "geometry": 5,
+        "assets": 2
+      },
+      "unverified_images": [
+        {
+          "src": "http://127.0.0.1:60167/lazy-plate.svg",
+          "verification": "unverified",
+          "reason": "deferred_lazy"
+        }
+      ],
+      "image_verification": "partial",
+      "screenshot": "1024-normal.png",
+      "snapshot": "1024-normal.json",
+      "screenshot_sha256": "18e874a07caf8035dfb1d94b79e5921680edcbddb841ddfd9e73e8c78ee36271",
+      "snapshot_sha256": "316c839f4905b13b49d688607c9e801ac735c98949a9fcdd1b8da574185d21e3",
+      "rendered_dom_sha256": "70e5b0b5c8fcf7e82d3a335e273fcf860144df1688cd1ed2435a486a2993f255"
+    },
+    {
+      "name": "1024-reduce",
+      "viewport": {
+        "width": 1024,
+        "height": 900
+      },
+      "reduced_motion": true,
+      "failures": [],
+      "console": [],
+      "pageerrors": [],
+      "requestfailures": [],
+      "http_errors": [],
+      "blocked_external": [],
+      "partial_responses": [],
+      "status": "passed",
+      "annotation_coverage": {
+        "sections": 5,
+        "text": 6,
+        "geometry": 5,
+        "assets": 2
+      },
+      "unverified_images": [
+        {
+          "src": "http://127.0.0.1:60167/lazy-plate.svg",
+          "verification": "unverified",
+          "reason": "deferred_lazy"
+        }
+      ],
+      "image_verification": "partial",
+      "screenshot": "1024-reduce.png",
+      "snapshot": "1024-reduce.json",
+      "screenshot_sha256": "18e874a07caf8035dfb1d94b79e5921680edcbddb841ddfd9e73e8c78ee36271",
+      "snapshot_sha256": "d7fd09a9704edeceef798da8c563fceb833edcd8477e4230b76164657c0d56ec",
+      "rendered_dom_sha256": "70e5b0b5c8fcf7e82d3a335e273fcf860144df1688cd1ed2435a486a2993f255"
+    },
+    {
+      "name": "1440-normal",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "reduced_motion": false,
+      "failures": [],
+      "console": [],
+      "pageerrors": [],
+      "requestfailures": [],
+      "http_errors": [],
+      "blocked_external": [],
+      "partial_responses": [],
+      "status": "passed",
+      "annotation_coverage": {
+        "sections": 5,
+        "text": 6,
+        "geometry": 5,
+        "assets": 2
+      },
+      "unverified_images": [
+        {
+          "src": "http://127.0.0.1:60167/lazy-plate.svg",
+          "verification": "unverified",
+          "reason": "deferred_lazy"
+        }
+      ],
+      "image_verification": "partial",
+      "screenshot": "1440-normal.png",
+      "snapshot": "1440-normal.json",
+      "screenshot_sha256": "9bd58e78a18117cfb52c0b0f0024b5d2de06ceec34f3fe4296d61bf455cb38c7",
+      "snapshot_sha256": "87d66ce99946029b2830ac39c5a2b08d2112781bfdb5b0d739102d5a53d09d07",
+      "rendered_dom_sha256": "70e5b0b5c8fcf7e82d3a335e273fcf860144df1688cd1ed2435a486a2993f255"
+    },
+    {
+      "name": "1440-reduce",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "reduced_motion": true,
+      "failures": [],
+      "console": [],
+      "pageerrors": [],
+      "requestfailures": [],
+      "http_errors": [],
+      "blocked_external": [],
+      "partial_responses": [],
+      "status": "passed",
+      "annotation_coverage": {
+        "sections": 5,
+        "text": 6,
+        "geometry": 5,
+        "assets": 2
+      },
+      "unverified_images": [
+        {
+          "src": "http://127.0.0.1:60167/lazy-plate.svg",
+          "verification": "unverified",
+          "reason": "deferred_lazy"
+        }
+      ],
+      "image_verification": "partial",
+      "screenshot": "1440-reduce.png",
+      "snapshot": "1440-reduce.json",
+      "screenshot_sha256": "9bd58e78a18117cfb52c0b0f0024b5d2de06ceec34f3fe4296d61bf455cb38c7",
+      "snapshot_sha256": "34a575f2a418c9f8bec19283570a28cc931fd5a6fcee27e17afff39b077a100b",
+      "rendered_dom_sha256": "70e5b0b5c8fcf7e82d3a335e273fcf860144df1688cd1ed2435a486a2993f255"
+    },
+    {
+      "name": "1920-normal",
+      "viewport": {
+        "width": 1920,
+        "height": 900
+      },
+      "reduced_motion": false,
+      "failures": [],
+      "console": [],
+      "pageerrors": [],
+      "requestfailures": [],
+      "http_errors": [],
+      "blocked_external": [],
+      "partial_responses": [],
+      "status": "passed",
+      "annotation_coverage": {
+        "sections": 5,
+        "text": 6,
+        "geometry": 5,
+        "assets": 2
+      },
+      "unverified_images": [
+        {
+          "src": "http://127.0.0.1:60167/lazy-plate.svg",
+          "verification": "unverified",
+          "reason": "deferred_lazy"
+        }
+      ],
+      "image_verification": "partial",
+      "screenshot": "1920-normal.png",
+      "snapshot": "1920-normal.json",
+      "screenshot_sha256": "3ac5b2bcb33404039606a47ab7a836293c9c6c01703cb9c46c186bc51290411c",
+      "snapshot_sha256": "39f5be02d4912da951a92e067bcc3123a82cb2268aaec6619eeee6d1e2f16190",
+      "rendered_dom_sha256": "70e5b0b5c8fcf7e82d3a335e273fcf860144df1688cd1ed2435a486a2993f255"
+    },
+    {
+      "name": "1920-reduce",
+      "viewport": {
+        "width": 1920,
+        "height": 900
+      },
+      "reduced_motion": true,
+      "failures": [],
+      "console": [],
+      "pageerrors": [],
+      "requestfailures": [],
+      "http_errors": [],
+      "blocked_external": [],
+      "partial_responses": [],
+      "status": "passed",
+      "annotation_coverage": {
+        "sections": 5,
+        "text": 6,
+        "geometry": 5,
+        "assets": 2
+      },
+      "unverified_images": [
+        {
+          "src": "http://127.0.0.1:60167/lazy-plate.svg",
+          "verification": "unverified",
+          "reason": "deferred_lazy"
+        }
+      ],
+      "image_verification": "partial",
+      "screenshot": "1920-reduce.png",
+      "snapshot": "1920-reduce.json",
+      "screenshot_sha256": "3ac5b2bcb33404039606a47ab7a836293c9c6c01703cb9c46c186bc51290411c",
+      "snapshot_sha256": "47cfce2a8fea7c056ab9eb1facd5fb2a6f9695d8455d278799fd9818973d1850",
+      "rendered_dom_sha256": "70e5b0b5c8fcf7e82d3a335e273fcf860144df1688cd1ed2435a486a2993f255"
+    }
+  ],
+  "limitations": [
+    "Static screenshots and interaction recipes do not prove temporal motion, visual artistry, full WCAG conformance or field performance.",
+    "Only explicitly annotated data-section/data-copy/data-asset/data-geometry surfaces appear in semantic regression snapshots.",
+    "Font identity covers browser FontFace descriptors and downloaded font bytes; installed system font files are not fingerprinted. Use equivalent OS/font environments for comparisons.",
+    "Fresh isolated contexts; no production cookies or accounts. Candidate evidence never approves a baseline."
+  ]
+}

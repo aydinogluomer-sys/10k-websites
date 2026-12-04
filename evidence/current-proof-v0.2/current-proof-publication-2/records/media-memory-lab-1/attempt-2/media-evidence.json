@@ -1,0 +1,519 @@
+{
+  "frames": [
+    {
+      "at": 295.19999999552965,
+      "type": "frame",
+      "sourceLabel": "rotor",
+      "mediaTime": 0,
+      "progress": 0,
+      "source": "presented-frame",
+      "presentedFrames": 1,
+      "expectedDisplayTime": 252.8
+    },
+    {
+      "at": 4921.39999999851,
+      "type": "frame",
+      "sourceLabel": "rotor",
+      "mediaTime": 0.583333,
+      "progress": 0.14289206686470704,
+      "source": "presented-frame",
+      "presentedFrames": 2,
+      "expectedDisplayTime": 4911.7
+    },
+    {
+      "at": 5871.69999999553,
+      "type": "frame",
+      "sourceLabel": "rotor",
+      "mediaTime": 1.416667,
+      "progress": 0.3470238709091101,
+      "source": "presented-frame",
+      "presentedFrames": 3,
+      "expectedDisplayTime": 5855.9
+    },
+    {
+      "at": 6888,
+      "type": "frame",
+      "sourceLabel": "rotor",
+      "mediaTime": 2.583333,
+      "progress": 0.6328080046385243,
+      "source": "presented-frame",
+      "presentedFrames": 4,
+      "expectedDisplayTime": 6873.8
+    },
+    {
+      "at": 7887.89999999851,
+      "type": "frame",
+      "sourceLabel": "rotor",
+      "mediaTime": 3.666667,
+      "progress": 0.8981793009046544,
+      "source": "presented-frame",
+      "presentedFrames": 5,
+      "expectedDisplayTime": 7882.3
+    },
+    {
+      "at": 8816.59999999404,
+      "type": "frame",
+      "sourceLabel": "rotor",
+      "mediaTime": 2.833333,
+      "progress": 0.6940474968602514,
+      "source": "presented-frame",
+      "presentedFrames": 6,
+      "expectedDisplayTime": 8783.4
+    },
+    {
+      "at": 9904.59999999404,
+      "type": "frame",
+      "sourceLabel": "rotor",
+      "mediaTime": 1.166667,
+      "progress": 0.28578437868738293,
+      "source": "presented-frame",
+      "presentedFrames": 7,
+      "expectedDisplayTime": 9890.1
+    },
+    {
+      "at": 10888.29999999702,
+      "type": "frame",
+      "sourceLabel": "rotor",
+      "mediaTime": 0.75,
+      "progress": 0.18371847666518143,
+      "source": "presented-frame",
+      "presentedFrames": 8,
+      "expectedDisplayTime": 10885.7
+    },
+    {
+      "at": 11887.79999999702,
+      "type": "frame",
+      "sourceLabel": "rotor",
+      "mediaTime": 1.583333,
+      "progress": 0.38785003575161564,
+      "source": "presented-frame",
+      "presentedFrames": 9,
+      "expectedDisplayTime": 11874.9
+    },
+    {
+      "at": 12904.59999999404,
+      "type": "frame",
+      "sourceLabel": "delivery",
+      "mediaTime": 0,
+      "progress": 0,
+      "source": "presented-frame",
+      "presentedFrames": 1,
+      "expectedDisplayTime": 12904.1
+    },
+    {
+      "at": 12921,
+      "type": "frame",
+      "sourceLabel": "delivery",
+      "mediaTime": 2,
+      "progress": 0.48991593777381715,
+      "source": "presented-frame",
+      "presentedFrames": 2,
+      "expectedDisplayTime": 12914.8
+    },
+    {
+      "at": 14904.19999999553,
+      "type": "frame",
+      "sourceLabel": "delivery",
+      "mediaTime": 0.75,
+      "progress": 0.18371847666518143,
+      "source": "presented-frame",
+      "presentedFrames": 3,
+      "expectedDisplayTime": 14894.6
+    }
+  ],
+  "states": [
+    {
+      "at": 130.29999999701977,
+      "type": "state",
+      "sourceLabel": "rotor",
+      "mode": "fallback",
+      "reason": "media-loading"
+    },
+    {
+      "at": 253.19999999552965,
+      "type": "state",
+      "sourceLabel": "rotor",
+      "mode": "active",
+      "reason": "frame-callback"
+    },
+    {
+      "at": 12871,
+      "type": "state",
+      "sourceLabel": "delivery",
+      "mode": "fallback",
+      "reason": "media-loading"
+    },
+    {
+      "at": 12871.39999999851,
+      "type": "state",
+      "sourceLabel": "delivery",
+      "mode": "fallback",
+      "reason": "metadata-unavailable"
+    },
+    {
+      "at": 12872.5,
+      "type": "state",
+      "sourceLabel": "delivery",
+      "mode": "fallback",
+      "reason": "media-loading"
+    },
+    {
+      "at": 12916.09999999404,
+      "type": "state",
+      "sourceLabel": "delivery",
+      "mode": "active",
+      "reason": "frame-callback"
+    }
+  ],
+  "events": [
+    {
+      "at": 209.69999999552965,
+      "type": "loadedmetadata",
+      "sourceLabel": "rotor",
+      "readyState": 1,
+      "seeking": false,
+      "currentTime": 0,
+      "errorCode": null
+    },
+    {
+      "at": 253.19999999552965,
+      "type": "loadeddata",
+      "sourceLabel": "rotor",
+      "readyState": 4,
+      "seeking": false,
+      "currentTime": 0,
+      "errorCode": null
+    },
+    {
+      "at": 4911.29999999702,
+      "type": "seeking",
+      "sourceLabel": "rotor",
+      "readyState": 1,
+      "seeking": true,
+      "currentTime": 0.612349,
+      "errorCode": null
+    },
+    {
+      "at": 4914.79999999702,
+      "type": "seeked",
+      "sourceLabel": "rotor",
+      "readyState": 4,
+      "seeking": false,
+      "currentTime": 0.612349,
+      "errorCode": null
+    },
+    {
+      "at": 5855.69999999553,
+      "type": "seeking",
+      "sourceLabel": "rotor",
+      "readyState": 1,
+      "seeking": true,
+      "currentTime": 1.428816,
+      "errorCode": null
+    },
+    {
+      "at": 5859.5999999940395,
+      "type": "seeked",
+      "sourceLabel": "rotor",
+      "readyState": 4,
+      "seeking": false,
+      "currentTime": 1.428816,
+      "errorCode": null
+    },
+    {
+      "at": 6873.69999999553,
+      "type": "seeking",
+      "sourceLabel": "rotor",
+      "readyState": 1,
+      "seeking": true,
+      "currentTime": 2.653516,
+      "errorCode": null
+    },
+    {
+      "at": 6876,
+      "type": "seeked",
+      "sourceLabel": "rotor",
+      "readyState": 4,
+      "seeking": false,
+      "currentTime": 2.653516,
+      "errorCode": null
+    },
+    {
+      "at": 7881.89999999851,
+      "type": "seeking",
+      "sourceLabel": "rotor",
+      "readyState": 1,
+      "seeking": true,
+      "currentTime": 3.674099,
+      "errorCode": null
+    },
+    {
+      "at": 7884.79999999702,
+      "type": "seeked",
+      "sourceLabel": "rotor",
+      "readyState": 4,
+      "seeking": false,
+      "currentTime": 3.674099,
+      "errorCode": null
+    },
+    {
+      "at": 8783.29999999702,
+      "type": "seeking",
+      "sourceLabel": "rotor",
+      "readyState": 1,
+      "seeking": true,
+      "currentTime": 2.857633,
+      "errorCode": null
+    },
+    {
+      "at": 8785.29999999702,
+      "type": "seeked",
+      "sourceLabel": "rotor",
+      "readyState": 4,
+      "seeking": false,
+      "currentTime": 2.857633,
+      "errorCode": null
+    },
+    {
+      "at": 9889.69999999553,
+      "type": "seeking",
+      "sourceLabel": "rotor",
+      "readyState": 1,
+      "seeking": true,
+      "currentTime": 1.224699,
+      "errorCode": null
+    },
+    {
+      "at": 9891.29999999702,
+      "type": "seeked",
+      "sourceLabel": "rotor",
+      "readyState": 4,
+      "seeking": false,
+      "currentTime": 1.224699,
+      "errorCode": null
+    },
+    {
+      "at": 10885.29999999702,
+      "type": "seeking",
+      "sourceLabel": "rotor",
+      "readyState": 1,
+      "seeking": true,
+      "currentTime": 0.816466,
+      "errorCode": null
+    },
+    {
+      "at": 10889,
+      "type": "seeked",
+      "sourceLabel": "rotor",
+      "readyState": 4,
+      "seeking": false,
+      "currentTime": 0.816466,
+      "errorCode": null
+    },
+    {
+      "at": 11874.5,
+      "type": "seeking",
+      "sourceLabel": "rotor",
+      "readyState": 1,
+      "seeking": true,
+      "currentTime": 1.632933,
+      "errorCode": null
+    },
+    {
+      "at": 11877.29999999702,
+      "type": "seeked",
+      "sourceLabel": "rotor",
+      "readyState": 4,
+      "seeking": false,
+      "currentTime": 1.632933,
+      "errorCode": null
+    },
+    {
+      "at": 12872.39999999851,
+      "type": "emptied",
+      "sourceLabel": "delivery",
+      "readyState": 0,
+      "seeking": false,
+      "currentTime": 0,
+      "errorCode": null
+    },
+    {
+      "at": 12893.69999999553,
+      "type": "loadedmetadata",
+      "sourceLabel": "delivery",
+      "readyState": 1,
+      "seeking": false,
+      "currentTime": 0,
+      "errorCode": null
+    },
+    {
+      "at": 12905.09999999404,
+      "type": "seeking",
+      "sourceLabel": "delivery",
+      "readyState": 1,
+      "seeking": true,
+      "currentTime": 2.041166,
+      "errorCode": null
+    },
+    {
+      "at": 12916.09999999404,
+      "type": "seeked",
+      "sourceLabel": "delivery",
+      "readyState": 4,
+      "seeking": false,
+      "currentTime": 2.041166,
+      "errorCode": null
+    },
+    {
+      "at": 12916.09999999404,
+      "type": "loadeddata",
+      "sourceLabel": "delivery",
+      "readyState": 4,
+      "seeking": false,
+      "currentTime": 2.041166,
+      "errorCode": null
+    },
+    {
+      "at": 14889.09999999404,
+      "type": "seeking",
+      "sourceLabel": "delivery",
+      "readyState": 1,
+      "seeking": true,
+      "currentTime": 0.816466,
+      "errorCode": null
+    },
+    {
+      "at": 14896.39999999851,
+      "type": "seeked",
+      "sourceLabel": "delivery",
+      "readyState": 4,
+      "seeking": false,
+      "currentTime": 0.816466,
+      "errorCode": null
+    }
+  ],
+  "beforeDispose": {
+    "sourceLabel": "delivery",
+    "controller": {
+      "mode": "active",
+      "disposed": false,
+      "desiredProgress": 0.2,
+      "inFlight": false,
+      "reduced": false,
+      "failed": false,
+      "pendingFrame": true
+    },
+    "media": {
+      "connected": true,
+      "currentSrc": "http://127.0.0.1:54358/delivery.mp4",
+      "readyState": 4,
+      "seeking": false,
+      "paused": true,
+      "currentTime": 0.816466,
+      "duration": 4.083333,
+      "videoWidth": 640,
+      "videoHeight": 480,
+      "displayedWidth": 960,
+      "displayedHeight": 720,
+      "hidden": false,
+      "errorCode": null
+    },
+    "fallback": {
+      "connected": true,
+      "hidden": true,
+      "complete": true,
+      "naturalWidth": 960,
+      "alt": "Exploded mechanical rotor assembly with concentric circular components"
+    },
+    "controls": {
+      "connected": true,
+      "value": "20",
+      "disabled": false,
+      "caption": "Rotor assembly: the same owned subject is available as a complete still illustration when motion is unavailable."
+    },
+    "counts": {
+      "frames": 12,
+      "states": 6,
+      "events": 25
+    },
+    "lastFrame": {
+      "at": 14904.19999999553,
+      "type": "frame",
+      "sourceLabel": "delivery",
+      "mediaTime": 0.75,
+      "progress": 0.18371847666518143,
+      "source": "presented-frame",
+      "presentedFrames": 3,
+      "expectedDisplayTime": 14894.6
+    },
+    "lastState": {
+      "at": 12916.09999999404,
+      "type": "state",
+      "sourceLabel": "delivery",
+      "mode": "active",
+      "reason": "frame-callback"
+    }
+  },
+  "afterDispose": {
+    "sourceLabel": "delivery",
+    "controller": {
+      "mode": "active",
+      "disposed": true,
+      "desiredProgress": 0.2,
+      "inFlight": false,
+      "reduced": false,
+      "failed": false,
+      "pendingFrame": false
+    },
+    "media": {
+      "connected": false,
+      "currentSrc": "http://127.0.0.1:54358/delivery.mp4",
+      "readyState": 0,
+      "seeking": false,
+      "paused": true,
+      "currentTime": 0,
+      "duration": null,
+      "videoWidth": 0,
+      "videoHeight": 0,
+      "displayedWidth": 0,
+      "displayedHeight": 0,
+      "hidden": true,
+      "errorCode": null
+    },
+    "fallback": {
+      "connected": true,
+      "hidden": false,
+      "complete": true,
+      "naturalWidth": 960,
+      "alt": "Exploded mechanical rotor assembly with concentric circular components"
+    },
+    "controls": {
+      "connected": true,
+      "value": "20",
+      "disabled": false,
+      "caption": "Rotor assembly: the same owned subject is available as a complete still illustration when motion is unavailable."
+    },
+    "counts": {
+      "frames": 12,
+      "states": 6,
+      "events": 26
+    },
+    "lastFrame": {
+      "at": 14904.19999999553,
+      "type": "frame",
+      "sourceLabel": "delivery",
+      "mediaTime": 0.75,
+      "progress": 0.18371847666518143,
+      "source": "presented-frame",
+      "presentedFrames": 3,
+      "expectedDisplayTime": 14894.6
+    },
+    "lastState": {
+      "at": 12916.09999999404,
+      "type": "state",
+      "sourceLabel": "delivery",
+      "mode": "active",
+      "reason": "frame-callback"
+    }
+  }
+}

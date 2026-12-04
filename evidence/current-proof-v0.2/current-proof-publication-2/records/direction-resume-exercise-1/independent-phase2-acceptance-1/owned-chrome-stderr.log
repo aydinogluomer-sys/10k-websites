@@ -1,0 +1,5 @@
+[24064:5740:1112/182349.636:ERROR:chrome\browser\extensions\external_registry_loader_win.cc:147] Missing value path for key Software\Google\Chrome\Extensions\dngcpimnedloihjnnfngkgjoidhnaolf.
+[24064:5740:1112/182349.636:ERROR:chrome\browser\extensions\external_registry_loader_win.cc:147] Missing value path for key Software\Google\Chrome\Extensions\fcoeoabgfenejglbffodgkkbkcdhcgfn.
+
+DevTools listening on ws://127.0.0.1:50846/devtools/browser/a2608ca7-0fdc-45d3-87de-2111dfc86466
+Created TensorFlow Lite XNNPACK delegate for CPU.

@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "status": "LOCAL_PROOF_INTEGRATED_ONLY_RELEASE_NOT_VERIFIED",
+  "at_utc": "2026-11-12T21:42:33.328747+00:00",
+  "archives": {
+    "current-proof-publication-1": {
+      "manifest_sha256": "5cce1c000bbb33033ae4a59aa5329e5b2b2549977aa01f52fd2b321bcf38290a",
+      "physical_files_including_manifest": 534
+    },
+    "current-proof-publication-2": {
+      "manifest_sha256": "8e91b0572acf8d3c38c484803a648fade9a8bfe210ad723e17876dde4cc5e554",
+      "physical_files_including_manifest": 385
+    }
+  },
+  "copied_archive_files": 919,
+  "source_payload_82_unchanged": true,
+  "engineering_core_19_unchanged": true,
+  "original_archives_unchanged": true,
+  "public_projection_original_sha256": "a0232f41e5fdb9e35f435606db2ac4e69efe1739504a2db30cb1a543d5c050ba",
+  "external_actions": "None: no Git index/commit/tag/push, model, browser, network or global install mutation",
+  "limits": "Required actual study, manual-device/AT, memory and fresh final release gates remain separately open."
+}

@@ -1,0 +1,1076 @@
+{
+  "schema_version": 1,
+  "tool": "10k-websites/browser_check",
+  "verifier_sha256": "c3ee637859a34457471b87dc05d309992a3047ba588543a15aa731359205b97d",
+  "recipe_sha256": "2221cfd4a1107bfe7e2a5dd1d5f21220b9d82397f2dddb8fd808f8bdefc3f79b",
+  "node": "v22.23.4",
+  "playwright": "1.62.1",
+  "browser": "156.0.8078.80",
+  "url": "http://127.0.0.1:60167/?mode=industrial&overflow&broken&missing&pageerror&partial",
+  "created_at": "2026-11-11T15:29:43.729Z",
+  "status": "failed",
+  "cases": [
+    {
+      "name": "320-normal",
+      "viewport": {
+        "width": 320,
+        "height": 900
+      },
+      "reduced_motion": false,
+      "failures": [
+        {
+          "check": "interaction",
+          "id": "menu-expanded",
+          "message": "page.waitForFunction: Timeout 10000ms exceeded."
+        },
+        {
+          "check": "horizontal_overflow",
+          "pixels": 2080
+        },
+        {
+          "check": "broken_image",
+          "url": "http://127.0.0.1:60167/missing-asset.svg"
+        },
+        {
+          "check": "broken_image",
+          "url": "http://127.0.0.1:60167/range-plate.svg"
+        },
+        {
+          "check": "pageerrors",
+          "count": 1
+        },
+        {
+          "check": "requestfailures",
+          "count": 1
+        },
+        {
+          "check": "http_errors",
+          "count": 1
+        },
+        {
+          "check": "console_error",
+          "count": 1
+        }
+      ],
+      "console": [
+        {
+          "type": "error",
+          "message": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        }
+      ],
+      "pageerrors": [
+        "Injected fixture pageerror"
+      ],
+      "requestfailures": [
+        {
+          "url": "http://127.0.0.1:60167/plate.svg",
+          "reason": "net::ERR_ABORTED"
+        }
+      ],
+      "http_errors": [
+        {
+          "url": "http://127.0.0.1:60167/missing-asset.svg",
+          "status": 404
+        }
+      ],
+      "blocked_external": [],
+      "partial_responses": [
+        {
+          "url": "http://127.0.0.1:60167/range-plate.svg",
+          "status": 206,
+          "content_range": "bytes 0-63/1090",
+          "bytes": 64,
+          "partial_sha256": "722971ea94583d627481769dfbfb5782c8289dbf0cf138a4aecd7a11b5e5533c"
+        }
+      ],
+      "status": "failed",
+      "annotation_coverage": {
+        "sections": 4,
+        "text": 6,
+        "geometry": 5,
+        "assets": 2
+      },
+      "unverified_images": [],
+      "image_verification": "configured_images_settled",
+      "screenshot": "320-normal.png",
+      "snapshot": "320-normal.json",
+      "screenshot_sha256": "42e813709a28044813839474547e0c7d0d473c5b099d7899dd18ff63c24c1eaf",
+      "snapshot_sha256": "8c4813745003fac589e152e224cb50cb4c32f5b5c2bfeeb22689fde6a056e313",
+      "rendered_dom_sha256": "3eb2c25fd982239542dbb923f17ba57339eebd207da49d2c083bc4f94b615148"
+    },
+    {
+      "name": "320-reduce",
+      "viewport": {
+        "width": 320,
+        "height": 900
+      },
+      "reduced_motion": true,
+      "failures": [
+        {
+          "check": "interaction",
+          "id": "menu-expanded",
+          "message": "page.waitForFunction: Timeout 10000ms exceeded."
+        },
+        {
+          "check": "horizontal_overflow",
+          "pixels": 2080
+        },
+        {
+          "check": "broken_image",
+          "url": "http://127.0.0.1:60167/missing-asset.svg"
+        },
+        {
+          "check": "broken_image",
+          "url": "http://127.0.0.1:60167/range-plate.svg"
+        },
+        {
+          "check": "pageerrors",
+          "count": 1
+        },
+        {
+          "check": "requestfailures",
+          "count": 1
+        },
+        {
+          "check": "http_errors",
+          "count": 1
+        },
+        {
+          "check": "console_error",
+          "count": 1
+        }
+      ],
+      "console": [
+        {
+          "type": "error",
+          "message": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        }
+      ],
+      "pageerrors": [
+        "Injected fixture pageerror"
+      ],
+      "requestfailures": [
+        {
+          "url": "http://127.0.0.1:60167/plate.svg",
+          "reason": "net::ERR_ABORTED"
+        }
+      ],
+      "http_errors": [
+        {
+          "url": "http://127.0.0.1:60167/missing-asset.svg",
+          "status": 404
+        }
+      ],
+      "blocked_external": [],
+      "partial_responses": [
+        {
+          "url": "http://127.0.0.1:60167/range-plate.svg",
+          "status": 206,
+          "content_range": "bytes 0-63/1090",
+          "bytes": 64,
+          "partial_sha256": "722971ea94583d627481769dfbfb5782c8289dbf0cf138a4aecd7a11b5e5533c"
+        }
+      ],
+      "status": "failed",
+      "annotation_coverage": {
+        "sections": 4,
+        "text": 6,
+        "geometry": 5,
+        "assets": 2
+      },
+      "unverified_images": [],
+      "image_verification": "configured_images_settled",
+      "screenshot": "320-reduce.png",
+      "snapshot": "320-reduce.json",
+      "screenshot_sha256": "42e813709a28044813839474547e0c7d0d473c5b099d7899dd18ff63c24c1eaf",
+      "snapshot_sha256": "8f1c5481c39da5c9ae5d9df2106f239fd821527af258e09fd1be927c3b850f72",
+      "rendered_dom_sha256": "3eb2c25fd982239542dbb923f17ba57339eebd207da49d2c083bc4f94b615148"
+    },
+    {
+      "name": "390-normal",
+      "viewport": {
+        "width": 390,
+        "height": 900
+      },
+      "reduced_motion": false,
+      "failures": [
+        {
+          "check": "interaction",
+          "id": "menu-expanded",
+          "message": "page.waitForFunction: Timeout 10000ms exceeded."
+        },
+        {
+          "check": "horizontal_overflow",
+          "pixels": 2010
+        },
+        {
+          "check": "broken_image",
+          "url": "http://127.0.0.1:60167/missing-asset.svg"
+        },
+        {
+          "check": "broken_image",
+          "url": "http://127.0.0.1:60167/range-plate.svg"
+        },
+        {
+          "check": "pageerrors",
+          "count": 1
+        },
+        {
+          "check": "requestfailures",
+          "count": 1
+        },
+        {
+          "check": "http_errors",
+          "count": 1
+        },
+        {
+          "check": "console_error",
+          "count": 1
+        }
+      ],
+      "console": [
+        {
+          "type": "error",
+          "message": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        }
+      ],
+      "pageerrors": [
+        "Injected fixture pageerror"
+      ],
+      "requestfailures": [
+        {
+          "url": "http://127.0.0.1:60167/plate.svg",
+          "reason": "net::ERR_ABORTED"
+        }
+      ],
+      "http_errors": [
+        {
+          "url": "http://127.0.0.1:60167/missing-asset.svg",
+          "status": 404
+        }
+      ],
+      "blocked_external": [],
+      "partial_responses": [
+        {
+          "url": "http://127.0.0.1:60167/range-plate.svg",
+          "status": 206,
+          "content_range": "bytes 0-63/1090",
+          "bytes": 64,
+          "partial_sha256": "722971ea94583d627481769dfbfb5782c8289dbf0cf138a4aecd7a11b5e5533c"
+        }
+      ],
+      "status": "failed",
+      "annotation_coverage": {
+        "sections": 4,
+        "text": 6,
+        "geometry": 5,
+        "assets": 2
+      },
+      "unverified_images": [],
+      "image_verification": "configured_images_settled",
+      "screenshot": "390-normal.png",
+      "snapshot": "390-normal.json",
+      "screenshot_sha256": "f236859b13978ed310db074c99cf82a126ac34e3dcbd5e739c397a31416eed8c",
+      "snapshot_sha256": "0f89e160ec71fa0909f0fc35e86040052a8e04f57775108977d2b258a69399fc",
+      "rendered_dom_sha256": "3eb2c25fd982239542dbb923f17ba57339eebd207da49d2c083bc4f94b615148"
+    },
+    {
+      "name": "390-reduce",
+      "viewport": {
+        "width": 390,
+        "height": 900
+      },
+      "reduced_motion": true,
+      "failures": [
+        {
+          "check": "interaction",
+          "id": "menu-expanded",
+          "message": "page.waitForFunction: Timeout 10000ms exceeded."
+        },
+        {
+          "check": "horizontal_overflow",
+          "pixels": 2010
+        },
+        {
+          "check": "broken_image",
+          "url": "http://127.0.0.1:60167/missing-asset.svg"
+        },
+        {
+          "check": "broken_image",
+          "url": "http://127.0.0.1:60167/range-plate.svg"
+        },
+        {
+          "check": "pageerrors",
+          "count": 1
+        },
+        {
+          "check": "requestfailures",
+          "count": 1
+        },
+        {
+          "check": "http_errors",
+          "count": 1
+        },
+        {
+          "check": "console_error",
+          "count": 1
+        }
+      ],
+      "console": [
+        {
+          "type": "error",
+          "message": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        }
+      ],
+      "pageerrors": [
+        "Injected fixture pageerror"
+      ],
+      "requestfailures": [
+        {
+          "url": "http://127.0.0.1:60167/plate.svg",
+          "reason": "net::ERR_ABORTED"
+        }
+      ],
+      "http_errors": [
+        {
+          "url": "http://127.0.0.1:60167/missing-asset.svg",
+          "status": 404
+        }
+      ],
+      "blocked_external": [],
+      "partial_responses": [
+        {
+          "url": "http://127.0.0.1:60167/range-plate.svg",
+          "status": 206,
+          "content_range": "bytes 0-63/1090",
+          "bytes": 64,
+          "partial_sha256": "722971ea94583d627481769dfbfb5782c8289dbf0cf138a4aecd7a11b5e5533c"
+        }
+      ],
+      "status": "failed",
+      "annotation_coverage": {
+        "sections": 4,
+        "text": 6,
+        "geometry": 5,
+        "assets": 2
+      },
+      "unverified_images": [],
+      "image_verification": "configured_images_settled",
+      "screenshot": "390-reduce.png",
+      "snapshot": "390-reduce.json",
+      "screenshot_sha256": "f236859b13978ed310db074c99cf82a126ac34e3dcbd5e739c397a31416eed8c",
+      "snapshot_sha256": "6a05e577251891fe18a8bd9a8edfc407f9e0be055639b101848474b25c701e9b",
+      "rendered_dom_sha256": "3eb2c25fd982239542dbb923f17ba57339eebd207da49d2c083bc4f94b615148"
+    },
+    {
+      "name": "768-normal",
+      "viewport": {
+        "width": 768,
+        "height": 900
+      },
+      "reduced_motion": false,
+      "failures": [
+        {
+          "check": "interaction",
+          "id": "menu-expanded",
+          "message": "page.waitForFunction: Timeout 10000ms exceeded."
+        },
+        {
+          "check": "horizontal_overflow",
+          "pixels": 1632
+        },
+        {
+          "check": "broken_image",
+          "url": "http://127.0.0.1:60167/missing-asset.svg"
+        },
+        {
+          "check": "broken_image",
+          "url": "http://127.0.0.1:60167/range-plate.svg"
+        },
+        {
+          "check": "pageerrors",
+          "count": 1
+        },
+        {
+          "check": "requestfailures",
+          "count": 1
+        },
+        {
+          "check": "http_errors",
+          "count": 1
+        },
+        {
+          "check": "console_error",
+          "count": 1
+        }
+      ],
+      "console": [
+        {
+          "type": "error",
+          "message": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        }
+      ],
+      "pageerrors": [
+        "Injected fixture pageerror"
+      ],
+      "requestfailures": [
+        {
+          "url": "http://127.0.0.1:60167/plate.svg",
+          "reason": "net::ERR_ABORTED"
+        }
+      ],
+      "http_errors": [
+        {
+          "url": "http://127.0.0.1:60167/missing-asset.svg",
+          "status": 404
+        }
+      ],
+      "blocked_external": [],
+      "partial_responses": [
+        {
+          "url": "http://127.0.0.1:60167/range-plate.svg",
+          "status": 206,
+          "content_range": "bytes 0-63/1090",
+          "bytes": 64,
+          "partial_sha256": "722971ea94583d627481769dfbfb5782c8289dbf0cf138a4aecd7a11b5e5533c"
+        }
+      ],
+      "status": "failed",
+      "annotation_coverage": {
+        "sections": 4,
+        "text": 6,
+        "geometry": 5,
+        "assets": 2
+      },
+      "unverified_images": [],
+      "image_verification": "configured_images_settled",
+      "screenshot": "768-normal.png",
+      "snapshot": "768-normal.json",
+      "screenshot_sha256": "8fd5083a8c7a0e439546b819c56e7f1eaa2866f47ae95ff8c0bd5ff767ecb646",
+      "snapshot_sha256": "829717fe698b8038d21a0171630adf998c0c31d53de78dc20f212a8d251e6b2d",
+      "rendered_dom_sha256": "3eb2c25fd982239542dbb923f17ba57339eebd207da49d2c083bc4f94b615148"
+    },
+    {
+      "name": "768-reduce",
+      "viewport": {
+        "width": 768,
+        "height": 900
+      },
+      "reduced_motion": true,
+      "failures": [
+        {
+          "check": "interaction",
+          "id": "menu-expanded",
+          "message": "page.waitForFunction: Timeout 10000ms exceeded."
+        },
+        {
+          "check": "horizontal_overflow",
+          "pixels": 1632
+        },
+        {
+          "check": "broken_image",
+          "url": "http://127.0.0.1:60167/missing-asset.svg"
+        },
+        {
+          "check": "broken_image",
+          "url": "http://127.0.0.1:60167/range-plate.svg"
+        },
+        {
+          "check": "pageerrors",
+          "count": 1
+        },
+        {
+          "check": "requestfailures",
+          "count": 1
+        },
+        {
+          "check": "http_errors",
+          "count": 1
+        },
+        {
+          "check": "console_error",
+          "count": 1
+        }
+      ],
+      "console": [
+        {
+          "type": "error",
+          "message": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        }
+      ],
+      "pageerrors": [
+        "Injected fixture pageerror"
+      ],
+      "requestfailures": [
+        {
+          "url": "http://127.0.0.1:60167/plate.svg",
+          "reason": "net::ERR_ABORTED"
+        }
+      ],
+      "http_errors": [
+        {
+          "url": "http://127.0.0.1:60167/missing-asset.svg",
+          "status": 404
+        }
+      ],
+      "blocked_external": [],
+      "partial_responses": [
+        {
+          "url": "http://127.0.0.1:60167/range-plate.svg",
+          "status": 206,
+          "content_range": "bytes 0-63/1090",
+          "bytes": 64,
+          "partial_sha256": "722971ea94583d627481769dfbfb5782c8289dbf0cf138a4aecd7a11b5e5533c"
+        }
+      ],
+      "status": "failed",
+      "annotation_coverage": {
+        "sections": 4,
+        "text": 6,
+        "geometry": 5,
+        "assets": 2
+      },
+      "unverified_images": [],
+      "image_verification": "configured_images_settled",
+      "screenshot": "768-reduce.png",
+      "snapshot": "768-reduce.json",
+      "screenshot_sha256": "8fd5083a8c7a0e439546b819c56e7f1eaa2866f47ae95ff8c0bd5ff767ecb646",
+      "snapshot_sha256": "f796c94dfce7ebe5764a0f66992bbc591eaca8ccb86f370444da71a5d7f203e3",
+      "rendered_dom_sha256": "3eb2c25fd982239542dbb923f17ba57339eebd207da49d2c083bc4f94b615148"
+    },
+    {
+      "name": "1024-normal",
+      "viewport": {
+        "width": 1024,
+        "height": 900
+      },
+      "reduced_motion": false,
+      "failures": [
+        {
+          "check": "interaction",
+          "id": "menu-expanded",
+          "message": "page.waitForFunction: Timeout 10000ms exceeded."
+        },
+        {
+          "check": "horizontal_overflow",
+          "pixels": 1376
+        },
+        {
+          "check": "broken_image",
+          "url": "http://127.0.0.1:60167/missing-asset.svg"
+        },
+        {
+          "check": "broken_image",
+          "url": "http://127.0.0.1:60167/range-plate.svg"
+        },
+        {
+          "check": "pageerrors",
+          "count": 1
+        },
+        {
+          "check": "requestfailures",
+          "count": 1
+        },
+        {
+          "check": "http_errors",
+          "count": 1
+        },
+        {
+          "check": "console_error",
+          "count": 1
+        }
+      ],
+      "console": [
+        {
+          "type": "error",
+          "message": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        }
+      ],
+      "pageerrors": [
+        "Injected fixture pageerror"
+      ],
+      "requestfailures": [
+        {
+          "url": "http://127.0.0.1:60167/plate.svg",
+          "reason": "net::ERR_ABORTED"
+        }
+      ],
+      "http_errors": [
+        {
+          "url": "http://127.0.0.1:60167/missing-asset.svg",
+          "status": 404
+        }
+      ],
+      "blocked_external": [],
+      "partial_responses": [
+        {
+          "url": "http://127.0.0.1:60167/range-plate.svg",
+          "status": 206,
+          "content_range": "bytes 0-63/1090",
+          "bytes": 64,
+          "partial_sha256": "722971ea94583d627481769dfbfb5782c8289dbf0cf138a4aecd7a11b5e5533c"
+        }
+      ],
+      "status": "failed",
+      "annotation_coverage": {
+        "sections": 4,
+        "text": 6,
+        "geometry": 5,
+        "assets": 2
+      },
+      "unverified_images": [],
+      "image_verification": "configured_images_settled",
+      "screenshot": "1024-normal.png",
+      "snapshot": "1024-normal.json",
+      "screenshot_sha256": "0b7bcac39b7a628977bb96e02d87a1d0d2ea265729cbef74ef8df19079d6d7da",
+      "snapshot_sha256": "a3158a1044dcea6ca450af6f5904e5e9cf6f4e4959b828a49e129c0036017097",
+      "rendered_dom_sha256": "3eb2c25fd982239542dbb923f17ba57339eebd207da49d2c083bc4f94b615148"
+    },
+    {
+      "name": "1024-reduce",
+      "viewport": {
+        "width": 1024,
+        "height": 900
+      },
+      "reduced_motion": true,
+      "failures": [
+        {
+          "check": "interaction",
+          "id": "menu-expanded",
+          "message": "page.waitForFunction: Timeout 10000ms exceeded."
+        },
+        {
+          "check": "horizontal_overflow",
+          "pixels": 1376
+        },
+        {
+          "check": "broken_image",
+          "url": "http://127.0.0.1:60167/missing-asset.svg"
+        },
+        {
+          "check": "broken_image",
+          "url": "http://127.0.0.1:60167/range-plate.svg"
+        },
+        {
+          "check": "pageerrors",
+          "count": 1
+        },
+        {
+          "check": "requestfailures",
+          "count": 1
+        },
+        {
+          "check": "http_errors",
+          "count": 1
+        },
+        {
+          "check": "console_error",
+          "count": 1
+        }
+      ],
+      "console": [
+        {
+          "type": "error",
+          "message": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        }
+      ],
+      "pageerrors": [
+        "Injected fixture pageerror"
+      ],
+      "requestfailures": [
+        {
+          "url": "http://127.0.0.1:60167/plate.svg",
+          "reason": "net::ERR_ABORTED"
+        }
+      ],
+      "http_errors": [
+        {
+          "url": "http://127.0.0.1:60167/missing-asset.svg",
+          "status": 404
+        }
+      ],
+      "blocked_external": [],
+      "partial_responses": [
+        {
+          "url": "http://127.0.0.1:60167/range-plate.svg",
+          "status": 206,
+          "content_range": "bytes 0-63/1090",
+          "bytes": 64,
+          "partial_sha256": "722971ea94583d627481769dfbfb5782c8289dbf0cf138a4aecd7a11b5e5533c"
+        }
+      ],
+      "status": "failed",
+      "annotation_coverage": {
+        "sections": 4,
+        "text": 6,
+        "geometry": 5,
+        "assets": 2
+      },
+      "unverified_images": [],
+      "image_verification": "configured_images_settled",
+      "screenshot": "1024-reduce.png",
+      "snapshot": "1024-reduce.json",
+      "screenshot_sha256": "0b7bcac39b7a628977bb96e02d87a1d0d2ea265729cbef74ef8df19079d6d7da",
+      "snapshot_sha256": "074d7ed03aac1f81454169e5d1e4f9ce353a097a25e261bc36ff10e206fec845",
+      "rendered_dom_sha256": "3eb2c25fd982239542dbb923f17ba57339eebd207da49d2c083bc4f94b615148"
+    },
+    {
+      "name": "1440-normal",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "reduced_motion": false,
+      "failures": [
+        {
+          "check": "interaction",
+          "id": "menu-expanded",
+          "message": "page.waitForFunction: Timeout 10000ms exceeded."
+        },
+        {
+          "check": "horizontal_overflow",
+          "pixels": 960
+        },
+        {
+          "check": "broken_image",
+          "url": "http://127.0.0.1:60167/missing-asset.svg"
+        },
+        {
+          "check": "broken_image",
+          "url": "http://127.0.0.1:60167/range-plate.svg"
+        },
+        {
+          "check": "pageerrors",
+          "count": 1
+        },
+        {
+          "check": "requestfailures",
+          "count": 1
+        },
+        {
+          "check": "http_errors",
+          "count": 1
+        },
+        {
+          "check": "console_error",
+          "count": 1
+        }
+      ],
+      "console": [
+        {
+          "type": "error",
+          "message": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        }
+      ],
+      "pageerrors": [
+        "Injected fixture pageerror"
+      ],
+      "requestfailures": [
+        {
+          "url": "http://127.0.0.1:60167/plate.svg",
+          "reason": "net::ERR_ABORTED"
+        }
+      ],
+      "http_errors": [
+        {
+          "url": "http://127.0.0.1:60167/missing-asset.svg",
+          "status": 404
+        }
+      ],
+      "blocked_external": [],
+      "partial_responses": [
+        {
+          "url": "http://127.0.0.1:60167/range-plate.svg",
+          "status": 206,
+          "content_range": "bytes 0-63/1090",
+          "bytes": 64,
+          "partial_sha256": "722971ea94583d627481769dfbfb5782c8289dbf0cf138a4aecd7a11b5e5533c"
+        }
+      ],
+      "status": "failed",
+      "annotation_coverage": {
+        "sections": 4,
+        "text": 6,
+        "geometry": 5,
+        "assets": 2
+      },
+      "unverified_images": [],
+      "image_verification": "configured_images_settled",
+      "screenshot": "1440-normal.png",
+      "snapshot": "1440-normal.json",
+      "screenshot_sha256": "b0b9d258441fbeb964b1e9aeae5176ef37238e35594dcb4c49a03613df91edab",
+      "snapshot_sha256": "285c3602e6c54102aa8b76f388dd46a096ebd7dec00de00cf6ee75cede703c0e",
+      "rendered_dom_sha256": "3eb2c25fd982239542dbb923f17ba57339eebd207da49d2c083bc4f94b615148"
+    },
+    {
+      "name": "1440-reduce",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "reduced_motion": true,
+      "failures": [
+        {
+          "check": "interaction",
+          "id": "menu-expanded",
+          "message": "page.waitForFunction: Timeout 10000ms exceeded."
+        },
+        {
+          "check": "horizontal_overflow",
+          "pixels": 960
+        },
+        {
+          "check": "broken_image",
+          "url": "http://127.0.0.1:60167/missing-asset.svg"
+        },
+        {
+          "check": "broken_image",
+          "url": "http://127.0.0.1:60167/range-plate.svg"
+        },
+        {
+          "check": "pageerrors",
+          "count": 1
+        },
+        {
+          "check": "requestfailures",
+          "count": 1
+        },
+        {
+          "check": "http_errors",
+          "count": 1
+        },
+        {
+          "check": "console_error",
+          "count": 1
+        }
+      ],
+      "console": [
+        {
+          "type": "error",
+          "message": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        }
+      ],
+      "pageerrors": [
+        "Injected fixture pageerror"
+      ],
+      "requestfailures": [
+        {
+          "url": "http://127.0.0.1:60167/plate.svg",
+          "reason": "net::ERR_ABORTED"
+        }
+      ],
+      "http_errors": [
+        {
+          "url": "http://127.0.0.1:60167/missing-asset.svg",
+          "status": 404
+        }
+      ],
+      "blocked_external": [],
+      "partial_responses": [
+        {
+          "url": "http://127.0.0.1:60167/range-plate.svg",
+          "status": 206,
+          "content_range": "bytes 0-63/1090",
+          "bytes": 64,
+          "partial_sha256": "722971ea94583d627481769dfbfb5782c8289dbf0cf138a4aecd7a11b5e5533c"
+        }
+      ],
+      "status": "failed",
+      "annotation_coverage": {
+        "sections": 4,
+        "text": 6,
+        "geometry": 5,
+        "assets": 2
+      },
+      "unverified_images": [],
+      "image_verification": "configured_images_settled",
+      "screenshot": "1440-reduce.png",
+      "snapshot": "1440-reduce.json",
+      "screenshot_sha256": "b0b9d258441fbeb964b1e9aeae5176ef37238e35594dcb4c49a03613df91edab",
+      "snapshot_sha256": "d7e08df5f32100a3692efc75b36fd561a4d8bc9d04bf5e7754f2cc2df1e3e482",
+      "rendered_dom_sha256": "3eb2c25fd982239542dbb923f17ba57339eebd207da49d2c083bc4f94b615148"
+    },
+    {
+      "name": "1920-normal",
+      "viewport": {
+        "width": 1920,
+        "height": 900
+      },
+      "reduced_motion": false,
+      "failures": [
+        {
+          "check": "interaction",
+          "id": "menu-expanded",
+          "message": "page.waitForFunction: Timeout 10000ms exceeded."
+        },
+        {
+          "check": "horizontal_overflow",
+          "pixels": 480
+        },
+        {
+          "check": "broken_image",
+          "url": "http://127.0.0.1:60167/missing-asset.svg"
+        },
+        {
+          "check": "broken_image",
+          "url": "http://127.0.0.1:60167/range-plate.svg"
+        },
+        {
+          "check": "pageerrors",
+          "count": 1
+        },
+        {
+          "check": "requestfailures",
+          "count": 1
+        },
+        {
+          "check": "http_errors",
+          "count": 1
+        },
+        {
+          "check": "console_error",
+          "count": 1
+        }
+      ],
+      "console": [
+        {
+          "type": "error",
+          "message": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        }
+      ],
+      "pageerrors": [
+        "Injected fixture pageerror"
+      ],
+      "requestfailures": [
+        {
+          "url": "http://127.0.0.1:60167/plate.svg",
+          "reason": "net::ERR_ABORTED"
+        }
+      ],
+      "http_errors": [
+        {
+          "url": "http://127.0.0.1:60167/missing-asset.svg",
+          "status": 404
+        }
+      ],
+      "blocked_external": [],
+      "partial_responses": [
+        {
+          "url": "http://127.0.0.1:60167/range-plate.svg",
+          "status": 206,
+          "content_range": "bytes 0-63/1090",
+          "bytes": 64,
+          "partial_sha256": "722971ea94583d627481769dfbfb5782c8289dbf0cf138a4aecd7a11b5e5533c"
+        }
+      ],
+      "status": "failed",
+      "annotation_coverage": {
+        "sections": 4,
+        "text": 6,
+        "geometry": 5,
+        "assets": 2
+      },
+      "unverified_images": [],
+      "image_verification": "configured_images_settled",
+      "screenshot": "1920-normal.png",
+      "snapshot": "1920-normal.json",
+      "screenshot_sha256": "2878b323940670b66934fa89e2d21b3f319c97fe65d80fa3a04da0a5be9593a9",
+      "snapshot_sha256": "595196c274a959eb3762435971e3e673c577de048131e74c0d6490601f641f26",
+      "rendered_dom_sha256": "3eb2c25fd982239542dbb923f17ba57339eebd207da49d2c083bc4f94b615148"
+    },
+    {
+      "name": "1920-reduce",
+      "viewport": {
+        "width": 1920,
+        "height": 900
+      },
+      "reduced_motion": true,
+      "failures": [
+        {
+          "check": "interaction",
+          "id": "menu-expanded",
+          "message": "page.waitForFunction: Timeout 10000ms exceeded."
+        },
+        {
+          "check": "horizontal_overflow",
+          "pixels": 480
+        },
+        {
+          "check": "broken_image",
+          "url": "http://127.0.0.1:60167/missing-asset.svg"
+        },
+        {
+          "check": "broken_image",
+          "url": "http://127.0.0.1:60167/range-plate.svg"
+        },
+        {
+          "check": "pageerrors",
+          "count": 1
+        },
+        {
+          "check": "requestfailures",
+          "count": 1
+        },
+        {
+          "check": "http_errors",
+          "count": 1
+        },
+        {
+          "check": "console_error",
+          "count": 1
+        }
+      ],
+      "console": [
+        {
+          "type": "error",
+          "message": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        }
+      ],
+      "pageerrors": [
+        "Injected fixture pageerror"
+      ],
+      "requestfailures": [
+        {
+          "url": "http://127.0.0.1:60167/plate.svg",
+          "reason": "net::ERR_ABORTED"
+        }
+      ],
+      "http_errors": [
+        {
+          "url": "http://127.0.0.1:60167/missing-asset.svg",
+          "status": 404
+        }
+      ],
+      "blocked_external": [],
+      "partial_responses": [
+        {
+          "url": "http://127.0.0.1:60167/range-plate.svg",
+          "status": 206,
+          "content_range": "bytes 0-63/1090",
+          "bytes": 64,
+          "partial_sha256": "722971ea94583d627481769dfbfb5782c8289dbf0cf138a4aecd7a11b5e5533c"
+        }
+      ],
+      "status": "failed",
+      "annotation_coverage": {
+        "sections": 4,
+        "text": 6,
+        "geometry": 5,
+        "assets": 2
+      },
+      "unverified_images": [],
+      "image_verification": "configured_images_settled",
+      "screenshot": "1920-reduce.png",
+      "snapshot": "1920-reduce.json",
+      "screenshot_sha256": "2878b323940670b66934fa89e2d21b3f319c97fe65d80fa3a04da0a5be9593a9",
+      "snapshot_sha256": "2f26d5b94309f81ff07b8451b394a5fc0cc7745e21bfda2ed2cc571bd07c674e",
+      "rendered_dom_sha256": "3eb2c25fd982239542dbb923f17ba57339eebd207da49d2c083bc4f94b615148"
+    }
+  ],
+  "limitations": [
+    "Static screenshots and interaction recipes do not prove temporal motion, visual artistry, full WCAG conformance or field performance.",
+    "Only explicitly annotated data-section/data-copy/data-asset/data-geometry surfaces appear in semantic regression snapshots.",
+    "Font identity covers browser FontFace descriptors and downloaded font bytes; installed system font files are not fingerprinted. Use equivalent OS/font environments for comparisons.",
+    "Fresh isolated contexts; no production cookies or accounts. Candidate evidence never approves a baseline."
+  ]
+}

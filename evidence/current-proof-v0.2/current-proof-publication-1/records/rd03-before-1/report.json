@@ -1,0 +1,188 @@
+{
+  "scope": "RD03 phone title measure and metadata grouping only",
+  "browser": "156.0.8078.80",
+  "physicalDevice": false,
+  "screenReader": false,
+  "cases": [
+    {
+      "name": "RD03-320",
+      "observation": {
+        "geometry": {
+          "viewport": 320,
+          "scrollWidth": 320,
+          "table": {
+            "x": 34.1875,
+            "y": 321.1875,
+            "right": 285.8125,
+            "bottom": 945.765625,
+            "width": 251.625,
+            "height": 624.578125
+          },
+          "title": {
+            "x": 43.1875,
+            "y": 705.171875,
+            "right": 111.265625,
+            "bottom": 933.765625,
+            "width": 68.078125,
+            "height": 228.59375
+          },
+          "cells": [
+            {
+              "x": 35.1875,
+              "y": 693.671875,
+              "right": 115.265625,
+              "bottom": 945.265625,
+              "width": 80.078125,
+              "height": 251.59375
+            },
+            {
+              "x": 115.265625,
+              "y": 693.671875,
+              "right": 172.625,
+              "bottom": 945.265625,
+              "width": 57.359375,
+              "height": 251.59375
+            },
+            {
+              "x": 172.625,
+              "y": 693.671875,
+              "right": 251.796875,
+              "bottom": 945.265625,
+              "width": 79.171875,
+              "height": 251.59375
+            },
+            {
+              "x": 251.796875,
+              "y": 693.671875,
+              "right": 285.8125,
+              "bottom": 945.265625,
+              "width": 34.015625,
+              "height": 251.59375
+            }
+          ]
+        },
+        "wordRects": [
+          {
+            "x": 43.1875,
+            "y": 800.625,
+            "width": 65.390625,
+            "height": 16
+          },
+          {
+            "x": 43.1875,
+            "y": 819.515625,
+            "width": 24.125,
+            "height": 16
+          }
+        ],
+        "fonts": {
+          ".task-select": 14,
+          ".task-select small": 12,
+          ".date": 12,
+          ".priority": 12,
+          "th": 12
+        },
+        "text": "İstanbul ortak atölyesinin haftalık malzeme değerlendirme ve sevkiyat notlarını gözden geçirDeniz KayaYüksekTarih belirlenmedi✓",
+        "focused": true,
+        "buttonText": "İstanbul ortak atölyesinin haftalık malzeme değerlendirme ve sevkiyat notlarını gözden geçir",
+        "chromeAXRoles": {
+          "table": 1,
+          "row": 5,
+          "cell": 16,
+          "columnheader": 4
+        }
+      },
+      "status": "FAIL",
+      "error": "Title must use the broad row reading measure"
+    },
+    {
+      "name": "RD03-390",
+      "observation": {
+        "geometry": {
+          "viewport": 390,
+          "scrollWidth": 390,
+          "table": {
+            "x": 38.390625,
+            "y": 393.015625,
+            "right": 351.609375,
+            "bottom": 828.6875,
+            "width": 313.21875,
+            "height": 435.671875
+          },
+          "title": {
+            "x": 47.390625,
+            "y": 682.546875,
+            "right": 164.796875,
+            "bottom": 816.6875,
+            "width": 117.40625,
+            "height": 134.140625
+          },
+          "cells": [
+            {
+              "x": 39.390625,
+              "y": 671.046875,
+              "right": 168.796875,
+              "bottom": 828.1875,
+              "width": 129.40625,
+              "height": 157.140625
+            },
+            {
+              "x": 168.796875,
+              "y": 671.046875,
+              "right": 226.15625,
+              "bottom": 828.1875,
+              "width": 57.359375,
+              "height": 157.140625
+            },
+            {
+              "x": 226.15625,
+              "y": 671.046875,
+              "right": 317.59375,
+              "bottom": 828.1875,
+              "width": 91.4375,
+              "height": 157.140625
+            },
+            {
+              "x": 317.59375,
+              "y": 671.046875,
+              "right": 351.609375,
+              "bottom": 828.1875,
+              "width": 34.015625,
+              "height": 157.140625
+            }
+          ]
+        },
+        "wordRects": [
+          {
+            "x": 47.390625,
+            "y": 740.21875,
+            "width": 89.5,
+            "height": 16
+          }
+        ],
+        "fonts": {
+          ".task-select": 14,
+          ".task-select small": 12,
+          ".date": 12,
+          ".priority": 12,
+          "th": 12
+        },
+        "text": "İstanbul ortak atölyesinin haftalık malzeme değerlendirme ve sevkiyat notlarını gözden geçirDeniz KayaYüksekTarih belirlenmedi✓",
+        "focused": true,
+        "buttonText": "İstanbul ortak atölyesinin haftalık malzeme değerlendirme ve sevkiyat notlarını gözden geçir",
+        "chromeAXRoles": {
+          "table": 1,
+          "row": 5,
+          "cell": 16,
+          "columnheader": 4
+        }
+      },
+      "status": "FAIL",
+      "error": "Title must use the broad row reading measure"
+    }
+  ],
+  "summary": {
+    "passed": 0,
+    "failed": 2
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "status": "PASS",
+  "observed_at_utc": "2026-11-11T15:26:34.139683+00:00",
+  "scope": "Actual new lean install, core verification, user-file conflict preservation, exact replacement and restore in task-local discovery tree",
+  "source_manifest_sha256": "a5a6fd38121d44e0ef3f385be1317d0e034b4a45712b696d93a574dbb3930272",
+  "build": {
+    "status": "PASS",
+    "scope": "LIGHTWEIGHT_SKILL",
+    "archive": "work/audit-remediation/install-firstuse-2/10k-websites.zip",
+    "files": 82,
+    "bytes": 203940,
+    "sha256": "c18dfcf29f352181b7071f84e54fdee68b050363c51638071b549e72c5648862",
+    "source_unchanged": true,
+    "exact_selected_bytes": true
+  },
+  "preview": {
+    "status": "PREVIEW_READY",
+    "target": "work/audit-remediation/install-firstuse-2/active/skills/10k-websites",
+    "archive_sha256": "c18dfcf29f352181b7071f84e54fdee68b050363c51638071b549e72c5648862",
+    "new_files": 83,
+    "existing_files": 0,
+    "existing_inventory_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+    "applied": false
+  },
+  "new_install": {
+    "status": "INSTALLED_VERIFIED",
+    "target": "work/audit-remediation/install-firstuse-2/active/skills/10k-websites",
+    "archive_sha256": "c18dfcf29f352181b7071f84e54fdee68b050363c51638071b549e72c5648862",
+    "new_files": 83,
+    "existing_files": 0,
+    "existing_inventory_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+    "applied": true,
+    "backup": null,
+    "receipt": "work/audit-remediation/install-firstuse-2/backups/10k-websites-backup-20261111T152620Z-c1a03da7.json",
+    "inventory_sha256": "b63fdc90b4a9d8b24fc5f6f649a4d1bc2e6ba051ed9086db1f8f22ebfbae4c2c"
+  },
+  "lean_verification_status": "PASS",
+  "archive_scope": "NOT_INCLUDED",
+  "verification_sha256": "1cd1e2f6a85856e65d15a0e14661f6f46c2ad44c2af04d3266a1d6dd1e8cd844",
+  "user_conflict": {
+    "status": "CONFLICT",
+    "target": "work/audit-remediation/install-firstuse-2/active/skills/10k-websites",
+    "archive_sha256": "c18dfcf29f352181b7071f84e54fdee68b050363c51638071b549e72c5648862",
+    "new_files": 83,
+    "existing_files": 84,
+    "existing_inventory_sha256": "57c592cb9bcfb5f431debf58d09b5f142801f966bbb4844a05f1594ed4b89198",
+    "applied": false
+  },
+  "replacement": {
+    "status": "INSTALLED_VERIFIED",
+    "target": "work/audit-remediation/install-firstuse-2/active/skills/10k-websites",
+    "archive_sha256": "c18dfcf29f352181b7071f84e54fdee68b050363c51638071b549e72c5648862",
+    "new_files": 83,
+    "existing_files": 84,
+    "existing_inventory_sha256": "57c592cb9bcfb5f431debf58d09b5f142801f966bbb4844a05f1594ed4b89198",
+    "applied": true,
+    "backup": "work/audit-remediation/install-firstuse-2/backups/10k-websites-backup-20261111T152632Z-0f4b247a",
+    "receipt": "work/audit-remediation/install-firstuse-2/backups/10k-websites-backup-20261111T152632Z-0f4b247a.json",
+    "inventory_sha256": "b63fdc90b4a9d8b24fc5f6f649a4d1bc2e6ba051ed9086db1f8f22ebfbae4c2c"
+  },
+  "restore": {
+    "status": "RESTORED_VERIFIED",
+    "target": "work/audit-remediation/install-firstuse-2/active/skills/10k-websites",
+    "preserved_new_installation": "work/audit-remediation/install-firstuse-2/backups/10k-websites-before-restore-91def801a2ee4045ba5552a4802ec59f",
+    "inventory_sha256": "57c592cb9bcfb5f431debf58d09b5f142801f966bbb4844a05f1594ed4b89198"
+  },
+  "active_skill_files": 1,
+  "original_source_unchanged": true,
+  "limits": [
+    "Task-local environment, not a new human-user study",
+    "Global installed0.1.1 and engineering-core untouched",
+    "Optional browser/media/manual/device scopes not requested by this lean core execution"
+  ],
+  "_publication_view": {
+    "kind": "PORTABLE_PRIVACY_DERIVED_VIEW",
+    "original_project_path": "work/audit-remediation/install-firstuse-2/receipt.json",
+    "original_sha256": "fb510dbeb1c372f568a6bd299def4d57b0703163cbd83d9f06251490c6b491ca",
+    "original_bytes": 4361,
+    "transformation": {
+      "id": "current-proof-publication-paths-v1",
+      "description": "Normalize host-absolute workspace paths to original-project-relative paths and host installation/cache paths to declared external-runtime placeholders; append explicit publication metadata to derived JSON views. Preserve all outcomes, numbers, dates, errors, unknowns, source hashes and user answers. UTF-8 JSON uses two spaces and LF; originals are never rewritten.",
+      "path_reference_basis": "Project-relative references resolve from the original authoring project root, not the staging directory. source-index.json maps included copies and aliases. External runtime placeholders declare omitted host installations, not bundled/replayed tools."
+    },
+    "historical_facts": "Original observation time and scope govern every status; derived path spellings confer no new authorization, current phase acceptance or release authority."
+  }
+}

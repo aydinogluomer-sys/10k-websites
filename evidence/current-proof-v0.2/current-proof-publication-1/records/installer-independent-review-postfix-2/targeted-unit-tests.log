@@ -1,0 +1,7 @@
+test_archive_swap_after_hash_cannot_change_installed_approved_bytes (test_install_bundle.InstallTests.test_archive_swap_after_hash_cannot_change_installed_approved_bytes) ... ok
+test_oversized_archive_rejected_before_parse_or_target_mutation (test_install_bundle.InstallTests.test_oversized_archive_rejected_before_parse_or_target_mutation) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.117s
+
+OK

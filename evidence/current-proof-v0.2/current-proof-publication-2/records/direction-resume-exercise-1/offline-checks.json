@@ -1,0 +1,128 @@
+{
+  "scope": "offline static/integrity checks only",
+  "visitorActionStatus": "NOT_RUNTIME_VERIFIED",
+  "renderStatus": "NOT_RUN",
+  "allOfflineChecksPass": true,
+  "checks": [
+    {
+      "check": "owned-asset-record",
+      "status": "PASS",
+      "detail": "52ce453683a92a28e06f62e4012642476e8b075331f9bdd3369c0edc1457efbe"
+    },
+    {
+      "check": "original-six-connection-coordinates",
+      "status": "PASS",
+      "detail": "Six source r=15 circles retain original positions."
+    },
+    {
+      "check": "original-central-aperture",
+      "status": "PASS",
+      "detail": "One original r=115 aperture boundary."
+    },
+    {
+      "check": "A:unique-html-ids",
+      "status": "PASS",
+      "detail": "17"
+    },
+    {
+      "check": "A:local-file-and-label-references",
+      "status": "PASS",
+      "detail": "[]"
+    },
+    {
+      "check": "A:no-external-html-references",
+      "status": "PASS",
+      "detail": "[]"
+    },
+    {
+      "check": "A:exact-owned-asset-copy",
+      "status": "PASS",
+      "detail": "52ce453683a92a28e06f62e4012642476e8b075331f9bdd3369c0edc1457efbe"
+    },
+    {
+      "check": "A:source-image-metadata",
+      "status": "PASS",
+      "detail": "960×720, one non-empty alt; actual rendered geometry unobserved."
+    },
+    {
+      "check": "A:appearance-radio-contract",
+      "status": "PASS",
+      "detail": "Two required options, one default."
+    },
+    {
+      "check": "A:finish-radio-contract",
+      "status": "PASS",
+      "detail": "Two required options, one default."
+    },
+    {
+      "check": "A:javascript-syntax",
+      "status": "PASS",
+      "detail": "node --check exit 0; no DOM execution."
+    },
+    {
+      "check": "A:style.css-no-external-or-persistence-api",
+      "status": "PASS",
+      "detail": "Static source check only."
+    },
+    {
+      "check": "A:app.js-no-external-or-persistence-api",
+      "status": "PASS",
+      "detail": "Static source check only."
+    },
+    {
+      "check": "B:unique-html-ids",
+      "status": "PASS",
+      "detail": "17"
+    },
+    {
+      "check": "B:local-file-and-label-references",
+      "status": "PASS",
+      "detail": "[]"
+    },
+    {
+      "check": "B:no-external-html-references",
+      "status": "PASS",
+      "detail": "[]"
+    },
+    {
+      "check": "B:exact-owned-asset-copy",
+      "status": "PASS",
+      "detail": "52ce453683a92a28e06f62e4012642476e8b075331f9bdd3369c0edc1457efbe"
+    },
+    {
+      "check": "B:source-image-metadata",
+      "status": "PASS",
+      "detail": "960×720, one non-empty alt; actual rendered geometry unobserved."
+    },
+    {
+      "check": "B:appearance-radio-contract",
+      "status": "PASS",
+      "detail": "Two required options, one default."
+    },
+    {
+      "check": "B:finish-radio-contract",
+      "status": "PASS",
+      "detail": "Two required options, one default."
+    },
+    {
+      "check": "B:javascript-syntax",
+      "status": "PASS",
+      "detail": "node --check exit 0; no DOM execution."
+    },
+    {
+      "check": "B:style.css-no-external-or-persistence-api",
+      "status": "PASS",
+      "detail": "Static source check only."
+    },
+    {
+      "check": "B:app.js-no-external-or-persistence-api",
+      "status": "PASS",
+      "detail": "Static source check only."
+    },
+    {
+      "check": "same-visitor-action-source",
+      "status": "PASS",
+      "detail": "A and B use byte-identical JavaScript."
+    }
+  ]
+}

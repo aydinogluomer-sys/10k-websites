@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "scope": "Verified task-local package copy, not a human first-use or native activation result",
+  "archive": "work/audit-remediation/direction-resume-exercise-1/handoff/selected-skill.zip",
+  "files": 82,
+  "bytes": 203969,
+  "sha256": "4271edbb9be544fbdc86368aec476e3ac80d1d315bd9dc0d2c5a7754f876ea3a",
+  "source_unchanged": true,
+  "exact_selected_bytes": true
+}

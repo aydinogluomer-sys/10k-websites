@@ -1,0 +1,7 @@
+test_missing_input_rejected (test_frame_review.FrameReviewTests.test_missing_input_rejected) ... ok
+test_real_frames_and_half_speed_keep_master (test_frame_review.FrameReviewTests.test_real_frames_and_half_speed_keep_master) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 1.095s
+
+OK

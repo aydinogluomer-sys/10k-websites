@@ -1,0 +1,1035 @@
+{
+  "at_utc": "2026-11-12T15:09:10.549Z",
+  "scope": "Builder self-evidence only; root independent reacceptance separate",
+  "environment": {
+    "node": "v22.23.4",
+    "platform": "win32",
+    "headless": true,
+    "DPR": 1,
+    "physical_device": false,
+    "assistive_technology": "NOT_RUN",
+    "actual_browser_zoom": "NOT_RUN",
+    "base": "http://127.0.0.1:51083",
+    "serverPid": 29160,
+    "chromePid": 30088,
+    "profile": "work/audit-remediation/direction-resume-exercise-1/handoff/progress/runtime-selfcheck-02/owned-chrome-profile",
+    "browserVersion": "157.0.8103.50"
+  },
+  "source": {
+    "index.html": "41dc243b775347a1c407d406accf590238e4e6ede4fe4a0ca24a99e4f7d73971",
+    "style.css": "92bbb8e88751e0f575067173534b2e3088b5c9b36fa03a28a2c777ba394e7cc5",
+    "app.js": "11a4e538a24175e5ad90759ac3ec728537f5e398854106edb309278759be0b78",
+    "continuation.js": "9431640f7497c0345d668c3482198998af5a3ff6d532ceb94030c6ab2da5af60",
+    "assets/rotor.svg": "52ce453683a92a28e06f62e4012642476e8b075331f9bdd3369c0edc1457efbe"
+  },
+  "checks": [
+    {
+      "id": "keyboard comparison selects + native anchor + focus",
+      "pass": true,
+      "detail": {
+        "appearance": "aluminium",
+        "finish": "natural",
+        "project": "",
+        "note": "Ekip notu: İlk alternatif / İğdır, çelik ve alüminyum.",
+        "panelHidden": true,
+        "href": null,
+        "content": "",
+        "status": "",
+        "focus": "appearance",
+        "focusValue": "aluminium",
+        "hash": "#configuration"
+      }
+    },
+    {
+      "id": "chosen control focus visible in viewport",
+      "pass": true,
+      "detail": {
+        "outline": "solid",
+        "width": "3px",
+        "top": 180.1875,
+        "bottom": 195.1875,
+        "viewport": 1000
+      }
+    },
+    {
+      "id": "validation blocks whitespace and focuses correction",
+      "pass": true,
+      "detail": {
+        "appearance": "aluminium",
+        "finish": "natural",
+        "project": "   ",
+        "note": "Ekip notu: İlk alternatif / İğdır, çelik ve alüminyum.",
+        "panelHidden": true,
+        "href": null,
+        "content": "",
+        "status": "Not hazırlanmadı. Proje adını düzeltin.",
+        "focus": "project-name",
+        "focusValue": "   ",
+        "hash": "#configuration"
+      }
+    },
+    {
+      "id": "corrected real prepare preserves fields + selected values",
+      "pass": true,
+      "detail": {
+        "appearance": "aluminium",
+        "finish": "natural",
+        "project": "R12 — Görsel çalışma",
+        "note": "Ekip notu: İlk alternatif / İğdır, çelik ve alüminyum.",
+        "panelHidden": false,
+        "href": "blob:http://127.0.0.1:51083/3b312f0c-db58-4789-b9b8-e542e6d31931",
+        "content": "DÖNGÜ — Atölye R12\nGörsel yapılandırma notu\n\nProje: R12 — Görsel çalışma\nMalzeme görünümü: Alüminyum\nYüzey görünümü: Doğal\nNot: Ekip notu: İlk alternatif / İğdır, çelik ve alüminyum.\n\nÇizim: 6 bağlantı noktası / 1 merkez açıklığı.\nSeçenekler yalnız görsel sunum içindir; gerçek malzeme, üretim veya performans taahhüdü içermez.\nSentetik tasarım gösterimi. Yerel olarak hazırlanmıştır; hiçbir yere gönderilmemiştir.\n",
+        "status": "Alüminyum / Doğal seçimiyle not hazır. İçeriği kontrol edip dosyayı indirebilirsiniz.",
+        "focus": "prepared-title",
+        "hash": "#configuration"
+      }
+    },
+    {
+      "id": "keyboard prepared text reachable",
+      "pass": true
+    },
+    {
+      "id": "keyboard download reachable",
+      "pass": true
+    },
+    {
+      "id": "visitor-aluminium-natural actual UTF8 download",
+      "pass": true,
+      "detail": {
+        "suggestedFilename": "dongu-r12-yapilandirma.txt",
+        "bytes": 473,
+        "sha256": "900f0e176ded29018d2fcf37df2c4bfdc4c97f515d2d2820850d1cd28ee0f44e",
+        "text": "DÖNGÜ — Atölye R12\nGörsel yapılandırma notu\n\nProje: R12 — Görsel çalışma\nMalzeme görünümü: Alüminyum\nYüzey görünümü: Doğal\nNot: Ekip notu: İlk alternatif / İğdır, çelik ve alüminyum.\n\nÇizim: 6 bağlantı noktası / 1 merkez açıklığı.\nSeçenekler yalnız görsel sunum içindir; gerçek malzeme, üretim veya performans taahhüdü içermez.\nSentetik tasarım gösterimi. Yerel olarak hazırlanmıştır; hiçbir yere gönderilmemiştir.\n"
+      }
+    },
+    {
+      "id": "comparison changes invalidate stale download and preserve project/note",
+      "pass": true,
+      "detail": {
+        "appearance": "steel",
+        "finish": "graphite",
+        "project": "R12 — Görsel çalışma",
+        "note": "Ekip notu: İlk alternatif / İğdır, çelik ve alüminyum.",
+        "panelHidden": true,
+        "href": null,
+        "content": "",
+        "status": "Seçimler veya proje bilgileri değişti. Notu yeniden hazırlayın.",
+        "focus": "appearance",
+        "focusValue": "steel",
+        "hash": "#configuration"
+      }
+    },
+    {
+      "id": "visitor-steel-graphite actual UTF8 download",
+      "pass": true,
+      "detail": {
+        "suggestedFilename": "dongu-r12-yapilandirma.txt",
+        "bytes": 469,
+        "sha256": "9908c77e3ea93a78ba061011343d32254f8b1eb0caf80d80eaaa93d15f7ca6fe",
+        "text": "DÖNGÜ — Atölye R12\nGörsel yapılandırma notu\n\nProje: R12 — Görsel çalışma\nMalzeme görünümü: Çelik\nYüzey görünümü: Grafit\nNot: Ekip notu: İlk alternatif / İğdır, çelik ve alüminyum.\n\nÇizim: 6 bağlantı noktası / 1 merkez açıklığı.\nSeçenekler yalnız görsel sunum içindir; gerçek malzeme, üretim veya performans taahhüdü içermez.\nSentetik tasarım gösterimi. Yerel olarak hazırlanmıştır; hiçbir yere gönderilmemiştir.\n"
+      }
+    },
+    {
+      "id": "same selection keeps current prepared file",
+      "pass": true,
+      "detail": {
+        "appearance": "steel",
+        "finish": "graphite",
+        "project": "R12 — Görsel çalışma",
+        "note": "Ekip notu: İlk alternatif / İğdır, çelik ve alüminyum.",
+        "panelHidden": false,
+        "href": "blob:http://127.0.0.1:51083/a60fc9af-d6b7-44cb-b590-35d771d23cea",
+        "content": "DÖNGÜ — Atölye R12\nGörsel yapılandırma notu\n\nProje: R12 — Görsel çalışma\nMalzeme görünümü: Çelik\nYüzey görünümü: Grafit\nNot: Ekip notu: İlk alternatif / İğdır, çelik ve alüminyum.\n\nÇizim: 6 bağlantı noktası / 1 merkez açıklığı.\nSeçenekler yalnız görsel sunum içindir; gerçek malzeme, üretim veya performans taahhüdü içermez.\nSentetik tasarım gösterimi. Yerel olarak hazırlanmıştır; hiçbir yere gönderilmemiştir.\n",
+        "status": "İndirme tarayıcınıza bırakıldı. Dosya kaydedilmezse aşağıdaki metni kopyalayın.",
+        "focus": "appearance",
+        "focusValue": "steel",
+        "hash": "#configuration"
+      }
+    },
+    {
+      "id": "comparison steel/natural exact reflected choice",
+      "pass": true,
+      "detail": {
+        "appearance": "steel",
+        "finish": "natural",
+        "project": "R12 — Görsel çalışma",
+        "note": "Ekip notu: İlk alternatif / İğdır, çelik ve alüminyum.",
+        "panelHidden": true,
+        "href": null,
+        "content": "",
+        "status": "Seçimler veya proje bilgileri değişti. Notu yeniden hazırlayın.",
+        "focus": "appearance",
+        "focusValue": "steel",
+        "hash": "#configuration"
+      }
+    },
+    {
+      "id": "comparison aluminium/graphite exact reflected choice",
+      "pass": true,
+      "detail": {
+        "appearance": "aluminium",
+        "finish": "graphite",
+        "project": "R12 — Görsel çalışma",
+        "note": "Ekip notu: İlk alternatif / İğdır, çelik ve alüminyum.",
+        "panelHidden": true,
+        "href": null,
+        "content": "",
+        "status": "Seçimler veya proje bilgileri değişti. Notu yeniden hazırlayın.",
+        "focus": "appearance",
+        "focusValue": "aluminium",
+        "hash": "#configuration"
+      }
+    },
+    {
+      "id": "accepted note edit still invalidates prepared file",
+      "pass": true,
+      "detail": {
+        "appearance": "aluminium",
+        "finish": "graphite",
+        "project": "R12 — Görsel çalışma",
+        "note": "Ekip notu: İlk alternatif / İğdır, çelik ve alüminyum. Güncel.",
+        "panelHidden": true,
+        "href": null,
+        "content": "",
+        "status": "Seçimler veya proje bilgileri değişti. Notu yeniden hazırlayın.",
+        "focus": "project-note",
+        "focusValue": "Ekip notu: İlk alternatif / İğdır, çelik ve alüminyum. Güncel.",
+        "hash": "#configuration"
+      }
+    },
+    {
+      "id": "local navigation retains work: Görsel kararlar",
+      "pass": true,
+      "detail": "#reading-guide"
+    },
+    {
+      "id": "local navigation retains work: Tonları karşılaştır",
+      "pass": true,
+      "detail": "#comparison"
+    },
+    {
+      "id": "local navigation retains work: Notunuzu alın",
+      "pass": true,
+      "detail": "#note-guide"
+    },
+    {
+      "id": "local navigation retains work: Sorular",
+      "pass": true,
+      "detail": "#questions"
+    },
+    {
+      "id": "local navigation retains work: Yapılandırmaya dön ↑",
+      "pass": true,
+      "detail": "#configuration"
+    },
+    {
+      "id": "local navigation retains work: Ton karşılaştırması",
+      "pass": true,
+      "detail": "#comparison"
+    },
+    {
+      "id": "local navigation retains work: Yapılandırma notu",
+      "pass": true,
+      "detail": "#configuration"
+    },
+    {
+      "id": "local navigation retains work: Başa dön ↑",
+      "pass": true,
+      "detail": "#page-title"
+    },
+    {
+      "id": "native FAQ keyboard opens: Ton seçimi ürün çizimini değiştirir mi?",
+      "pass": true
+    },
+    {
+      "id": "native FAQ keyboard closes: Ton seçimi ürün çizimini değiştirir mi?",
+      "pass": true
+    },
+    {
+      "id": "native FAQ keyboard opens: Bu, gerçek malzeme veya üretim kararı mı?",
+      "pass": true
+    },
+    {
+      "id": "native FAQ keyboard closes: Bu, gerçek malzeme veya üretim kararı mı?",
+      "pass": true
+    },
+    {
+      "id": "native FAQ keyboard opens: Proje ve kısa not ne kadar süre kalır?",
+      "pass": true
+    },
+    {
+      "id": "native FAQ keyboard closes: Proje ve kısa not ne kadar süre kalır?",
+      "pass": true
+    },
+    {
+      "id": "native FAQ keyboard opens: Neden değişiklikten sonra yeniden hazırlamalıyım?",
+      "pass": true
+    },
+    {
+      "id": "native FAQ keyboard closes: Neden değişiklikten sonra yeniden hazırlamalıyım?",
+      "pass": true
+    },
+    {
+      "id": "native FAQ keyboard opens: Dosya indirilemiyorsa ne yapabilirim?",
+      "pass": true
+    },
+    {
+      "id": "native FAQ keyboard closes: Dosya indirilemiyorsa ne yapabilirim?",
+      "pass": true
+    },
+    {
+      "id": "responsive 320 lower bounds/targets/no overflow",
+      "pass": true,
+      "detail": {
+        "width": 320,
+        "scrollWidth": 305,
+        "clientWidth": 305,
+        "lower": [
+          {
+            "selector": "p2-nav",
+            "left": 18,
+            "right": 287,
+            "height": 137
+          },
+          {
+            "selector": "reading-guide",
+            "left": 18,
+            "right": 287,
+            "height": 724.40625
+          },
+          {
+            "selector": "comparison",
+            "left": 18,
+            "right": 287,
+            "height": 1619.015625
+          },
+          {
+            "selector": "note-guide",
+            "left": 18,
+            "right": 287,
+            "height": 955.84375
+          },
+          {
+            "selector": "questions",
+            "left": 18,
+            "right": 287,
+            "height": 1285.34375
+          },
+          {
+            "selector": "p2-footer",
+            "left": 0,
+            "right": 305,
+            "height": 402
+          }
+        ],
+        "targets": [
+          {
+            "text": "Çelik / Grafit seç ↗",
+            "height": 52
+          },
+          {
+            "text": "Çelik / Doğal seç ↗",
+            "height": 52
+          },
+          {
+            "text": "Alüminyum / Grafit seç ↗",
+            "height": 52
+          },
+          {
+            "text": "Alüminyum / Doğal seç ↗",
+            "height": 52
+          },
+          {
+            "text": "Ton seçimi ürün çizimini değiştirir mi?",
+            "height": 82
+          },
+          {
+            "text": "Bu, gerçek malzeme veya üretim kararı mı?",
+            "height": 82
+          },
+          {
+            "text": "Proje ve kısa not ne kadar süre kalır?",
+            "height": 82
+          },
+          {
+            "text": "Neden değişiklikten sonra yeniden hazırlamalıyım?",
+            "height": 82
+          },
+          {
+            "text": "Dosya indirilemiyorsa ne yapabilirim?",
+            "height": 82
+          }
+        ]
+      }
+    },
+    {
+      "id": "responsive 390 lower bounds/targets/no overflow",
+      "pass": true,
+      "detail": {
+        "width": 390,
+        "scrollWidth": 375,
+        "clientWidth": 375,
+        "lower": [
+          {
+            "selector": "p2-nav",
+            "left": 18,
+            "right": 357,
+            "height": 93
+          },
+          {
+            "selector": "reading-guide",
+            "left": 18,
+            "right": 357,
+            "height": 677.765625
+          },
+          {
+            "selector": "comparison",
+            "left": 18,
+            "right": 357,
+            "height": 1563.34375
+          },
+          {
+            "selector": "note-guide",
+            "left": 18,
+            "right": 357,
+            "height": 874.84375
+          },
+          {
+            "selector": "questions",
+            "left": 18,
+            "right": 357,
+            "height": 1087.34375
+          },
+          {
+            "selector": "p2-footer",
+            "left": 0,
+            "right": 375,
+            "height": 317
+          }
+        ],
+        "targets": [
+          {
+            "text": "Çelik / Grafit seç ↗",
+            "height": 52
+          },
+          {
+            "text": "Çelik / Doğal seç ↗",
+            "height": 52
+          },
+          {
+            "text": "Alüminyum / Grafit seç ↗",
+            "height": 52
+          },
+          {
+            "text": "Alüminyum / Doğal seç ↗",
+            "height": 52
+          },
+          {
+            "text": "Ton seçimi ürün çizimini değiştirir mi?",
+            "height": 64
+          },
+          {
+            "text": "Bu, gerçek malzeme veya üretim kararı mı?",
+            "height": 64
+          },
+          {
+            "text": "Proje ve kısa not ne kadar süre kalır?",
+            "height": 64
+          },
+          {
+            "text": "Neden değişiklikten sonra yeniden hazırlamalıyım?",
+            "height": 82
+          },
+          {
+            "text": "Dosya indirilemiyorsa ne yapabilirim?",
+            "height": 64
+          }
+        ]
+      }
+    },
+    {
+      "id": "responsive 768 lower bounds/targets/no overflow",
+      "pass": true,
+      "detail": {
+        "width": 768,
+        "scrollWidth": 753,
+        "clientWidth": 753,
+        "lower": [
+          {
+            "selector": "p2-nav",
+            "left": 19.953125,
+            "right": 733.046875,
+            "height": 93
+          },
+          {
+            "selector": "reading-guide",
+            "left": 19.953125,
+            "right": 733.046875,
+            "height": 565.890625
+          },
+          {
+            "selector": "comparison",
+            "left": 19.953125,
+            "right": 733.046875,
+            "height": 864.6875
+          },
+          {
+            "selector": "note-guide",
+            "left": 19.953125,
+            "right": 733.046875,
+            "height": 639.46875
+          },
+          {
+            "selector": "questions",
+            "left": 19.953125,
+            "right": 733.046875,
+            "height": 888.46875
+          },
+          {
+            "selector": "p2-footer",
+            "left": 0,
+            "right": 753,
+            "height": 201.015625
+          }
+        ],
+        "targets": [
+          {
+            "text": "Çelik / Grafit seç ↗",
+            "height": 52
+          },
+          {
+            "text": "Çelik / Doğal seç ↗",
+            "height": 52
+          },
+          {
+            "text": "Alüminyum / Grafit seç ↗",
+            "height": 52
+          },
+          {
+            "text": "Alüminyum / Doğal seç ↗",
+            "height": 52
+          },
+          {
+            "text": "Ton seçimi ürün çizimini değiştirir mi?",
+            "height": 64
+          },
+          {
+            "text": "Bu, gerçek malzeme veya üretim kararı mı?",
+            "height": 64
+          },
+          {
+            "text": "Proje ve kısa not ne kadar süre kalır?",
+            "height": 64
+          },
+          {
+            "text": "Neden değişiklikten sonra yeniden hazırlamalıyım?",
+            "height": 64
+          },
+          {
+            "text": "Dosya indirilemiyorsa ne yapabilirim?",
+            "height": 64
+          }
+        ]
+      }
+    },
+    {
+      "id": "responsive 1024 lower bounds/targets/no overflow",
+      "pass": true,
+      "detail": {
+        "width": 1024,
+        "scrollWidth": 1009,
+        "clientWidth": 1009,
+        "lower": [
+          {
+            "selector": "p2-nav",
+            "left": 26.609375,
+            "right": 982.390625,
+            "height": 70
+          },
+          {
+            "selector": "reading-guide",
+            "left": 26.609375,
+            "right": 982.390625,
+            "height": 520.546875
+          },
+          {
+            "selector": "comparison",
+            "left": 26.609375,
+            "right": 982.390625,
+            "height": 935.25
+          },
+          {
+            "selector": "note-guide",
+            "left": 26.609375,
+            "right": 982.390625,
+            "height": 604.625
+          },
+          {
+            "selector": "questions",
+            "left": 26.609375,
+            "right": 982.390625,
+            "height": 853.625
+          },
+          {
+            "selector": "p2-footer",
+            "left": 0,
+            "right": 1009,
+            "height": 215.34375
+          }
+        ],
+        "targets": [
+          {
+            "text": "Çelik / Grafit seç ↗",
+            "height": 52
+          },
+          {
+            "text": "Çelik / Doğal seç ↗",
+            "height": 52
+          },
+          {
+            "text": "Alüminyum / Grafit seç ↗",
+            "height": 52
+          },
+          {
+            "text": "Alüminyum / Doğal seç ↗",
+            "height": 52
+          },
+          {
+            "text": "Ton seçimi ürün çizimini değiştirir mi?",
+            "height": 64
+          },
+          {
+            "text": "Bu, gerçek malzeme veya üretim kararı mı?",
+            "height": 64
+          },
+          {
+            "text": "Proje ve kısa not ne kadar süre kalır?",
+            "height": 64
+          },
+          {
+            "text": "Neden değişiklikten sonra yeniden hazırlamalıyım?",
+            "height": 64
+          },
+          {
+            "text": "Dosya indirilemiyorsa ne yapabilirim?",
+            "height": 64
+          }
+        ]
+      }
+    },
+    {
+      "id": "responsive 1440 lower bounds/targets/no overflow",
+      "pass": true,
+      "detail": {
+        "width": 1440,
+        "scrollWidth": 1425,
+        "clientWidth": 1425,
+        "lower": [
+          {
+            "selector": "p2-nav",
+            "left": 37.4375,
+            "right": 1387.5625,
+            "height": 70
+          },
+          {
+            "selector": "reading-guide",
+            "left": 37.4375,
+            "right": 1387.5625,
+            "height": 564.609375
+          },
+          {
+            "selector": "comparison",
+            "left": 37.4375,
+            "right": 1387.5625,
+            "height": 1125.46875
+          },
+          {
+            "selector": "note-guide",
+            "left": 37.4375,
+            "right": 1387.5625,
+            "height": 650.375
+          },
+          {
+            "selector": "questions",
+            "left": 37.4375,
+            "right": 1387.5625,
+            "height": 899.375
+          },
+          {
+            "selector": "p2-footer",
+            "left": 0,
+            "right": 1425,
+            "height": 238.640625
+          }
+        ],
+        "targets": [
+          {
+            "text": "Çelik / Grafit seç ↗",
+            "height": 52
+          },
+          {
+            "text": "Çelik / Doğal seç ↗",
+            "height": 52
+          },
+          {
+            "text": "Alüminyum / Grafit seç ↗",
+            "height": 52
+          },
+          {
+            "text": "Alüminyum / Doğal seç ↗",
+            "height": 52
+          },
+          {
+            "text": "Ton seçimi ürün çizimini değiştirir mi?",
+            "height": 64
+          },
+          {
+            "text": "Bu, gerçek malzeme veya üretim kararı mı?",
+            "height": 64
+          },
+          {
+            "text": "Proje ve kısa not ne kadar süre kalır?",
+            "height": 64
+          },
+          {
+            "text": "Neden değişiklikten sonra yeniden hazırlamalıyım?",
+            "height": 64
+          },
+          {
+            "text": "Dosya indirilemiyorsa ne yapabilirim?",
+            "height": 64
+          }
+        ]
+      }
+    },
+    {
+      "id": "responsive 1920 lower bounds/targets/no overflow",
+      "pass": true,
+      "detail": {
+        "width": 1920,
+        "scrollWidth": 1905,
+        "clientWidth": 1905,
+        "lower": [
+          {
+            "selector": "p2-nav",
+            "left": 49.90625,
+            "right": 1855.09375,
+            "height": 70
+          },
+          {
+            "selector": "reading-guide",
+            "left": 49.90625,
+            "right": 1855.09375,
+            "height": 603.390625
+          },
+          {
+            "selector": "comparison",
+            "left": 49.90625,
+            "right": 1855.09375,
+            "height": 1246.15625
+          },
+          {
+            "selector": "note-guide",
+            "left": 49.90625,
+            "right": 1855.09375,
+            "height": 672
+          },
+          {
+            "selector": "questions",
+            "left": 49.90625,
+            "right": 1855.09375,
+            "height": 921
+          },
+          {
+            "selector": "p2-footer",
+            "left": 0,
+            "right": 1905,
+            "height": 258
+          }
+        ],
+        "targets": [
+          {
+            "text": "Çelik / Grafit seç ↗",
+            "height": 52
+          },
+          {
+            "text": "Çelik / Doğal seç ↗",
+            "height": 52
+          },
+          {
+            "text": "Alüminyum / Grafit seç ↗",
+            "height": 52
+          },
+          {
+            "text": "Alüminyum / Doğal seç ↗",
+            "height": 52
+          },
+          {
+            "text": "Ton seçimi ürün çizimini değiştirir mi?",
+            "height": 64
+          },
+          {
+            "text": "Bu, gerçek malzeme veya üretim kararı mı?",
+            "height": 64
+          },
+          {
+            "text": "Proje ve kısa not ne kadar süre kalır?",
+            "height": 64
+          },
+          {
+            "text": "Neden değişiklikten sonra yeniden hazırlamalıyım?",
+            "height": 64
+          },
+          {
+            "text": "Dosya indirilemiyorsa ne yapabilirim?",
+            "height": 64
+          }
+        ]
+      }
+    },
+    {
+      "id": "reduced-phone actual UTF8 download",
+      "pass": true,
+      "detail": {
+        "suggestedFilename": "dongu-r12-yapilandirma.txt",
+        "bytes": 441,
+        "sha256": "9a95e2d16d18beb4171ab90f78afcd278da468e95ebf62b99f402093d10f81be",
+        "text": "DÖNGÜ — Atölye R12\nGörsel yapılandırma notu\n\nProje: Azaltılmış hareket\nMalzeme görünümü: Alüminyum\nYüzey görünümü: Doğal\nNot: Telefon genişliğinde yerel not.\n\nÇizim: 6 bağlantı noktası / 1 merkez açıklığı.\nSeçenekler yalnız görsel sunum içindir; gerçek malzeme, üretim veya performans taahhüdü içermez.\nSentetik tasarım gösterimi. Yerel olarak hazırlanmıştır; hiçbir yere gönderilmemiştir.\n"
+      }
+    },
+    {
+      "id": "reduced-motion phone path",
+      "pass": true
+    },
+    {
+      "id": "no-JS comparison native anchor and manual values retained",
+      "pass": true
+    },
+    {
+      "id": "no-JS native FAQ works",
+      "pass": true
+    },
+    {
+      "id": "no-JS meaningful lower content and fallback visible",
+      "pass": true
+    },
+    {
+      "id": "missing drawing retains alt + lower useful content",
+      "pass": true
+    },
+    {
+      "id": "no browser page/runtime/console errors",
+      "pass": false,
+      "detail": [
+        "Failed to load resource: net::ERR_FAILED"
+      ]
+    }
+  ],
+  "captures": [
+    {
+      "name": "desktop-comparison-keyboard-focus.png",
+      "selector": "full page",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      }
+    },
+    {
+      "name": "desktop-validation-correction.png",
+      "selector": "full page",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      }
+    },
+    {
+      "name": "desktop-faq-open.png",
+      "selector": ".p2-faq",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      }
+    },
+    {
+      "name": "fullpage-320.png",
+      "selector": "full page",
+      "viewport": {
+        "width": 320,
+        "height": 1000
+      }
+    },
+    {
+      "name": "fullpage-390.png",
+      "selector": "full page",
+      "viewport": {
+        "width": 390,
+        "height": 1000
+      }
+    },
+    {
+      "name": "390-reading.png",
+      "selector": ".p2-reading",
+      "viewport": {
+        "width": 390,
+        "height": 1000
+      }
+    },
+    {
+      "name": "390-comparison.png",
+      "selector": ".p2-comparison",
+      "viewport": {
+        "width": 390,
+        "height": 1000
+      }
+    },
+    {
+      "name": "390-note-guide.png",
+      "selector": ".p2-note-guide",
+      "viewport": {
+        "width": 390,
+        "height": 1000
+      }
+    },
+    {
+      "name": "390-footer.png",
+      "selector": ".p2-footer",
+      "viewport": {
+        "width": 390,
+        "height": 1000
+      }
+    },
+    {
+      "name": "fullpage-768.png",
+      "selector": "full page",
+      "viewport": {
+        "width": 768,
+        "height": 1000
+      }
+    },
+    {
+      "name": "fullpage-1024.png",
+      "selector": "full page",
+      "viewport": {
+        "width": 1024,
+        "height": 1000
+      }
+    },
+    {
+      "name": "fullpage-1440.png",
+      "selector": "full page",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      }
+    },
+    {
+      "name": "1440-reading.png",
+      "selector": ".p2-reading",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      }
+    },
+    {
+      "name": "1440-comparison.png",
+      "selector": ".p2-comparison",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      }
+    },
+    {
+      "name": "1440-note-guide.png",
+      "selector": ".p2-note-guide",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      }
+    },
+    {
+      "name": "1440-footer.png",
+      "selector": ".p2-footer",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      }
+    },
+    {
+      "name": "fullpage-1920.png",
+      "selector": "full page",
+      "viewport": {
+        "width": 1920,
+        "height": 1000
+      }
+    },
+    {
+      "name": "reduced-phone-full.png",
+      "selector": "full page",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      }
+    },
+    {
+      "name": "static-phone-full.png",
+      "selector": "full page",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      }
+    },
+    {
+      "name": "static-phone-comparison.png",
+      "selector": ".p2-comparison",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      }
+    },
+    {
+      "name": "missing-drawing-phone.png",
+      "selector": "full page",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      }
+    }
+  ],
+  "errors": [
+    "Failed to load resource: net::ERR_FAILED"
+  ],
+  "requests": [
+    "/",
+    "/style.css",
+    "/app.js",
+    "/assets/rotor.svg",
+    "/continuation.js",
+    "/",
+    "/style.css",
+    "/app.js",
+    "/assets/rotor.svg",
+    "/continuation.js",
+    "/",
+    "/style.css",
+    "/assets/rotor.svg",
+    "/",
+    "/style.css",
+    "/app.js",
+    "/assets/rotor.svg",
+    "/continuation.js",
+    "/",
+    "/style.css",
+    "/app.js",
+    "/continuation.js"
+  ],
+  "closure": {
+    "browserCloseRequested": true,
+    "chromePid": 30088,
+    "chromeExitCode": 0,
+    "chromeSignal": null,
+    "chromeProcessExited": true,
+    "serverClosed": true
+  },
+  "status": "FINDINGS",
+  "finished_utc": "2026-11-12T15:09:29.531Z"
+}

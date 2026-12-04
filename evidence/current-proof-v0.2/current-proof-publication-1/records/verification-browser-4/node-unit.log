@@ -1,0 +1,226 @@
+TAP version 13
+# Subtest: missing task observations remain inconclusive despite passing health
+ok 1 - missing task observations remain inconclusive despite passing health
+  ---
+  duration_ms: 6.1179
+  type: 'test'
+  ...
+# Subtest: all declared route/state/lock/asset observations are required
+ok 2 - all declared route/state/lock/asset observations are required
+  ---
+  duration_ms: 2.1386
+  type: 'test'
+  ...
+# Subtest: invalid or assertion-free recipes cannot claim coverage
+ok 3 - invalid or assertion-free recipes cannot claim coverage
+  ---
+  duration_ms: 4.5942
+  type: 'test'
+  ...
+# Subtest: computed alpha layers are composed, with correct normal/large thresholds
+ok 4 - computed alpha layers are composed, with correct normal/large thresholds
+  ---
+  duration_ms: 2.7393
+  type: 'test'
+  ...
+# Subtest: gradient/image/filter/transparent canvas cannot become guessed contrast passes
+ok 5 - gradient/image/filter/transparent canvas cannot become guessed contrast passes
+  ---
+  duration_ms: 1.0154
+  type: 'test'
+  ...
+# Subtest: actual text fill takes precedence over CSS color; unresolved painted text stays inconclusive
+ok 6 - actual text fill takes precedence over CSS color; unresolved painted text stays inconclusive
+  ---
+  duration_ms: 0.7079
+  type: 'test'
+  ...
+# Subtest: video already failed before controller setup selects failed static state without scheduling work
+ok 7 - video already failed before controller setup selects failed static state without scheduling work
+  ---
+  duration_ms: 3.6296
+  type: 'test'
+  ...
+# Subtest: submit rejects original non-JSON input before field access or job mutation
+ok 8 - submit rejects original non-JSON input before field access or job mutation
+  ---
+  duration_ms: 14.5092
+  type: 'test'
+  ...
+# Subtest: generateImage rejects original non-JSON input before field access or job mutation
+ok 9 - generateImage rejects original non-JSON input before field access or job mutation
+  ---
+  duration_ms: 2.637
+  type: 'test'
+  ...
+# Subtest: generateVideo rejects original non-JSON input before field access or job mutation
+ok 10 - generateVideo rejects original non-JSON input before field access or job mutation
+  ---
+  duration_ms: 0.9761
+  type: 'test'
+  ...
+# Subtest: generation wrappers retain their explicit kind and accept null-prototype JSON data
+ok 11 - generation wrappers retain their explicit kind and accept null-prototype JSON data
+  ---
+  duration_ms: 0.7559
+  type: 'test'
+  ...
+# Subtest: ledger separates approval, reservations, real charge and confirmed refund
+ok 12 - ledger separates approval, reservations, real charge and confirmed refund
+  ---
+  duration_ms: 8.2403
+  type: 'test'
+  ...
+# Subtest: retries consume separate allowance; unexpected costs remain visible and block further reservations
+ok 13 - retries consume separate allowance; unexpected costs remain visible and block further reservations
+  ---
+  duration_ms: 1.3713
+  type: 'test'
+  ...
+# Subtest: ledger rejects fractional/negative units, duplicate references and releases after settlement
+ok 14 - ledger rejects fractional/negative units, duplicate references and releases after settlement
+  ---
+  duration_ms: 0.8749
+  type: 'test'
+  ...
+# Subtest: quote overruns are exposed and stop submissions even inside the total allowance
+ok 15 - quote overruns are exposed and stop submissions even inside the total allowance
+  ---
+  duration_ms: 0.7521
+  type: 'test'
+  ...
+# Subtest: mock capabilities are copied; unsupported operations never silently downgrade
+ok 16 - mock capabilities are copied; unsupported operations never silently downgrade
+  ---
+  duration_ms: 2.6086
+  type: 'test'
+  ...
+# Subtest: mock jobs progress queued/running/succeeded and return honest metadata-only fixtures
+ok 17 - mock jobs progress queued/running/succeeded and return honest metadata-only fixtures
+  ---
+  duration_ms: 3.6723
+  type: 'test'
+  ...
+# Subtest: idempotency deduplicates reordered equivalent requests and rejects conflicting retries
+ok 18 - idempotency deduplicates reordered equivalent requests and rejects conflicting retries
+  ---
+  duration_ms: 1.7714
+  type: 'test'
+  ...
+# Subtest: rate limit requires explicit retry; failed and cancelled jobs preserve actual mock charges
+ok 19 - rate limit requires explicit retry; failed and cancelled jobs preserve actual mock charges
+  ---
+  duration_ms: 1.021
+  type: 'test'
+  ...
+# Subtest: asset constraints reject malformed ratios, unadvertised resolution and unsupported duration
+ok 20 - asset constraints reject malformed ratios, unadvertised resolution and unsupported duration
+  ---
+  duration_ms: 1.2698
+  type: 'test'
+  ...
+# Subtest: malformed fixture plans and overflow cannot leave partially mutated state
+ok 21 - malformed fixture plans and overflow cannot leave partially mutated state
+  ---
+  duration_ms: 1.2365
+  type: 'test'
+  ...
+# Subtest: aspect ratios cannot create zero, infinite or out-of-bound mock dimensions
+ok 22 - aspect ratios cannot create zero, infinite or out-of-bound mock dimensions
+  ---
+  duration_ms: 2.7671
+  type: 'test'
+  ...
+# Subtest: camera metadata must be finite JSON and cannot collide with null idempotency
+ok 23 - camera metadata must be finite JSON and cannot collide with null idempotency
+  ---
+  duration_ms: 21.3028
+  type: 'test'
+  ...
+# Subtest: array named properties cannot bypass JSON request idempotency
+ok 24 - array named properties cannot bypass JSON request idempotency
+  ---
+  duration_ms: 1.3246
+  type: 'test'
+  ...
+# Subtest: rapid and reverse progress coalesce; only one seek remains in flight
+ok 25 - rapid and reverse progress coalesce; only one seek remains in flight
+  ---
+  duration_ms: 7.4747
+  type: 'test'
+  ...
+# Subtest: typography follows presented mediaTime, never pending scroll or seeked time
+ok 26 - typography follows presented mediaTime, never pending scroll or seeked time
+  ---
+  duration_ms: 1.4736
+  type: 'test'
+  ...
+# Subtest: requestVideoFrameCallback fallback labels its weaker media-time evidence
+ok 27 - requestVideoFrameCallback fallback labels its weaker media-time evidence
+  ---
+  duration_ms: 1.1189
+  type: 'test'
+  ...
+# Subtest: reduced motion presents static fallback; changing preference restores latest target
+ok 28 - reduced motion presents static fallback; changing preference restores latest target
+  ---
+  duration_ms: 1.1527
+  type: 'test'
+  ...
+# Subtest: timeout and media errors retain accessible static alternative and stop work
+ok 29 - timeout and media errors retain accessible static alternative and stop work
+  ---
+  duration_ms: 0.813
+  type: 'test'
+  ...
+# Subtest: asset replacement invalidates obsolete callbacks; new metadata can restart
+ok 30 - asset replacement invalidates obsolete callbacks; new metadata can restart
+  ---
+  duration_ms: 0.6123
+  type: 'test'
+  ...
+# Subtest: scroll, resize and orientation events recalculate progress without changing typography early
+ok 31 - scroll, resize and orientation events recalculate progress without changing typography early
+  ---
+  duration_ms: 0.9296
+  type: 'test'
+  ...
+# Subtest: dispose is idempotent, cancels callbacks/timers and removes event listeners
+ok 32 - dispose is idempotent, cancels callbacks/timers and removes event listeners
+  ---
+  duration_ms: 0.6014
+  type: 'test'
+  ...
+# Subtest: progress is clamped and invalid input rejected
+ok 33 - progress is clamped and invalid input rejected
+  ---
+  duration_ms: 0.8831
+  type: 'test'
+  ...
+# Subtest: numeric timeline is deterministic under reverse and arbitrary time jumps
+ok 34 - numeric timeline is deterministic under reverse and arbitrary time jumps
+  ---
+  duration_ms: 1.836
+  type: 'test'
+  ...
+# Subtest: extreme finite channels and time spans remain finite and interpolate correctly
+ok 35 - extreme finite channels and time spans remain finite and interpolate correctly
+  ---
+  duration_ms: 0.3398
+  type: 'test'
+  ...
+# Subtest: failed construction validates callbacks and rolls back owned listeners/visibility
+ok 36 - failed construction validates callbacks and rolls back owned listeners/visibility
+  ---
+  duration_ms: 3.0973
+  type: 'test'
+  ...
+1..36
+# tests 36
+# suites 0
+# pass 36
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1159.1541

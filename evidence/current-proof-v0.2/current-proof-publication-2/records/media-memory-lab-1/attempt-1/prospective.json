@@ -1,0 +1,176 @@
+{
+  "schemaVersion": 1,
+  "preparedAtUtc": "2026-11-12T09:04:30.227Z",
+  "state": "PROSPECTIVE_NOT_MEASURED",
+  "source": {
+    "runtime": {
+      "path": "work/github-push/10k-websites/assets/runtime/scroll-video.mjs",
+      "bytes": 10324,
+      "sha256": "eaf407bc8eb6ed0639ac23d6acf1a72926fc8b5e94b19160432017d12da7ae7d"
+    },
+    "runtimeApi": {
+      "path": "work/github-push/10k-websites/references/runtime-api.md",
+      "bytes": 12327,
+      "sha256": "abb76c9b0a39b7d0707102bbe9e921a2eed85a2dc724a229f71ee4812104265d"
+    },
+    "motion": {
+      "path": "work/github-push/10k-websites/references/motion.md",
+      "bytes": 3205,
+      "sha256": "850d4b9a2190bb36e1f17f26590eee29ed58a6abc9e8e4d1eab7d92b4352d9cd"
+    },
+    "rotor": {
+      "path": "work/github-push/10k-websites/examples/showcases/cinematic/rotor.mp4",
+      "bytes": 812712,
+      "sha256": "6f52513f7c78fe8c68967ccdbd8a96ed1cb18d0d0ebe501731323df3bf7d3f9c"
+    },
+    "fallback": {
+      "path": "work/github-push/10k-websites/examples/showcases/cinematic/rotor.svg",
+      "bytes": 3007,
+      "sha256": "52ce453683a92a28e06f62e4012642476e8b075331f9bdd3369c0edc1457efbe"
+    },
+    "delivery": {
+      "path": "work/audit-remediation/existing-media-1/delivery.mp4",
+      "bytes": 150307,
+      "sha256": "d83e6098dec261fdd0e10aab4e435cc2c23231d54bfa1998c2f184c689a35671"
+    },
+    "operation": {
+      "path": "work/audit-remediation/existing-media-1/operation.json",
+      "bytes": 4630,
+      "sha256": "53ca24624f4fc3e3c29eeb6999cfc52527e05f36a78e84603d37e2095e0a4b0d"
+    },
+    "registry": {
+      "path": "work/audit-remediation/existing-media-1/assets.json",
+      "bytes": 1163,
+      "sha256": "d65f685872aece0233f741d70c2c0747e1db831cd7d05efe95c3311d429f005b"
+    }
+  },
+  "implementation": {
+    "budget.json": {
+      "path": "work/audit-remediation/media-memory-lab-1/budget.json",
+      "bytes": 1354,
+      "sha256": "b3b205dac651934610163f56721b3b9ca2a15092018d87d30eff68a324107b32"
+    },
+    "METHOD.md": {
+      "path": "work/audit-remediation/media-memory-lab-1/METHOD.md",
+      "bytes": 5135,
+      "sha256": "dd34c5be8b21fa81841e65839c4e14de9adb53740a5767dfaed0230cd854d240"
+    },
+    "collector.ps1": {
+      "path": "work/audit-remediation/media-memory-lab-1/collector.ps1",
+      "bytes": 6582,
+      "sha256": "bb102f863c8f65a29d11a707189df25ec5c3b4a1c7a5098f0907b4323533e771"
+    },
+    "fixture.html": {
+      "path": "work/audit-remediation/media-memory-lab-1/fixture.html",
+      "bytes": 1249,
+      "sha256": "c1bd0ae39da3cd3d64ed17ee868b44c124ede301414837ae086ea194a9959397"
+    },
+    "fixture.mjs": {
+      "path": "work/audit-remediation/media-memory-lab-1/fixture.mjs",
+      "bytes": 2530,
+      "sha256": "87d308023b98788ea0c099341a53e1152255dcb528d097ab4b5cc33469e42959"
+    },
+    "common.mjs": {
+      "path": "work/audit-remediation/media-memory-lab-1/common.mjs",
+      "bytes": 4452,
+      "sha256": "b17346e71c9676ffdde723f29325589ac983b2c83d94dc061133bdc77f1857d2"
+    },
+    "prepare.mjs": {
+      "path": "work/audit-remediation/media-memory-lab-1/prepare.mjs",
+      "bytes": 2612,
+      "sha256": "8fd88eca5ff8c09f663022c80f773ed9113316c7fb91816efcec99b1e17b088e"
+    },
+    "run.mjs": {
+      "path": "work/audit-remediation/media-memory-lab-1/run.mjs",
+      "bytes": 11648,
+      "sha256": "9926b490cd7ea694cc8b924bf8829829f131b1337fbf13f3c657b5c8de8fe45e"
+    },
+    "report.mjs": {
+      "path": "work/audit-remediation/media-memory-lab-1/report.mjs",
+      "bytes": 5715,
+      "sha256": "66b2dd24ba138edd2489179cbb91716aaecd7c1504791349cc3a26bcc0089283"
+    },
+    "offline-check.mjs": {
+      "path": "work/audit-remediation/media-memory-lab-1/offline-check.mjs",
+      "bytes": 3135,
+      "sha256": "24958e09a2c305342280a968822cd93edbe34ddd8f0f01cc87adb44c442191c1"
+    }
+  },
+  "environment": {
+    "platform": "win32",
+    "arch": "x64",
+    "nodeVersion": "v22.23.4",
+    "nodeExecutable": "work/audit-remediation/runtimes/node22/node.exe",
+    "nodeSha256": "dccc52de28d8df2ee22d2062424f8c563070d95d8ad70c54c4bf01d590dec14f",
+    "chromeExecutable": "<external-runtime:chrome>/chrome.exe",
+    "chromeVersion": "157.0.8103.50",
+    "chromeSha256": "8dba1817c94e66b21f1d14152280a05497ee4f8d3a92b34f500da68c57d5aba0",
+    "playwrightVersion": "1.62.1",
+    "playwrightPackage": {
+      "path": "<external-runtime:user-home>/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules/playwright/package.json",
+      "sha256": "ca170ec143a88ed3043ac953eb3b2377b2b97304104f4e1e23316684ce2c35af"
+    },
+    "protocolTypes": {
+      "path": "<external-runtime:user-home>/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules/playwright-core/types/protocol.d.ts",
+      "sha256": "b836eed98b79fabb54f1df73252a0ce178b8df4a89794251ade2fa0c5e52b678"
+    },
+    "powershell": "C:/Windows/System32/WindowsPowerShell/v1.0/powershell.exe"
+  },
+  "launch": {
+    "headless": true,
+    "viewport": {
+      "width": 1280,
+      "height": 960
+    },
+    "deviceScaleFactor": 1,
+    "profile": "isolated Playwright profile under lab/tmp",
+    "args": [],
+    "note": "Playwright default Chromium launch arguments will be recorded from the owned root process only if available without unrelated command lines; launch options and browser.getVersion are authoritative recorded environment."
+  },
+  "budget": {
+    "schemaVersion": 1,
+    "declaredBeforeMeasurement": true,
+    "scope": "One isolated Windows desktop Chrome process tree; unchanged createScrollVideo and owned rotor film plus existing owned delivery derivative",
+    "requestedCadenceMs": 1000,
+    "minimumSamples": {
+      "baseline": 5,
+      "loaded": 5,
+      "forward": 4,
+      "reverse-jumps": 4,
+      "source-swap": 5,
+      "disposed": 5,
+      "context-closed": 5,
+      "browser-closed": 3
+    },
+    "primaryMetric": "sum of PrivateMemorySize64 across current accounted owned identities",
+    "observedPrivatePeakLimitBytes": 805306368,
+    "observedPrivateDeltaFromBaselineMedianLimitBytes": 268435456,
+    "lastContextClosedRetainedPrivateAboveBaselineLimitBytes": 134217728,
+    "browserClosedRequiresNoObservedOwnedIdentityAlive": true,
+    "inaccessibleOrUnaccountedCurrentOwnedProcess": "INCONCLUSIVE",
+    "samplingGapWarningAboveMs": 2500,
+    "limits": [
+      "Sampled observed maximum is not a continuous peak; processes born and exited between enumerations may be missed.",
+      "WorkingSet64 sums may double-count shared resident pages and are secondary only.",
+      "Private bytes are neither per-decoder attribution nor GPU VRAM. No GPU VRAM claim.",
+      "Memory-run frame observations are state evidence, not latency measurements.",
+      "One Windows desktop Chrome environment does not establish physical-device, Safari, field or full performance acceptance."
+    ]
+  },
+  "expectedGeometry": {
+    "rotor": {
+      "width": 960,
+      "height": 720
+    },
+    "delivery": {
+      "width": 640,
+      "height": 480
+    }
+  },
+  "derivativeDiscovery": {
+    "operationPath": "work/audit-remediation/existing-media-1/operation.json",
+    "operationCommand": "delivery",
+    "operationOutput": "{output}\\delivery.mp4",
+    "registryPath": "work/audit-remediation/existing-media-1/assets.json"
+  }
+}

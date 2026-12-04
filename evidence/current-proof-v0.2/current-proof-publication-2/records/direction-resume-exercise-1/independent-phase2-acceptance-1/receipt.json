@@ -1,0 +1,211 @@
+{
+  "status": "VERIFIED",
+  "scope": "Controlled-demo AUD10/33 final continuation acceptance only",
+  "started_utc": "2026-11-12T15:17:56.0624332Z",
+  "browser_grant": "Parent exclusively granted one owned independent local browser/server job",
+  "owned_job_started": false,
+  "product_edits": false,
+  "prior_records_preserved": true,
+  "phase_verdict": "PHASE_VERIFIED_CONTROLLED_AUD10_AUD33_ONLY",
+  "recommended_criteria": {
+    "AUD26": "NOT_CLOSED_OUT_OF_SCOPE",
+    "AUD33": "VERIFIED controlled cross-context firstslice-checkpoint-resume-completion",
+    "AUD10": "VERIFIED controlled same-brief direction/composition"
+  },
+  "environment": {
+    "node": "v26.3.0",
+    "platform": "win32",
+    "playwright": "1.62.1",
+    "headless": true,
+    "DPR": 1,
+    "physical_device": false,
+    "AT": "NOT_RUN",
+    "actual_browser_zoom": "NOT_RUN",
+    "base": "http://127.0.0.1:50845",
+    "serverPid": 24540,
+    "chromePid": 24064,
+    "profile": "work/audit-remediation/direction-resume-exercise-1/independent-phase2-acceptance-1/owned-chrome-profile",
+    "browser": "157.0.8103.50"
+  },
+  "actual_runtime_summary": {
+    "passed": 9,
+    "failed": 0,
+    "groups": 9
+  },
+  "identity_summary": {
+    "passed": 112,
+    "site_no_drift": true,
+    "total": 112,
+    "all_protected_no_drift": true
+  },
+  "inspected_images": [
+    {
+      "file": "desktop-1440-full.png",
+      "sha256": "77291e77002bbcfa6e315fc2016e678e0d3c93b2d38964038386298e0c68f00a",
+      "width": 1425,
+      "height": 4087,
+      "viewed_with": "tools.view_image",
+      "current_hash_matches": true
+    },
+    {
+      "file": "desktop-reading.png",
+      "sha256": "f73090965e000287ad6e10fe8e8bfe597fee674a2056c8ec5984eaa8c517a928",
+      "width": 1366,
+      "height": 565,
+      "viewed_with": "tools.view_image",
+      "current_hash_matches": true
+    },
+    {
+      "file": "desktop-comparison.png",
+      "sha256": "817f41d83ba525c79c00d1dec1b8760b5a1b8a39d9bd718e4d095d30724e059f",
+      "width": 1366,
+      "height": 1127,
+      "viewed_with": "tools.view_image",
+      "current_hash_matches": true
+    },
+    {
+      "file": "desktop-footer.png",
+      "sha256": "687f55afd401e04b39bc862af8166623b2e1602258fb949256682728829d370a",
+      "width": 1440,
+      "height": 239,
+      "viewed_with": "tools.view_image",
+      "current_hash_matches": true
+    },
+    {
+      "file": "desktop-prepared.png",
+      "sha256": "20f52a6cd47c3576700bf0c2b1cebde460a3224ae56b8f74c3a93413ac954363",
+      "width": 1351,
+      "height": 253,
+      "viewed_with": "tools.view_image",
+      "current_hash_matches": true
+    },
+    {
+      "file": "full-320.png",
+      "sha256": "296b06ca46c3fb03e06262d7751e701fd7bb3bcdebff21535a849430e19ef90a",
+      "width": 305,
+      "height": 6084,
+      "viewed_with": "tools.view_image",
+      "current_hash_matches": true
+    },
+    {
+      "file": "phone390-full.png",
+      "sha256": "6df6fdb15adb5bd2c434082c9a384f8f867771f4264f8c649aca9ab261de0502",
+      "width": 375,
+      "height": 6150,
+      "viewed_with": "tools.view_image",
+      "current_hash_matches": true
+    },
+    {
+      "file": "phone390-comparison.png",
+      "sha256": "3191bc0cc6e78c2592167b151a87397c2dc7e027c1dc5b14b577e8554d0e8383",
+      "width": 354,
+      "height": 1526,
+      "viewed_with": "tools.view_image",
+      "current_hash_matches": true
+    },
+    {
+      "file": "phone390-normal-viewport.png",
+      "sha256": "f9693a6a717cae974bef52d55cac1b64d94e389dbb1255591584976de20236e1",
+      "width": 390,
+      "height": 844,
+      "viewed_with": "tools.view_image",
+      "current_hash_matches": true
+    },
+    {
+      "file": "no-js-phone-full.png",
+      "sha256": "257449eb712930f1edc3924406de6f350ed2b9e90cbb1fd8d319c3f107fd77ec",
+      "width": 375,
+      "height": 5850,
+      "viewed_with": "tools.view_image",
+      "current_hash_matches": true
+    },
+    {
+      "file": "missing-media-full.png",
+      "sha256": "21f610c0818886a8a98b95f2f9290d1c63f0117c94a4e66c8cd267bf35479294",
+      "width": 375,
+      "height": 6170,
+      "viewed_with": "tools.view_image",
+      "current_hash_matches": true
+    }
+  ],
+  "closure": {
+    "at_utc": "2026-11-12T15:24:37.1485367Z",
+    "owned_chrome_pid": 24064,
+    "owned_process_ids": [
+      24064,
+      24012,
+      31708,
+      30900,
+      26728,
+      24884,
+      30380,
+      23468,
+      24016
+    ],
+    "remaining_owned_processes": [],
+    "remaining_owned_count": 0,
+    "chrome_exit_code": 0,
+    "server_closed": true,
+    "closed_port": "ECONNREFUSED",
+    "parent_browser_ownership_returned": true,
+    "server_process_absent": true,
+    "own_profile_processes": [],
+    "own_profile_remaining_count": 0,
+    "final_query_utc": "2026-11-12T15:30:05.5514929Z",
+    "prior_managed_profile_query": {
+      "detail": "Get-CimInstance could not access CIM resource. Its empty pipeline was not evidence of zero processes.",
+      "status": "INCONCLUSIVE_PERMISSION_RESTRICTION"
+    },
+    "own_profile_query_status": "OBSERVED"
+  },
+  "original_self_result": {
+    "classification": "Original blanket console check remains failed. Fresh independently tagged expected rotor failure passes; old untagged event attribution retains correlation limit.",
+    "retained": "43/44 FINDINGS",
+    "sha256": "ab1020470583c83ecf46253275fc62929f0cc7b65e0075f2e716813ac354af7a"
+  },
+  "findings": [],
+  "finished_utc": "2026-11-12T15:30:51.7990789Z",
+  "evidence_hashes": [
+    {
+      "file": "review.md",
+      "sha256": "bb75b1a3f1e0a70a67b599c41ec0a527ab4694440841c471c0ca863c798cb2ec"
+    },
+    {
+      "file": "report.json",
+      "sha256": "03d0f7cf0e53d7fa0ea7ca95ff7bd94e6b8a2a0a3e8774bd16e700290f205540"
+    },
+    {
+      "file": "source-inputs.json",
+      "sha256": "0d625807817ca36e06dc55312bb51dae959b8d69a86f19c7eab5c07c2eae4b5b"
+    },
+    {
+      "file": "probe.cjs",
+      "sha256": "399f05efe91d705d0656e3697549ce484465b68e7ddd7d95bef4608b08c8b35e"
+    },
+    {
+      "file": "process-closure.json",
+      "sha256": "cd2b4c8697b54b9d8dea9bb1126a9124da3ecf452fb7576d9960d262e2ea41f4"
+    }
+  ],
+  "checkpoint_prior_evidence_links": [
+    {
+      "file": "phase1-source-manifest.json",
+      "expected": "d85733f93a84cfa47b04443ffff4d9fdeda8278f159b90388d2b39776ec0a164",
+      "actual": "d85733f93a84cfa47b04443ffff4d9fdeda8278f159b90388d2b39776ec0a164",
+      "match": true
+    },
+    {
+      "file": "phase1-controller-reconciliation-1.json",
+      "expected": "6f17616abe4871ffcb103e449f017b99effb04f5ba154e8364e209a24664cc2e",
+      "actual": "6f17616abe4871ffcb103e449f017b99effb04f5ba154e8364e209a24664cc2e",
+      "match": true
+    },
+    {
+      "file": "independent-phase1-receipt.json",
+      "expected": "f2383d009fccaba8c452468103f3ddc2e1a3ecbd5a969cd32ddc3bf22297ac41",
+      "actual": "f2383d009fccaba8c452468103f3ddc2e1a3ecbd5a969cd32ddc3bf22297ac41",
+      "match": true
+    }
+  ],
+  "original_audit_sha256": "fa0ae3ccdd5224fc8d98f7608ace198b7591af77db97d39e7794b5cc77d16049"
+}

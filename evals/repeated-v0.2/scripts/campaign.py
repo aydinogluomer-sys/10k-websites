@@ -454,11 +454,15 @@ def execute(work, campaign, approval):
                                'read_observation_limit': 'Successful command-output matching; unsupported reader tools remain unobserved'})
             dump(raw / 'result.private.json', result, exclusive=True)
             print(json.dumps({k: result.get(k) for k in ('label', 'campaign', 'normal_exit', 'output_state', 'elapsed_seconds', 'quota_rejected')}), flush=True)
-            terminal_failure = (not result['timed_out'] and
-                                (not result['normal_exit'] or result['errors'] or result['malformed_trace_lines']))
-            if result['quota_rejected'] or result['transport_error'] or result['termination_error'] or terminal_failure or violations:
+            terminal_failure = (bool(result['errors']) or result.get('complete_malformed_trace_lines', 0) or
+                                (not result['timed_out'] and
+                                 (not result['normal_exit'] or result['malformed_trace_lines'])))
+            if result['timed_out'] or result['quota_rejected'] or result['transport_error'] or result['termination_error'] or terminal_failure or violations:
+                reason = 'QUOTA_REJECTION' if result['quota_rejected'] else 'PROTECTED_INPUT_CHANGED' if violations else 'TREE_TERMINATION_UNCONFIRMED' if result['termination_error'] else 'PROVIDER_OR_TRACE_TERMINAL_FAILURE'
+                if result['timed_out'] and reason == 'PROVIDER_OR_TRACE_TERMINAL_FAILURE' and not result['transport_error'] and not terminal_failure:
+                    reason = 'TIME_BUDGET_EXPIRED'
                 dump(work / 'STOP.json', {'label': run['label'], 'at_utc': utc(),
-                     'reason': 'QUOTA_REJECTION' if result['quota_rejected'] else 'PROTECTED_INPUT_CHANGED' if violations else 'TREE_TERMINATION_UNCONFIRMED' if result['termination_error'] else 'PROVIDER_OR_TRACE_TERMINAL_FAILURE',
+                     'reason': reason,
                      'policy': 'No polling launches or replacement trials. Preserve all raw and partial output.'}, exclusive=True)
                 break
     finally:

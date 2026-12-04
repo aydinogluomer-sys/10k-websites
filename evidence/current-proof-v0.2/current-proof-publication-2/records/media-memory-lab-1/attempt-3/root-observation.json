@@ -1,0 +1,22 @@
+{
+  "observedAtUtc": "2026-11-12T15:33:00.605Z",
+  "rootPid": 23092,
+  "cdpProcesses": [
+    {
+      "id": 23092,
+      "type": "browser"
+    },
+    {
+      "id": 24628,
+      "type": "GPU"
+    },
+    {
+      "id": 12816,
+      "type": "network.mojom.NetworkService"
+    },
+    {
+      "id": 14832,
+      "type": "storage.mojom.StorageService"
+    }
+  ]
+}

@@ -1,0 +1,129 @@
+{
+  "schema_version": 1,
+  "status": "FAIL",
+  "kind": "task-coverage",
+  "contract_sha256": "32af9608c3934857454ed99db640fdfc798f74a41e66f71a1b895bcf33831d9a",
+  "verifier_sha256": "f0e4803eb0c8867097f498d2e41e0611d2eb5822b450d196dd1b46019dd9b8e7",
+  "observations": {
+    "routes": {
+      "dashboard": {
+        "status": "PASS",
+        "url": "http://127.0.0.1:54076/"
+      }
+    },
+    "states": {
+      "dashboard/acknowledged": {
+        "status": "FAIL"
+      }
+    },
+    "locks": {
+      "title": {
+        "status": "PASS",
+        "actual": "Kaynak doğrusu",
+        "expected": "Kaynak doğrusu"
+      }
+    },
+    "assets": {
+      "part": {
+        "status": "PASS",
+        "sha256": "1a994fd8a882743e73d49dd56e620d54599e310bb52fb4a71065645cd9afac80",
+        "decoded": true
+      }
+    }
+  },
+  "coverage": {
+    "status": "FAIL",
+    "required": {
+      "routes": [
+        "dashboard"
+      ],
+      "states": [
+        "dashboard/acknowledged"
+      ],
+      "locks": [
+        "title"
+      ],
+      "assets": [
+        "part"
+      ]
+    },
+    "missing": {
+      "routes": [],
+      "states": [],
+      "locks": [],
+      "assets": []
+    },
+    "failed": {
+      "routes": [],
+      "states": [
+        "dashboard/acknowledged"
+      ],
+      "locks": [],
+      "assets": []
+    },
+    "inconclusive": {
+      "routes": [],
+      "states": [],
+      "locks": [],
+      "assets": []
+    },
+    "meaning": "Only declared task coverage; not baseline approval, artistic quality or full accessibility conformance"
+  },
+  "results": [
+    {
+      "id": "dashboard/acknowledged",
+      "status": "FAIL",
+      "steps": [
+        {
+          "id": "act",
+          "status": "PASS"
+        },
+        {
+          "id": "status",
+          "status": "PASS"
+        },
+        {
+          "id": "next",
+          "status": "PASS"
+        }
+      ],
+      "contrast": [
+        {
+          "selector": "#paint",
+          "status": "FAIL",
+          "ratio": 1,
+          "threshold": 4.5,
+          "large": false,
+          "observed": {
+            "foreground": [
+              255,
+              255,
+              255,
+              1
+            ],
+            "background": [
+              255,
+              255,
+              255,
+              1
+            ]
+          },
+          "limitation": "Solid text colors only; not full WCAG assessment"
+        }
+      ],
+      "screenshot": {
+        "path": "dashboard-acknowledged.png",
+        "sha256": "3f157d2731f59e1b54b12f554d42d88edaf81302373c0dbef30fa2ab44461cac"
+      },
+      "focus": {
+        "tag": "BUTTON",
+        "id": "next"
+      }
+    }
+  ],
+  "limitations": [
+    "Configured Chromium desktop/touch emulation only; not physical iOS/Android or screen-reader proof",
+    "Solid computed-layer contrast is partial; INCONCLUSIVE backgrounds require separate review",
+    "Viewport resizing does not substitute for manual browser zoom/assistive-technology tasks"
+  ]
+}

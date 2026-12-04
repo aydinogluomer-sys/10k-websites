@@ -1,0 +1,13 @@
+{
+  "classification": "USER_REPORTED_MANUAL_RETEST",
+  "received_at_utc": "2026-11-11T16:04:54.030364+00:00",
+  "raw_answer": "geçt",
+  "interpreted_answer": "passed both requested YER save/remove and FIELD repeatedcreate/F5 flows",
+  "offered_fixed_input": "showcases-9",
+  "pack_manifest_sha256": "a722bf7937fc1203625347d9a1578a79a8336bc48896c7dab283201a96100244",
+  "independent_source_hash_from_user": false,
+  "browser_os_versions": "NOT_SUPPLIED",
+  "zoom_for_this_retest": "NOT_SUPPLIED",
+  "screen_reader_physical_devices": "PreviouslyUNAVAILABLE; not requested and not certified here",
+  "release_waiver": false
+}

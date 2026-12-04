@@ -1,0 +1,117 @@
+{
+  "gate_reacceptance": {
+    "status": "PASS",
+    "verify_sha256": "41eaeca0823a4810ad9e12663dea71c33a9373337daa58da0cf05a51317ca37f",
+    "test_sha256": "2af066e977c0be6e749143c4041d001d0fa08f19c416e00a283d834d46205fb3",
+    "python": "3.14.6 (tags/v3.14.6:c63aec6, Jun 10 2026, 10:26:10) [MSC v.1944 64 bit (AMD64)]",
+    "tests_run": 7,
+    "skipped": 0,
+    "unit_output": "test_actual_node_skipped_required_test_is_partial_for_tap_and_spec (test_verification_command.VerificationCommandTests.test_actual_node_skipped_required_test_is_partial_for_tap_and_spec) ... ok\ntest_archive_integrity_checks_real_bytes_and_refuses_escape (test_verification_command.VerificationCommandTests.test_archive_integrity_checks_real_bytes_and_refuses_escape) ... ok\ntest_missing_browser_is_discovery_unavailable_not_executed (test_verification_command.VerificationCommandTests.test_missing_browser_is_discovery_unavailable_not_executed) ... ok\ntest_node_missing_or_zero_test_summary_is_not_full_pass (test_verification_command.VerificationCommandTests.test_node_missing_or_zero_test_summary_is_not_full_pass) ... ok\ntest_portable_assertions_have_only_recorded_import_rewrite (test_verification_command.VerificationCommandTests.test_portable_assertions_have_only_recorded_import_rewrite) ... ok\ntest_reported_skip_is_not_a_full_pass (test_verification_command.VerificationCommandTests.test_reported_skip_is_not_a_full_pass) ... ok\ntest_scope_aggregation_keeps_missing_and_skipped_distinct (test_verification_command.VerificationCommandTests.test_scope_aggregation_keeps_missing_and_skipped_distinct) ... ok\n\n----------------------------------------------------------------------\nRan 7 tests in 1.825s\n\nOK\n",
+    "probes": [
+      {
+        "name": "skip-tap",
+        "status": "PARTIAL",
+        "exit_code": 0,
+        "seconds": 0.26,
+        "skipped": 1,
+        "node_reported_tests": 1,
+        "node_reported_passed": 0,
+        "todo": 0,
+        "command_view": [
+          "node.EXE",
+          "--test",
+          "--test-concurrency=1",
+          "--test-reporter=tap",
+          "{repo}\\skip.test.mjs"
+        ],
+        "log": "skip-tap.log",
+        "log_sha256": "ce09adc986d4d6b6078aa2a0a1f198d2b6ec2edfbe932e92e749e4eb160750fe",
+        "folder": "gate-skip",
+        "source_sha256": "854bc59abdf38d7cb514638668683bd8ec6691dc7c2e439b4ad7e08d8f5e02bb"
+      },
+      {
+        "name": "skip-spec",
+        "status": "PARTIAL",
+        "exit_code": 0,
+        "seconds": 0.276,
+        "skipped": 1,
+        "node_reported_tests": 1,
+        "node_reported_passed": 0,
+        "todo": 0,
+        "command_view": [
+          "node.EXE",
+          "--test",
+          "--test-concurrency=1",
+          "--test-reporter=spec",
+          "{repo}\\skip.test.mjs"
+        ],
+        "log": "skip-spec.log",
+        "log_sha256": "af3dfc7cd20b972c1d3bbfca60748a579e4a4979ef76f80f995dc4f301ae69d7",
+        "folder": "gate-skip",
+        "source_sha256": "854bc59abdf38d7cb514638668683bd8ec6691dc7c2e439b4ad7e08d8f5e02bb"
+      },
+      {
+        "name": "todo-tap",
+        "status": "PARTIAL",
+        "exit_code": 0,
+        "seconds": 0.323,
+        "skipped": 0,
+        "node_reported_tests": 1,
+        "node_reported_passed": 0,
+        "todo": 1,
+        "command_view": [
+          "node.EXE",
+          "--test",
+          "--test-concurrency=1",
+          "--test-reporter=tap",
+          "{repo}\\todo.test.mjs"
+        ],
+        "log": "todo-tap.log",
+        "log_sha256": "977fe971f33a498383871ce2bcb7dcd4ccc48e223bf4f24d488618afa47b7fbd",
+        "folder": "gate-todo",
+        "source_sha256": "9ee3c504cbd7b854bac24c1c0bdbacc45fa353c862cf933ebceabdcad847dd6f"
+      },
+      {
+        "name": "todo-spec",
+        "status": "PARTIAL",
+        "exit_code": 0,
+        "seconds": 0.281,
+        "skipped": 0,
+        "node_reported_tests": 1,
+        "node_reported_passed": 0,
+        "todo": 1,
+        "command_view": [
+          "node.EXE",
+          "--test",
+          "--test-concurrency=1",
+          "--test-reporter=spec",
+          "{repo}\\todo.test.mjs"
+        ],
+        "log": "todo-spec.log",
+        "log_sha256": "18f935edccbaaa06acb4a5c3ee774bf61b1ecb53cdc51c6d47a733e5659718e3",
+        "folder": "gate-todo",
+        "source_sha256": "9ee3c504cbd7b854bac24c1c0bdbacc45fa353c862cf933ebceabdcad847dd6f"
+      },
+      {
+        "name": "empty-discovery",
+        "status": "PARTIAL",
+        "exit_code": 0,
+        "seconds": 0.128,
+        "skipped": 0,
+        "node_reported_tests": 0,
+        "node_reported_passed": 0,
+        "todo": 0,
+        "command_view": [
+          "node.EXE",
+          "--test",
+          "--test-concurrency=1",
+          "--test-reporter=tap"
+        ],
+        "log": "empty-discovery.log",
+        "log_sha256": "5d8ece3a9c9de0db44efc1b2a633f302a7229afba3036a07e4c6a2c9ef1108bf",
+        "folder": "gate-empty"
+      }
+    ],
+    "execution_config": "UTF8, no bytecode, CWE_TEST_TMP exclusive review directory; current verify.run_command invoked with --test-concurrency=1 added in memory only"
+  }
+}

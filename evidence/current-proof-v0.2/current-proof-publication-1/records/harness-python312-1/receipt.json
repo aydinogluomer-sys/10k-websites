@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "scope": "WindowsPython3.12 offline harness only; no Codex or model call",
+  "version": "Python 3.12.14",
+  "tests": 18,
+  "seconds": 10.145667300006608,
+  "inputs": {
+    "browser_probe.mjs": "4a02db9e271da9bd2851eed6e099a34773e25f51f3476d09f367342d97761293",
+    "campaign.py": "ff5efcec78e9f2f3691dd37ed5f2b3f0d4a3568aa53d97373fb4e1b5c57c2018",
+    "common.py": "4bcb4d7d98750d13838979845707f6d1ba0ab6390bca471c4cba5882a7f5057b",
+    "native_owner.py": "fe52c8d0d853d4a6873066db834e620f6265323223a5b656df215011190a1050",
+    "README.md": "0f2c9e57823c43af9abc535ca84034a1b50dd64175832092700a83e5c9c94f88",
+    "review-form.json": "db10c3e8cf598d2adeba516741d77e8ef3de78cb80d4a02a60face22b38a95c2",
+    "serve.mjs": "3589ad89b8e0b3432b35c898ffc2251d9999065f9816114902ca2a699799d26f",
+    "serve.test.mjs": "63e45144ad82ec481068ef58ac751a2de7745e5b6644918aa8fd0ea7624c5dec",
+    "test_harness.py": "3c03a69bea7bfc3cc9f91c5754b07ee65b5ca696f13624519606bfdbdaa9578f"
+  },
+  "inputs_unchanged": true,
+  "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stderr_sha256": "1935cc977442fa3b7b8f5b3580a15f5687b9e5387331f59979e5aaa5a2577ca3"
+}

@@ -1,0 +1,171 @@
+{
+  "atUtc": "2026-11-12T14:48:10.315Z",
+  "originalPreparationPath": "work/audit-remediation/media-memory-lab-1/preparation.json",
+  "originalPreparationSha256": "d2e79efd5eda4c7404f6cf7d1975ec51be1497c63af61c2733fb60e04cddac84",
+  "count": 18,
+  "allMatch": true,
+  "rows": [
+    {
+      "group": "source",
+      "name": "runtime",
+      "originalPath": "work/github-push/10k-websites/assets/runtime/scroll-video.mjs",
+      "expectedSha256": "eaf407bc8eb6ed0639ac23d6acf1a72926fc8b5e94b19160432017d12da7ae7d",
+      "path": "work/audit-remediation/media-memory-lab-1/provenance-attempt-1/source/scroll-video.mjs",
+      "bytes": 10324,
+      "sha256": "eaf407bc8eb6ed0639ac23d6acf1a72926fc8b5e94b19160432017d12da7ae7d"
+    },
+    {
+      "group": "source",
+      "name": "runtimeApi",
+      "originalPath": "work/github-push/10k-websites/references/runtime-api.md",
+      "expectedSha256": "abb76c9b0a39b7d0707102bbe9e921a2eed85a2dc724a229f71ee4812104265d",
+      "path": "work/audit-remediation/media-memory-lab-1/provenance-attempt-1/source/runtime-api.md",
+      "bytes": 12327,
+      "sha256": "abb76c9b0a39b7d0707102bbe9e921a2eed85a2dc724a229f71ee4812104265d"
+    },
+    {
+      "group": "source",
+      "name": "motion",
+      "originalPath": "work/github-push/10k-websites/references/motion.md",
+      "expectedSha256": "850d4b9a2190bb36e1f17f26590eee29ed58a6abc9e8e4d1eab7d92b4352d9cd",
+      "path": "work/audit-remediation/media-memory-lab-1/provenance-attempt-1/source/motion.md",
+      "bytes": 3205,
+      "sha256": "850d4b9a2190bb36e1f17f26590eee29ed58a6abc9e8e4d1eab7d92b4352d9cd"
+    },
+    {
+      "group": "source",
+      "name": "rotor",
+      "originalPath": "work/github-push/10k-websites/examples/showcases/cinematic/rotor.mp4",
+      "expectedSha256": "6f52513f7c78fe8c68967ccdbd8a96ed1cb18d0d0ebe501731323df3bf7d3f9c",
+      "path": "work/audit-remediation/media-memory-lab-1/provenance-attempt-1/source/rotor.mp4",
+      "bytes": 812712,
+      "sha256": "6f52513f7c78fe8c68967ccdbd8a96ed1cb18d0d0ebe501731323df3bf7d3f9c"
+    },
+    {
+      "group": "source",
+      "name": "fallback",
+      "originalPath": "work/github-push/10k-websites/examples/showcases/cinematic/rotor.svg",
+      "expectedSha256": "52ce453683a92a28e06f62e4012642476e8b075331f9bdd3369c0edc1457efbe",
+      "path": "work/audit-remediation/media-memory-lab-1/provenance-attempt-1/source/rotor.svg",
+      "bytes": 3007,
+      "sha256": "52ce453683a92a28e06f62e4012642476e8b075331f9bdd3369c0edc1457efbe"
+    },
+    {
+      "group": "source",
+      "name": "delivery",
+      "originalPath": "work/audit-remediation/existing-media-1/delivery.mp4",
+      "expectedSha256": "d83e6098dec261fdd0e10aab4e435cc2c23231d54bfa1998c2f184c689a35671",
+      "path": "work/audit-remediation/media-memory-lab-1/provenance-attempt-1/source/delivery.mp4",
+      "bytes": 150307,
+      "sha256": "d83e6098dec261fdd0e10aab4e435cc2c23231d54bfa1998c2f184c689a35671"
+    },
+    {
+      "group": "source",
+      "name": "operation",
+      "originalPath": "work/audit-remediation/existing-media-1/operation.json",
+      "expectedSha256": "53ca24624f4fc3e3c29eeb6999cfc52527e05f36a78e84603d37e2095e0a4b0d",
+      "path": "work/audit-remediation/media-memory-lab-1/provenance-attempt-1/source/operation.json",
+      "bytes": 4630,
+      "sha256": "53ca24624f4fc3e3c29eeb6999cfc52527e05f36a78e84603d37e2095e0a4b0d"
+    },
+    {
+      "group": "source",
+      "name": "registry",
+      "originalPath": "work/audit-remediation/existing-media-1/assets.json",
+      "expectedSha256": "d65f685872aece0233f741d70c2c0747e1db831cd7d05efe95c3311d429f005b",
+      "path": "work/audit-remediation/media-memory-lab-1/provenance-attempt-1/source/assets.json",
+      "bytes": 1163,
+      "sha256": "d65f685872aece0233f741d70c2c0747e1db831cd7d05efe95c3311d429f005b"
+    },
+    {
+      "group": "implementation",
+      "name": "budget.json",
+      "originalPath": "work/audit-remediation/media-memory-lab-1/budget.json",
+      "expectedSha256": "b3b205dac651934610163f56721b3b9ca2a15092018d87d30eff68a324107b32",
+      "path": "work/audit-remediation/media-memory-lab-1/provenance-attempt-1/implementation/budget.json",
+      "bytes": 1354,
+      "sha256": "b3b205dac651934610163f56721b3b9ca2a15092018d87d30eff68a324107b32"
+    },
+    {
+      "group": "implementation",
+      "name": "METHOD.md",
+      "originalPath": "work/audit-remediation/media-memory-lab-1/METHOD.md",
+      "expectedSha256": "dd34c5be8b21fa81841e65839c4e14de9adb53740a5767dfaed0230cd854d240",
+      "path": "work/audit-remediation/media-memory-lab-1/provenance-attempt-1/implementation/METHOD.md",
+      "bytes": 5135,
+      "sha256": "dd34c5be8b21fa81841e65839c4e14de9adb53740a5767dfaed0230cd854d240"
+    },
+    {
+      "group": "implementation",
+      "name": "collector.ps1",
+      "originalPath": "work/audit-remediation/media-memory-lab-1/collector.ps1",
+      "expectedSha256": "bb102f863c8f65a29d11a707189df25ec5c3b4a1c7a5098f0907b4323533e771",
+      "path": "work/audit-remediation/media-memory-lab-1/provenance-attempt-1/implementation/collector.ps1",
+      "bytes": 6582,
+      "sha256": "bb102f863c8f65a29d11a707189df25ec5c3b4a1c7a5098f0907b4323533e771"
+    },
+    {
+      "group": "implementation",
+      "name": "fixture.html",
+      "originalPath": "work/audit-remediation/media-memory-lab-1/fixture.html",
+      "expectedSha256": "c1bd0ae39da3cd3d64ed17ee868b44c124ede301414837ae086ea194a9959397",
+      "path": "work/audit-remediation/media-memory-lab-1/provenance-attempt-1/implementation/fixture.html",
+      "bytes": 1249,
+      "sha256": "c1bd0ae39da3cd3d64ed17ee868b44c124ede301414837ae086ea194a9959397"
+    },
+    {
+      "group": "implementation",
+      "name": "fixture.mjs",
+      "originalPath": "work/audit-remediation/media-memory-lab-1/fixture.mjs",
+      "expectedSha256": "87d308023b98788ea0c099341a53e1152255dcb528d097ab4b5cc33469e42959",
+      "path": "work/audit-remediation/media-memory-lab-1/provenance-attempt-1/implementation/fixture.mjs",
+      "bytes": 2530,
+      "sha256": "87d308023b98788ea0c099341a53e1152255dcb528d097ab4b5cc33469e42959"
+    },
+    {
+      "group": "implementation",
+      "name": "common.mjs",
+      "originalPath": "work/audit-remediation/media-memory-lab-1/common.mjs",
+      "expectedSha256": "b17346e71c9676ffdde723f29325589ac983b2c83d94dc061133bdc77f1857d2",
+      "path": "work/audit-remediation/media-memory-lab-1/provenance-attempt-1/implementation/common.mjs",
+      "bytes": 4452,
+      "sha256": "b17346e71c9676ffdde723f29325589ac983b2c83d94dc061133bdc77f1857d2"
+    },
+    {
+      "group": "implementation",
+      "name": "prepare.mjs",
+      "originalPath": "work/audit-remediation/media-memory-lab-1/prepare.mjs",
+      "expectedSha256": "8fd88eca5ff8c09f663022c80f773ed9113316c7fb91816efcec99b1e17b088e",
+      "path": "work/audit-remediation/media-memory-lab-1/provenance-attempt-1/implementation/prepare.mjs",
+      "bytes": 2612,
+      "sha256": "8fd88eca5ff8c09f663022c80f773ed9113316c7fb91816efcec99b1e17b088e"
+    },
+    {
+      "group": "implementation",
+      "name": "run.mjs",
+      "originalPath": "work/audit-remediation/media-memory-lab-1/run.mjs",
+      "expectedSha256": "9926b490cd7ea694cc8b924bf8829829f131b1337fbf13f3c657b5c8de8fe45e",
+      "path": "work/audit-remediation/media-memory-lab-1/provenance-attempt-1/implementation/run.mjs",
+      "bytes": 11648,
+      "sha256": "9926b490cd7ea694cc8b924bf8829829f131b1337fbf13f3c657b5c8de8fe45e"
+    },
+    {
+      "group": "implementation",
+      "name": "report.mjs",
+      "originalPath": "work/audit-remediation/media-memory-lab-1/report.mjs",
+      "expectedSha256": "66b2dd24ba138edd2489179cbb91716aaecd7c1504791349cc3a26bcc0089283",
+      "path": "work/audit-remediation/media-memory-lab-1/provenance-attempt-1/implementation/report.mjs",
+      "bytes": 5715,
+      "sha256": "66b2dd24ba138edd2489179cbb91716aaecd7c1504791349cc3a26bcc0089283"
+    },
+    {
+      "group": "implementation",
+      "name": "offline-check.mjs",
+      "originalPath": "work/audit-remediation/media-memory-lab-1/offline-check.mjs",
+      "expectedSha256": "24958e09a2c305342280a968822cd93edbe34ddd8f0f01cc87adb44c442191c1",
+      "path": "work/audit-remediation/media-memory-lab-1/provenance-attempt-1/implementation/offline-check.mjs",
+      "bytes": 3135,
+      "sha256": "24958e09a2c305342280a968822cd93edbe34ddd8f0f01cc87adb44c442191c1"
+    }
+  ]
+}

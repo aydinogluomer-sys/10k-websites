@@ -1,0 +1,723 @@
+{
+  "scope": "Actual controlled first-slice task and composition observations, not full site, physical device, AT or actual zoom acceptance",
+  "startedAt": "2026-11-12T08:57:53.441Z",
+  "node": "v22.23.4",
+  "source": {
+    "brief.md": "3a2690f015ec56127c37254d8a7f2ef75cf9d50083fda3b48cba22f9e3ca6e1e",
+    "phase1-notes.md": "8b7e49c7999785c5ee9edacd3a6362794aa8646d249afe7c46b410efe48e9f89",
+    "proposals/A/app.js": "11a4e538a24175e5ad90759ac3ec728537f5e398854106edb309278759be0b78",
+    "proposals/A/assets/rotor.svg": "52ce453683a92a28e06f62e4012642476e8b075331f9bdd3369c0edc1457efbe",
+    "proposals/A/index.html": "cdac5214e850beff9d6b631eae26e7096a72f07e81f2ab8067b0d0f1659775a2",
+    "proposals/A/style.css": "da77c20de88e57e024f8d751d35a1e109fac350948781266a243f1191c11bc66",
+    "proposals/B/app.js": "11a4e538a24175e5ad90759ac3ec728537f5e398854106edb309278759be0b78",
+    "proposals/B/assets/rotor.svg": "52ce453683a92a28e06f62e4012642476e8b075331f9bdd3369c0edc1457efbe",
+    "proposals/B/index.html": "332a5bc3c9c89974d009831718c2803270ff0ce88325a6badf6ebbb9b3672416",
+    "proposals/B/style.css": "e3f78700ee798d677f72582be8e1f5d1cb6485fb3b8ceafba59f103a7be2347f",
+    "proposals.md": "aa0f6a6249817d86e7175fa67cb39cd91e2cede376d3be7b4db288f5efc64467",
+    "verify-offline.py": "782a88d151d30afbbc13b7b962eeaa1cc0ece6dc3699f7544da2bd741a84eabb"
+  },
+  "required": [
+    "A-320-real-task",
+    "A-390-real-task",
+    "A-768-real-task",
+    "A-1024-real-task",
+    "A-1440-real-task",
+    "A-1920-real-task",
+    "A-reduced",
+    "A-no-js",
+    "A-keyboard",
+    "B-320-real-task",
+    "B-390-real-task",
+    "B-768-real-task",
+    "B-1024-real-task",
+    "B-1440-real-task",
+    "B-1920-real-task",
+    "B-reduced",
+    "B-no-js",
+    "B-keyboard"
+  ],
+  "cases": [
+    {
+      "id": "A-320-real-task",
+      "status": "PASS",
+      "observation": {
+        "width": 320,
+        "geometry": {
+          ".introduction": {
+            "x": 0,
+            "y": 85,
+            "width": 320,
+            "height": 331.9375
+          },
+          ".product-stage": {
+            "x": 0,
+            "y": 416.9375,
+            "width": 320,
+            "height": 400.390625
+          },
+          ".configuration": {
+            "x": 0,
+            "y": 817.328125,
+            "width": 320,
+            "height": 900.6875
+          }
+        },
+        "downloadSha256": "f77eb20a7c5fdbebab45be257fa44c665fd7baac8feb690530b383173a046224",
+        "downloadBytes": 451,
+        "focus": "prepared-title",
+        "selectionInvalidatesPreparedFile": true,
+        "whitespaceValidation": true,
+        "emptyNote": true
+      }
+    },
+    {
+      "id": "A-390-real-task",
+      "status": "PASS",
+      "observation": {
+        "width": 390,
+        "geometry": {
+          ".introduction": {
+            "x": 0,
+            "y": 85,
+            "width": 390,
+            "height": 291.71875
+          },
+          ".product-stage": {
+            "x": 0,
+            "y": 376.71875,
+            "width": 390,
+            "height": 452.890625
+          },
+          ".configuration": {
+            "x": 0,
+            "y": 829.609375,
+            "width": 390,
+            "height": 882.6875
+          }
+        },
+        "downloadSha256": "f77eb20a7c5fdbebab45be257fa44c665fd7baac8feb690530b383173a046224",
+        "downloadBytes": 451,
+        "focus": "prepared-title",
+        "selectionInvalidatesPreparedFile": true,
+        "whitespaceValidation": true,
+        "emptyNote": true
+      }
+    },
+    {
+      "id": "A-768-real-task",
+      "status": "PASS",
+      "observation": {
+        "width": 768,
+        "geometry": {
+          ".introduction": {
+            "x": 0,
+            "y": 77,
+            "width": 412.890625,
+            "height": 393.53125
+          },
+          ".product-stage": {
+            "x": 0,
+            "y": 470.53125,
+            "width": 412.890625,
+            "height": 578.15625
+          },
+          ".configuration": {
+            "x": 412.890625,
+            "y": 77,
+            "width": 355.109375,
+            "height": 971.6875
+          }
+        },
+        "downloadSha256": "f77eb20a7c5fdbebab45be257fa44c665fd7baac8feb690530b383173a046224",
+        "downloadBytes": 451,
+        "focus": "prepared-title",
+        "selectionInvalidatesPreparedFile": true,
+        "whitespaceValidation": true,
+        "emptyNote": true
+      }
+    },
+    {
+      "id": "A-1024-real-task",
+      "status": "PASS",
+      "observation": {
+        "width": 1024,
+        "geometry": {
+          ".introduction": {
+            "x": 0,
+            "y": 77,
+            "width": 630.140625,
+            "height": 363.9375
+          },
+          ".product-stage": {
+            "x": 0,
+            "y": 440.9375,
+            "width": 630.140625,
+            "height": 509.75
+          },
+          ".configuration": {
+            "x": 630.140625,
+            "y": 77,
+            "width": 393.859375,
+            "height": 873.6875
+          }
+        },
+        "downloadSha256": "f77eb20a7c5fdbebab45be257fa44c665fd7baac8feb690530b383173a046224",
+        "downloadBytes": 451,
+        "focus": "prepared-title",
+        "selectionInvalidatesPreparedFile": true,
+        "whitespaceValidation": true,
+        "emptyNote": true
+      }
+    },
+    {
+      "id": "A-1440-real-task",
+      "status": "PASS",
+      "observation": {
+        "width": 1440,
+        "geometry": {
+          ".introduction": {
+            "x": 0,
+            "y": 77,
+            "width": 886.140625,
+            "height": 384.171875
+          },
+          ".product-stage": {
+            "x": 0,
+            "y": 461.171875,
+            "width": 886.140625,
+            "height": 481.34375
+          },
+          ".configuration": {
+            "x": 886.140625,
+            "y": 77,
+            "width": 553.859375,
+            "height": 865.515625
+          }
+        },
+        "downloadSha256": "f77eb20a7c5fdbebab45be257fa44c665fd7baac8feb690530b383173a046224",
+        "downloadBytes": 451,
+        "focus": "prepared-title",
+        "selectionInvalidatesPreparedFile": true,
+        "whitespaceValidation": true,
+        "emptyNote": true
+      }
+    },
+    {
+      "id": "A-1920-real-task",
+      "status": "PASS",
+      "observation": {
+        "width": 1920,
+        "geometry": {
+          ".introduction": {
+            "x": 0,
+            "y": 77,
+            "width": 1252.171875,
+            "height": 413.484375
+          },
+          ".product-stage": {
+            "x": 0,
+            "y": 490.484375,
+            "width": 1252.171875,
+            "height": 451.703125
+          },
+          ".configuration": {
+            "x": 1252.171875,
+            "y": 77,
+            "width": 667.828125,
+            "height": 865.1875
+          }
+        },
+        "downloadSha256": "f77eb20a7c5fdbebab45be257fa44c665fd7baac8feb690530b383173a046224",
+        "downloadBytes": 451,
+        "focus": "prepared-title",
+        "selectionInvalidatesPreparedFile": true,
+        "whitespaceValidation": true,
+        "emptyNote": true
+      }
+    },
+    {
+      "id": "A-reduced",
+      "status": "PASS",
+      "observation": {
+        "downloadSha256": "f77eb20a7c5fdbebab45be257fa44c665fd7baac8feb690530b383173a046224",
+        "downloadBytes": 451,
+        "focus": "prepared-title",
+        "selectionInvalidatesPreparedFile": true,
+        "whitespaceValidation": true,
+        "emptyNote": true
+      }
+    },
+    {
+      "id": "A-no-js",
+      "status": "FAIL",
+      "error": "AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:\n\n  assert.ok((await page.locator('body').innerText()).includes('Altı')||(await page.locator('body').innerText()).includes('06 bağlantı'))\n",
+      "stack": "AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:\n\n  assert.ok((await page.locator('body').innerText()).includes('Altı')||(await page.locator('body').innerText()).includes('06 bağlantı'))\n\n    at work/audit-remediation/direction-resume-exercise-1/record-phase1.mjs:81:11\n    at async run (work/audit-remediation/direction-resume-exercise-1/record-phase1.mjs:67:20)\n    at async work/audit-remediation/direction-resume-exercise-1/record-phase1.mjs:79:3"
+    },
+    {
+      "id": "A-keyboard",
+      "status": "PASS",
+      "observation": {
+        "focus": [
+          {
+            "tag": "A",
+            "id": "",
+            "name": null,
+            "outline": "solid",
+            "outlineWidth": "3px",
+            "visible": true
+          },
+          {
+            "tag": "INPUT",
+            "id": "",
+            "name": "appearance",
+            "outline": "solid",
+            "outlineWidth": "3px",
+            "visible": true
+          },
+          {
+            "tag": "INPUT",
+            "id": "",
+            "name": "finish",
+            "outline": "solid",
+            "outlineWidth": "3px",
+            "visible": true
+          },
+          {
+            "tag": "INPUT",
+            "id": "project-name",
+            "name": "project",
+            "outline": "solid",
+            "outlineWidth": "3px",
+            "visible": true
+          },
+          {
+            "tag": "TEXTAREA",
+            "id": "project-note",
+            "name": "note",
+            "outline": "solid",
+            "outlineWidth": "3px",
+            "visible": true
+          },
+          {
+            "tag": "BUTTON",
+            "id": "prepare",
+            "name": null,
+            "outline": "solid",
+            "outlineWidth": "3px",
+            "visible": true
+          },
+          {
+            "tag": "BODY",
+            "id": "",
+            "name": null,
+            "outline": "none",
+            "outlineWidth": "3px",
+            "visible": true
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "name": null,
+            "outline": "solid",
+            "outlineWidth": "3px",
+            "visible": true
+          },
+          {
+            "tag": "INPUT",
+            "id": "",
+            "name": "appearance",
+            "outline": "solid",
+            "outlineWidth": "3px",
+            "visible": true
+          },
+          {
+            "tag": "INPUT",
+            "id": "",
+            "name": "finish",
+            "outline": "solid",
+            "outlineWidth": "3px",
+            "visible": true
+          },
+          {
+            "tag": "INPUT",
+            "id": "project-name",
+            "name": "project",
+            "outline": "solid",
+            "outlineWidth": "3px",
+            "visible": true
+          },
+          {
+            "tag": "TEXTAREA",
+            "id": "project-note",
+            "name": "note",
+            "outline": "solid",
+            "outlineWidth": "3px",
+            "visible": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "B-320-real-task",
+      "status": "PASS",
+      "observation": {
+        "width": 320,
+        "geometry": {
+          ".introduction": {
+            "x": 18,
+            "y": 84,
+            "width": 284,
+            "height": 352.5625
+          },
+          ".product-stage": {
+            "x": 18,
+            "y": 512.0625,
+            "width": 284,
+            "height": 354
+          },
+          ".configuration": {
+            "x": 18,
+            "y": 436.5625,
+            "width": 284,
+            "height": 1055.5
+          }
+        },
+        "downloadSha256": "f77eb20a7c5fdbebab45be257fa44c665fd7baac8feb690530b383173a046224",
+        "downloadBytes": 451,
+        "focus": "prepared-title",
+        "selectionInvalidatesPreparedFile": true,
+        "whitespaceValidation": true,
+        "emptyNote": true
+      }
+    },
+    {
+      "id": "B-390-real-task",
+      "status": "PASS",
+      "observation": {
+        "width": 390,
+        "geometry": {
+          ".introduction": {
+            "x": 18,
+            "y": 84,
+            "width": 354,
+            "height": 336.6875
+          },
+          ".product-stage": {
+            "x": 18,
+            "y": 496.1875,
+            "width": 354,
+            "height": 406.5
+          },
+          ".configuration": {
+            "x": 18,
+            "y": 420.6875,
+            "width": 354,
+            "height": 1108
+          }
+        },
+        "downloadSha256": "f77eb20a7c5fdbebab45be257fa44c665fd7baac8feb690530b383173a046224",
+        "downloadBytes": 451,
+        "focus": "prepared-title",
+        "selectionInvalidatesPreparedFile": true,
+        "whitespaceValidation": true,
+        "emptyNote": true
+      }
+    },
+    {
+      "id": "B-768-real-task",
+      "status": "PASS",
+      "observation": {
+        "width": 768,
+        "geometry": {
+          ".introduction": {
+            "x": 19.953125,
+            "y": 63,
+            "width": 728.09375,
+            "height": 229.171875
+          },
+          ".product-stage": {
+            "x": 174.859375,
+            "y": 346.171875,
+            "width": 418.265625,
+            "height": 375.5
+          },
+          ".configuration": {
+            "x": 19.953125,
+            "y": 292.171875,
+            "width": 728.09375,
+            "height": 650
+          }
+        },
+        "downloadSha256": "f77eb20a7c5fdbebab45be257fa44c665fd7baac8feb690530b383173a046224",
+        "downloadBytes": 451,
+        "focus": "prepared-title",
+        "selectionInvalidatesPreparedFile": true,
+        "whitespaceValidation": true,
+        "emptyNote": true
+      }
+    },
+    {
+      "id": "B-1024-real-task",
+      "status": "PASS",
+      "observation": {
+        "width": 1024,
+        "geometry": {
+          ".introduction": {
+            "x": 26.609375,
+            "y": 63,
+            "width": 970.78125,
+            "height": 248.296875
+          },
+          ".product-stage": {
+            "x": 233.15625,
+            "y": 365.296875,
+            "width": 557.671875,
+            "height": 375.5
+          },
+          ".configuration": {
+            "x": 26.609375,
+            "y": 311.296875,
+            "width": 970.78125,
+            "height": 650
+          }
+        },
+        "downloadSha256": "f77eb20a7c5fdbebab45be257fa44c665fd7baac8feb690530b383173a046224",
+        "downloadBytes": 451,
+        "focus": "prepared-title",
+        "selectionInvalidatesPreparedFile": true,
+        "whitespaceValidation": true,
+        "emptyNote": true
+      }
+    },
+    {
+      "id": "B-1440-real-task",
+      "status": "PASS",
+      "observation": {
+        "width": 1440,
+        "geometry": {
+          ".introduction": {
+            "x": 37.4375,
+            "y": 63,
+            "width": 1365.125,
+            "height": 234.6875
+          },
+          ".product-stage": {
+            "x": 310.453125,
+            "y": 351.6875,
+            "width": 819.078125,
+            "height": 376
+          },
+          ".configuration": {
+            "x": 37.4375,
+            "y": 297.6875,
+            "width": 1365.125,
+            "height": 590.5
+          }
+        },
+        "downloadSha256": "f77eb20a7c5fdbebab45be257fa44c665fd7baac8feb690530b383173a046224",
+        "downloadBytes": 451,
+        "focus": "prepared-title",
+        "selectionInvalidatesPreparedFile": true,
+        "whitespaceValidation": true,
+        "emptyNote": true
+      }
+    },
+    {
+      "id": "B-1920-real-task",
+      "status": "PASS",
+      "observation": {
+        "width": 1920,
+        "geometry": {
+          ".introduction": {
+            "x": 49.90625,
+            "y": 63,
+            "width": 1820.1875,
+            "height": 307.359375
+          },
+          ".product-stage": {
+            "x": 413.9375,
+            "y": 424.359375,
+            "width": 1092.109375,
+            "height": 494
+          },
+          ".configuration": {
+            "x": 49.90625,
+            "y": 370.359375,
+            "width": 1820.1875,
+            "height": 708.5
+          }
+        },
+        "downloadSha256": "f77eb20a7c5fdbebab45be257fa44c665fd7baac8feb690530b383173a046224",
+        "downloadBytes": 451,
+        "focus": "prepared-title",
+        "selectionInvalidatesPreparedFile": true,
+        "whitespaceValidation": true,
+        "emptyNote": true
+      }
+    },
+    {
+      "id": "B-reduced",
+      "status": "PASS",
+      "observation": {
+        "downloadSha256": "f77eb20a7c5fdbebab45be257fa44c665fd7baac8feb690530b383173a046224",
+        "downloadBytes": 451,
+        "focus": "prepared-title",
+        "selectionInvalidatesPreparedFile": true,
+        "whitespaceValidation": true,
+        "emptyNote": true
+      }
+    },
+    {
+      "id": "B-no-js",
+      "status": "FAIL",
+      "error": "AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:\n\n  assert.ok((await page.locator('body').innerText()).includes('Altı')||(await page.locator('body').innerText()).includes('06 bağlantı'))\n",
+      "stack": "AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:\n\n  assert.ok((await page.locator('body').innerText()).includes('Altı')||(await page.locator('body').innerText()).includes('06 bağlantı'))\n\n    at work/audit-remediation/direction-resume-exercise-1/record-phase1.mjs:81:11\n    at async run (work/audit-remediation/direction-resume-exercise-1/record-phase1.mjs:67:20)\n    at async work/audit-remediation/direction-resume-exercise-1/record-phase1.mjs:79:3"
+    },
+    {
+      "id": "B-keyboard",
+      "status": "PASS",
+      "observation": {
+        "focus": [
+          {
+            "tag": "A",
+            "id": "",
+            "name": null,
+            "outline": "solid",
+            "outlineWidth": "3px",
+            "visible": true
+          },
+          {
+            "tag": "INPUT",
+            "id": "",
+            "name": "appearance",
+            "outline": "solid",
+            "outlineWidth": "3px",
+            "visible": true
+          },
+          {
+            "tag": "INPUT",
+            "id": "",
+            "name": "finish",
+            "outline": "solid",
+            "outlineWidth": "3px",
+            "visible": true
+          },
+          {
+            "tag": "INPUT",
+            "id": "project-name",
+            "name": "project",
+            "outline": "solid",
+            "outlineWidth": "3px",
+            "visible": true
+          },
+          {
+            "tag": "TEXTAREA",
+            "id": "project-note",
+            "name": "note",
+            "outline": "solid",
+            "outlineWidth": "3px",
+            "visible": true
+          },
+          {
+            "tag": "BUTTON",
+            "id": "prepare",
+            "name": null,
+            "outline": "solid",
+            "outlineWidth": "3px",
+            "visible": true
+          },
+          {
+            "tag": "BODY",
+            "id": "",
+            "name": null,
+            "outline": "none",
+            "outlineWidth": "3px",
+            "visible": true
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "name": null,
+            "outline": "solid",
+            "outlineWidth": "3px",
+            "visible": true
+          },
+          {
+            "tag": "INPUT",
+            "id": "",
+            "name": "appearance",
+            "outline": "solid",
+            "outlineWidth": "3px",
+            "visible": true
+          },
+          {
+            "tag": "INPUT",
+            "id": "",
+            "name": "finish",
+            "outline": "solid",
+            "outlineWidth": "3px",
+            "visible": true
+          },
+          {
+            "tag": "INPUT",
+            "id": "project-name",
+            "name": "project",
+            "outline": "solid",
+            "outlineWidth": "3px",
+            "visible": true
+          },
+          {
+            "tag": "TEXTAREA",
+            "id": "project-note",
+            "name": "note",
+            "outline": "solid",
+            "outlineWidth": "3px",
+            "visible": true
+          }
+        ]
+      }
+    }
+  ],
+  "captures": [
+    "A-320-initial.png",
+    "A-320-prepared.png",
+    "A-390-initial.png",
+    "A-390-prepared.png",
+    "A-768-initial.png",
+    "A-768-prepared.png",
+    "A-1024-initial.png",
+    "A-1024-prepared.png",
+    "A-1440-initial.png",
+    "A-1440-prepared.png",
+    "A-1920-initial.png",
+    "A-1920-prepared.png",
+    "A-reduced-prepared.png",
+    "A-keyboard.png",
+    "B-320-initial.png",
+    "B-320-prepared.png",
+    "B-390-initial.png",
+    "B-390-prepared.png",
+    "B-768-initial.png",
+    "B-768-prepared.png",
+    "B-1024-initial.png",
+    "B-1024-prepared.png",
+    "B-1440-initial.png",
+    "B-1440-prepared.png",
+    "B-1920-initial.png",
+    "B-1920-prepared.png",
+    "B-reduced-prepared.png",
+    "B-keyboard.png"
+  ],
+  "errors": [],
+  "externalRequests": [],
+  "browser": "157.0.8103.50",
+  "sourceMutations": [],
+  "finishedAt": "2026-11-12T08:58:22.107Z",
+  "missing": [],
+  "summary": {
+    "passed": 16,
+    "failed": 2,
+    "required": 18,
+    "captures": 28
+  }
+}

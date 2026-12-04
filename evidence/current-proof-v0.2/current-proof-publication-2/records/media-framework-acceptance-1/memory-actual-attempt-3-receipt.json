@@ -1,0 +1,659 @@
+{
+  "schema_version": 1,
+  "review": "Independent final actual memory attempt-3 review",
+  "state": "CLOSED_MEASUREMENT_UNIT_WITH_RETAINED_INCONCLUSIVE",
+  "risk": "High",
+  "original_verdict": "INCONCLUSIVE",
+  "actual_recomputed": {
+    "samples": 39,
+    "phase_counts": {
+      "identity-initialization": 2,
+      "baseline": 5,
+      "loading": 1,
+      "loaded": 5,
+      "forward": 4,
+      "reverse-jumps": 4,
+      "source-swap": 5,
+      "disposed": 5,
+      "context-closed": 5,
+      "browser-closed": 3
+    },
+    "baseline_median_bytes": 82653184,
+    "peak_bytes": 302145536,
+    "peak_index": 11,
+    "delta_bytes": 219492352,
+    "last_context_closed_bytes": 176381952,
+    "context_closed_above_baseline_bytes": 93728768,
+    "cadence_median_ms": 1010.7878500000006,
+    "cadence_max_ms": 6856.0103,
+    "gaps_above_warning": [
+      {
+        "afterSample": 0,
+        "gapMs": 6856.0103
+      }
+    ],
+    "cdp_errors": 0,
+    "enumeration_failures": 0,
+    "incomplete_indices": [
+      24
+    ],
+    "all_row_sums_match": true
+  },
+  "per_sample_sum_checks": [
+    {
+      "index": 0,
+      "match": true
+    },
+    {
+      "index": 1,
+      "match": true
+    },
+    {
+      "index": 2,
+      "match": true
+    },
+    {
+      "index": 3,
+      "match": true
+    },
+    {
+      "index": 4,
+      "match": true
+    },
+    {
+      "index": 5,
+      "match": true
+    },
+    {
+      "index": 6,
+      "match": true
+    },
+    {
+      "index": 7,
+      "match": true
+    },
+    {
+      "index": 8,
+      "match": true
+    },
+    {
+      "index": 9,
+      "match": true
+    },
+    {
+      "index": 10,
+      "match": true
+    },
+    {
+      "index": 11,
+      "match": true
+    },
+    {
+      "index": 12,
+      "match": true
+    },
+    {
+      "index": 13,
+      "match": true
+    },
+    {
+      "index": 14,
+      "match": true
+    },
+    {
+      "index": 15,
+      "match": true
+    },
+    {
+      "index": 16,
+      "match": true
+    },
+    {
+      "index": 17,
+      "match": true
+    },
+    {
+      "index": 18,
+      "match": true
+    },
+    {
+      "index": 19,
+      "match": true
+    },
+    {
+      "index": 20,
+      "match": true
+    },
+    {
+      "index": 21,
+      "match": true
+    },
+    {
+      "index": 22,
+      "match": true
+    },
+    {
+      "index": 23,
+      "match": true
+    },
+    {
+      "index": 24,
+      "match": true
+    },
+    {
+      "index": 25,
+      "match": true
+    },
+    {
+      "index": 26,
+      "match": true
+    },
+    {
+      "index": 27,
+      "match": true
+    },
+    {
+      "index": 28,
+      "match": true
+    },
+    {
+      "index": 29,
+      "match": true
+    },
+    {
+      "index": 30,
+      "match": true
+    },
+    {
+      "index": 31,
+      "match": true
+    },
+    {
+      "index": 32,
+      "match": true
+    },
+    {
+      "index": 33,
+      "match": true
+    },
+    {
+      "index": 34,
+      "match": true
+    },
+    {
+      "index": 35,
+      "match": true
+    },
+    {
+      "index": 36,
+      "match": true
+    },
+    {
+      "index": 37,
+      "match": true
+    },
+    {
+      "index": 38,
+      "match": true
+    }
+  ],
+  "lifecycle_cases": [
+    {
+      "index": 10,
+      "phase": "loaded",
+      "atUtc": "2026-11-12T15:33:16.553Z",
+      "cdp": {
+        "id": 16816,
+        "type": "chrome.mojom.ProcessorMetrics"
+      },
+      "accountingComplete": true,
+      "row": {
+        "pid": 16816,
+        "startUtc": null,
+        "identity": null,
+        "parentPid": 23092,
+        "name": "chrome.exe",
+        "creationTimeUtc": "2026-11-12T15:33:16.5253490Z",
+        "cimIdentity": "16816@2026-11-12T15:33:16.5253490Z",
+        "ownership": [
+          "cdp:chrome.mojom.ProcessorMetrics"
+        ],
+        "status": "missing",
+        "privateBytes": null,
+        "workingSetBytes": null,
+        "sampledAtUtc": "2026-11-12T15:33:16.8598819Z",
+        "readStartedAtUtc": "2026-11-12T15:33:16.8598819Z",
+        "readFinishedAtUtc": "2026-11-12T15:33:16.9886317Z",
+        "lookupStage": "get-process-by-id",
+        "exitObserved": false,
+        "errorType": "System.ArgumentException",
+        "exceptionType": "System.ArgumentException",
+        "exceptionBaseType": "System.ArgumentException",
+        "exceptionChain": [
+          "System.ArgumentException"
+        ],
+        "terminalConfirmation": {
+          "startedAtUtc": "2026-11-12T15:33:16.9977737Z",
+          "finishedAtUtc": "2026-11-12T15:33:17.0163857Z",
+          "lookupStage": "get-process-by-id",
+          "status": "missing-at-lookup",
+          "startUtc": null,
+          "exitObserved": false,
+          "exceptionType": "System.ArgumentException",
+          "exceptionBaseType": "System.ArgumentException",
+          "exceptionChain": [
+            "System.ArgumentException"
+          ]
+        }
+      },
+      "incompleteRows": [],
+      "cdpUnaccounted": [],
+      "terminalDepartures": [
+        {
+          "pid": 16816,
+          "cimIdentity": "16816@2026-11-12T15:33:16.5253490Z",
+          "status": "missing",
+          "lookupStage": "get-process-by-id",
+          "exceptionType": "System.ArgumentException",
+          "exceptionBaseType": "System.ArgumentException",
+          "readFinishedAtUtc": "2026-11-12T15:33:16.9886317Z",
+          "confirmation": {
+            "startedAtUtc": "2026-11-12T15:33:16.9977737Z",
+            "finishedAtUtc": "2026-11-12T15:33:17.0163857Z",
+            "lookupStage": "get-process-by-id",
+            "status": "missing-at-lookup",
+            "startUtc": null,
+            "exitObserved": false,
+            "exceptionType": "System.ArgumentException",
+            "exceptionBaseType": "System.ArgumentException",
+            "exceptionChain": [
+              "System.ArgumentException"
+            ]
+          },
+          "counterValue": "NOT_OBSERVED_NOT_ZERO",
+          "limitation": "A terminal lifecycle transition was observed; its transient allocation peak was not measured."
+        }
+      ],
+      "earlier_presence": [],
+      "later_presence": []
+    },
+    {
+      "index": 24,
+      "phase": "source-swap",
+      "atUtc": "2026-11-12T15:33:30.657Z",
+      "cdp": {
+        "id": 31200,
+        "type": "chrome.mojom.UtilWin"
+      },
+      "accountingComplete": false,
+      "row": {
+        "pid": 31200,
+        "startUtc": null,
+        "identity": null,
+        "parentPid": null,
+        "name": null,
+        "creationTimeUtc": null,
+        "cimIdentity": null,
+        "ownership": [
+          "cdp:chrome.mojom.UtilWin"
+        ],
+        "status": "missing",
+        "privateBytes": null,
+        "workingSetBytes": null,
+        "sampledAtUtc": "2026-11-12T15:33:30.8919501Z",
+        "readStartedAtUtc": "2026-11-12T15:33:30.8919501Z",
+        "readFinishedAtUtc": "2026-11-12T15:33:30.8929994Z",
+        "lookupStage": "get-process-by-id",
+        "exitObserved": false,
+        "errorType": "System.ArgumentException",
+        "exceptionType": "System.ArgumentException",
+        "exceptionBaseType": "System.ArgumentException",
+        "exceptionChain": [
+          "System.ArgumentException"
+        ],
+        "terminalConfirmation": null
+      },
+      "incompleteRows": [
+        {
+          "pid": 31200,
+          "status": "missing",
+          "lookupStage": "get-process-by-id",
+          "exceptionType": "System.ArgumentException",
+          "exceptionBaseType": "System.ArgumentException"
+        }
+      ],
+      "cdpUnaccounted": [
+        {
+          "id": 31200,
+          "type": "chrome.mojom.UtilWin"
+        }
+      ],
+      "terminalDepartures": [],
+      "earlier_presence": [],
+      "later_presence": []
+    }
+  ],
+  "cleanup": {
+    "indices": [
+      36,
+      37,
+      38
+    ],
+    "known_identities": [
+      "12816@2026-11-12T15:33:00.2449089Z",
+      "14832@2026-11-12T15:33:00.3368310Z",
+      "17096@2026-11-12T15:33:13.0220846Z",
+      "21900@2026-11-12T15:32:59.7782410Z",
+      "23092@2026-11-12T15:32:59.6983424Z",
+      "24628@2026-11-12T15:33:00.2277511Z",
+      "28472@2026-11-12T15:33:12.9348044Z",
+      "28932@2026-11-12T15:33:13.0091895Z"
+    ],
+    "count": 8,
+    "each_exact_identity_set": [
+      true,
+      true,
+      true
+    ],
+    "each_all_missing": [
+      true,
+      true,
+      true
+    ],
+    "each_current_empty": [
+      true,
+      true,
+      true
+    ],
+    "each_no_alive": [
+      true,
+      true,
+      true
+    ]
+  },
+  "actual_sidecars": [
+    {
+      "path": "identity-v3-before-launch.json",
+      "sha256": "d9f9f1fb642f4ed3a39ce877f1d1a054fd634ad6ea76e7dfa9aba7c7a7e20baf",
+      "count": 104,
+      "all_recorded_expected_current_match": true,
+      "preparation_hash_match": true
+    },
+    {
+      "path": "identity-v3-after-close.json",
+      "sha256": "a173afdfba3c166359751799c8a5fcacc3df64ba97a7cc37b2602dd177e061b0",
+      "count": 104,
+      "all_recorded_expected_current_match": true,
+      "preparation_hash_match": true
+    }
+  ],
+  "action_alignment": [
+    {
+      "label": "forward",
+      "values": [
+        0.15
+      ],
+      "post_settle_before_next_request": [
+        13
+      ]
+    },
+    {
+      "label": "forward",
+      "values": [
+        0.35
+      ],
+      "post_settle_before_next_request": [
+        14
+      ]
+    },
+    {
+      "label": "forward",
+      "values": [
+        0.65
+      ],
+      "post_settle_before_next_request": [
+        15
+      ]
+    },
+    {
+      "label": "forward",
+      "values": [
+        0.9
+      ],
+      "post_settle_before_next_request": [
+        16
+      ]
+    },
+    {
+      "label": "reverse-or-rapid-jumps",
+      "values": [
+        0.7
+      ],
+      "post_settle_before_next_request": [
+        17
+      ]
+    },
+    {
+      "label": "reverse-or-rapid-jumps",
+      "values": [
+        0.3
+      ],
+      "post_settle_before_next_request": [
+        18
+      ]
+    },
+    {
+      "label": "reverse-or-rapid-jumps",
+      "values": [
+        0.95,
+        0.05,
+        0.8,
+        0.2
+      ],
+      "post_settle_before_next_request": [
+        19
+      ]
+    },
+    {
+      "label": "reverse-or-rapid-jumps",
+      "values": [
+        0.1,
+        0.9,
+        0.4
+      ],
+      "post_settle_before_next_request": [
+        20
+      ]
+    },
+    {
+      "label": "delivery",
+      "values": [
+        0.5
+      ],
+      "post_settle_before_next_request": [
+        21,
+        22
+      ]
+    },
+    {
+      "label": "delivery-reverse-jump",
+      "values": [
+        0.8,
+        0.2
+      ],
+      "post_settle_before_next_request": [
+        23,
+        24,
+        25
+      ]
+    }
+  ],
+  "frame_counts": {
+    "rotor": 9,
+    "delivery": 2
+  },
+  "source_before_after_prepared_match": true,
+  "budget_unchanged": true,
+  "prospective_copy_hash_match": true,
+  "evidence_hashes": [
+    {
+      "path": "attempt-3/actions.jsonl",
+      "sha256": "cbc7240dbdbaff9a0ad0cf90bf6e649ea74ad0ed268ff60d6d42155d72e1826a",
+      "bytes": 19952
+    },
+    {
+      "path": "attempt-3/environment.json",
+      "sha256": "c048a27d1c9b60febb7de084c24904b72de5d3a9e8be868d061f307b584c5fe8",
+      "bytes": 1997
+    },
+    {
+      "path": "attempt-3/initial-owned-identities.json",
+      "sha256": "797690d4552cc36408885b07fa923e58ce6c632773ab9924d2f8ee3570e9aeb3",
+      "bytes": 517
+    },
+    {
+      "path": "attempt-3/media-evidence.json",
+      "sha256": "d26f66873eda5495a75943df28b184c810485531180c2e562dcca39b05fd0255",
+      "bytes": 11834
+    },
+    {
+      "path": "attempt-3/prospective.json",
+      "sha256": "bb74a2dfb0b5859c41e68b98a4fde2cbd647e565e75fbd98306d7be7410398b8",
+      "bytes": 12876
+    },
+    {
+      "path": "attempt-3/report.json",
+      "sha256": "5b0085841e46acc05ac719496e6d9ea35a4993d89da549b75230bffbfc9609a5",
+      "bytes": 9964
+    },
+    {
+      "path": "attempt-3/root-observation.json",
+      "sha256": "f7a9d152c9be66d1d0b5e17735d86c7e784c8b320f3b3bc4fc4d2a847861de09",
+      "bytes": 356
+    },
+    {
+      "path": "attempt-3/samples.jsonl",
+      "sha256": "f2e38b661c6d4b949f0a75a66753bcfd9a0f01e54af2b6baab557579b9ecc85f",
+      "bytes": 268428
+    },
+    {
+      "path": "attempt-3/source-after.json",
+      "sha256": "f53f648c90b900182f93a56b38a8e8a339120a5d7c7f5ad28a7e33f6e1dd4b29",
+      "bytes": 2067
+    },
+    {
+      "path": "attempt-3/source-before.json",
+      "sha256": "f53f648c90b900182f93a56b38a8e8a339120a5d7c7f5ad28a7e33f6e1dd4b29",
+      "bytes": 2067
+    },
+    {
+      "path": "identity-v3-before-launch.json",
+      "sha256": "d9f9f1fb642f4ed3a39ce877f1d1a054fd634ad6ea76e7dfa9aba7c7a7e20baf"
+    },
+    {
+      "path": "identity-v3-after-close.json",
+      "sha256": "a173afdfba3c166359751799c8a5fcacc3df64ba97a7cc37b2602dd177e061b0"
+    },
+    {
+      "path": "preparation-v3.json",
+      "sha256": "bb74a2dfb0b5859c41e68b98a4fde2cbd647e565e75fbd98306d7be7410398b8"
+    },
+    {
+      "path": "accounting-v3.mjs",
+      "sha256": "65ca8fe36b3163ce39ec8487d5a560b68117013adaf7ee70ecb79dc5d5e47bdb"
+    },
+    {
+      "path": "collector-v3.ps1",
+      "sha256": "f743fe501bff2a6d7c63ec7d9d3bfc0db500816a95c7c53c150f5bf4d4b1c758"
+    },
+    {
+      "path": "run-v3.mjs",
+      "sha256": "355909e1a6e58d36169ac88d39e7300ed4cd5160edbd3ca203b5a4f354dc3df8"
+    },
+    {
+      "path": "report-v3.mjs",
+      "sha256": "5e114b3e896898702583963b09786bd4ebb1ccd9f5fe07ea892134f09a7c95d8"
+    },
+    {
+      "path": "budget.json",
+      "sha256": "b3b205dac651934610163f56721b3b9ca2a15092018d87d30eff68a324107b32"
+    }
+  ],
+  "no_new_execution_by_reviewer": true,
+  "unit_recommendation": "CLOSE_MEASUREMENT_UNIT_WITH_RETAINED_INCONCLUSIVE_NO_FOURTH_RUN",
+  "full_aud36_status": "NOT_VERIFIED",
+  "reviewed_at_utc": "2026-11-12T15:43:20.342400+00:00",
+  "independent_terminal_guard_check_sample10": {
+    "enumeration_succeeded": true,
+    "cim_pid_parent_name_creation_present": true,
+    "cim_identity_matches": true,
+    "creation_not_after_enum_finish": true,
+    "read_after_enumeration": true,
+    "read_time_order": true,
+    "exact_missing_stage_exception": true,
+    "confirmation_after_read": true,
+    "confirmation_time_order": true,
+    "fresh_direct_absence": true,
+    "counter_values_remain_null": true
+  },
+  "independent_unsupported_guard_sample24": {
+    "no_cim_identity": true,
+    "no_parent_name_creation": true,
+    "no_terminal_confirmation": true,
+    "must_remain_incomplete": true
+  },
+  "prior_review_hashes_before": [
+    {
+      "path": "coverage.json",
+      "sha256": "926235c5673013798d7efdc73d9dbe3f4da5cc2dcbc353ff036954fbc760ed88"
+    },
+    {
+      "path": "memory-actual-attempt-2-receipt.json",
+      "sha256": "606842ea75df6e40f2edfef4cbeee270787b8024b5ba40393519fe6e1f90bb4e"
+    },
+    {
+      "path": "memory-actual-attempt-2-review.md",
+      "sha256": "c944496685fd742a7e2dadf56f5272a57cf935def8b7ff8fe48740b4685f6cd6"
+    },
+    {
+      "path": "memory-prospective-receipt.json",
+      "sha256": "f6a221061bf1f5398d555eafaefa95dae3a25e97aeebf9a4587ba1a63a7661df"
+    },
+    {
+      "path": "memory-prospective-review.md",
+      "sha256": "9e88175aecd4b857b6ff4eec56e428c9f908ae0c3c0e2719136bfdd2961fc0cb"
+    },
+    {
+      "path": "memory-prospective-v2-receipt.json",
+      "sha256": "ba8bec65782e8fd5d3827b4e3653fde589e6691c6a9d3021447fe1e7f71a9764"
+    },
+    {
+      "path": "memory-prospective-v2-review.md",
+      "sha256": "2d46da2c44e610cdc493a9945ae3ce345189f3623af9aab0e2aef471989058dd"
+    },
+    {
+      "path": "memory-prospective-v3-receipt.json",
+      "sha256": "d1fe5df28afb3c11c67e4d8201ec24acdeedbc41f2831ce363933b31635e1ffa"
+    },
+    {
+      "path": "memory-prospective-v3-review.md",
+      "sha256": "37b008466213b41b6aa05fe95c2a8fedf18c5e26740930af152c211eb5b27838"
+    },
+    {
+      "path": "progress.json",
+      "sha256": "826a84a129ebbcf7fc42598b4ae8a09c500062c04a9a8cfd9e97a01ca98cdb87"
+    },
+    {
+      "path": "receipt.json",
+      "sha256": "cd283a9eeff8a87812b4de71979f044b909fceb81db62958d90175c1a740c914"
+    },
+    {
+      "path": "review.md",
+      "sha256": "15f85bd9c1d66c81c61f7c098d52cc3420a050d176e4b5516202582dcb4f7299"
+    }
+  ],
+  "original_report_unchanged": true,
+  "prior_reviews_unchanged": true,
+  "review_document_sha256": "ebb49437249d07c61c1e70404764e02ae12dcb15c016eef7b7b88568d2569577",
+  "completed_at_utc": "2026-11-12T15:48:56.117733+00:00"
+}

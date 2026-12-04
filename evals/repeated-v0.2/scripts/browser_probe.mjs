@@ -3,7 +3,23 @@ import fs from 'node:fs/promises';
 import path from 'node:path';
 import {createRequire} from 'node:module';
 import {startServer} from './serve.mjs';
-const args=process.argv.slice(2);const opt=(name,fallback)=>{const i=args.indexOf('--'+name);return i>=0?args[i+1]:fallback;};
+import {fileURLToPath} from 'node:url';
+export function allowsObservationRequest(value,caseOrigin){
+ try{
+  const expected=new URL(caseOrigin),actual=new URL(value);
+  if(expected.protocol!=='http:'||expected.hostname!=='127.0.0.1'||expected.username||expected.password||expected.pathname!=='/'||expected.search||expected.hash)return false;
+  if(actual.username||actual.password)return false;
+  if(actual.protocol==='data:')return true;
+  if(actual.protocol==='blob:'){
+   const nested=new URL(actual.pathname);
+   return actual.origin===expected.origin&&!nested.username&&!nested.password;
+  }
+  return actual.protocol==='http:'&&actual.origin===expected.origin;
+ }catch{return false;}
+}
+
+export async function observe(args=process.argv.slice(2)){
+const opt=(name,fallback)=>{const i=args.indexOf('--'+name);return i>=0?args[i+1]:fallback;};
 const root=path.resolve(opt('root','.'));const out=path.resolve(opt('out','.evaluation/checks/browser'));
 await fs.mkdir(out,{recursive:true});
 const require=createRequire(import.meta.url);const {chromium}=require(path.resolve(opt('playwright')));
@@ -17,7 +33,7 @@ try{
   await context.route('**/*',route=>{
    const url=route.request().url();
    if(setting.missing&&/\.(mp4|webm)(\?|$)/i.test(url))return route.abort('failed');
-   if(url.startsWith(origin)||url.startsWith('data:')||url.startsWith('blob:'))return route.continue();
+   if(allowsObservationRequest(url,origin))return route.continue();
    report.external_requests_blocked.push({state:setting.name,url});return route.abort('blockedbyclient');
   });
   const page=await context.newPage();page.on('pageerror',error=>report.errors.push({state:setting.name,message:String(error)}));
@@ -44,3 +60,6 @@ try{
 }
 console.log(JSON.stringify({states:report.states.length,fatal:report.fatal||null,task_acceptance:'NOT_ESTABLISHED_BY_THIS_PROBE',output:out}));
 if(report.fatal)process.exitCode=1;
+}
+
+if(process.argv[1]&&path.resolve(process.argv[1])===fileURLToPath(import.meta.url))await observe();

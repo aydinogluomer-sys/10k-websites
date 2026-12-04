@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "status": "FAIL",
+  "kind": "task-coverage",
+  "contract_sha256": "7a7c12097fc5a659d1f1b4b0c9e747e11bea0f3866aa8caf78caa3c6db47b805",
+  "verifier_sha256": "f0e4803eb0c8867097f498d2e41e0611d2eb5822b450d196dd1b46019dd9b8e7",
+  "observations": {
+    "routes": {
+      "dashboard": {
+        "status": "PASS",
+        "url": "http://127.0.0.1:54076/"
+      }
+    },
+    "states": {
+      "dashboard/acknowledged": {
+        "status": "FAIL"
+      }
+    },
+    "locks": {},
+    "assets": {}
+  },
+  "coverage": {
+    "status": "FAIL",
+    "required": {
+      "routes": [
+        "dashboard"
+      ],
+      "states": [
+        "dashboard/acknowledged"
+      ],
+      "locks": [
+        "title"
+      ],
+      "assets": [
+        "part"
+      ]
+    },
+    "missing": {
+      "routes": [],
+      "states": [],
+      "locks": [
+        "title"
+      ],
+      "assets": [
+        "part"
+      ]
+    },
+    "failed": {
+      "routes": [],
+      "states": [
+        "dashboard/acknowledged"
+      ],
+      "locks": [],
+      "assets": []
+    },
+    "inconclusive": {
+      "routes": [],
+      "states": [],
+      "locks": [],
+      "assets": []
+    },
+    "meaning": "Only declared task coverage; not baseline approval, artistic quality or full accessibility conformance"
+  },
+  "results": [
+    {
+      "id": "dashboard/acknowledged",
+      "status": "FAIL",
+      "steps": [
+        {
+          "id": "act",
+          "status": "PASS"
+        },
+        {
+          "id": "status",
+          "status": "PASS"
+        },
+        {
+          "id": "next",
+          "status": "FAIL",
+          "error": "page.waitForFunction: Timeout 5000ms exceeded."
+        }
+      ],
+      "contrast": [],
+      "error": "page.waitForFunction: Timeout 5000ms exceeded.",
+      "screenshot": {
+        "path": "dashboard-acknowledged.png",
+        "sha256": "3f157d2731f59e1b54b12f554d42d88edaf81302373c0dbef30fa2ab44461cac"
+      },
+      "focus": {
+        "tag": "BUTTON",
+        "id": "next"
+      }
+    }
+  ],
+  "limitations": [
+    "Configured Chromium desktop/touch emulation only; not physical iOS/Android or screen-reader proof",
+    "Solid computed-layer contrast is partial; INCONCLUSIVE backgrounds require separate review",
+    "Viewport resizing does not substitute for manual browser zoom/assistive-technology tasks"
+  ]
+}

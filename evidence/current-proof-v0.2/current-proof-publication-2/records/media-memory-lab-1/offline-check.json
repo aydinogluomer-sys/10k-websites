@@ -1,0 +1,69 @@
+{
+  "status": "FAIL",
+  "kind": "REAL_OWN_NODE_PROCESS_COLLECTOR_CHECK_NOT_CHROME",
+  "syntax": "PowerShell parser PASS",
+  "error": "Error: Own root/child enumeration absent",
+  "samples": [
+    {
+      "currentOwnedPids": [
+        22892
+      ],
+      "id": 1,
+      "enumerationSucceeded": false,
+      "finishedAtUtc": "2026-11-12T09:01:36.3731325Z",
+      "startedAtUtc": "2026-11-12T09:01:35.6810914Z",
+      "phase": "controlled-own-node-tree",
+      "rows": [
+        {
+          "pid": 22892,
+          "startUtc": "2026-11-12T09:01:32.1750230Z",
+          "identity": "22892@2026-11-12T09:01:32.1750230Z",
+          "parentPid": null,
+          "name": null,
+          "creationTimeUtc": null,
+          "ownership": [
+            "root"
+          ],
+          "status": "alive",
+          "privateBytes": 18337792,
+          "workingSetBytes": 35770368,
+          "sampledAtUtc": "2026-11-12T09:01:36.2963377Z",
+          "errorType": null
+        }
+      ],
+      "status": "sample",
+      "enumerationError": "Microsoft.Management.Infrastructure.CimException"
+    },
+    {
+      "currentOwnedPids": [
+        22892
+      ],
+      "id": 2,
+      "enumerationSucceeded": false,
+      "finishedAtUtc": "2026-11-12T09:01:36.6635174Z",
+      "startedAtUtc": "2026-11-12T09:01:36.5920623Z",
+      "phase": "controlled-own-node-tree",
+      "rows": [
+        {
+          "pid": 22892,
+          "startUtc": "2026-11-12T09:01:32.1750230Z",
+          "identity": "22892@2026-11-12T09:01:32.1750230Z",
+          "parentPid": null,
+          "name": null,
+          "creationTimeUtc": null,
+          "ownership": [
+            "previous-owned-identity",
+            "root"
+          ],
+          "status": "alive",
+          "privateBytes": 18337792,
+          "workingSetBytes": 35844096,
+          "sampledAtUtc": "2026-11-12T09:01:36.6569586Z",
+          "errorType": null
+        }
+      ],
+      "status": "sample",
+      "enumerationError": "Microsoft.Management.Infrastructure.CimException"
+    }
+  ]
+}

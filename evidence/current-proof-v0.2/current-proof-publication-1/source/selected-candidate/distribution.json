@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "name": "10k-websites",
+  "max_files": 500,
+  "max_file_bytes": 26214400,
+  "include_files": [
+    "SKILL.md",
+    "VERSION",
+    "LICENSE",
+    "README.md",
+    "distribution.json",
+    "docs/current-status.md",
+    "docs/quickstart.md",
+    "docs/verification.md",
+    "docs/releases/0.2.0.md",
+    "requirements-dev.txt"
+  ],
+  "include_directories": [
+    "agents",
+    "assets",
+    "contracts",
+    "references",
+    "scripts",
+    "tests",
+    "docs/research",
+    "examples/runtime-demo"
+  ],
+  "excluded_directory_names": [
+    ".git",
+    ".hg",
+    ".svn",
+    "__pycache__",
+    ".pytest_cache",
+    ".cache",
+    "node_modules",
+    ".venv",
+    "venv",
+    "dist",
+    "build",
+    "coverage",
+    "test-results",
+    "playwright-report",
+    "verification-output",
+    "showcases",
+    "media-budget"
+  ],
+  "excluded_suffixes": [
+    ".pyc",
+    ".pyo",
+    ".tmp"
+  ],
+  "archive_policy": "Historical docs/evidence, evals, reference showcases and framework projects remain in the versioned repository; they are not installed by the lightweight bundle."
+}

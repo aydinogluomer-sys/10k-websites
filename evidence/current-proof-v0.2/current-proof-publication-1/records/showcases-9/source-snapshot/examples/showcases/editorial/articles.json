@@ -1,0 +1,74 @@
+[
+  {
+    "id": "feature",
+    "category": "Mekân",
+    "title": "Bir yerin hikâyesi, birlikte yazılır.",
+    "excerpt": "Gündelik karşılaşmaların bir sokağı nasıl değiştirdiğine dair özgün bir deneme.",
+    "minutes": 2,
+    "art": 0,
+    "body": [
+      "Sabahın ilk saatlerinde kapı önüne bırakılan bir sandalye, plan üzerinde görünmeyen bir davettir. Bu özgün deneme, ortak mekânların küçük alışkanlıklarla nasıl kurulduğuna bakar.",
+      "Birlikte yaşamak, her karşılaşmayı tasarlamak anlamına gelmez. Birbirine alan açabilen eşikler ve duraklar bazen yeterlidir."
+    ]
+  },
+  {
+    "id": "shade",
+    "category": "Kent",
+    "title": "Gölgenin izinde yürümek",
+    "excerpt": "Bir kenti yalnız haritasıyla değil, gün içindeki ışığıyla okumak.",
+    "minutes": 2,
+    "art": 1,
+    "body": [
+      "Aynı caddeyi sabah ve öğleden sonra yürümeyi dene. Gölge uzadıkça bekleme yerleri, yürüyüş hızı ve durduğun köşeler değişir.",
+      "Bu kurgusal kent notunda gölge bir dekor değildir. Nerede dinlenebildiğimizi, nerede karşılaşabildiğimizi belirleyen gündelik bir mekân bilgisi olarak düşünülür."
+    ]
+  },
+  {
+    "id": "threshold",
+    "category": "Mekân",
+    "title": "Eşikte durmak: içerisi ile dışarısı arasında",
+    "excerpt": "Kapı önü, avlu ve geçişlerin birlikte yaşam içindeki küçük rolleri.",
+    "minutes": 2,
+    "art": 2,
+    "body": [
+      "Kapı önü ne bütünüyle içeridir ne de sokaktır. İki alan arasında duran bu küçük yer, bir selamı uzatabilir veya karşılaşmaya zaman tanıyabilir.",
+      "Eşik üzerine düşünmek, sınırı kaldırmak zorunda olmak değildir. İçeridekinin mahremiyetini korurken dışarıdaki yaşama nasıl katılabileceğimizi sorar."
+    ]
+  },
+  {
+    "id": "table",
+    "category": "Söyleşi",
+    "title": "Aynı masanın etrafında",
+    "excerpt": "Ortak üretim üzerine kurgusal bir soru-cevap taslağı; gerçek röportaj değildir.",
+    "minutes": 2,
+    "art": 3,
+    "body": [
+      "Soru: Ortak üretime nereden başlanır? Kurgusal yanıt: Önce herkesin kullandığı sözcüklerin aynı şeyi anlatıp anlatmadığına bakarak.",
+      "Soru: Bir masa neyi değiştirebilir? Kurgusal yanıt: Masanın biçiminden önce kimin söz alabildiği ve kimin dinlendiği önemlidir. Bu metin gerçek bir kişiyle yapılmış röportaj değildir."
+    ]
+  },
+  {
+    "id": "sound",
+    "category": "Kent",
+    "title": "Kentin görünmeyen ses haritası",
+    "excerpt": "Görsel ayrıntılar kadar işitsel izlere de dikkat kesilmek.",
+    "minutes": 2,
+    "art": 4,
+    "body": [
+      "Bir sokağın sesleri, görünen sınırlarından daha uzağa taşınır. Kepenk, ayak sesi ve ağaçların arasındaki rüzgâr, günün saatini farklı biçimlerde duyurur.",
+      "Bu özgün gözlem metni gerçek bir akustik ölçüm sunmaz. Yalnız çevremizi işitsel ayrıntılarıyla da tarif edebilmek için küçük bir dikkat alıştırması önerir."
+    ]
+  },
+  {
+    "id": "repair",
+    "category": "Mekân",
+    "title": "Yeniden kullanmak, yeniden düşünmek",
+    "excerpt": "Bir malzemeye ikinci kez bakınca değişen tasarım kararları.",
+    "minutes": 2,
+    "art": 5,
+    "body": [
+      "Bir rafın başka bir yere taşınması bazen yeni bir nesne tasarlamaktan daha yararlı olabilir. Yeniden kullanım, malzemenin önceki hayatını silmeden yeni bir bağlam kurar.",
+      "Her malzeme yeniden kullanıma uygun değildir. Bu tasarım denemesi güvenlik veya çevresel performans sertifikası sunmaz; ikinci kez bakmanın kararlarımızı nasıl değiştirdiğini sorar."
+    ]
+  }
+]
